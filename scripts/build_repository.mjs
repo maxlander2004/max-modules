@@ -47,6 +47,11 @@ const MODULES = [
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
     changelog: ['1.0.0: Movies and TV from 1waves.gd (vidy.st player). Catalogue from TMDB; streams are HLS from moon.goldenkite.top.'],
   },
+  {
+    zip: 'Bingr-1.0.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: Movies and TV from bingr.st. Catalogue from TMDB plus Bingr search; streams are HLS from api.rousav.tech with qualities 1080p/720p/480p, audio English + Hindi, subtitles English. Segments live on simp.rousav.tech with fake extensions (.png/.js) but real media bytes.'],
+  },
 ];
 
 function sha256(file) {
