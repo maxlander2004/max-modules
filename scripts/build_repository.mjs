@@ -1,27 +1,38 @@
-import { readFileSync, writeFileSync } from 'node:fs';
-import { createHash } from 'node:crypto';
+// Builds repository.json, catalogue.json and SHA256SUMS for max-modules.
+//
+// Format follows the Vesper Player / Synthetiq Contract V4 repository layout
+// (see kas021/Synthetiq-Modules scripts/build_repository.mjs). This repository
+// does NOT sign releases: Vesper Player accepts modules that have no
+// `signature` field as long as `sha256` matches the downloaded zip, and rejects
+// only signatures that are present and invalid.
+//
+// Usage: node scripts/build_repository.mjs
+// Optional: PUBLISHED_AT_MS=<unix ms> to pin publishedAtMs.
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
+const root = path.resolve(import.meta.dirname, '..');
+const OWNER = 'maxlander2004';
+const REPO = 'max-modules';
+const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main
+const MIN_APP_VERSION = '9.0.112';
+const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
+
+// Modules included in the repository. Zips are unmodified files from the
+// kas021/Synthetiq-Modules catalogue (MovieDB 0.1.0-beta.27 the last
+// published zip from that repository's modules/ folder; it is no longer in
+// the active catalogue). `presentation` mirrors the source catalogue entry and
+// `icon` is a file under assets/module-icons.
 const MODULES = [
-  { moduleId: 'plexfree-v1', name: 'Plex Free', file: 'modules/PlexFree-1.0.0.zip', version: '1.0.0' },
-  { moduleId: 'goojara-v1', name: 'Goojara', file: 'modules/Goojara-1.0.1.zip', version: '1.0.1' },
-  { moduleId: 'meowtv-v1', name: 'MeowTV', file: 'modules/MeowTV-1.0.0.zip', version: '1.0.0' },
-  { moduleId: 'fibwatch-v1', name: 'FibWatch', file: 'modules/FibWatch-1.0.1.zip', version: '1.0.1' },
-];
-
-function sha256File(p) { return createHash('sha256').update(readFileSync(p)).digest('hex'); }
-
-const publishedAtMs = 1798366684881;
-const modules = MODULES.map(m => ({
-  moduleId: m.moduleId,
-  name: m.name,
-  version: m.version,
-  packagePath: m.file,
-  packageUrl: `https://raw.githubusercontent.com/maxlander2004/max-modules/main/${m.file}`,
-  sha256: sha256File(m.file),
-  publishedAtMs,
-}));
-
-writeFileSync('repository.json', JSON.stringify({ schemaVersion: 1, repositoryId: 'max-modules', name: 'Max Modules', enabled: true, publishedAtMs, modules }, null, 2) + '\n');
-writeFileSync('catalogue.json', JSON.stringify({ schemaVersion: 1, repositoryId: 'max-modules', name: 'Max Modules', enabled: true, modules: MODULES.map(m => ({ file: m.file })), publishedAtMs }, null, 2) + '\n');
-writeFileSync('SHA256SUMS', modules.map(m => `${m.sha256}  ${m.packagePath}`).join('\n') + '\n');
-console.log('done');
+  {
+    zip: 'PlexFree-1.0.0.zip',
+    icon: 'plexfree.png',
+    presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
+    changelog: ['1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear.'],
+  },
+  {
+    zip: 'Goojara-1.0.1.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Goojara)', language: 'English' },
+    changelog: ['1.0.0: New module. Search, details, all episodes, direct MP4 stream v–vö÷FÇ’v—F‚VÆ—G’Æ&VÇ2â&ævR÷&W7VÖ&ÆRF÷væÆöBƒ#b’fW&–f–VC²Æ–æ²W‡—&W2ã†÷W"Â&R×&W6öÇfRf÷"g&W6‚Æ–æ²â6Æ÷VFfÆ&RC2ò…EECSòFVB†÷7B†æFÆVBârÂsãã¢6–ævÆRÖf–ÆÒvW2æ÷r&WGW&â7G&VÒæBF÷væÆöC²W'&÷'2æÖRF†Rf–Æ–ær7FW‡vRÂÆ–æ²†÷7BÂV×G’’âuÒÀ¢ÒÀ¢°¢¦—¢tÖV÷uEbÓããç¦—rÀ¢&W6VçFF–öã¢²6FVv÷'“¢tÖ÷f–W2bEbrÂW'÷6S¢tÖ÷f–W2bEbrÂÆæwVvS¢tVævÆ—6‚rÒÀ¢6†ævVÆös¢²sãã¢æWrÖöGVÆRw&—GFVâf÷"F†—2&W÷6—F÷'’†ÖV÷wGbç'R7G&VÒ’v—F‚6–ævÆR×W6RF–6¶WBæBVæ2ÖFV2æFV7'—C²DÔD"6FÆöwVR’âfW&–f–VBVæBFòVæC¢–æ6WF–öâæB'&V¶–ær&B3SÂ6–ævÆRs#„Å2VÆ—G’W"F—FÆRÂ6–væVBU$ÂfÆ–B&÷WB"†÷W'2âuÒÀ¢ÒÀ¢°¢¦—¢tf–%vF6‚Óããç¦—rÀ¢&W6VçFF–öã¢²6FVv÷'“¢tÖ÷f–W2bEbrÂW'÷6S¢tg&VRÖ÷f–W2bEb„f–%vF6‚’rÂÆæwVvS¢tVævÆ—6‚rÒÀ¢6†ævVÆös¢²sãã¢G&–ÂÖöGVÆRâ6FÆöwVRf–DÔD#²7G&V×2f–f–%vF6‚&W6öÇWF–öâ7v—F6†W"†×BöÓ7S‚öÖ·b’v—F‚&VÂVÆ—G’Æ&VÇ2ƒ#cóƒós#óCƒ’æB&VfW&W"†VFW'2â6Æ÷VFfÆ&R6†ÆÆVævR†æFÆVBv—F‚6†÷'BÖW76vRâæVVG2†öæRFW7C¢F†R6—FRÖ’6†ÆÆVævRF†—26W'fW"•ârÂsãã¢¶VW2F†Rg&–VæFÇ’6Æ÷VFfÆ&RÖW76vS²7G&VÒÆ–æ·26''’&VfW&W"æB6—FR6öö¶–S²F—FÆRÖF6†–ær–×&÷fVBâfW7W"ãRã26Æ÷VFfÆ&R6öÇfW"6â726eö6ÆV&æ6RâuÒÀ¢ÒÀ¥Ó° ¦gVæ7F–öâ6†#Sb†f–ÆR’°¢&WGW&â7'—Fòæ7&VFT†6‚‚w6†#Sbr’çWFFR†g2ç&VDf–ÆU7–æ2†f–ÆR’’æF–vW7B‚v†W‚r“°§Ð ¦gVæ7F–öâFW‡B‡fÇVR’°¢6öç7B&W7VÇBÒfÇVRÓÒçVÆÂòrr¢7G&–ær‡fÇVR’çG&–Ò‚“°¢&WGW&â&W7VÇBÇÂçVÆÃ°§Ð ¦gVæ7F–öâ&VDÖæ–fW7B‡¦—f–ÆR’°¢6öç7BVçG&–W2ÒW†V4f–ÆU7–æ2‚wVç¦—rÂ²rÕ£rÂ¦—f–ÆUÒÂ²Væ6öF–æs¢wWFc‚rÒ¢ç7Æ—B‚uÆâr’æÖ‚†Æ–æR’ÓâÆ–æRçG&–Ò‚’’ææf–ÇFW"ƒÆ&ööÆVãâ†&ööÆVãâ“°¢f÷"†6öç7BVçG'’öbVçG&–W2’²–b†VçG'’æ–æ6ÇVFW2‚rââr’ÇÂVçG'’ç7F'G7v—F‚‚ròr’ÇÂVçG'’æ–æ6ÇVFW2‚uÅÂr’’°¢F‡&÷ræWrW'&÷"†G·F‚æ&6VæÖR‡¦—f–ÆR—Ò6öçF–ç2âVç6fRFƒ¢G¶VçG'—Ö“°¢Ð¢Ð¢f÷"†6öç7BVçG'’öbVçG&–W2’°¢–b†VçG'’ÓÒvÖöGVÆRæ§6öârbbõåµâõÒ²÷öGVÆUÂæ§6öâBòçFW7B†VçG'’’’6öçF–çVS°¢6öç7BFV6öFVBÒ¥4ôâç'6R†W†V4f–ÆU7–æ2‚wVç¦—rÂ²r×rÂ¦—f–ÆRÂVçG'•ÒÂ²Væ6öF–æs¢wWFc‚rÒ’“°¢–b†FV6öFVBæ–BÇÂFV6öFVBæÖöGVÆT–B’&WGW&âFV6öFVC°¢Ð¢F‡&÷ræWrW'&÷"†G·F‚æ&6VæÖR‡¦—f–ÆR—Ò†2æòÖöGVÆRæ§6öæ°§Ð ¦6öç7B–G2ÒæWr6WB‚“°¦6öç7BÖöGVÆW2ÒÔôETÄU2æÖ‚†—FVÒ’Óâ°¢6öç7B¦—F‚ÒF‚æ¦ö–â‡&ö÷BÂvÖöGVÆW2rÂ—FVÒç¦—“°¢–b‚g2æW†—7G57–æ2‡¦—F‚’’F‡&÷ræWrW'&÷"†Ö—76–ærÖöGVÆW2òG¶—FVÒç¦—Ö“°¢–b†g2ç7FE7–æ2‡¦—F‚’ç6—¦RâR¢#B¢#B’F‡&÷ræWrW'&÷"†G¶—FVÒç¦—ÒW†6VVG2RÔ"&VvW‡“°¢6öç7BÖæ–fW7BÒ&VDÖæ–fW7B‡¦—F‚“°¢6öç7BÖöGVÆT–BÒFW‡B†Öæ–fW7Bæ–B’ÇÂFW‡B†Öæ–fW7BæÖöGVÆT–B“°¢6öç7BfW'6–öâÒFW‡B†Öæ–fW7BæÖöGVÆUfW'6–öâ’ÇÂFW‡B†Öæ–fW7BçfW'6–öâ“°¢6öç7B6öçFVçEG—RÒ‡FW‡B†Öæ–fW7Bæ6öçFVçEG—R’ÇÂwf–FVòr’çFôÆ÷vW$66R‚“°¢–b‚ÖöGVÆT–BÇÂfW'6–öâ’F‡&÷ræWrW'&÷"†G¶—FVÒç¦—ÒÆ6·2–B÷"fW'6–öæ“°¢–b†–G2æ†2†ÖöGVÆT–B’’F‡&÷ræWrW'&÷"†GWÆ–6FRÖöGVÆR–C¢G¶ÖöGVÆT–GÖ“°¢–G2æFB†ÖöGVÆT–B“°¢–b‚†Öæ–fW7Bæ6öçG&7EfW'6–öâóòB’ÓÒB’F‡&÷ræWrW'&÷"‚vG¶—FVÒç¦—Ò—2æ÷B6öçG&7BcBr“°¢6öç7B&W6VçFF–öâÒ²âââ†Öæ–fW7Bç&W6VçFF–öâÇÂ·Ò’Ââââ†—FVÒç&W6VçFF–öâÇÂ·Ò’Ó°¢FVÆWFR&W6VçFF–öâæ–6öåW&Ã°¢–b†—FVÒæ–6öâ’°¢6öç7B–6öåF‚ÒF‚æ¦ö–â‡&ö÷BÂv76WG2rÂvÖöGVÆRÖ–6öç2rÂ—FVÒæ–6öâ“°¢–b‚g2æW†—7G57–æ2†–6öåF‚’’F‡&÷ræWrW'&÷"†G¶—FVÒç¦—ÒÖ—76–ær–6öâ76WG2öÖöGVÆRÖ–6öç2òG¶—FVÒæ–6öçÖ“°¢&W6VçFF–öâæ–6öåW&ÂÒGµ$uô$4WÒö76WG2öÖöGVÆRÖ–6öç2òG¶—FVÒæ–6öçÖ°¢Ð¢6öç7B&tçVÖ&W"ÒÖæ–fW7BæÖöGVÆT–FVçF—G”çVÖ&W"óòÖæ–fW7Bæ6öæf–sòæÖöGVÆT–FVçF—G”çVÖ&W#°¢6öç7BÖöGVÆT–FVçF—G”çVÖ&W"Ò&tçVÖ&W"ÓÒçVÆÂòçVÆÂ¢çVÖ&W"‡&tçVÖ&W"“°¢6öç7BF–vW7BÒ6†#Sb‡¦—F‚“°¢6öç7B6¶vUF‚ÒÖöGVÆW2òG¶—FVÒç¦—Ö°¢6öç7B&W6VçFF–öä¶W—2Ò²v6FVv÷'’rÂwW'÷6RrÂw&V6öÖÖVæFVBrÂvÆæwVvRrÂvÆæwVvW2rÂv–6öåW&ÂuÓ°¢6öç7BVçG'•&W6VçFF–öâÒö&¦V7Bæg&öÔVçG&–W2€¢&W6VçFF–öä¶W—2æf–ÇFW"‚†²’Óâ&W6VçFF–öå¶µÒÓÒVæFVf–æVB’æÖ‚†²’Óâ¶²Â&W6VçFF–öå¶µÕÒ’À¢“° ¢&WGW&â°¢f–ÆS¢6¶vUF‚À¢&W6VçFF–öã¢VçG'•&W6VçFF–öâÀ¢âââ†Öæ–fW7Bæ6ö×F–&–Æ—G’ò²6ö×F–&–Æ—G“¢Öæ–fW7Bæ6ö×F–&–Æ—G’Ò¢·Ò’À¢6†ævVÆös¢—FVÒæ6†ævVÆörÀ¢&VÆV6S¢°¢ÖöGVÆT–BÀ¢âââ‡FW‡B†Öæ–fW7BææÖR’ò²æÖS¢FW‡B†Öæ–fW7BææÖR’Ò¢·Ò’À¢ÖöGVÆTfÖ–Ç”–C¢FW‡B†Öæ–fW7BæÖöGVÆTfÖ–Ç”–BóòÖæ–fW7Bæ6öæf–sòæÖöGVÆTfÖ–Ç”–B’À¢ÖöGVÆT–FVçF—G“¢FW‡B†Öæ–fW7BæÖöGVÆT–FVçF—G’óòÖæ–fW7Bæ6öæf–sòæÖöGVÆT–FVçF—G’’À¢ÖöGVÆT–FVçF—G”çVÖ&W"À¢6öçFVçEG—RÀ¢fW'6–öâÀ¢Ö–äfW'6–öã¢Ô”åôõdU%4”ôâÀ¢6¶vUW&Ã¢Gµ$uô$4WÒòG·6¶vUF‡ÖÀ¢6¶vUF‚À¢6†#Sc¢F–vW7BÀ¢V&Æ—6†VDD×2À¢6†ævVÆös¢—FVÒæ6†ævVÆörÀ¢âââ†Öæ–fW7Bæ6ö×F–&–Æ—G’ò²6ö×F–&–Æ—G“¢Öæ–fW7Bæ6ö×F–&–Æ—G’Ò¢·Ò’À¢&W6VçFF–öã¢VçG'•&W6VçFF–öâÀ¢ÒÀ¢Ó°§Ò“° ¦6öç7BVçG'”–G2ÒÖöGVÆW2æÖ‚†Ò’ÓâÒç&VÆV6RæÖöGVÆT–B“°¦6öç7BFVfVÇDÖöGVÆW2ÒVçG'”–G2æÆVæwF‚ò²f–FVó¢VçG'”–G5³ÒÒ¢·Ó° ¦6öç7B6FÆöwVRÒ°¢66†VÖfW'6–öã¢À¢&W÷6—F÷'”–C¢vÖ‚ÖÖöGVÆW2rÀ¢æÖS¢tÖ‚ÖöGVÆW2rÀ¢Væ&ÆVC¢G'VRÀ¢FVfVÇDÖöGVÆW2À¢'VæFÆUfW'6–öã¢À¢'VæFÆTf–ÆS¢rrÀ¢Ö–äfW'6–öã¢Ô”åôõdU%4”ôâÀ¢ÖöGVÆW3¢ÖöGVÆW2æÖ‚‡²&VÆV6RÂââæVçG'’Ò’ÓâVçG'’’À§Ó° ¦6öç7B&W÷6—F÷'’Ò°¢66†VÖfW'6–öã¢À¢&W÷6—F÷'”–C¢vÖ‚ÖÖöGVÆW2rÀ¢æÖS¢tÖ‚ÖöGVÆW2rÀ¢Væ&ÆVC¢G'VRÀ¢V&Æ—6†VDD×2À¢ÖöGVÆW3¢ÖöGVÆW2æÖ‚†Ò’ÓâÒç&VÆV6R’À§Ó° ¦g2çw&—FTf–ÆU7–æ2‡F‚æ¦ö–â‡&ö÷BÂw&W÷6—F÷'’æ§6öâr’ÂG´¥4ôâç7G&–æv–g’‡&W÷6—F÷'’ÂçVÆÂÂ"—ÕÆæ“°¦g2çw&—FTf–ÆU7–æ2‡F‚æ¦ö–â‡&ö÷BÂv6FÆöwVRæ§6öâr’ÂG´¥4ôâç7G&–æv–g’†6FÆöwVRÂçVÆÂÂ"—ÕÆæ“°¦g2çw&—FTf–ÆU7–æ2€¢F‚æ¦ö–â‡&ö÷BÂu4„#Se5TÕ2r’À¢G¶ÖöGVÆW2æÖ‚†Ò’ÓâG¶Òç&VÆV6Rç6†#SgÒG¶Òç&VÆV6Rç6¶vUF‡Ö’æ¦ö–â‚uÆâr—ÕÆæÀ¢“°¦6öç6öÆRæÆör†'V–ÇB&W÷6—F÷'’æ§6öâv—F‚G¶ÖöGVÆW2æÆVæwF‡ÒÖöGVÆW2ÂV&Æ—6†VDD×3ÒG·V&Æ—6†VDD×7Ö“° 
