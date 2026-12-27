@@ -1,1 +1,39 @@
-REPLACE_WITH_CAT
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "defaultModules": {
+    "video": "plexfree-v1"
+  },
+  "bundleVersion": 0,
+  "bundleFile": "",
+  "minAppVersion": "9.0.112",
+  "modules": [
+    {
+      "file": "modules/PlexFree-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Plex on-demand)",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
+      },
+      "changelog": [
+        "1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear."
+      ]
+    },
+    {
+      "file": "modules/Goojara-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Goojara)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled."
+      ]
+    }
+  ]
+}
