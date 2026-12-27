@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798367654716,
+  "publishedAtMs": 1798371529440,
   "modules": [
     {
       "moduleId": "plexfree-v1",
@@ -17,7 +17,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.0.0.zip",
       "packagePath": "modules/PlexFree-1.0.0.zip",
       "sha256": "b5a6983e246cf42b17295fa6ce85596f2930675cf4edf6d69b6535cfa1adc29e",
-      "publishedAtMs": 1798367654716,
+      "publishedAtMs": 1798371529440,
       "changelog": [
         "1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear."
       ],
@@ -27,30 +27,6 @@
         "recommended": false,
         "language": "English",
         "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
-      }
-    },
-    {
-      "moduleId": "goojara-v1",
-      "name": "Goojara",
-      "moduleFamilyId": "goojara_v1",
-      "moduleIdentity": "SP-VID-081-GOOJARA",
-      "moduleIdentityNumber": 81,
-      "contentType": "video",
-      "version": "1.0.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Goojara-1.0.1.zip",
-      "packagePath": "modules/Goojara-1.0.1.zip",
-      "sha256": "a5cb90911c7e48b46bbf52ce1644a90a05b43da61f535f4184e1fc171a4d4ed4",
-      "publishedAtMs": 1798367654716,
-      "changelog": [
-        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled.",
-        "1.0.1: Single-film pages now return a stream and a download; errors name the failing step (page, link host, empty)."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Free movies & TV (Goojara)",
-        "recommended": false,
-        "language": "English"
       }
     },
     {
@@ -65,37 +41,13 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.0.0.zip",
       "packagePath": "modules/MeowTV-1.0.0.zip",
       "sha256": "256b6dbad4f4dbe9502c823e3e7ea4d34c521802b4da3d5f8699084a36470377",
-      "publishedAtMs": 1798367654716,
+      "publishedAtMs": 1798371529440,
       "changelog": [
         "1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours."
       ],
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "fibwatch-v1",
-      "name": "FibWatch",
-      "moduleFamilyId": "fibwatch_v1",
-      "moduleIdentity": "SP-VID-082-FIBWATCH",
-      "moduleIdentityNumber": 82,
-      "contentType": "video",
-      "version": "1.0.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FibWatch-1.0.1.zip",
-      "packagePath": "modules/FibWatch-1.0.1.zip",
-      "sha256": "6e903d310d1e421dcf14e151295300301eb67e2e7e488d9cee8a543252ddc143",
-      "publishedAtMs": 1798367654716,
-      "changelog": [
-        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP.",
-        "1.0.1: Keeps the friendly Cloudflare message; stream links carry Referer and site cookie; title matching improved. Vesper 0.5.13 Cloudflare solver can pass cf_clearance."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Free movies & TV (FibWatch)",
         "recommended": false,
         "language": "English"
       }

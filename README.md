@@ -34,10 +34,11 @@ module zip from `modules/` and checks it against the `sha256` in
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
-- This repository now ships a single module, `Plex Free`, written for this
-  repository. It streams from Plex's own public free on-demand API and keeps
-  the site attribution in `index.js`.
-- Plex Free mints a fresh anonymous token on every call, lists every season
-  and episode, keeps audio on the `Auto` stream, and reports DRM-protected and
-  region-blocked titles with a short message.
+- This repository ships two modules: `Plex Free` and `MeowTV`.
+- `Plex Free` streams from Plex's own public free on-demand API and keeps
+  the site attribution in `index.js`. It mints a fresh anonymous token on every
+  call, lists every season and episode, keeps audio on the `Auto` stream, and
+  reports DRM-protected and region-blocked titles with a short message.
+- `MeowTV` streams from the meowtv.ru stream API with a single-use ticket and
+  enc-dec.app decrypt; TMDB catalogue. Verified end to end.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.
