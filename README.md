@@ -30,24 +30,14 @@ module zip from `modules/` and checks it against the `sha256` in
 - `check.cjs`, `flow.cjs` - test harnesses (`node check.cjs <name>`,
   `node flow.cjs <name> "<query>"`; the harness reads `mods/<name>/index.js`)
 
-## Modules
-
-- `Plex Free` 1.0.0 - the Plex free on-demand library, read with an anonymous
-token. Written for this repository. It plays the HLS master (Auto), because
-Plex keeps audio in a separate rendition, and lists the master variants with
-their real resolution and bandwidth (720p, 540p, 360p, 270p). Titles that need
-a Widevine licence return a short message instead of playing.
-- `MeowTV` 1.0.0 - movies and TV from the meowtv.ru stream API with a
-single-use ticket, decrypted through enc-dec.app, with TMDB for search and
-catalog. One 720p HLS quality per title. The signed video link lasts about 2
-hours; the module asks for a new link on every play.
-
-The owner dropped the other 15 modules. Old zips stay in the git history.
-The MeowTV icon is pinned to an older commit because its file was deleted
-from the tip; the link still works.
-
 ## Notes
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
+- This repository now ships a single module, `Plex Free`, written for this
+  repository. It streams from Plex's own public free on-demand API and keeps
+  the site attribution in `index.js`.
+- Plex Free mints a fresh anonymous token on every call, lists every season
+  and episode, keeps audio on the `Auto` stream, and reports DRM-protected and
+  region-blocked titles with a short message.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.

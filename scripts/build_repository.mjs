@@ -27,106 +27,10 @@ const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    zip: 'X-Stream-1.3.5-beta.6.zip',
-    icon: 'xstream.png',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.3.5-beta.6: Unmodified release from the Synthetiq catalogue. Verified end to end (The Matrix, Breaking Bad S1E1; 1080p + 720p HLS).'],
-  },
-  {
-    zip: 'Movy-0.1.0-beta.8.zip',
-    icon: null,
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', recommended: true, language: 'Original audio; source subtitles' },
-    changelog: ['0.1.0-beta.8: Unmodified release from the Synthetiq catalogue. Verified end to end (The Matrix, Breaking Bad S1E1; 1080p + 720p HLS).'],
-  },
-  {
-    zip: 'MovieDB-0.1.0-beta.27.zip',
-    icon: 'moviedb.png',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV Shows — fast multi-source streams', recommended: false, language: 'Original audio', languages: ['sub'] },
-    changelog: ['0.1.0-beta.27: Last published MovieDB zip (retired from the active Synthetiq catalogue). Verified end to end (Inception, Breaking Bad S1E1; 480p, 720p, 1080p, 2160p HLS). Streams currently resolve through the same backup provider Movy uses.'],
-  },
-  {
-    zip: 'DramaFun-4.0.2.zip',
-    icon: 'dramafun.png',
-    presentation: { category: 'Movies & TV', purpose: 'Spanish Drama', language: 'Spanish' },
-    changelog: ['4.0.2: Unmodified release from the Synthetiq catalogue. Spanish films and series. Verified end to end (Matrix, Rubí 2020; 320p/480p and 360p HLS).'],
-  },
-  {
-    zip: 'DramaCool-1.0.5-beta.1.zip',
-    icon: 'dramacool.png',
-    presentation: { category: 'Drama', purpose: 'Asian Drama (Korean / Chinese / Japanese)', recommended: true, language: 'Korean / Asian', languages: ['sub'] },
-    changelog: ['1.0.5-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (Parasite, My Demon; single 720p HLS / single 640p HLS master).'],
-  },
-  {
-    zip: 'Drama-Direct-0.1.0-beta.9.zip',
-    icon: 'drama-direct.png',
-    presentation: { category: 'Drama', purpose: 'Drama Direct (Experimental)', recommended: false, language: 'Original audio / source subtitles', languages: ['sub'] },
-    changelog: ['0.1.0-beta.9: Unmodified release from the Synthetiq catalogue. Verified end to end (Train to Busan, The Glory Fades; single HLS stream, quality not declared).'],
-  },
-  {
-    zip: 'ToonTales-4.0.0-beta.1.zip',
-    icon: 'toontales.png',
-    presentation: { category: 'Specialist', purpose: 'Cartoons', language: 'English' },
-    changelog: ['4.0.0-beta.1: Unmodified release from the Synthetiq catalogue. Cartoon shorts and shows (no films). Verified end to end (Tom and Jerry; single MP4).'],
-  },
-  {
-    zip: 'AniKoto-5.0.6-beta.4.zip',
-    icon: 'anikoto.png',
-    presentation: { category: 'Anime', purpose: 'Anime', recommended: true, language: 'English Sub/Dub', languages: ['sub', 'dub'] },
-    changelog: ['5.0.6-beta.4: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; 1080p HLS).'],
-  },
-  {
-    zip: 'JustAnime-1.0.2.zip',
-    icon: 'justanime.png',
-    presentation: { category: 'Anime', purpose: 'English Anime (SUB / DUB)', recommended: true, language: 'English Sub/Dub', languages: ['sub', 'dub'] },
-    changelog: ['1.0.2: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; HLS master stream).'],
-  },
-  {
-    zip: 'AnimeHeaven-4.1.1-beta.1.zip',
-    icon: 'animeheaven.png',
-    presentation: { category: 'Anime', purpose: 'Anime', language: 'English Sub' },
-    changelog: ['4.1.1-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; MP4 stream).'],
-  },
-  {
-    zip: 'Anime-Sama-1.1.4.zip',
-    icon: 'anime-sama.png',
-    presentation: { category: 'Anime', purpose: 'French Anime', language: 'French (VOSTFR / VF)' },
-    changelog: ['1.1.4: Unmodified release from the Synthetiq catalogue. French anime. Verified end to end (One Piece; HLS stream).'],
-  },
-  {
-    zip: 'AnimeAV1-1.3.0-beta.9.zip',
-    icon: 'animeav1.png',
-    presentation: { category: 'Anime', purpose: 'Spanish Anime', language: 'Spanish', languages: ['sub', 'dub'] },
-    changelog: ['1.3.0-beta.9: Unmodified release from the Synthetiq catalogue. Spanish anime. Verified end to end (One Piece; HLS master stream).'],
-  },
-  {
-    zip: 'Shahiid-2.1.3-beta.5.zip',
-    icon: 'shahiid.png',
-    presentation: { category: 'Anime', purpose: 'Arabic Anime', language: 'Arabic Sub/Dub' },
-    changelog: ['2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (One Piece; HLS master stream).'],
-  },
-  {
-    zip: 'Tubi-1.0.0.zip',
-    icon: 'tubi.png',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (tubitv.com public API, anonymous device token). Verified end to end from a cloud server: The 39 Steps (H.264 720p/576p/480p/360p) and Bloodsuckers: Origins S1E1 (HEVC 1080p-360p + H.264 720p-240p); every master variant is listed with its real resolution and bandwidth.'],
-  },
-  {
-    zip: 'MeowTV-1.0.0.zip',
-    icon: 'meowtv.png',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours.'],
-  },
-  {
-    zip: 'InternetArchive-1.0.0.zip',
-    icon: 'internetarchive.png',
-    presentation: { category: 'Movies & TV', purpose: 'Public-domain films and classic TV', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (archive.org open search and download API). Verified end to end: His Girl Friday 480p + 240p MP4 and Dragnet S1E1 240p MP4; direct MP4 files with Range 206 and no token.'],
-  },
-  {
     zip: 'PlexFree-1.0.0.zip',
     icon: 'plexfree.png',
     presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (Plex free on-demand library with an anonymous token). Verified end to end: Life, Animated and Hannibal S1E1. Plays the HLS master (Auto) because Plex splits audio into a separate rendition; lists the master variants with real resolution and bandwidth (720p, 540p, 360p, 270p). DRM titles return a clear message.'],
+    changelog: ['1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear.'],
   },
 ];
 
@@ -211,7 +115,7 @@ const modules = MODULES.map((item) => {
 });
 
 const entryIds = modules.map((m) => m.release.moduleId);
-const defaultModules = entryIds.some((id) => id === 'xstream-v1') ? { video: 'xstream-v1' } : {};
+const defaultModules = entryIds.length ? { video: entryIds[0] } : {};
 
 const catalogue = {
   schemaVersion: 1,

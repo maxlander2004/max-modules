@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798358673096,
+  "publishedAtMs": 1798359051484,
   "modules": [
     {
       "moduleId": "plexfree-v1",
@@ -16,10 +16,10 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.0.0.zip",
       "packagePath": "modules/PlexFree-1.0.0.zip",
-      "sha256": "3156fcf24e57c748d4ade681ee9dd56b5978c2f17217e660c63b7e48f72fde84",
-      "publishedAtMs": 1798358673096,
+      "sha256": "b5a6983e246cf42b17295fa6ce85596f2930675cf4edf6d69b6535cfa1adc29e",
+      "publishedAtMs": 1798359051484,
       "changelog": [
-        "1.0.0: New module written for this repository (Plex free on-demand library with an anonymous token). Verified end to end: Life, Animated and Hannibal S1E1. Plays the HLS master (Auto) because Plex splits audio into a separate rendition; lists the master variants with real resolution and bandwidth (720p, 540p, 360p, 270p). DRM titles return a clear message."
+        "1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -27,30 +27,6 @@
         "recommended": false,
         "language": "English",
         "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
-      }
-    },
-    {
-      "moduleId": "meowtv-v1",
-      "name": "MeowTV",
-      "moduleFamilyId": "meowtv_v1",
-      "moduleIdentity": "SP-VID-078-MEOWTV",
-      "moduleIdentityNumber": 78,
-      "contentType": "video",
-      "version": "1.0.0",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.0.0.zip",
-      "packagePath": "modules/MeowTV-1.0.0.zip",
-      "sha256": "256b6dbad4f4dbe9502c823e3e7ea4d34c521802b4da3d5f8699084a36470377",
-      "publishedAtMs": 1798358673096,
-      "changelog": [
-        "1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English",
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/0cf04452efc8a006977d57b6e3d8b50ceade4c55/assets/module-icons/meowtv.png"
       }
     }
   ]
