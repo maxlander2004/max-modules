@@ -1,1 +1,75 @@
-PASTE_CATALOGUE_JSON
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "defaultModules": {
+    "video": "plexfree-v1"
+  },
+  "bundleVersion": 0,
+  "bundleFile": "",
+  "minAppVersion": "9.0.112",
+  "modules": [
+    {
+      "file": "modules/PlexFree-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Plex on-demand)",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
+      },
+      "changelog": [
+        "1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality."
+      ]
+    },
+    {
+      "file": "modules/MeowTV-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact."
+      ]
+    },
+    {
+      "file": "modules/Cinejoy-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL."
+      ]
+    },
+    {
+      "file": "modules/OneWaves-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.1.0: sources() returns one entry per real quality with its own variant URL."
+      ]
+    },
+    {
+      "file": "modules/Bingr-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
+      ]
+    }
+  ]
+}
