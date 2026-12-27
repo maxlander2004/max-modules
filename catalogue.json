@@ -70,6 +70,30 @@
       "changelog": [
         "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
       ]
+    },
+    {
+      "file": "modules/Raptor-1.2.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Raptor)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers."
+      ]
+    },
+    {
+      "file": "modules/FenixFlix-1.2.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (FenixFlix)",
+        "recommended": false,
+        "language": "Portuguese"
+      },
+      "changelog": [
+        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown)."
+      ]
     }
   ]
 }

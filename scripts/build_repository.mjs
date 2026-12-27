@@ -27,30 +27,40 @@ const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    zip: 'PlexFree-1.0.0.zip',
+    zip: 'PlexFree-1.1.0.zip',
     icon: 'plexfree.png',
     presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
-    changelog: ['1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear.'],
+    changelog: ['1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality.'],
   },
   {
-    zip: 'MeowTV-1.0.0.zip',
+    zip: 'MeowTV-1.1.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours.'],
+    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.'],
   },
   {
-    zip: 'Cinejoy-1.0.0.zip',
+    zip: 'Cinejoy-1.1.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: Movies and TV from cinejoy.pk. Catalogue from TMDB; streams are HLS from lightspeed.st with qualities 360p/720p/1080p/2160p and English audio; subtitles from subs2.wing.st.'],
+    changelog: ['1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.'],
   },
   {
-    zip: 'OneWaves-1.0.0.zip',
+    zip: 'OneWaves-1.1.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: Movies and TV from 1waves.gd (vidy.st player). Catalogue from TMDB; streams are HLS from moon.goldenkite.top.'],
+    changelog: ['1.1.0: sources() returns one entry per real quality with its own variant URL.'],
   },
   {
-    zip: 'Bingr-1.0.0.zip',
+    zip: 'Bingr-1.1.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.0.0: Movies and TV from bingr.st. Catalogue from TMDB plus Bingr search; streams are HLS from api.rousav.tech with qualities 1080p/720p/480p, audio English + Hindi, subtitles English. Segments live on simp.rousav.tech with fake extensions (.png/.js) but real media bytes.'],
+    changelog: ['1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.'],
+  },
+  {
+    zip: 'Raptor-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Raptor)', language: 'English' },
+    changelog: ['1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.'],
+  },
+  {
+    zip: 'FenixFlix-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (FenixFlix)', language: 'Portuguese' },
+    changelog: ['1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).'],
   },
 ];
 

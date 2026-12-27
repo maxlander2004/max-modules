@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798381428373,
+  "publishedAtMs": 1798391848933,
   "modules": [
     {
       "moduleId": "plexfree-v1",
@@ -17,7 +17,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.1.0.zip",
       "packagePath": "modules/PlexFree-1.1.0.zip",
       "sha256": "13e437aee133160cf42d7ac35515e3c4b33f87a780144b1e610b6daef405dbcc",
-      "publishedAtMs": 1798381428373,
+      "publishedAtMs": 1798391848933,
       "changelog": [
         "1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality."
       ],
@@ -41,7 +41,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.0.zip",
       "packagePath": "modules/MeowTV-1.1.0.zip",
       "sha256": "ca931f58a2b76aee1be623917ba05dc840bd858066eea04c77f2798b599d9375",
-      "publishedAtMs": 1798381428373,
+      "publishedAtMs": 1798391848933,
       "changelog": [
         "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact."
       ],
@@ -64,7 +64,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Cinejoy-1.1.0.zip",
       "packagePath": "modules/Cinejoy-1.1.0.zip",
       "sha256": "64207507a435f0a651eb8a0677c0b52f198d0ffee5d43ece74efc48e98f1670e",
-      "publishedAtMs": 1798381428373,
+      "publishedAtMs": 1798391848933,
       "changelog": [
         "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL."
       ],
@@ -87,7 +87,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/OneWaves-1.1.0.zip",
       "packagePath": "modules/OneWaves-1.1.0.zip",
       "sha256": "ab6846fe7d649f692114b244268db21167d18f1b0fbd6e4a5c3aba601e588a9b",
-      "publishedAtMs": 1798381428373,
+      "publishedAtMs": 1798391848933,
       "changelog": [
         "1.1.0: sources() returns one entry per real quality with its own variant URL."
       ],
@@ -110,7 +110,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Bingr-1.1.0.zip",
       "packagePath": "modules/Bingr-1.1.0.zip",
       "sha256": "8b7f4e0526f0b877380af26ee557d2cf55c811ef84f873032e82b8b65df41226",
-      "publishedAtMs": 1798381428373,
+      "publishedAtMs": 1798391848933,
       "changelog": [
         "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
       ],
@@ -119,6 +119,52 @@
         "purpose": "Movies & TV",
         "recommended": false,
         "language": "English"
+      }
+    },
+    {
+      "moduleId": "raptor-v1",
+      "name": "Raptor",
+      "moduleFamilyId": "raptor_v1",
+      "moduleIdentity": "SP-VID-084-RAPTOR",
+      "moduleIdentityNumber": 84,
+      "contentType": "video",
+      "version": "1.2.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.0.zip",
+      "packagePath": "modules/Raptor-1.2.0.zip",
+      "sha256": "ad1c76ff7b38add7a9bfc0e8bd7dbed2e9d5255dff3dfc85ce52e47b06188f96",
+      "publishedAtMs": 1798391848933,
+      "changelog": [
+        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Raptor)",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "fenixflix-v1",
+      "name": "FenixFlix",
+      "moduleFamilyId": "fenixflix_v1",
+      "moduleIdentity": "SP-VID-085-FENIXFLIX",
+      "moduleIdentityNumber": 85,
+      "contentType": "video",
+      "version": "1.2.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FenixFlix-1.2.0.zip",
+      "packagePath": "modules/FenixFlix-1.2.0.zip",
+      "sha256": "4aad44d08297b6d96c9fdb9a0688130d907da512abab40a5fc9027575500f029",
+      "publishedAtMs": 1798391848933,
+      "changelog": [
+        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown)."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (FenixFlix)",
+        "recommended": false,
+        "language": "Portuguese"
       }
     }
   ]
