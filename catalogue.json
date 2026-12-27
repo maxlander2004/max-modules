@@ -1,1 +1,63 @@
-$(cat max-modules/catalogue.json)
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "defaultModules": {
+    "video": "plexfree-v1"
+  },
+  "bundleVersion": 0,
+  "bundleFile": "",
+  "minAppVersion": "9.0.112",
+  "modules": [
+    {
+      "file": "modules/PlexFree-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Plex on-demand)",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
+      },
+      "changelog": [
+        "1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear."
+      ]
+    },
+    {
+      "file": "modules/Goojara-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Goojara)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled."
+      ]
+    },
+    {
+      "file": "modules/MeowTV-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours."
+      ]
+    },
+    {
+      "file": "modules/FibWatch-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (FibWatch)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP."
+      ]
+    }
+  ]
+}
