@@ -8,10 +8,16 @@ Add this repository as a module source in Vesper Player:
 
 https://github.com/maxlander2004/max-modules
 
-The app reads `repository.json` from the `main` branch
-(`https://raw.githubusercontent.com/maxlander2004/max-modules/main/repository.json`),
-then downloads each module zip from `modules/` and checks it against the
-`sha256` in `repository.json` and `SHA256SUMS`.
+## Add links
+
+- Repository source: `https://github.com/maxlander2004/max-modules`
+- Repository index: `https://raw.githubusercontent.com/maxlander2004/max-modules/main/repository.json`
+- Catalogue (display metadata): `https://raw.githubusercontent.com/maxlander2004/max-modules/main/catalogue.json`
+- Checksums: `https://raw.githubusercontent.com/maxlander2004/max-modules/main/SHA256SUMS`
+
+The app reads `repository.json` from the `main` branch, then downloads each
+module zip from `modules/` and checks it against the `sha256` in
+`repository.json` and `SHA256SUMS`.
 
 ## Contents
 
@@ -19,6 +25,7 @@ then downloads each module zip from `modules/` and checks it against the
 - `catalogue.json` - display metadata and changelogs
 - `modules/*.zip` - Contract V4 modules (`module.json` + `index.js`)
 - `SHA256SUMS` - checksums for every zip
+- `assets/module-icons/` - icons for the modules
 - `scripts/build_repository.mjs` - rebuilds the three index files above
 - `check.cjs`, `flow.cjs` - test harnesses (`node check.cjs <name>`,
   `node flow.cjs <name> "<query>"`; the harness reads `mods/<name>/index.js`)

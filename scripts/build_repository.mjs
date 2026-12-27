@@ -20,48 +20,89 @@ const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`;
 const MIN_APP_VERSION = '9.0.112';
 const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 
-// Modules included in the repository. `icon` is a file under assets/module-icons
-// (omit when no icon is available). `changelog` is shown by the app.
+// Modules included in the repository. Zips are unmodified files from the
+// kas021/Synthetiq-Modules catalogue (MovieDB 0.1.0-beta.27 is the last
+// published zip from that repository's modules/ folder; it is no longer in
+// the active catalogue). `presentation` mirrors the source catalogue entry and
+// `icon` is a file under assets/module-icons.
 const MODULES = [
   {
     zip: 'X-Stream-1.3.5-beta.6.zip',
     icon: 'xstream.png',
-    changelog: ['1.3.5-beta.6: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, episodes, 1080p HLS stream).'],
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.3.5-beta.6: Unmodified release from the Synthetiq catalogue. Verified end to end (The Matrix, Breaking Bad S1E1; 1080p + 720p HLS).'],
   },
   {
     zip: 'Movy-0.1.0-beta.8.zip',
     icon: null,
-    changelog: ['0.1.0-beta.8: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1080p HLS stream).'],
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', recommended: true, language: 'Original audio; source subtitles' },
+    changelog: ['0.1.0-beta.8: Unmodified release from the Synthetiq catalogue. Verified end to end (The Matrix, Breaking Bad S1E1; 1080p + 720p HLS).'],
+  },
+  {
+    zip: 'MovieDB-0.1.0-beta.27.zip',
+    icon: 'moviedb.png',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV Shows — fast multi-source streams', recommended: false, language: 'Original audio', languages: ['sub'] },
+    changelog: ['0.1.0-beta.27: Last published MovieDB zip (retired from the active Synthetiq catalogue). Verified end to end (Inception, Breaking Bad S1E1; 480p, 720p, 1080p, 2160p HLS). Streams currently resolve through the same backup provider Movy uses.'],
+  },
+  {
+    zip: 'DramaFun-4.0.2.zip',
+    icon: 'dramafun.png',
+    presentation: { category: 'Movies & TV', purpose: 'Spanish Drama', language: 'Spanish' },
+    changelog: ['4.0.2: Unmodified release from the Synthetiq catalogue. Spanish films and series. Verified end to end (Matrix, Rubí 2020; 320p/480p and 360p HLS).'],
+  },
+  {
+    zip: 'DramaCool-1.0.5-beta.1.zip',
+    icon: 'dramacool.png',
+    presentation: { category: 'Drama', purpose: 'Asian Drama (Korean / Chinese / Japanese)', recommended: true, language: 'Korean / Asian', languages: ['sub'] },
+    changelog: ['1.0.5-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (Parasite, My Demon; single 720p HLS / single 640p HLS master).'],
+  },
+  {
+    zip: 'Drama-Direct-0.1.0-beta.9.zip',
+    icon: 'drama-direct.png',
+    presentation: { category: 'Drama', purpose: 'Drama Direct (Experimental)', recommended: false, language: 'Original audio / source subtitles', languages: ['sub'] },
+    changelog: ['0.1.0-beta.9: Unmodified release from the Synthetiq catalogue. Verified end to end (Train to Busan, The Glory Fades; single HLS stream, quality not declared).'],
+  },
+  {
+    zip: 'ToonTales-4.0.0-beta.1.zip',
+    icon: 'toontales.png',
+    presentation: { category: 'Specialist', purpose: 'Cartoons', language: 'English' },
+    changelog: ['4.0.0-beta.1: Unmodified release from the Synthetiq catalogue. Cartoon shorts and shows (no films). Verified end to end (Tom and Jerry; single MP4).'],
   },
   {
     zip: 'AniKoto-5.0.6-beta.4.zip',
     icon: 'anikoto.png',
-    changelog: ['5.0.6-beta.4: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, 1080p HLS stream).'],
+    presentation: { category: 'Anime', purpose: 'Anime', recommended: true, language: 'English Sub/Dub', languages: ['sub', 'dub'] },
+    changelog: ['5.0.6-beta.4: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; 1080p HLS).'],
   },
   {
     zip: 'JustAnime-1.0.2.zip',
     icon: 'justanime.png',
-    changelog: ['1.0.2: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, HLS master stream).'],
+    presentation: { category: 'Anime', purpose: 'English Anime (SUB / DUB)', recommended: true, language: 'English Sub/Dub', languages: ['sub', 'dub'] },
+    changelog: ['1.0.2: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; HLS master stream).'],
   },
   {
     zip: 'AnimeHeaven-4.1.1-beta.1.zip',
     icon: 'animeheaven.png',
-    changelog: ['4.1.1-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 292 episodes, MP4 stream).'],
+    presentation: { category: 'Anime', purpose: 'Anime', language: 'English Sub' },
+    changelog: ['4.1.1-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (One Piece; MP4 stream).'],
   },
   {
     zip: 'Anime-Sama-1.1.4.zip',
     icon: 'anime-sama.png',
-    changelog: ['1.1.4: Unmodified release from the Synthetiq catalogue. French anime. Verified end to end (search, details, 1198 episodes, HLS stream).'],
+    presentation: { category: 'Anime', purpose: 'French Anime', language: 'French (VOSTFR / VF)' },
+    changelog: ['1.1.4: Unmodified release from the Synthetiq catalogue. French anime. Verified end to end (One Piece; HLS stream).'],
   },
   {
     zip: 'AnimeAV1-1.3.0-beta.9.zip',
     icon: 'animeav1.png',
-    changelog: ['1.3.0-beta.9: Unmodified release from the Synthetiq catalogue. Spanish anime. Verified end to end (search, details, 1180 episodes, HLS master stream).'],
+    presentation: { category: 'Anime', purpose: 'Spanish Anime', language: 'Spanish', languages: ['sub', 'dub'] },
+    changelog: ['1.3.0-beta.9: Unmodified release from the Synthetiq catalogue. Spanish anime. Verified end to end (One Piece; HLS master stream).'],
   },
   {
     zip: 'Shahiid-2.1.3-beta.5.zip',
     icon: 'shahiid.png',
-    changelog: ['2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (search, details, 1203 episodes, HLS master stream).'],
+    presentation: { category: 'Anime', purpose: 'Arabic Anime', language: 'Arabic Sub/Dub' },
+    changelog: ['2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (One Piece; HLS master stream).'],
   },
 ];
 
@@ -104,7 +145,7 @@ const modules = MODULES.map((item) => {
   ids.add(moduleId);
   if ((manifest.contractVersion ?? 4) !== 4) throw new Error(`${item.zip} is not contract v4`);
 
-  const presentation = manifest.presentation ? { ...manifest.presentation } : {};
+  const presentation = { ...(manifest.presentation || {}), ...(item.presentation || {}) };
   delete presentation.iconUrl;
   if (item.icon) {
     const iconPath = path.join(root, 'assets', 'module-icons', item.icon);
@@ -116,10 +157,13 @@ const modules = MODULES.map((item) => {
   const digest = sha256(zipPath);
   const packagePath = `modules/${item.zip}`;
   const presentationKeys = ['category', 'purpose', 'recommended', 'language', 'languages', 'iconUrl'];
+  const entryPresentation = Object.fromEntries(
+    presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]]),
+  );
 
   return {
     file: packagePath,
-    presentation: Object.fromEntries(presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]])),
+    presentation: entryPresentation,
     ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
     changelog: item.changelog,
     release: {
@@ -137,15 +181,13 @@ const modules = MODULES.map((item) => {
       publishedAtMs,
       changelog: item.changelog,
       ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
-      ...(presentation.iconUrl ? { presentation } : {}),
+      presentation: entryPresentation,
     },
   };
 });
 
 const entryIds = modules.map((m) => m.release.moduleId);
-const defaultModules = entryIds.some((id) => id === 'xstream-v1')
-  ? { video: 'xstream-v1' }
-  : {};
+const defaultModules = entryIds.some((id) => id === 'xstream-v1') ? { video: 'xstream-v1' } : {};
 
 const catalogue = {
   schemaVersion: 1,
