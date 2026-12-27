@@ -34,11 +34,15 @@ module zip from `modules/` and checks it against the `sha256` in
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
-- This repository ships two modules: `Plex Free` and `MeowTV`.
+- This repository ships four modules: `Plex Free`, `MeowTV`, `Cinejoy`, and `1Waves`.
 - `Plex Free` streams from Plex's own public free on-demand API and keeps
   the site attribution in `index.js`. It mints a fresh anonymous token on every
   call, lists every season and episode, keeps audio on the `Auto` stream, and
   reports DRM-protected and region-blocked titles with a short message.
 - `MeowTV` streams from the meowtv.ru stream API with a single-use ticket and
   enc-dec.app decrypt; TMDB catalogue. Verified end to end.
+- `Cinejoy` streams from cinejoy.pk via wing.st and enc-dec.app into HLS on
+  lightspeed.st (qualities 360p/720p/1080p/2160p, English audio, subtitles).
+- `1Waves` streams from 1waves.gd via api.wecollege.net and enc-dec.app into
+  HLS on moon.goldenkite.top.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.
