@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "defaultModules": {
+    "video": "xstream-v1"
+  },
+  "bundleVersion": 0,
+  "bundleFile": "",
+  "minAppVersion": "9.0.112",
+  "modules": [
+    {
+      "file": "modules/X-Stream-1.3.5-beta.6.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/xstream.png"
+      },
+      "changelog": [
+        "1.3.5-beta.6: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, episodes, 1080p HLS stream)."
+      ]
+    },
+    {
+      "file": "modules/Movy-0.1.0-beta.8.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "Original audio; source subtitles"
+      },
+      "changelog": [
+        "0.1.0-beta.8: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1080p HLS stream)."
+      ]
+    },
+    {
+      "file": "modules/AniKoto-5.0.6-beta.4.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime",
+        "recommended": true,
+        "language": "English Sub/Dub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/anikoto.png"
+      },
+      "changelog": [
+        "5.0.6-beta.4: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, 1080p HLS stream)."
+      ]
+    },
+    {
+      "file": "modules/JustAnime-1.0.2.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "English Anime (SUB / DUB)",
+        "recommended": true,
+        "language": "English Sub/Dub",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/justanime.png"
+      },
+      "changelog": [
+        "1.0.2: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, HLS master stream)."
+      ]
+    },
+    {
+      "file": "modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "presentation": {
+        "category": "Anime",
+        "language": "English Sub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeheaven.png"
+      },
+      "changelog": [
+        "4.1.1-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 292 episodes, MP4 stream)."
+      ]
+    },
+    {
+      "file": "modules/Anime-Sama-1.1.4.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "French Anime",
+        "recommended": false,
+        "language": "French (VOSTFR / VF)",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/anime-sama.png"
+      },
+      "changelog": [
+        "1.1.4: Unmodified release from the Synthetiq catalogue. French anime. Verified end to end (search, details, 1198 episodes, HLS stream)."
+      ]
+    },
+    {
+      "file": "modules/AnimeAV1-1.3.0-beta.9.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Spanish Anime",
+        "recommended": false,
+        "language": "Spanish",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeav1.png"
+      },
+      "changelog": [
+        "1.3.0-beta.9: Unmodified release from the Synthetiq catalogue. Spanish anime. Verified end to end (search, details, 1180 episodes, HLS master stream)."
+      ]
+    },
+    {
+      "file": "modules/Shahiid-2.1.3-beta.5.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Arabic Anime",
+        "language": "Arabic Sub/Dub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/shahiid.png"
+      },
+      "changelog": [
+        "2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (search, details, 1203 episodes, HLS master stream)."
+      ]
+    }
+  ]
+}

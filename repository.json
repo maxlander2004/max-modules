@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "publishedAtMs": 1798339524789,
+  "modules": [
+    {
+      "moduleId": "xstream-v1",
+      "name": "X-Stream",
+      "moduleFamilyId": "xstream_v1",
+      "moduleIdentity": "SP-VID-048-XSTREAM",
+      "moduleIdentityNumber": 48,
+      "contentType": "video",
+      "version": "1.3.5-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.6.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.6.zip",
+      "sha256": "41b6559930af5aa22c48cf5dcabea91b0fa13dfd6c4a37af8baa81cea9e71782",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "1.3.5-beta.6: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, episodes, 1080p HLS stream)."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/xstream.png"
+      }
+    },
+    {
+      "moduleId": "movy-v1",
+      "name": "Movy",
+      "moduleFamilyId": "movy_v1",
+      "moduleIdentity": "SP-VID-076-MOVY",
+      "moduleIdentityNumber": 76,
+      "contentType": "video",
+      "version": "0.1.0-beta.8",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.8.zip",
+      "packagePath": "modules/Movy-0.1.0-beta.8.zip",
+      "sha256": "0b60922159511af488369ada9b03348ea23f6063beece170d5019c749405e009",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "0.1.0-beta.8: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1080p HLS stream)."
+      ]
+    },
+    {
+      "moduleId": "anikoto-v4",
+      "name": "Anikoto",
+      "moduleFamilyId": "anikoto-v3",
+      "moduleIdentity": "SP-VID-036-ANIKOTO",
+      "moduleIdentityNumber": 36,
+      "contentType": "video",
+      "version": "5.0.6-beta.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.4.zip",
+      "packagePath": "modules/AniKoto-5.0.6-beta.4.zip",
+      "sha256": "9539d18000ef65e8cf2265f881907fde1376834b62e630404973d3ba674ff062",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "5.0.6-beta.4: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, 1080p HLS stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime",
+        "recommended": true,
+        "language": "English Sub/Dub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/anikoto.png"
+      }
+    },
+    {
+      "moduleId": "justanime-v1",
+      "name": "JustAnime",
+      "moduleFamilyId": "justanime_v1",
+      "moduleIdentity": "SP-VID-064-JUSTANIME",
+      "moduleIdentityNumber": 64,
+      "contentType": "video",
+      "version": "1.0.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.2.zip",
+      "packagePath": "modules/JustAnime-1.0.2.zip",
+      "sha256": "89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "1.0.2: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 1180 episodes, HLS master stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "English Anime (SUB / DUB)",
+        "recommended": true,
+        "language": "English Sub/Dub",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/justanime.png"
+      }
+    },
+    {
+      "moduleId": "animeheaven-v2-1",
+      "name": "AnimeHeaven",
+      "moduleFamilyId": "animeheaven_v2",
+      "moduleIdentity": "SP-VID-003-ANIMEHEAVEN",
+      "moduleIdentityNumber": 3,
+      "contentType": "video",
+      "version": "4.1.1-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "packagePath": "modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "sha256": "48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "4.1.1-beta.1: Unmodified release from the Synthetiq catalogue. Verified end to end (search, details, 292 episodes, MP4 stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "language": "English Sub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeheaven.png"
+      }
+    },
+    {
+      "moduleId": "anime-sama-v1",
+      "name": "Anime-Sama",
+      "moduleFamilyId": "anime_sama_v1",
+      "moduleIdentity": "SP-VID-047-ANIME-SAMA",
+      "moduleIdentityNumber": 47,
+      "contentType": "video",
+      "version": "1.1.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.4.zip",
+      "packagePath": "modules/Anime-Sama-1.1.4.zip",
+      "sha256": "7d9145d58f86b3d3db42252eee2be8d9df381068e8f74834f1ccccd69f4ef45a",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "1.1.4: Unmodified release from the Synthetiq catalogue. French anime. Verified end to end (search, details, 1198 episodes, HLS stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "French Anime",
+        "recommended": false,
+        "language": "French (VOSTFR / VF)",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/anime-sama.png"
+      }
+    },
+    {
+      "moduleId": "animeav1-v1",
+      "name": "AnimeAV1",
+      "moduleFamilyId": "animeav1_v1",
+      "moduleIdentity": "SP-VID-060-ANIMEAV1",
+      "moduleIdentityNumber": 60,
+      "contentType": "video",
+      "version": "1.3.0-beta.9",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.9.zip",
+      "packagePath": "modules/AnimeAV1-1.3.0-beta.9.zip",
+      "sha256": "833d9133c5ee4271092881aaa3e59ddf291e0f98a2ca542d635db3c16dfab943",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "1.3.0-beta.9: Unmodified release from the Synthetiq catalogue. Spanish anime. Verified end to end (search, details, 1180 episodes, HLS master stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Spanish Anime",
+        "recommended": false,
+        "language": "Spanish",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeav1.png"
+      }
+    },
+    {
+      "moduleId": "shahiid-v1",
+      "name": "Shahiid Anime",
+      "moduleFamilyId": "shahiid_v1",
+      "moduleIdentity": "SP-VID-055-SHAHIID",
+      "moduleIdentityNumber": 55,
+      "contentType": "video",
+      "version": "2.1.3-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.5.zip",
+      "packagePath": "modules/Shahiid-2.1.3-beta.5.zip",
+      "sha256": "2dee06ee1a2b0a13620dbae19f608b014da08cb123dbe12a0109599c70a2b948",
+      "publishedAtMs": 1798339524789,
+      "changelog": [
+        "2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (search, details, 1203 episodes, HLS master stream)."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Arabic Anime",
+        "language": "Arabic Sub/Dub",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/shahiid.png"
+      }
+    }
+  ]
+}
