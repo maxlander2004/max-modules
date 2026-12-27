@@ -30,16 +30,19 @@ module zip from `modules/` and checks it against the `sha256` in
 - `check.cjs`, `flow.cjs` - test harnesses (`node check.cjs <name>`,
   `node flow.cjs <name> "<query>"`; the harness reads `mods/<name>/index.js`)
 
+## Modules
+
+- `Plex Free` 1.0.0 - the Plex free on-demand library, read with an anonymous
+token. Written for this repository. It plays the HLS master (Auto), because
+Plex keeps audio in a separate rendition, and lists the master variants with
+their real resolution and bandwidth (720p, 540p, 360p, 270p). Titles that need
+a Widevine licence return a short message instead of playing.
+
+The owner said only Plex was worth keeping, so the other 16 modules are gone
+from this repository. Old zips are still in the git history if they are needed.
+
 ## Notes
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
-- Modules `X-Stream`, `Movy`, `MovieDB`, `DramaFun`, `DramaCool`,
-  `Drama-Direct`, `ToonTales`, `AniKoto`, `JustAnime`, `AnimeHeaven`,
-  `Anime-Sama`, `AnimeAV1` and `Shahiid` are reused unchanged from the
-  `kas021/Synthetiq-Modules` catalogue, with the original attribution and
-  comments kept in each file.
-- Modules `Tubi`, `MeowTV`, `Internet Archive` and `Plex Free` are new and
-  written for this repository. They stream from the named sites' own public
-  APIs and keep the site attribution in each `index.js` header.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.
