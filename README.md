@@ -34,6 +34,12 @@ module zip from `modules/` and checks it against the `sha256` in
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
-- Module code is reused unchanged from the `kas021/Synthetiq-Modules`
-  catalogue, with the original attribution and comments kept in each file.
+- Modules `X-Stream`, `Movy`, `MovieDB`, `DramaFun`, `DramaCool`,
+  `Drama-Direct`, `ToonTales`, `AniKoto`, `JustAnime`, `AnimeHeaven`,
+  `Anime-Sama`, `AnimeAV1` and `Shahiid` are reused unchanged from the
+  `kas021/Synthetiq-Modules` catalogue, with the original attribution and
+  comments kept in each file.
+- Modules `Tubi`, `MeowTV`, `Internet Archive` and `Plex Free` are new and
+  written for this repository. They stream from the named sites' own public
+  APIs and keep the site attribution in each `index.js` header.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.

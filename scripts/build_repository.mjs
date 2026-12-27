@@ -104,6 +104,30 @@ const MODULES = [
     presentation: { category: 'Anime', purpose: 'Arabic Anime', language: 'Arabic Sub/Dub' },
     changelog: ['2.1.3-beta.5: Unmodified release from the Synthetiq catalogue. Arabic anime. Verified end to end (One Piece; HLS master stream).'],
   },
+  {
+    zip: 'Tubi-1.0.0.zip',
+    icon: 'tubi.png',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: New module written for this repository (tubitv.com public API, anonymous device token). Verified end to end from a cloud server: The 39 Steps (H.264 720p/576p/480p/360p) and Bloodsuckers: Origins S1E1 (HEVC 1080p-360p + H.264 720p-240p); every master variant is listed with its real resolution and bandwidth.'],
+  },
+  {
+    zip: 'MeowTV-1.0.0.zip',
+    icon: 'meowtv.png',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours.'],
+  },
+  {
+    zip: 'InternetArchive-1.0.0.zip',
+    icon: 'internetarchive.png',
+    presentation: { category: 'Movies & TV', purpose: 'Public-domain films and classic TV', language: 'English' },
+    changelog: ['1.0.0: New module written for this repository (archive.org open search and download API). Verified end to end: His Girl Friday 480p + 240p MP4 and Dragnet S1E1 240p MP4; direct MP4 files with Range 206 and no token.'],
+  },
+  {
+    zip: 'PlexFree-1.0.0.zip',
+    icon: 'plexfree.png',
+    presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
+    changelog: ['1.0.0: New module written for this repository (Plex free on-demand library with an anonymous token). Verified end to end: Life, Animated and Hannibal S1E1, six HLS variants each (720p to 270p) with real resolution and bandwidth; DRM titles return a clear message.'],
+  },
 ];
 
 function sha256(file) {
