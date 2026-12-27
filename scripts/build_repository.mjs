@@ -1,1 +1,162 @@
-BUILD_SCRIPT_PLACEHOLDER
+// Builds repository.json, catalogue.json and SHA256SUMS for max-modules.
+//
+// Format follows the Vesper Player / Synthetiq Contract V4 repository layout
+// (see kas021/Synthetiq-Modules scripts/build_repository.mjs). This repository
+// does NOT sign releases: Vesper Player accepts modules that have no
+// `signature` field as long as `sha256` matches the downloaded zip, and rejects
+// only signatures that are present and invalid.
+//
+// Usage: node scripts/build_repository.mjs
+// Optional: PUBLISHED_AT_MS=<unix ms> to pin publishedAtMs.
+import crypto from 'node:crypto';
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const root = path.resolve(import.meta.dirname, '..');
+const OWNER = 'maxlander2004';
+const REPO = 'max-modules';
+const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`;
+const MIN_APP_VERSION = '9.0.112';
+const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
+
+// Modules included in the repository. Zips are unmodified files from the
+// kas021/Synthetiq-Modules catalogue (MovieDB 0.1.0-beta.27 is the last
+// published zip from that repository's modules/ folder; it is no longer in
+// the active catalogue). `presentation` mirrors the source catalogue entry and
+// `icon` is a file under assets/module-icons.
+const MODULES = [
+  {
+    zip: 'PlexFree-1.0.0.zip',
+    icon: 'plexfree.png',
+    presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
+    changelog: ['1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear.'],
+  },
+  {
+    zip: 'MeowTV-1.0.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours.'],
+  },
+  {
+    zip: 'Cinejoy-1.0.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: Movies and TV from cinejoy.pk. Catalogue from TMDB; streams are HLS from lightspeed.st with qualities 360p/720p/1080p/2160p and English audio; subtitles from subs2.wing.st.'],
+  },
+  {
+    zip: 'OneWaves-1.0.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
+    changelog: ['1.0.0: Movies and TV from 1waves.gd (vidy.st player). Catalogue from TMDB; streams are HLS from moon.goldenkite.top.'],
+  },
+];
+
+function sha256(file) {
+  return crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+}
+
+function text(value) {
+  const result = value == null ? '' : String(value).trim();
+  return result || null;
+}
+
+function readManifest(zipFile) {
+  const entries = execFileSync('unzip', ['-Z1', zipFile], { encoding: 'utf8' })
+    .split('\n').map((line) => line.trim()).filter(Boolean);
+  for (const entry of entries) {
+    if (entry.includes('..') || entry.startsWith('/') || entry.includes('\\')) {
+      throw new Error(`${path.basename(zipFile)} contains an unsafe path: ${entry}`);
+    }
+  }
+  for (const entry of entries) {
+    if (entry !== 'module.json' && !/^[^/]+\/module\.json$/.test(entry)) continue;
+    const decoded = JSON.parse(execFileSync('unzip', ['-p', zipFile, entry], { encoding: 'utf8' }));
+    if (decoded.id || decoded.moduleId) return decoded;
+  }
+  throw new Error(`${path.basename(zipFile)} has no module.json`);
+}
+
+const ids = new Set();
+const modules = MODULES.map((item) => {
+  const zipPath = path.join(root, 'modules', item.zip);
+  if (!fs.existsSync(zipPath)) throw new Error(`Missing modules/${item.zip}`);
+  if (fs.statSync(zipPath).size > 15 * 1024 * 1024) throw new Error(`${item.zip} exceeds 15 MB`);
+  const manifest = readManifest(zipPath);
+  const moduleId = text(manifest.id) || text(manifest.moduleId);
+  const version = text(manifest.moduleVersion) || text(manifest.version);
+  const contentType = (text(manifest.contentType) || 'video').toLowerCase();
+  if (!moduleId || !version) throw new Error(`${item.zip} lacks id or version`);
+  if (ids.has(moduleId)) throw new Error(`Duplicate module id: ${moduleId}`);
+  ids.add(moduleId);
+  if ((manifest.contractVersion ?? 4) !== 4) throw new Error(`${item.zip} is not contract v4`);
+
+  const presentation = { ...(manifest.presentation || {}), ...(item.presentation || {}) };
+  delete presentation.iconUrl;
+  if (item.icon) {
+    const iconPath = path.join(root, 'assets', 'module-icons', item.icon);
+    if (!fs.existsSync(iconPath)) throw new Error(`Missing icon assets/module-icons/${item.icon}`);
+    presentation.iconUrl = `${RAW_BASE}/assets/module-icons/${item.icon}`;
+  }
+  const rawNumber = manifest.moduleIdentityNumber ?? manifest.config?.moduleIdentityNumber;
+  const moduleIdentityNumber = rawNumber == null ? null : Number(rawNumber);
+  const digest = sha256(zipPath);
+  const packagePath = `modules/${item.zip}`;
+  const presentationKeys = ['category', 'purpose', 'recommended', 'language', 'languages', 'iconUrl'];
+  const entryPresentation = Object.fromEntries(
+    presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]]),
+  );
+
+  return {
+    file: packagePath,
+    presentation: entryPresentation,
+    ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
+    changelog: item.changelog,
+    release: {
+      moduleId,
+      ...(text(manifest.name) ? { name: text(manifest.name) } : {}),
+      moduleFamilyId: text(manifest.moduleFamilyId ?? manifest.config?.moduleFamilyId),
+      moduleIdentity: text(manifest.moduleIdentity ?? manifest.config?.moduleIdentity),
+      moduleIdentityNumber,
+      contentType,
+      version,
+      minAppVersion: MIN_APP_VERSION,
+      packageUrl: `${RAW_BASE}/${packagePath}`,
+      packagePath,
+      sha256: digest,
+      publishedAtMs,
+      changelog: item.changelog,
+      ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
+      presentation: entryPresentation,
+    },
+  };
+});
+
+const entryIds = modules.map((m) => m.release.moduleId);
+const defaultModules = entryIds.length ? { video: entryIds[0] } : {};
+
+const catalogue = {
+  schemaVersion: 1,
+  repositoryId: 'max-modules',
+  name: 'Max Modules',
+  enabled: true,
+  defaultModules,
+  bundleVersion: 0,
+  bundleFile: '',
+  minAppVersion: MIN_APP_VERSION,
+  modules: modules.map(({ release, ...entry }) => entry),
+};
+
+const repository = {
+  schemaVersion: 1,
+  repositoryId: 'max-modules',
+  name: 'Max Modules',
+  enabled: true,
+  publishedAtMs,
+  modules: modules.map((m) => m.release),
+};
+
+fs.writeFileSync(path.join(root, 'repository.json'), `${JSON.stringify(repository, null, 2)}\n`);
+fs.writeFileSync(path.join(root, 'catalogue.json'), `${JSON.stringify(catalogue, null, 2)}\n`);
+fs.writeFileSync(
+  path.join(root, 'SHA256SUMS'),
+  `${modules.map((m) => `${m.release.sha256}  ${m.release.packagePath}`).join('\n')}\n`,
+);
+console.log(`Built repository.json with ${modules.length} modules, publishedAtMs=${publishedAtMs}`);
