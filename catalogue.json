@@ -30,7 +30,7 @@
         "purpose": "Movies & TV",
         "recommended": false,
         "language": "English",
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/7b8b37c6cf9266466673eb2343f87e57f6c6f793/assets/module-icons/meowtv.png"
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/0cf04452efc8a006977d57b6e3d8b50ceade4c55/assets/module-icons/meowtv.png"
       },
       "changelog": [
         "1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours."

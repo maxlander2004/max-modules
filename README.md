@@ -37,9 +37,14 @@ token. Written for this repository. It plays the HLS master (Auto), because
 Plex keeps audio in a separate rendition, and lists the master variants with
 their real resolution and bandwidth (720p, 540p, 360p, 270p). Titles that need
 a Widevine licence return a short message instead of playing.
+- `MeowTV` 1.0.0 - movies and TV from the meowtv.ru stream API with a
+single-use ticket, decrypted through enc-dec.app, with TMDB for search and
+catalog. One 720p HLS quality per title. The signed video link lasts about 2
+hours; the module asks for a new link on every play.
 
-The owner said only Plex was worth keeping, so the other 16 modules are gone
-from this repository. Old zips are still in the git history if they are needed.
+The owner dropped the other 15 modules. Old zips stay in the git history.
+The MeowTV icon is pinned to an older commit because its file was deleted
+from the tip; the link still works.
 
 ## Notes
 
