@@ -126,7 +126,7 @@ const MODULES = [
     zip: 'PlexFree-1.0.0.zip',
     icon: 'plexfree.png',
     presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
-    changelog: ['1.0.0: New module written for this repository (Plex free on-demand library with an anonymous token). Verified end to end: Life, Animated and Hannibal S1E1, six HLS variants each (720p to 270p) with real resolution and bandwidth; DRM titles return a clear message.'],
+    changelog: ['1.0.0: New module written for this repository (Plex free on-demand library with an anonymous token). Verified end to end: Life, Animated and Hannibal S1E1. Plays the HLS master (Auto) because Plex splits audio into a separate rendition; lists the master variants with real resolution and bandwidth (720p, 540p, 360p, 270p). DRM titles return a clear message.'],
   },
 ];
 
