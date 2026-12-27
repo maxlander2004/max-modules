@@ -24,7 +24,7 @@
       ]
     },
     {
-      "file": "modules/Goojara-1.0.0.zip",
+      "file": "modules/Goojara-1.0.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Free movies & TV (Goojara)",
@@ -32,7 +32,8 @@
         "language": "English"
       },
       "changelog": [
-        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled."
+        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled.",
+        "1.0.1: Single-film pages now return a stream and a download; errors name the failing step (page, link host, empty)."
       ]
     },
     {
@@ -48,7 +49,7 @@
       ]
     },
     {
-      "file": "modules/FibWatch-1.0.0.zip",
+      "file": "modules/FibWatch-1.0.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Free movies & TV (FibWatch)",
@@ -56,7 +57,8 @@
         "language": "English"
       },
       "changelog": [
-        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP."
+        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP.",
+        "1.0.1: Keeps the friendly Cloudflare message; stream links carry Referer and site cookie; title matching improved. Vesper 0.5.13 Cloudflare solver can pass cf_clearance."
       ]
     }
   ]

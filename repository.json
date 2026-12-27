@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798364523714,
+  "publishedAtMs": 1798366684881,
   "modules": [
     {
       "moduleId": "plexfree-v1",
@@ -17,7 +17,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.0.0.zip",
       "packagePath": "modules/PlexFree-1.0.0.zip",
       "sha256": "b5a6983e246cf42b17295fa6ce85596f2930675cf4edf6d69b6535cfa1adc29e",
-      "publishedAtMs": 1798364523714,
+      "publishedAtMs": 1798366684881,
       "changelog": [
         "1.0.0: Only module in this repository. Fresh token per call; search fixed; all seasons/episodes; Auto stream keeps audio; DRM and region errors are short and clear."
       ],
@@ -36,14 +36,15 @@
       "moduleIdentity": "SP-VID-081-GOOJARA",
       "moduleIdentityNumber": 81,
       "contentType": "video",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Goojara-1.0.0.zip",
-      "packagePath": "modules/Goojara-1.0.0.zip",
-      "sha256": "454209739e7bfbfbeb972d676915c878077a1be33de3a3483746c85950dc9de5",
-      "publishedAtMs": 1798364523714,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Goojara-1.0.1.zip",
+      "packagePath": "modules/Goojara-1.0.1.zip",
+      "sha256": "3b78b792c26347b06b2cf88ecbb0a9b22900962fe47b276e6affe032bfa14d55",
+      "publishedAtMs": 1798366684881,
       "changelog": [
-        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled."
+        "1.0.0: New module. Search, details, all episodes, direct MP4 stream via Wootly with quality labels. Range/resumable download (206) verified; link expires ~1 hour, re-resolve for a fresh link. Cloudflare 403 / HTTP 451 / dead host handled.",
+        "1.0.1: Single-film pages now return a stream and a download; errors name the failing step (page, link host, empty)."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -64,7 +65,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.0.0.zip",
       "packagePath": "modules/MeowTV-1.0.0.zip",
       "sha256": "256b6dbad4f4dbe9502c823e3e7ea4d34c521802b4da3d5f8699084a36470377",
-      "publishedAtMs": 1798364523714,
+      "publishedAtMs": 1798366684881,
       "changelog": [
         "1.0.0: New module written for this repository (meowtv.ru stream API with single-use ticket and enc-dec.app decrypt; TMDB catalogue). Verified end to end: Inception and Breaking Bad S1E1, single 720p HLS quality per title, signed URL valid about 2 hours."
       ],
@@ -82,14 +83,15 @@
       "moduleIdentity": "SP-VID-082-FIBWATCH",
       "moduleIdentityNumber": 82,
       "contentType": "video",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FibWatch-1.0.0.zip",
-      "packagePath": "modules/FibWatch-1.0.0.zip",
-      "sha256": "aaa52aa1d394398318cf9fbb256f6f31855ef320c5be9a049ac46f6f91753c44",
-      "publishedAtMs": 1798364523714,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FibWatch-1.0.1.zip",
+      "packagePath": "modules/FibWatch-1.0.1.zip",
+      "sha256": "e7abdfc9f0a8b9093ae70719d05b8cc4e04114a50990d2807ea1554b965dbbd5",
+      "publishedAtMs": 1798366684881,
       "changelog": [
-        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP."
+        "1.0.0: Trial module. Catalogue via TMDB; streams via FibWatch resolution switcher (mp4/m3u8/mkv) with real quality labels (2160p/1080p/720p/480p) and Referer headers. Cloudflare challenge handled with a short message. Needs a phone test: the site may challenge this server IP.",
+        "1.0.1: Keeps the friendly Cloudflare message; stream links carry Referer and site cookie; title matching improved. Vesper 0.5.13 Cloudflare solver can pass cf_clearance."
       ],
       "presentation": {
         "category": "Movies & TV",
