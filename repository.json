@@ -1,1 +1,125 @@
-PASTE_REPO_JSON
+{
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "publishedAtMs": 1798381428373,
+  "modules": [
+    {
+      "moduleId": "plexfree-v1",
+      "name": "Plex Free",
+      "moduleFamilyId": "plexfree_v1",
+      "moduleIdentity": "SP-VID-080-PLEXFREE",
+      "moduleIdentityNumber": 80,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.1.0.zip",
+      "packagePath": "modules/PlexFree-1.1.0.zip",
+      "sha256": "13e437aee133160cf42d7ac35515e3c4b33f87a780144b1e610b6daef405dbcc",
+      "publishedAtMs": 1798381428373,
+      "changelog": [
+        "1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Free movies & TV (Plex on-demand)",
+        "recommended": false,
+        "language": "English",
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
+      }
+    },
+    {
+      "moduleId": "meowtv-v1",
+      "name": "MeowTV",
+      "moduleFamilyId": "meowtv_v1",
+      "moduleIdentity": "SP-VID-078-MEOWTV",
+      "moduleIdentityNumber": 78,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.0.zip",
+      "packagePath": "modules/MeowTV-1.1.0.zip",
+      "sha256": "ca931f58a2b76aee1be623917ba05dc840bd858066eea04c77f2798b599d9375",
+      "publishedAtMs": 1798381428373,
+      "changelog": [
+        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "cinejoy-v1",
+      "name": "Cinejoy",
+      "moduleFamilyId": "cinejoy_v1",
+      "moduleIdentity": "SP-VID-081-CINEJOY",
+      "moduleIdentityNumber": 81,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Cinejoy-1.1.0.zip",
+      "packagePath": "modules/Cinejoy-1.1.0.zip",
+      "sha256": "64207507a435f0a651eb8a0677c0b52f198d0ffee5d43ece74efc48e98f1670e",
+      "publishedAtMs": 1798381428373,
+      "changelog": [
+        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "onewaves-v1",
+      "name": "1Waves",
+      "moduleFamilyId": "onewaves_v1",
+      "moduleIdentity": "SP-VID-082-ONEWAVES",
+      "moduleIdentityNumber": 82,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/OneWaves-1.1.0.zip",
+      "packagePath": "modules/OneWaves-1.1.0.zip",
+      "sha256": "ab6846fe7d649f692114b244268db21167d18f1b0fbd6e4a5c3aba601e588a9b",
+      "publishedAtMs": 1798381428373,
+      "changelog": [
+        "1.1.0: sources() returns one entry per real quality with its own variant URL."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "bingr-v1",
+      "name": "Bingr",
+      "moduleFamilyId": "bingr_v1",
+      "moduleIdentity": "SP-VID-083-BINGR",
+      "moduleIdentityNumber": 83,
+      "contentType": "video",
+      "version": "1.1.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Bingr-1.1.0.zip",
+      "packagePath": "modules/Bingr-1.1.0.zip",
+      "sha256": "8b7f4e0526f0b877380af26ee557d2cf55c811ef84f873032e82b8b65df41226",
+      "publishedAtMs": 1798381428373,
+      "changelog": [
+        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "recommended": false,
+        "language": "English"
+      }
+    }
+  ]
+}
