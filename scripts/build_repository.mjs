@@ -33,34 +33,124 @@ const MODULES = [
     changelog: ['1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality.'],
   },
   {
-    zip: 'MeowTV-1.1.0.zip',
+    zip: 'MeowTV-1.1.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.'],
+    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.', '1.1.1: all seasons and episodes returned for series.'],
   },
   {
-    zip: 'Cinejoy-1.1.0.zip',
+    zip: 'Cinejoy-1.1.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.'],
+    changelog: ['1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.', '1.1.1: all seasons and episodes returned for series.'],
   },
   {
-    zip: 'OneWaves-1.1.0.zip',
+    zip: 'OneWaves-1.1.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns one entry per real quality with its own variant URL.'],
+    changelog: ['1.1.0: sources() returns one entry per real quality with its own variant URL.', '1.1.1: all seasons and episodes returned for series.'],
   },
   {
-    zip: 'Bingr-1.1.0.zip',
+    zip: 'Bingr-1.1.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.'],
+    changelog: ['1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.', '1.1.1: series now return all seasons and episodes with season/episode numbers and titles; correct series type.'],
   },
   {
-    zip: 'Raptor-1.2.0.zip',
+    zip: 'Raptor-1.2.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Raptor)', language: 'English' },
-    changelog: ['1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.'],
+    changelog: ['1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.', '1.2.1: retry stream request once on failure; all seasons/episodes returned.'],
   },
   {
-    zip: 'FenixFlix-1.2.0.zip',
+    zip: 'FenixFlix-1.2.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (FenixFlix)', language: 'Portuguese' },
-    changelog: ['1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).'],
+    changelog: ['1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).', '1.2.1: all seasons and episodes returned for series.'],
+  },
+  {
+    zip: 'PlavioHD-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (PlavioHD)', language: 'English' },
+    changelog: ['1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers.'],
+  },
+  {
+    zip: 'Moviezz-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Moviezz)', language: 'English' },
+    changelog: ['1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.'],
+  },
+  {
+    zip: 'Yastream-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Yastream)', language: 'English' },
+    changelog: ['1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent.'],
+  },
+  {
+    zip: 'InternetArchive-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Internet Archive)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'Goojara-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Goojara)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'Tubi-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Tubi)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'Movy-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Movy)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'XStream-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (X-Stream)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'JustAnime-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (JustAnime)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'AnimeAV1-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeAV1)', language: 'Spanish' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'AnimeHeaven-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeHeaven)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'AnimeSama-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (Anime-Sama)', language: 'French' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'ShahiidAnime-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (Shahiid)', language: 'Arabic' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'Anikoto-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (Anikoto)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'DramaCool-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Dramas (DramaCool)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'DramaFun-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Dramas (DramaFun)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'MovieDB-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (MovieDB)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'ToonTales-1.2.0.zip',
+    presentation: { category: 'Movies & TV', purpose: 'Cartoons (ToonTales)', language: 'English' },
+    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
 ];
 
