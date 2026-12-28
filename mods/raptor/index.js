@@ -169,7 +169,7 @@
       return [{ id: href('movie', ref.id), href: href('movie', ref.id), number: 1, episodeNumber: 1, title: 'Movie' }];
     }
     var meta = await tmdb('/tv/' + ref.id, 12000);
-    var seasons = (meta.seasons || []).filter(function (s) { return s && Number(s.season_number) > 0; }).slice(0, 6);
+    var seasons = (meta.seasons || []).filter(function (s) { return s && Number(s.season_number) > 0; });
     var out = [];
     for (var i = 0; i < seasons.length; i += 1) {
       var num = Number(seasons[i].season_number);
@@ -182,9 +182,9 @@
           out.push({ id: h, href: h, season: num, number: n, episodeNumber: n, title: clean(ep.name) || ('S' + num + 'E' + n), description: clean(ep.overview), image: ep.still_path ? IMG + 'w300' + ep.still_path : undefined });
         });
       } catch (e) { log('season ' + num + ': ' + (e && e.message)); }
-      if (out.length >= 400) break;
+      if (out.length >= 5000) break;
     }
-    return out.sort(function (a, b) { return a.season - b.season || a.number - b.number; }).slice(0, 600);
+    return out.sort(function (a, b) { return a.season - b.season || a.number - b.number; });
   }
 
   // ---- HLS helpers ---------------------------------------------------------
@@ -313,8 +313,19 @@
     var path = isTv ? 'series' : 'movie';
     var id = isTv ? (imdb + ':' + ref.season + ':' + ref.episode) : imdb;
     var apiUrl = BASE + '/stream/' + path + '/' + id + '.json';
-    var res = await request(apiUrl, { 'User-Agent': UA, Accept: 'application/json' }, 'GET', null, 20000);
-    var data = parseJson(res, 'Raptor');
+    var res = null;
+    for (var attempt = 0; attempt < 2; attempt += 1) {
+      try {
+        res = await request(apiUrl, { 'User-Agent': UA, Accept: 'application/json' }, 'GET', null, 25000);
+        if (res.ok) break;
+      } catch (e) { log('attempt ' + (attempt + 1) + ': ' + (e && e.message)); }
+      if (attempt === 0) await new Promise(function (r) { setTimeout(r, 1000); });
+    }
+    if (!res || !res.ok) {
+      return { streams: [], subtitles: [], error: { message: 'Raptor stream unavailable.' } };
+    }
+    var data = null;
+    try { data = JSON.parse(res.text); } catch (_) { return { streams: [], subtitles: [], error: { message: 'Raptor returned invalid JSON.' } }; }
     var rawStreams = (data.streams || []).filter(function (s) { return s && s.url && !s.infoHash; });
 
     var entries = [];

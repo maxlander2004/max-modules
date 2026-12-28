@@ -1,0 +1,29 @@
+{
+  "id": "yastream-v1",
+  "name": "Yastream",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.2.0",
+  "version": "1.2.0",
+  "moduleFamilyId": "yastream_v1",
+  "moduleIdentity": "SP-VID-088-YASTREAM",
+  "moduleIdentityNumber": 88,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from Yastream (yastream.tamthai.de). HLS streams requiring Dalvik User-Agent header.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV (Yastream)",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://yastream.tamthai.de",
+    "runtime": { "entry": "index.js", "mode": "local" },
+    "capabilities": { "discovery_v1": true },
+    "caps": { "homeMaxResults": 40, "maxResponseBytes": 2500000, "timeoutMs": 30000, "maxConcurrentRequests": 4 },
+    "streamHeaders": { "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 7; SM-S883B Build/UP657)" }
+  }
+}

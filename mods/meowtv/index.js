@@ -157,7 +157,7 @@
       return [{ id: href('movie', ref.id), href: href('movie', ref.id), number: 1, episodeNumber: 1, title: 'Movie' }];
     }
     var meta = await tmdb('/tv/' + ref.id, 12000);
-    var seasons = (meta.seasons || []).filter(function (s) { return s && Number(s.season_number) > 0; }).slice(0, 6);
+    var seasons = (meta.seasons || []).filter(function (s) { return s && Number(s.season_number) > 0; });
     var out = [];
     for (var i = 0; i < seasons.length; i += 1) {
       var num = Number(seasons[i].season_number);
@@ -175,9 +175,9 @@
           });
         });
       } catch (e) { log('season ' + num + ': ' + (e && e.message)); }
-      if (out.length >= 400) break;
+      if (out.length >= 5000) break;
     }
-    return out.sort(function (a, b) { return a.season - b.season || a.number - b.number; }).slice(0, 600);
+    return out.sort(function (a, b) { return a.season - b.season || a.number - b.number; });
   }
 
   // ---- Streams ------------------------------------------------------------
