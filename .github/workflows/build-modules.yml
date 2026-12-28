@@ -1,0 +1,51 @@
+name: Build modules
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mods/**'
+      - 'scripts/build_repository.mjs'
+      - '.github/workflows/build-modules.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build zips from mods
+        run: |
+          set -e
+          mkdir -p modules
+          for d in mods/*/; do
+            folder=$(basename "$d")
+            name=$(python3 -c "import json,sys;print(json.load(open('$d/module.json'))['name'])")
+            ver=$(python3 -c "import json,sys;d=json.load(open('$d/module.json'));print(d.get('moduleVersion') or d.get('version'))")
+            if [ "$folder" = "onewaves" ]; then
+              zipname="OneWaves-$ver.zip"
+            else
+              zipname="$(echo "$name" | tr -cd 'A-Za-z0-9')-$ver.zip"
+            fi
+            rm -f "modules/$zipname"
+            (cd "$d" && zip -q -r "../../modules/$zipname" . -x "*.DS_Store")
+            echo "built $zipname"
+          done
+      - name: Build repository metadata
+        run: node scripts/build_repository.mjs
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add modules/*.zip repository.json catalogue.json SHA256SUMS
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Rebuild modules from source"
+            git push
+          fi
