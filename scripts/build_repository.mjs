@@ -58,11 +58,6 @@ const MODULES = [
     changelog: ['1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.', '1.2.1: retry stream request once on failure; all seasons/episodes returned.'],
   },
   {
-    zip: 'FenixFlix-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (FenixFlix)', language: 'Portuguese' },
-    changelog: ['1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).', '1.2.1: all seasons and episodes returned for series.'],
-  },
-  {
     zip: 'PlavioHD-1.2.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (PlavioHD)', language: 'English' },
     changelog: ['1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers.'],

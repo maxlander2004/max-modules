@@ -89,19 +89,6 @@
       ]
     },
     {
-      "file": "modules/FenixFlix-1.2.1.zip",
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (FenixFlix)",
-        "recommended": false,
-        "language": "Portuguese"
-      },
-      "changelog": [
-        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).",
-        "1.2.1: all seasons and episodes returned for series."
-      ]
-    },
-    {
       "file": "modules/PlavioHD-1.2.0.zip",
       "presentation": {
         "category": "Movies & TV",
