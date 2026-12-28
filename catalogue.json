@@ -24,7 +24,7 @@
       ]
     },
     {
-      "file": "modules/MeowTV-1.1.0.zip",
+      "file": "modules/MeowTV-1.1.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -32,11 +32,12 @@
         "language": "English"
       },
       "changelog": [
-        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact."
+        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.",
+        "1.1.1: all seasons and episodes returned for series."
       ]
     },
     {
-      "file": "modules/Cinejoy-1.1.0.zip",
+      "file": "modules/Cinejoy-1.1.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -44,11 +45,12 @@
         "language": "English"
       },
       "changelog": [
-        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL."
+        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.",
+        "1.1.1: all seasons and episodes returned for series."
       ]
     },
     {
-      "file": "modules/OneWaves-1.1.0.zip",
+      "file": "modules/OneWaves-1.1.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -56,11 +58,12 @@
         "language": "English"
       },
       "changelog": [
-        "1.1.0: sources() returns one entry per real quality with its own variant URL."
+        "1.1.0: sources() returns one entry per real quality with its own variant URL.",
+        "1.1.1: all seasons and episodes returned for series."
       ]
     },
     {
-      "file": "modules/Bingr-1.1.0.zip",
+      "file": "modules/Bingr-1.1.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -68,11 +71,12 @@
         "language": "English"
       },
       "changelog": [
-        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
+        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.",
+        "1.1.1: series now return all seasons and episodes with season/episode numbers and titles; correct series type."
       ]
     },
     {
-      "file": "modules/Raptor-1.2.0.zip",
+      "file": "modules/Raptor-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Raptor)",
@@ -80,11 +84,12 @@
         "language": "English"
       },
       "changelog": [
-        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers."
+        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.",
+        "1.2.1: retry stream request once on failure; all seasons/episodes returned."
       ]
     },
     {
-      "file": "modules/FenixFlix-1.2.0.zip",
+      "file": "modules/FenixFlix-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (FenixFlix)",
@@ -92,7 +97,44 @@
         "language": "Portuguese"
       },
       "changelog": [
-        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown)."
+        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).",
+        "1.2.1: all seasons and episodes returned for series."
+      ]
+    },
+    {
+      "file": "modules/PlavioHD-1.2.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (PlavioHD)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers."
+      ]
+    },
+    {
+      "file": "modules/Moviezz-1.2.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Moviezz)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size."
+      ]
+    },
+    {
+      "file": "modules/Yastream-1.2.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Yastream)",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent."
       ]
     }
   ]

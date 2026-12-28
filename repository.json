@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798391848933,
+  "publishedAtMs": 1798467956328,
   "modules": [
     {
       "moduleId": "plexfree-v1",
@@ -17,7 +17,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlexFree-1.1.0.zip",
       "packagePath": "modules/PlexFree-1.1.0.zip",
       "sha256": "13e437aee133160cf42d7ac35515e3c4b33f87a780144b1e610b6daef405dbcc",
-      "publishedAtMs": 1798391848933,
+      "publishedAtMs": 1798467956328,
       "changelog": [
         "1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality."
       ],
@@ -36,14 +36,15 @@
       "moduleIdentity": "SP-VID-078-MEOWTV",
       "moduleIdentityNumber": 78,
       "contentType": "video",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.0.zip",
-      "packagePath": "modules/MeowTV-1.1.0.zip",
-      "sha256": "ca931f58a2b76aee1be623917ba05dc840bd858066eea04c77f2798b599d9375",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.1.zip",
+      "packagePath": "modules/MeowTV-1.1.1.zip",
+      "sha256": "3191b69e1a365439d549c096f67a87b6021a532847e6bde524998b95bc3a4327",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact."
+        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.",
+        "1.1.1: all seasons and episodes returned for series."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -59,14 +60,15 @@
       "moduleIdentity": "SP-VID-081-CINEJOY",
       "moduleIdentityNumber": 81,
       "contentType": "video",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Cinejoy-1.1.0.zip",
-      "packagePath": "modules/Cinejoy-1.1.0.zip",
-      "sha256": "64207507a435f0a651eb8a0677c0b52f198d0ffee5d43ece74efc48e98f1670e",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Cinejoy-1.1.1.zip",
+      "packagePath": "modules/Cinejoy-1.1.1.zip",
+      "sha256": "4e05b31099b5a3560928324f57805514c47599aeab6124b457371edeb6747dfe",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL."
+        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.",
+        "1.1.1: all seasons and episodes returned for series."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -82,14 +84,15 @@
       "moduleIdentity": "SP-VID-082-ONEWAVES",
       "moduleIdentityNumber": 82,
       "contentType": "video",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/OneWaves-1.1.0.zip",
-      "packagePath": "modules/OneWaves-1.1.0.zip",
-      "sha256": "ab6846fe7d649f692114b244268db21167d18f1b0fbd6e4a5c3aba601e588a9b",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/OneWaves-1.1.1.zip",
+      "packagePath": "modules/OneWaves-1.1.1.zip",
+      "sha256": "333c1e2e8f02979221ba99df5d2af498661b8494edf1a12fd3bd46c42b552f03",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.1.0: sources() returns one entry per real quality with its own variant URL."
+        "1.1.0: sources() returns one entry per real quality with its own variant URL.",
+        "1.1.1: all seasons and episodes returned for series."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -105,14 +108,15 @@
       "moduleIdentity": "SP-VID-083-BINGR",
       "moduleIdentityNumber": 83,
       "contentType": "video",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Bingr-1.1.0.zip",
-      "packagePath": "modules/Bingr-1.1.0.zip",
-      "sha256": "8b7f4e0526f0b877380af26ee557d2cf55c811ef84f873032e82b8b65df41226",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Bingr-1.1.1.zip",
+      "packagePath": "modules/Bingr-1.1.1.zip",
+      "sha256": "00a8250442b8602d984b8270445cadf65723798aadb56d89e3fd395cf8337c8b",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media."
+        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.",
+        "1.1.1: series now return all seasons and episodes with season/episode numbers and titles; correct series type."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -128,14 +132,15 @@
       "moduleIdentity": "SP-VID-084-RAPTOR",
       "moduleIdentityNumber": 84,
       "contentType": "video",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.0.zip",
-      "packagePath": "modules/Raptor-1.2.0.zip",
-      "sha256": "ad1c76ff7b38add7a9bfc0e8bd7dbed2e9d5255dff3dfc85ce52e47b06188f96",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.1.zip",
+      "packagePath": "modules/Raptor-1.2.1.zip",
+      "sha256": "b466753527214676ff6c08a1124a7a1aae34e30d03fbfd0ec784cb08380ef6f8",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers."
+        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.",
+        "1.2.1: retry stream request once on failure; all seasons/episodes returned."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -151,20 +156,90 @@
       "moduleIdentity": "SP-VID-085-FENIXFLIX",
       "moduleIdentityNumber": 85,
       "contentType": "video",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FenixFlix-1.2.0.zip",
-      "packagePath": "modules/FenixFlix-1.2.0.zip",
-      "sha256": "4aad44d08297b6d96c9fdb9a0688130d907da512abab40a5fc9027575500f029",
-      "publishedAtMs": 1798391848933,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FenixFlix-1.2.1.zip",
+      "packagePath": "modules/FenixFlix-1.2.1.zip",
+      "sha256": "fc3c59f7d50d2aabf98264c9c3c391b6a09ad1f7e5ddc88f0d9fd9edfe50c4ea",
+      "publishedAtMs": 1798467956328,
       "changelog": [
-        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown)."
+        "1.2.0: New module from the FenixFlix Stremio addon. sources() returns 1080p direct MP4 (size unknown).",
+        "1.2.1: all seasons and episodes returned for series."
       ],
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (FenixFlix)",
         "recommended": false,
         "language": "Portuguese"
+      }
+    },
+    {
+      "moduleId": "plaviohd-v1",
+      "name": "PlavioHD",
+      "moduleFamilyId": "plaviohd_v1",
+      "moduleIdentity": "SP-VID-086-PLAVIOHD",
+      "moduleIdentityNumber": 86,
+      "contentType": "video",
+      "version": "1.2.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.0.zip",
+      "packagePath": "modules/PlavioHD-1.2.0.zip",
+      "sha256": "91fceaf3385345d96dd731b588872861ef9a679042dd56de40ee631fa22f5bc9",
+      "publishedAtMs": 1798467956328,
+      "changelog": [
+        "1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (PlavioHD)",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "moviezz-v1",
+      "name": "Moviezz",
+      "moduleFamilyId": "moviezz_v1",
+      "moduleIdentity": "SP-VID-087-MOVIEZZ",
+      "moduleIdentityNumber": 87,
+      "contentType": "video",
+      "version": "1.2.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.0.zip",
+      "packagePath": "modules/Moviezz-1.2.0.zip",
+      "sha256": "676be36d4566fd8a6d72cfffc213a8b26961db0d01daf98191392056119a6059",
+      "publishedAtMs": 1798467956328,
+      "changelog": [
+        "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Moviezz)",
+        "recommended": false,
+        "language": "English"
+      }
+    },
+    {
+      "moduleId": "yastream-v1",
+      "name": "Yastream",
+      "moduleFamilyId": "yastream_v1",
+      "moduleIdentity": "SP-VID-088-YASTREAM",
+      "moduleIdentityNumber": 88,
+      "contentType": "video",
+      "version": "1.2.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Yastream-1.2.0.zip",
+      "packagePath": "modules/Yastream-1.2.0.zip",
+      "sha256": "da73240fc8be500fff05987b2278d5de2bae1c0284773e84ba8ba61cf66fd62d",
+      "publishedAtMs": 1798467956328,
+      "changelog": [
+        "1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Yastream)",
+        "recommended": false,
+        "language": "English"
       }
     }
   ]
