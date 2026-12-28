@@ -78,16 +78,6 @@ const MODULES = [
     changelog: ['1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent.'],
   },
   {
-    zip: 'InternetArchive-1.2.0.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Internet Archive)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
-  },
-  {
-    zip: 'Goojara-1.2.0.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Goojara)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
-  },
-  {
     zip: 'Tubi-1.2.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Tubi)', language: 'English' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
