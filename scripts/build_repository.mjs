@@ -27,30 +27,9 @@ const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    zip: 'PlexFree-1.1.0.zip',
-    icon: 'plexfree.png',
-    presentation: { category: 'Movies & TV', purpose: 'Free movies & TV (Plex on-demand)', language: 'English' },
-    changelog: ['1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality.'],
-  },
-  {
-    zip: 'MeowTV-1.1.1.zip',
+    zip: 'MeowTV-1.1.2.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.', '1.1.1: all seasons and episodes returned for series.'],
-  },
-  {
-    zip: 'Cinejoy-1.1.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.', '1.1.1: all seasons and episodes returned for series.'],
-  },
-  {
-    zip: 'OneWaves-1.1.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns one entry per real quality with its own variant URL.', '1.1.1: all seasons and episodes returned for series.'],
-  },
-  {
-    zip: 'Bingr-1.1.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.', '1.1.1: series now return all seasons and episodes with season/episode numbers and titles; correct series type.'],
+    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.', '1.1.1: all seasons and episodes returned for series.', '1.1.2: cached stream ticket and decrypt answer; reduced timeouts; retry decrypt once; target under 8s.'],
   },
   {
     zip: 'Raptor-1.2.1.zip',
@@ -136,6 +115,24 @@ const MODULES = [
     zip: 'ToonTales-1.2.0.zip',
     presentation: { category: 'Movies & TV', purpose: 'Cartoons (ToonTales)', language: 'English' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+  },
+  {
+    zip: 'Alpha-Movies-0.2.0-beta.6.zip',
+    icon: 'alpha-movies.png',
+    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Alpha Movies)', language: 'English' },
+    changelog: ['0.2.0-beta.6: ported into max-modules; stream labels fixed.'],
+  },
+  {
+    zip: 'AnimeWorld-1.0.0-beta.3.zip',
+    icon: 'animeworld.png',
+    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeWorld 480p)', language: 'Italian' },
+    changelog: ['1.0.0-beta.3: ported into max-modules; quality label real 480p.'],
+  },
+  {
+    zip: 'DocumentaryArea-1.0.0-beta.3.zip',
+    icon: 'documentaryarea.png',
+    presentation: { category: 'Movies & TV', purpose: 'Documentaries (DocumentaryArea 480p-720p)', language: 'English' },
+    changelog: ['1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p.'],
   },
 ];
 

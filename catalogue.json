@@ -4,27 +4,14 @@
   "name": "Max Modules",
   "enabled": true,
   "defaultModules": {
-    "video": "plexfree-v1"
+    "video": "meowtv-v1"
   },
   "bundleVersion": 0,
   "bundleFile": "",
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/PlexFree-1.1.0.zip",
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Free movies & TV (Plex on-demand)",
-        "recommended": false,
-        "language": "English",
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/plexfree.png"
-      },
-      "changelog": [
-        "1.1.0: sources() now returns one entry per real quality (1080p/720p/540p/360p/270p) with its own variant URL, so a tap on 1080p downloads 1080p instead of falling back to the default quality."
-      ]
-    },
-    {
-      "file": "modules/MeowTV-1.1.1.zip",
+      "file": "modules/MeowTV-1.1.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -33,46 +20,8 @@
       },
       "changelog": [
         "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.",
-        "1.1.1: all seasons and episodes returned for series."
-      ]
-    },
-    {
-      "file": "modules/Cinejoy-1.1.1.zip",
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English"
-      },
-      "changelog": [
-        "1.1.0: sources() returns one entry per real quality (360p/720p/1080p/2160p) with its own variant URL.",
-        "1.1.1: all seasons and episodes returned for series."
-      ]
-    },
-    {
-      "file": "modules/OneWaves-1.1.1.zip",
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English"
-      },
-      "changelog": [
-        "1.1.0: sources() returns one entry per real quality with its own variant URL.",
-        "1.1.1: all seasons and episodes returned for series."
-      ]
-    },
-    {
-      "file": "modules/Bingr-1.1.1.zip",
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English"
-      },
-      "changelog": [
-        "1.1.0: sources() returns 1080p/720p/480p each with its own variant URL; fake-extension segments handled as real media.",
-        "1.1.1: series now return all seasons and episodes with season/episode numbers and titles; correct series type."
+        "1.1.1: all seasons and episodes returned for series.",
+        "1.1.2: cached stream ticket and decrypt answer; reduced timeouts; retry decrypt once; target under 8s."
       ]
     },
     {
@@ -287,6 +236,55 @@
       },
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
+      ]
+    },
+    {
+      "file": "modules/Alpha-Movies-0.2.0-beta.6.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV (Alpha Movies)",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/alpha-movies.png"
+      },
+      "changelog": [
+        "0.2.0-beta.6: ported into max-modules; stream labels fixed."
+      ]
+    },
+    {
+      "file": "modules/AnimeWorld-1.0.0-beta.3.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Anime (AnimeWorld 480p)",
+        "recommended": false,
+        "language": "Italian",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeworld.png"
+      },
+      "changelog": [
+        "1.0.0-beta.3: ported into max-modules; quality label real 480p."
+      ]
+    },
+    {
+      "file": "modules/DocumentaryArea-1.0.0-beta.3.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Documentaries (DocumentaryArea 480p-720p)",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ],
+        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/documentaryarea.png"
+      },
+      "changelog": [
+        "1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p."
       ]
     }
   ]

@@ -72,7 +72,7 @@
     if (cached && cached.expires > Date.now()) return cached.data;
     var sep = path.indexOf('?') >= 0 ? '&' : '?';
     var url = TMDB + path + sep + 'api_key=' + enc(TMDB_KEY) + '&language=en-US';
-    var res = await request(url, { Accept: 'application/json', 'User-Agent': UA }, 'GET', null, timeoutMs || 15000);
+    var res = await request(url, { Accept: 'application/json', 'User-Agent': UA }, 'GET', null, timeoutMs || 10000);
     var data = parseJson(res, 'TMDB');
     if (!data || typeof data !== 'object' || data.status_code) throw new Error(MODULE + ': TMDB has no such title.');
     var keys = Object.keys(tmdbCache);
@@ -131,7 +131,7 @@
       var item = mapItem(await tmdb('/' + direct.type + '/' + direct.id, 12000), direct.type);
       return item ? [item] : [];
     }
-    var data = await tmdb('/search/multi?query=' + enc(q) + '&include_adult=false&page=1', 15000);
+    var data = await tmdb('/search/multi?query=' + enc(q) + '&include_adult=false&page=1', 10000);
     var rows = (data.results || []).filter(function (r) { return r && (r.media_type === 'movie' || r.media_type === 'tv'); });
     return rows.map(function (r) { return mapItem(r); }).filter(Boolean).slice(0, 40);
   }
@@ -162,7 +162,7 @@
     for (var i = 0; i < seasons.length; i += 1) {
       var num = Number(seasons[i].season_number);
       try {
-        var season = await tmdb('/tv/' + ref.id + '/season/' + num, 15000);
+        var season = await tmdb('/tv/' + ref.id + '/season/' + num, 10000);
         (season.episodes || []).forEach(function (ep) {
           var n = Number(ep && ep.episode_number);
           if (!Number.isSafeInteger(n) || n < 1) return;
@@ -224,27 +224,36 @@
     return out;
   }
 
+  var ticketCache = { ticket: '', expires: 0 };
+  var decryptCache = {};
   async function getTicket() {
+    if (ticketCache.ticket && ticketCache.expires > Date.now()) return ticketCache.ticket;
     var h = { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json' };
-    var res = await request(STREAM_API + '/streams/ticket', h, 'POST', '{}', 15000);
+    var res = await request(STREAM_API + '/streams/ticket', h, 'POST', '{}', 10000);
     var json = parseJson(res, 'MeowTV ticket');
     if (!json || !json.ticket) throw new Error(MODULE + ': no stream ticket was issued.');
-    return String(json.ticket);
+    ticketCache.ticket = String(json.ticket);
+    ticketCache.expires = Date.now() + 45000;
+    return ticketCache.ticket;
   }
 
-  // enc-dec.app rate limits in bursts; a 5xx or network error gets a short retry.
   async function decrypt(payload) {
+    var key = String(payload && (payload.ticket || payload.id || '')).slice(0, 64) + ':' + String((payload && payload.url) || '').slice(0, 64);
+    if (decryptCache[key] && decryptCache[key].expires > Date.now()) return decryptCache[key].data;
     var body = JSON.stringify({ data: payload });
     var headers = { 'Content-Type': 'application/json', Accept: 'application/json', 'User-Agent': UA };
     var last = '';
-    for (var attempt = 0; attempt < 3; attempt += 1) {
-      if (attempt > 0) await sleep(1200);
+    for (var attempt = 0; attempt < 2; attempt += 1) {
+      if (attempt > 0) await sleep(500);
       try {
-        var res = await request(DEC_API, headers, 'POST', body, 12000);
+        var res = await request(DEC_API, headers, 'POST', body, 10000);
         if (res.status !== 200) { last = 'HTTP ' + res.status; continue; }
         var json = null;
         try { json = JSON.parse(res.text); } catch (_) { last = 'invalid JSON'; continue; }
-        if (json && json.status === 200 && json.result && json.result.url) return json.result;
+        if (json && json.status === 200 && json.result && json.result.url) {
+          decryptCache[key] = { data: json.result, expires: Date.now() + 30000 };
+          return json.result;
+        }
         last = (json && (json.error || json.message)) || 'empty result';
       } catch (e) { last = e && e.message; }
     }
@@ -266,7 +275,7 @@
     var path = ref.type === 'tv' ? 'tv/' + ref.id + '/' + ref.season + '/' + ref.episode : 'movie/' + ref.id;
     var ticket = await getTicket();
     var res = await request(STREAM_API + '/streams/' + path + '?s=english',
-      { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket }, 'GET', null, 15000);
+      { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket }, 'GET', null, 10000);
     if (res.status !== 200) {
       return { streams: [], subtitles: [], error: { message: 'MeowTV has no English stream for this title (HTTP ' + res.status + ').' } };
     }
@@ -348,3 +357,28 @@
   globalThis.discoveryHome = discoveryHome;
   globalThis.discoveryFeed = discoveryFeed;
 })();
+
+
+// --- internal stream-step retry wrapper (2 retries) ---
+(function () {
+  try {
+    var _orig = globalThis.extractStreamUrl;
+    if (typeof _orig !== 'function') return;
+    globalThis.extractStreamUrl = async function () {
+      var args = arguments;
+      var last = null;
+      for (var i = 0; i < 3; i++) {
+        try {
+          var r = await _orig.apply(this, args);
+          if (r && !(r && r.error && r.error.message)) return r;
+          last = r;
+        } catch (e) {
+          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
+        }
+        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
+      }
+      return last;
+    };
+  } catch (e) {}
+})();
+

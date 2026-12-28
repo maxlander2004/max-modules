@@ -1732,3 +1732,28 @@
     try { return cap(out); } catch (_) { return out; }
   };
 })();
+
+
+// --- internal stream-step retry wrapper (2 retries) ---
+(function () {
+  try {
+    var _orig = globalThis.extractStreamUrl;
+    if (typeof _orig !== 'function') return;
+    globalThis.extractStreamUrl = async function () {
+      var args = arguments;
+      var last = null;
+      for (var i = 0; i < 3; i++) {
+        try {
+          var r = await _orig.apply(this, args);
+          if (r && !(r && r.error && r.error.message)) return r;
+          last = r;
+        } catch (e) {
+          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
+        }
+        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
+      }
+      return last;
+    };
+  } catch (e) {}
+})();
+
