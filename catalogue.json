@@ -286,6 +286,50 @@
       "changelog": [
         "1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p."
       ]
+    },
+    {
+      "file": "modules/DW-Live-0.1.0-beta.4.zip",
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "News (DW Live)",
+        "language": "English / Spanish / Arabic"
+      },
+      "changelog": [
+        "0.1.0-beta.4: New Live TV module from the Synthetiq-Modules catalogue. Official DW English/Spanish/Arabic live HLS channels; stream resolves in about 1 s."
+      ]
+    },
+    {
+      "file": "modules/World-TV-Live-0.1.0-beta.5.zip",
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Live TV (World TV Live)",
+        "language": "Multiple languages"
+      },
+      "changelog": [
+        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. 980 free public TV channels from open lists; stream resolves in about 1 s."
+      ]
+    },
+    {
+      "file": "modules/Public-TV-Live-0.1.0-beta.5.zip",
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Live TV (Public TV Live)",
+        "language": "Multiple languages"
+      },
+      "changelog": [
+        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Small set of free public TV channels; stream resolves in about 1 s."
+      ]
+    },
+    {
+      "file": "modules/Public-Sports-Live-0.1.0-beta.5.zip",
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Sports (Public Sports Live)",
+        "language": "English"
+      },
+      "changelog": [
+        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Free public sports channels; stream resolves in under 1 s."
+      ]
     }
   ]
 }

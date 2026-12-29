@@ -1,0 +1,41 @@
+{
+  "id": "world-tv-live-v1",
+  "name": "World TV Live",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0-beta.5",
+  "moduleFamilyId": "world-tv-live-v1",
+  "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
+  "moduleIdentityNumber": 116,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Free public TV channels from around the world with channel logos: UK, US, world news, Italy, India, Arabic, Spain, Latin America, Europe, Asia and more. Built from open free-to-air lists (Famelack, Free-TV, Zappr, Doubo, Open TV Streams, Broadcast Atlas). Every channel passed stream checks and is re-checked when you press play. Adult, shopping, religious and radio channels are left out. Some channels only play in their own country; no programme schedule.",
+  "presentation": {
+    "category": "Live TV",
+    "purpose": "General",
+    "language": "Multiple languages"
+  },
+  "config": {
+    "baseUrl": "https://data.famelack.com",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "live_discovery_v1": true
+    },
+    "liveCategories": [
+      "News",
+      "Sports",
+      "Entertainment",
+      "Music",
+      "General"
+    ],
+    "caps": {
+      "homeMaxResults": 120,
+      "maxResponseBytes": 2097152,
+      "timeoutMs": 25000,
+      "maxConcurrentRequests": 6
+    }
+  }
+}
