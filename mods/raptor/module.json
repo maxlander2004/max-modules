@@ -1,10 +1,10 @@
 {
   "id": "raptor-v1",
-  "name": "Raptor",
+  "name": "Raptor 2160p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
-  "version": "1.2.1",
+  "moduleVersion": "1.2.2",
+  "version": "1.2.2",
   "moduleFamilyId": "raptor_v1",
   "moduleIdentity": "SP-VID-084-RAPTOR",
   "moduleIdentityNumber": 84,

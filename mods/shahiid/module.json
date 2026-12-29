@@ -1,9 +1,9 @@
 {
   "id": "shahiid-v1",
-  "name": "Shahiid Anime",
+  "name": "Shahiid Anime 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
+  "moduleVersion": "1.2.1",
   "moduleFamilyId": "shahiid_v1",
   "moduleIdentity": "SP-VID-098-SHAHIID",
   "moduleIdentityNumber": 98,
@@ -44,5 +44,5 @@
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
     }
   },
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

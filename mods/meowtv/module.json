@@ -1,10 +1,10 @@
 {
   "id": "meowtv-v1",
-  "name": "MeowTV",
+  "name": "MeowTV 720p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.1.2",
-  "version": "1.1.2",
+  "moduleVersion": "1.1.3",
+  "version": "1.1.3",
   "moduleFamilyId": "meowtv_v1",
   "moduleIdentity": "SP-VID-078-MEOWTV",
   "moduleIdentityNumber": 78,

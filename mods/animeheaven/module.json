@@ -1,9 +1,9 @@
 {
   "id": "animeheaven-v2-1",
-  "name": "AnimeHeaven",
+  "name": "AnimeHeaven 720p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
+  "moduleVersion": "1.2.1",
   "description": "Anime source with curated discovery and a paginated browse feed. Returns available episodes for partial long-running catalogs.",
   "moduleFamilyId": "animeheaven_v2",
   "moduleIdentity": "SP-VID-096-ANIMEHEAVEN",
@@ -46,5 +46,5 @@
     "markerFamily": "episode"
   },
   "moduleStatus": "active",
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

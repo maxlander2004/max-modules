@@ -1,10 +1,10 @@
 {
   "id": "yastream-v1",
-  "name": "Yastream",
+  "name": "Yastream 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
-  "version": "1.2.0",
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
   "moduleFamilyId": "yastream_v1",
   "moduleIdentity": "SP-VID-088-YASTREAM",
   "moduleIdentityNumber": 88,
@@ -21,9 +21,21 @@
     "language": "English",
     "contentLanguage": "en",
     "baseUrl": "https://yastream.tamthai.de",
-    "runtime": { "entry": "index.js", "mode": "local" },
-    "capabilities": { "discovery_v1": true },
-    "caps": { "homeMaxResults": 40, "maxResponseBytes": 2500000, "timeoutMs": 30000, "maxConcurrentRequests": 4 },
-    "streamHeaders": { "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 7; SM-S883B Build/UP657)" }
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 7; SM-S883B Build/UP657)"
+    }
   }
 }

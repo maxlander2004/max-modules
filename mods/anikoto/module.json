@@ -1,9 +1,9 @@
 {
   "id": "anikoto-v4",
-  "name": "Anikoto",
+  "name": "Anikoto 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
+  "moduleVersion": "1.2.1",
   "moduleFamilyId": "anikoto-v3",
   "moduleIdentity": "SP-VID-099-ANIKOTO",
   "moduleIdentityNumber": 99,
@@ -41,5 +41,5 @@
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
     }
   },
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

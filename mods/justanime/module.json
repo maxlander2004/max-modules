@@ -1,9 +1,9 @@
 {
   "id": "justanime-v1",
-  "name": "JustAnime",
+  "name": "JustAnime 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
+  "moduleVersion": "1.2.1",
   "description": "JustAnime (justanime.to) comprehensive anime streaming catalogue with high-speed direct MP4 & HLS video playback, dual SUB/DUB audio, AniList metadata integration, multi-server fallbacks, and WebVTT subtitles.",
   "moduleFamilyId": "justanime_v1",
   "moduleIdentity": "SP-VID-094-JUSTANIME",
@@ -42,5 +42,5 @@
       "Origin": "https://justanime.to"
     }
   },
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

@@ -11,7 +11,7 @@
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/MeowTV-1.1.2.zip",
+      "file": "modules/MeowTV-1.1.3.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "file": "modules/Raptor-1.2.1.zip",
+      "file": "modules/Raptor-1.2.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Raptor)",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "file": "modules/PlavioHD-1.2.0.zip",
+      "file": "modules/PlavioHD-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (PlavioHD)",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "file": "modules/Moviezz-1.2.1.zip",
+      "file": "modules/Moviezz-1.2.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Moviezz)",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "file": "modules/Yastream-1.2.0.zip",
+      "file": "modules/Yastream-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Yastream)",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "file": "modules/Tubi-1.2.0.zip",
+      "file": "modules/Tubi-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Tubi)",
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "file": "modules/Movy-1.2.0.zip",
+      "file": "modules/Movy-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Movy)",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "file": "modules/XStream-1.2.0.zip",
+      "file": "modules/XStream-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (X-Stream)",
@@ -110,7 +110,7 @@
       ]
     },
     {
-      "file": "modules/JustAnime-1.2.0.zip",
+      "file": "modules/JustAnime-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (JustAnime)",
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "file": "modules/AnimeAV1-1.2.0.zip",
+      "file": "modules/AnimeAV1-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (AnimeAV1)",
@@ -142,7 +142,7 @@
       ]
     },
     {
-      "file": "modules/AnimeHeaven-1.2.0.zip",
+      "file": "modules/AnimeHeaven-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (AnimeHeaven)",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "file": "modules/AnimeSama-1.2.0.zip",
+      "file": "modules/AnimeSama-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (Anime-Sama)",
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "file": "modules/ShahiidAnime-1.2.0.zip",
+      "file": "modules/ShahiidAnime-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (Shahiid)",
@@ -176,7 +176,7 @@
       ]
     },
     {
-      "file": "modules/Anikoto-1.2.0.zip",
+      "file": "modules/Anikoto-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (Anikoto)",
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "file": "modules/DramaCool-1.2.0.zip",
+      "file": "modules/DramaCool-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Dramas (DramaCool)",
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "file": "modules/DramaFun-1.2.0.zip",
+      "file": "modules/DramaFun-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Dramas (DramaFun)",
@@ -214,7 +214,7 @@
       ]
     },
     {
-      "file": "modules/MovieDB-1.2.1.zip",
+      "file": "modules/MovieDB-1.2.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (MovieDB)",
@@ -229,7 +229,7 @@
       ]
     },
     {
-      "file": "modules/ToonTales-1.2.0.zip",
+      "file": "modules/ToonTales-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Cartoons (ToonTales)",
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "file": "modules/Alpha-Movies-0.2.0-beta.6.zip",
+      "file": "modules/Alpha-Movies-0.2.0-beta.7.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Alpha Movies)",
@@ -256,7 +256,7 @@
       ]
     },
     {
-      "file": "modules/AnimeWorld-1.0.0-beta.3.zip",
+      "file": "modules/AnimeWorld-1.0.0-beta.4.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anime (AnimeWorld 480p)",
@@ -273,7 +273,7 @@
       ]
     },
     {
-      "file": "modules/DocumentaryArea-1.0.0-beta.3.zip",
+      "file": "modules/DocumentaryArea-1.0.0-beta.4.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Documentaries (DocumentaryArea 480p-720p)",

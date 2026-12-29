@@ -286,6 +286,11 @@
       token = await getToken(true);
       res = await request(url, apiHeaders(token), 'GET', null, timeoutMs || 15000);
     }
+    if (res.status >= 500 && res.status <= 599) {
+      await new Promise(function (r) { setTimeout(r, 800); });
+      token = await getToken(false);
+      res = await request(url, apiHeaders(token), 'GET', null, timeoutMs || 15000);
+    }
     return parseJson(res);
   }
 
@@ -640,17 +645,25 @@
   var HOME_SKIP = { continue_watching: 1, my_list: 1, recommended_for_you: 1, recommended_tv: 1 };
 
   async function discoveryHome() {
-    var list = await apiGet(TENSOR + '/api/v1/browse_list?is_kids_mode=false', 15000);
-    var containers = (list && list.containers) || [];
-    var picked = containers.filter(function (c) { return c && c.id && !HOME_SKIP[c.id]; }).slice(0, 8);
-    var rows = await mapLimit(picked, 3, async function (c) {
+    for (var attempt = 0; attempt < 2; attempt += 1) {
       try {
-        var items = await containerItems(c.id, 0, 20);
-        if (!items.length) return null;
-        return { id: String(c.id), title: clean(c.title || c.name || c.id), style: 'poster', items: items };
-      } catch (_) { return null; }
-    });
-    return { sections: rows.filter(Boolean) };
+        var list = await apiGet(TENSOR + '/api/v1/browse_list?is_kids_mode=false', 15000);
+        var containers = (list && list.containers) || [];
+        var picked = containers.filter(function (c) { return c && c.id && !HOME_SKIP[c.id]; }).slice(0, 8);
+        var rows = await mapLimit(picked, 3, async function (c) {
+          try {
+            var items = await containerItems(c.id, 0, 20);
+            if (!items.length) return null;
+            return { id: String(c.id), title: clean(c.title || c.name || c.id), style: 'poster', items: items };
+          } catch (_) { return null; }
+        });
+        return { sections: rows.filter(Boolean) };
+      } catch (e) {
+        if (attempt === 0) { await new Promise(function (r) { setTimeout(r, 800); }); continue; }
+        return { sections: [], reason: 'Tubi: ' + String((e && e.message) || e) };
+      }
+    }
+    return { sections: [], reason: 'Tubi: home unavailable' };
   }
 
   async function discoveryFeed(feedId, page) {

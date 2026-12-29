@@ -1,10 +1,10 @@
 {
   "id": "dramafun-v3",
-  "name": "DramaFun",
+  "name": "DramaFun 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
-  "version": "1.2.0",
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
   "moduleFamilyId": "dramafun-v3",
   "moduleIdentity": "SP-VID-101-DRAMAFUN",
   "moduleIdentityNumber": 101,

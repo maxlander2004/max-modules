@@ -1,9 +1,9 @@
 {
   "id": "moviedb-wiki-v1",
-  "name": "MovieDB",
+  "name": "MovieDB 2160p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
+  "moduleVersion": "1.2.2",
   "moduleFamilyId": "moviedb_wiki_v1",
   "moduleIdentity": "SP-VID-103-MOVIEDB",
   "moduleIdentityNumber": 103,
@@ -52,5 +52,5 @@
       "Referer": "https://player.vidlove.cc/"
     }
   },
-  "version": "1.2.1"
+  "version": "1.2.2"
 }

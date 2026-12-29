@@ -1,10 +1,10 @@
 {
   "id": "xstream-v1",
-  "name": "X-Stream",
+  "name": "X-Stream 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
-  "version": "1.2.0",
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
   "description": "Reliability update: the site's own English captions (matched to the stream's cut), dead providers removed, faster start with the backup asked in parallel, better title matching and search order, length-checked backup capped at 1080p. Source availability varies.",
   "moduleFamilyId": "xstream_v1",
   "moduleIdentity": "SP-VID-093-XSTREAM",

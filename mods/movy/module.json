@@ -1,10 +1,10 @@
 {
   "id": "movy-v1",
-  "name": "Movy",
+  "name": "Movy 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
-  "version": "1.2.0",
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
   "moduleFamilyId": "movy_v1",
   "moduleIdentity": "SP-VID-092-MOVY",
   "moduleIdentityNumber": 92,
