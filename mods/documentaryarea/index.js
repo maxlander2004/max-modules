@@ -132,7 +132,8 @@
     if (q) {
       var nq = q.toLowerCase().trim();
       var exact = items.filter(function (it) { return String(it.title).toLowerCase().trim() === nq; });
-      if (exact.length) items = exact;
+      // Refuse inexact titles.
+      if (exact.length) items = exact; else return [];
     }
     return items.map(card);
   }

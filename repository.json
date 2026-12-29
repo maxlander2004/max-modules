@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798571668027,
+  "publishedAtMs": 1798571693379,
   "modules": [
     {
       "moduleId": "meowtv-v1",
@@ -17,7 +17,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.3.zip",
       "packagePath": "modules/MeowTV-1.1.3.zip",
       "sha256": "fc155be19155d2b7090e5045756fc7785f8237004acdbbe96ec7287ea3a7e722",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.",
         "1.1.1: all seasons and episodes returned for series.",
@@ -42,7 +42,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.2.zip",
       "packagePath": "modules/Raptor-1.2.2.zip",
       "sha256": "02f7e0f9c0a8d586863049fd555d4d7a368b591770c59aecb5d8ac8facc8a453",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.",
         "1.2.1: retry stream request once on failure; all seasons/episodes returned."
@@ -66,7 +66,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.1.zip",
       "packagePath": "modules/PlavioHD-1.2.1.zip",
       "sha256": "87bb926dadef8d5f79bf5685d5cbcede849c65bc53f46e8e6647a363c06503a4",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers."
       ],
@@ -89,7 +89,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.3.zip",
       "packagePath": "modules/Moviezz-1.2.3.zip",
       "sha256": "3e1bccb744cc23b37583cfa39efe6a9d653a9a3207b9243682cc649b7257120f",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.",
         "1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits."
@@ -113,7 +113,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Yastream-1.2.1.zip",
       "packagePath": "modules/Yastream-1.2.1.zip",
       "sha256": "db2e74af0b6f5c220dc6ba7b04f0753eed5ecc4576e2670280f78012b00cf25e",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent."
       ],
@@ -136,7 +136,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.1.zip",
       "packagePath": "modules/Tubi-1.2.1.zip",
       "sha256": "467edee5d21a50311a3e953d21cd281cecfbcdbca2d725c9824629953508d08d",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -159,7 +159,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-1.2.2.zip",
       "packagePath": "modules/Movy-1.2.2.zip",
       "sha256": "2331a34c954afbf0f57efdb866e6b244809ddffb7bcc48bb3d574b43567b13c6",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -182,7 +182,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/XStream-1.2.1.zip",
       "packagePath": "modules/XStream-1.2.1.zip",
       "sha256": "78dc8df42ad6f5925648ae06f3c8effdf0cd5a107331e95f8a75e57084749134",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -204,7 +204,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.2.1.zip",
       "packagePath": "modules/JustAnime-1.2.1.zip",
       "sha256": "d803ded3d251c92fbac5f434849f2b44ab21fba7fe46b9e830acfd6fc150052a",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -231,7 +231,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.2.2.zip",
       "packagePath": "modules/AnimeAV1-1.2.2.zip",
       "sha256": "7664818f8c2eb14311dbdf6c78b7e43a845702729cfc2fb06b761186931cb12e",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -258,7 +258,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-1.2.1.zip",
       "packagePath": "modules/AnimeHeaven-1.2.1.zip",
       "sha256": "09d51e5b1176e8225a37e6f9e5b94943ed7904b5419ec1ee25f2a7ad85866ce9",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -280,7 +280,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeSama-1.2.1.zip",
       "packagePath": "modules/AnimeSama-1.2.1.zip",
       "sha256": "0e7a7938bd879447c23b401c57f2166ac93ed930a563032d91391e83bcc5c2f8",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -303,7 +303,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ShahiidAnime-1.2.1.zip",
       "packagePath": "modules/ShahiidAnime-1.2.1.zip",
       "sha256": "d3d79f8552543911cf961ec1243c4ceff307ebac31da82eeb373b224e7265ecc",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -325,7 +325,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anikoto-1.2.1.zip",
       "packagePath": "modules/Anikoto-1.2.1.zip",
       "sha256": "a7f9b0dee6563563a7017d86e6398e3700df12927259a538fba122c106962cb1",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -348,7 +348,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.2.1.zip",
       "packagePath": "modules/DramaCool-1.2.1.zip",
       "sha256": "f298daea7e015ec1c38840cca1c769d4e57a5f18c6fbf596313e2e0b6b4d22b6",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -374,7 +374,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-1.2.2.zip",
       "packagePath": "modules/DramaFun-1.2.2.zip",
       "sha256": "8dc4736237ef5f960105a822f875de9be21df1df0a8eb84c546500f536311302",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -396,7 +396,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-1.2.2.zip",
       "packagePath": "modules/MovieDB-1.2.2.zip",
       "sha256": "ffc28cbe8a0e5b99452ccb26e9f52f4e533a9973c4451b026efe4a9a61873204",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -422,7 +422,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-1.2.1.zip",
       "packagePath": "modules/ToonTales-1.2.1.zip",
       "sha256": "12b9e4e9b5f34c6c9e2be86459c1b968d9c514825fd0f39e29a6848ea655d7e4",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
       ],
@@ -444,7 +444,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.7.zip",
       "packagePath": "modules/Alpha-Movies-0.2.0-beta.7.zip",
       "sha256": "5c212e9547ad0d7676b20b18acf9214ad2c10f2b529d7d002c15518ffe84df9f",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "0.2.0-beta.6: ported into max-modules; stream labels fixed."
       ],
@@ -471,7 +471,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.4.zip",
       "packagePath": "modules/AnimeWorld-1.0.0-beta.4.zip",
       "sha256": "3eb99cdd85cc54f449577b13b1c854a28d55d47f812153ed9bb6ad901e89a124",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.0.0-beta.3: ported into max-modules; quality label real 480p."
       ],
@@ -494,12 +494,12 @@
       "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
       "moduleIdentityNumber": 288,
       "contentType": "video",
-      "version": "1.0.0-beta.5",
+      "version": "1.0.0-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.5.zip",
-      "packagePath": "modules/DocumentaryArea-1.0.0-beta.5.zip",
-      "sha256": "9a733d5afd6db96cbdf7d4a15cd064e3b5f8d1de22cf0cf845f3798d17cf7d65",
-      "publishedAtMs": 1798571668027,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.6.zip",
+      "packagePath": "modules/DocumentaryArea-1.0.0-beta.6.zip",
+      "sha256": "00d34e908d6d6c8d143814684a0eec13d3f347e84127c88db0280e05d6e75f86",
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p."
       ],
@@ -526,7 +526,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.4.zip",
       "packagePath": "modules/DW-Live-0.1.0-beta.4.zip",
       "sha256": "20a1bcee77a5e1f909547431f95912eb23f2d48cb3853d567d77acd547dd6405",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "0.1.0-beta.4: New Live TV module from the Synthetiq-Modules catalogue. Official DW English/Spanish/Arabic live HLS channels; stream resolves in about 1 s."
       ],
@@ -548,7 +548,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/World-TV-Live-0.1.0-beta.5.zip",
       "sha256": "67e3628ebe4ed0e6dc3f32ad6d713679618b496b7b9774df4deabb577417f179",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. 980 free public TV channels from open lists; stream resolves in about 1 s."
       ],
@@ -570,7 +570,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/Public-TV-Live-0.1.0-beta.5.zip",
       "sha256": "34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Small set of free public TV channels; stream resolves in about 1 s."
       ],
@@ -592,7 +592,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/Public-Sports-Live-0.1.0-beta.5.zip",
       "sha256": "41dff901e53ba0269a04b644b7a59c675dbcab4b4b40198a4b2e4040a596d094",
-      "publishedAtMs": 1798571668027,
+      "publishedAtMs": 1798571693379,
       "changelog": [
         "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Free public sports channels; stream resolves in under 1 s."
       ],

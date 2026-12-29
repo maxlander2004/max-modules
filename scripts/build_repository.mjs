@@ -129,7 +129,7 @@ const MODULES = [
     changelog: ['1.0.0-beta.3: ported into max-modules; quality label real 480p.'],
   },
   {
-    zip: 'DocumentaryArea-1.0.0-beta.5.zip',
+    zip: 'DocumentaryArea-1.0.0-beta.6.zip',
     icon: 'documentaryarea.png',
     presentation: { category: 'Movies & TV', purpose: 'Documentaries (DocumentaryArea 480p-720p)', language: 'English' },
     changelog: ['1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p.'],
