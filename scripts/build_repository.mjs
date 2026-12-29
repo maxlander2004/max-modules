@@ -42,9 +42,9 @@ const MODULES = [
     changelog: ['1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers.'],
   },
   {
-    zip: 'Moviezz-1.2.0.zip',
+    zip: 'Moviezz-1.2.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Moviezz)', language: 'English' },
-    changelog: ['1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.'],
+    changelog: ['1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.', '1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits.'],
   },
   {
     zip: 'Yastream-1.2.0.zip',
@@ -107,7 +107,7 @@ const MODULES = [
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
   {
-    zip: 'MovieDB-1.2.0.zip',
+    zip: 'MovieDB-1.2.1.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (MovieDB)', language: 'English' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },

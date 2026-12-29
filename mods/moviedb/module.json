@@ -3,7 +3,7 @@
   "name": "MovieDB",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.0",
+  "moduleVersion": "1.2.1",
   "moduleFamilyId": "moviedb_wiki_v1",
   "moduleIdentity": "SP-VID-103-MOVIEDB",
   "moduleIdentityNumber": 103,
@@ -52,5 +52,5 @@
       "Referer": "https://player.vidlove.cc/"
     }
   },
-  "version": "1.2.0"
+  "version": "1.2.1"
 }

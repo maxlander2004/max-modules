@@ -50,7 +50,7 @@
       ]
     },
     {
-      "file": "modules/Moviezz-1.2.0.zip",
+      "file": "modules/Moviezz-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (Moviezz)",
@@ -58,7 +58,8 @@
         "language": "English"
       },
       "changelog": [
-        "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size."
+        "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.",
+        "1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits."
       ]
     },
     {
@@ -213,7 +214,7 @@
       ]
     },
     {
-      "file": "modules/MovieDB-1.2.0.zip",
+      "file": "modules/MovieDB-1.2.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV (MovieDB)",

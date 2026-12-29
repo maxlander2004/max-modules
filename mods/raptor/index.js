@@ -136,7 +136,12 @@
     }
     var data = await tmdb('/search/multi?query=' + enc(q) + '&include_adult=false&page=1', 15000);
     var rows = (data.results || []).filter(function (r) { return r && (r.media_type === 'movie' || r.media_type === 'tv'); });
-    return rows.map(function (r) { return mapItem(r); }).filter(Boolean).slice(0, 40);
+    var qn = String(q || '').toLowerCase().replace(/\(\d{4}\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+    var exactRows = rows.filter(function (r) { var t = String((r && (r.title || r.name)) || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); return t === qn; });
+    var useRows = exactRows.length ? exactRows : rows;
+    var yr = (String(q || '').match(/\((\d{4})\)/) || [])[1];
+    if (yr) useRows = useRows.filter(function (r) { var y = String((r && (r.release_date || r.first_air_date)) || '').slice(0, 4); return !y || y === yr; });
+    return useRows.map(function (r) { return mapItem(r); }).filter(Boolean).slice(0, 40);
   }
 
   async function extractDetails(urlOrId) {

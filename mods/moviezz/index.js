@@ -14,6 +14,8 @@
 
   function log(msg) { try { console.log('[' + MODULE + '] ' + String(msg || '')); } catch (_) {} }
   function clean(v) { return String(v == null ? '' : v).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function normalizeTitle(v) { return clean(v).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function titleYear(v) { var m = String(v || '').match(/\((\d{4})\)/); return m ? m[1] : ''; }
   function enc(v) { return encodeURIComponent(String(v == null ? '' : v)); }
 
   function withTimeout(promise, ms, label) {
@@ -116,7 +118,13 @@
     }
     var data = await tmdb('/search/multi?query=' + enc(q) + '&include_adult=false&page=1', 15000);
     var rows = (data.results || []).filter(function (r) { return r && (r.media_type === 'movie' || r.media_type === 'tv'); });
-    return rows.map(function (r) { return mapItem(r); }).filter(Boolean).slice(0, 40);
+    var qNorm = normalizeTitle(q);
+    var qYear = titleYear(q);
+    var mapped = rows.map(function (r) { return mapItem(r); }).filter(Boolean);
+    var exact = mapped.filter(function (it) { return normalizeTitle(it.title.replace(/\s*\(\d{4}\)\s*$/, '')) === qNorm; });
+    if (qYear) exact = exact.filter(function (it) { return !it.year || it.year === qYear; });
+    if (exact.length) mapped = exact;
+    return mapped.slice(0, 40);
   }
 
   async function extractDetails(urlOrId) {

@@ -1518,16 +1518,30 @@
     var data = await tmdbGet('/search/multi?query=' + enc(q) + '&page=' + pg + '&include_adult=false');
     var out = [];
     var rows = Array.isArray(data.results) ? data.results : [];
-    for (var i = 0; i < rows.length && out.length < 40; i++) {
+    var qNorm = String(q || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s*\d{4}\s*$/, '').trim();
+    var qYear = (String(q || '').match(/\((\d{4})\)/) || [])[1] || '';
+    var exactRows = [];
+    for (var i = 0; i < rows.length; i++) {
       var r = rows[i];
       if (!r || (r.media_type !== 'movie' && r.media_type !== 'tv')) continue;
       var title = r.title || r.name || '';
       if (!title) continue;
+      var tNorm = String(title).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      if (tNorm === qNorm) exactRows.push(r);
+    }
+    var useRows = exactRows.length ? exactRows : rows;
+    for (var i = 0; i < useRows.length && out.length < 40; i++) {
+      var r = useRows[i];
+      if (!r || (r.media_type !== 'movie' && r.media_type !== 'tv')) continue;
+      var title = r.title || r.name || '';
+      if (!title) continue;
+      var yr = (r.release_date || r.first_air_date || '').slice(0, 4);
+      if (qYear && yr && yr !== qYear) continue;
       out.push({
         href: 'mdb:' + r.media_type + ':' + r.id,
         title: title,
         image: tmdbImage(r.poster_path, 'w500'),
-        year: (r.release_date || r.first_air_date || '').slice(0, 4),
+        year: yr,
       });
     }
     return out;
