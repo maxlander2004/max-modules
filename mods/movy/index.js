@@ -1449,12 +1449,14 @@
       if (q) {
         var norm = function (v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
         var nq = norm(q);
-        rows = rows.map(function (row, i) { return { row: row, i: i, exact: norm(row.title || row.name) === nq || norm(row.original_title || row.original_name) === nq }; })
-          .sort(function (a, b) {
-            if (a.exact !== b.exact) return a.exact ? -1 : 1;
-            if (a.exact && b.exact) return (Number(b.row.popularity) || 0) - (Number(a.row.popularity) || 0);
-            return a.i - b.i;
-          })
+        var yr = (String(q || '').match(/\((\d{4})\)/) || [])[1];
+        var tagged = rows.map(function (row, i) { return { row: row, i: i, exact: norm(row.title || row.name) === nq || norm(row.original_title || row.original_name) === nq }; });
+        var exactRows = tagged.filter(function (x) { return x.exact; }).map(function (x) { return x.row; });
+        if (exactRows.length) rows = exactRows;
+        if (yr) rows = rows.filter(function (row) { var y = String((row && (row.release_date || row.first_air_date)) || '').slice(0, 4); return !y || y === yr; });
+        if (!rows.length) rows = tagged.map(function (x) { return x.row; });
+        rows = rows.map(function (row, i) { return { row: row, i: i }; })
+          .sort(function (a, b) { return a.i - b.i; })
           .map(function (x) { return x.row; });
       }
       return rows.map(function (row) { return mapItem(row); }).filter(Boolean).slice(0, 40);

@@ -42,7 +42,7 @@ const MODULES = [
     changelog: ['1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers.'],
   },
   {
-    zip: 'Moviezz-1.2.2.zip',
+    zip: 'Moviezz-1.2.3.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Moviezz)', language: 'English' },
     changelog: ['1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.', '1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits.'],
   },
@@ -57,7 +57,7 @@ const MODULES = [
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
   {
-    zip: 'Movy-1.2.1.zip',
+    zip: 'Movy-1.2.2.zip',
     presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Movy)', language: 'English' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
@@ -72,7 +72,7 @@ const MODULES = [
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
   {
-    zip: 'AnimeAV1-1.2.1.zip',
+    zip: 'AnimeAV1-1.2.2.zip',
     presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeAV1)', language: 'Spanish' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
@@ -102,7 +102,7 @@ const MODULES = [
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
   {
-    zip: 'DramaFun-1.2.1.zip',
+    zip: 'DramaFun-1.2.2.zip',
     presentation: { category: 'Movies & TV', purpose: 'Dramas (DramaFun)', language: 'English' },
     changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
   },
@@ -129,7 +129,7 @@ const MODULES = [
     changelog: ['1.0.0-beta.3: ported into max-modules; quality label real 480p.'],
   },
   {
-    zip: 'DocumentaryArea-1.0.0-beta.4.zip',
+    zip: 'DocumentaryArea-1.0.0-beta.5.zip',
     icon: 'documentaryarea.png',
     presentation: { category: 'Movies & TV', purpose: 'Documentaries (DocumentaryArea 480p-720p)', language: 'English' },
     changelog: ['1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p.'],

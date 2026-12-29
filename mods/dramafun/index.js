@@ -171,8 +171,10 @@
     const items = (await listing(query, n)).items;
     const plain = value => clean(value).toLowerCase().replace(/\s+/g, ' ');
     const wanted = plain(query);
-    // The exact title goes first; everything else keeps the site's order.
-    return wanted ? items.filter(x => plain(x.title) === wanted).concat(items.filter(x => plain(x.title) !== wanted)) : items;
+    if (!wanted) return items;
+    const exact = items.filter(x => plain(x.title) === wanted);
+    // Refuse inexact titles: a search for X must not resolve to a different title.
+    return exact.length ? exact : [];
   }
   async function discoveryHome() {
     const [result, second] = await Promise.all([listing('', 1), listing('', 2).catch(() => ({ items: [] }))]);

@@ -130,15 +130,9 @@
     var res = await listing(path, page);
     var items = res.items;
     if (q) {
-      // The site matches descriptions too; put title matches first.
-      var nq = q.toLowerCase();
-      var rank = function (it) {
-        var t = String(it.title).toLowerCase();
-        return t === nq ? 0 : t.indexOf(nq) === 0 ? 1 : t.indexOf(nq) >= 0 ? 2 : 3;
-      };
-      items = items.map(function (it, i) { return { it: it, i: i }; })
-        .sort(function (a, b) { return rank(a.it) - rank(b.it) || a.i - b.i; })
-        .map(function (x) { return x.it; });
+      var nq = q.toLowerCase().trim();
+      var exact = items.filter(function (it) { return String(it.title).toLowerCase().trim() === nq; });
+      if (exact.length) items = exact;
     }
     return items.map(card);
   }

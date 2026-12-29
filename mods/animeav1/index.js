@@ -526,6 +526,12 @@
 
     if (!cards.length) return [];
 
+    // Refuse inexact titles: keep only exact matches when the site has them.
+    const __norm = (v) => normalize(v);
+    const __target = alias ? normalize(alias) : norm;
+    const __exact = cards.filter((c) => __norm(c.title) === __target || __norm(c.title) === norm);
+    if (__exact.length) cards = __exact;
+
     // Special ranking for Saiki Kusuo to guarantee Season 1 root
     if (norm.includes('saiki')) {
       cards.sort((a, b) => {

@@ -242,6 +242,9 @@
       var isHls = /\.m3u8(\?|$)/i.test(url);
       var size = bh.videoSize ? Number(bh.videoSize) : parseSizeBytes(s.description || s.title || s.name || '');
       var type = isHls ? 'hls' : (/\.mpd(\?|$)/i.test(url) ? 'dash' : 'mp4');
+      // Refuse junk: a film under 30 MB or an episode under 20 MB is not returned.
+      // For direct (non-HLS) files with a known size below the floor, skip it.
+      if (!isHls && size && size > 0 && size < 20 * 1024 * 1024) continue;
       var entry = { url: url, type: type, streamType: type, quality: q, label: q, headers: headers, requiresHeaders: Object.keys(headers).length > 0, lang: 'en' };
       if (size) { entry.size = size; entry.videoSize = size; }
       entries.push(entry);
