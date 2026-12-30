@@ -1,6 +1,6 @@
 {
   "id": "yastream-v1",
-  "name": "Yastream 480p",
+  "name": "Yastream (Asian Drama)",
   "contentType": "video",
   "contractVersion": 4,
   "moduleVersion": "1.0.0",
@@ -10,7 +10,7 @@
   "moduleIdentityNumber": 200,
   "releaseTrack": "beta",
   "moduleStatus": "trial",
-  "description": "Asian drama and movie catalogue adapter for the public YASTREAM Stremio service, with provider-aware metadata, HLS streams, and subtitle tracks.",
+  "description": "Asian drama and movie catalogue only (Korean/Chinese/Japanese dramas and films via YASTREAM). Search returns Asian drama titles; other titles return no results.",
   "presentation": {
     "category": "Movies & TV",
     "purpose": "Asian Movies & TV",

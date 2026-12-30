@@ -217,7 +217,7 @@
       if (attempt === 0) await new Promise(function (r) { setTimeout(r, 1000); });
     }
     if (!res || !res.ok) {
-      return { streams: [], subtitles: [], error: { message: 'PlavioHD stream unavailable.' } };
+      return { streams: [], subtitles: [], error: { message: 'Provider is busy, try again.' } };
     }
     var data = null;
     try { data = JSON.parse(res.text); } catch (_) { return { streams: [], subtitles: [], error: { message: 'PlavioHD returned invalid JSON.' } }; }
@@ -249,6 +249,15 @@
     entries.sort(function (a, b) { return (parseInt(String(b.quality)) || 0) - (parseInt(String(a.quality)) || 0); });
 
     var primary = entries[0];
+    // Verify the stream is actually reachable; report a clear message when the
+    // provider blocks this (cloud) IP instead of returning a dead URL.
+    try {
+      var probeRes = await fetchv2(primary.url, primary.headers || {}, 'GET', null);
+      var probeStatus = Number(probeRes && probeRes.status) || 0;
+      if (probeStatus === 401 || probeStatus === 403 || probeStatus === 429 || probeStatus >= 500) {
+        return { streams: [], subtitles: [], error: { message: 'Provider is busy, try again.' } };
+      }
+    } catch (_) {}
     return {
       url: primary.url,
       streams: entries,

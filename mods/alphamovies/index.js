@@ -1506,7 +1506,7 @@ var SBOX_TABLE = [
       }
     } else if (vr && !vr.ok) {
       vidrockWhy = vr.parked
-        ? 'The primary provider is rate-limiting right now; try again in a minute.'
+        ? 'Provider is busy, try again.'
         : (vr.reason === 'denied' ? 'Blocked by the independence guard.' : 'The provider did not answer for this title.');
     } else {
       vidrockWhy = 'The provider did not answer for this title.';

@@ -4,7 +4,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798604657900,
+  "publishedAtMs": 1798606651009,
   "modules": [
     {
       "moduleId": "alpha-movies",
@@ -17,8 +17,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.5.zip",
       "packagePath": "modules/Alpha-Movies-0.2.0-beta.5.zip",
-      "sha256": "5ac07db6428c3af1a6ab21236ed4197ecd3d94ee93ef53cf554d7845e286db8e",
-      "publishedAtMs": 1798604657900,
+      "sha256": "88c208c54c21bd806a348cf3de6b354d1a69ddaec5d47f1270feb3eb87db1d4b",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -32,7 +32,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -46,8 +46,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.4.zip",
       "packagePath": "modules/AniKoto-5.0.6-beta.4.zip",
-      "sha256": "17edb1903e933c3cdfea8f06f5530aec3c9e215b4bfb1b9e14fd71f96020fe73",
-      "publishedAtMs": 1798604657900,
+      "sha256": "2bf46cb8afc128178bcd13878eba7d4d1cdcd43e792c81513bfc84c9619ce36b",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -58,7 +58,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -73,7 +73,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.4.zip",
       "packagePath": "modules/Anime-Sama-1.1.4.zip",
       "sha256": "7890418e277d0327ee65948a588a1df63e9ea404f42daadc2a2973897f5b87c1",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -84,7 +84,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -98,8 +98,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.9.zip",
       "packagePath": "modules/AnimeAV1-1.3.0-beta.9.zip",
-      "sha256": "eb07d5c3e3f7d96f3844dd3476256ed3aace1520ff321a0365043201c3069dc3",
-      "publishedAtMs": 1798604657900,
+      "sha256": "57c377d2fe66ced2275237b98cd1dab217c7c4832b933fa6873559ca2cf6a483",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -114,7 +114,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -128,8 +128,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.1.zip",
       "packagePath": "modules/AnimeHeaven-4.1.1-beta.1.zip",
-      "sha256": "cb8de88c5e1cac238fd7d9184af655eb47269513db0f151e6003339818a2a976",
-      "publishedAtMs": 1798604657900,
+      "sha256": "fdd8d5f3e5fd8b23e6201efc3334c37ae14e303c0afd79bf4b358ad6a91948e1",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -139,7 +139,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -154,7 +154,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.2.zip",
       "packagePath": "modules/AnimeWorld-1.0.0-beta.2.zip",
       "sha256": "97680b1de1c557b6ad25438cb2c96a66aa1d0b93d568125a5f4cd8622a4b201b",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -169,7 +169,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -184,7 +184,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.4.zip",
       "packagePath": "modules/DW-Live-0.1.0-beta.4.zip",
       "sha256": "05688e1eaebec492984a40e0bd37b77712542f40bf9f9ae54d719edcd858526c",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -194,7 +194,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -209,7 +209,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.2.zip",
       "packagePath": "modules/DocumentaryArea-1.0.0-beta.2.zip",
       "sha256": "b409325d70d05cd4d78550ba70df8ae28f0ad746583615d33030508f439b560f",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -223,7 +223,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -238,7 +238,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.1.zip",
       "packagePath": "modules/DramaCool-1.0.5-beta.1.zip",
       "sha256": "4af60e4ede2df862406d6a9e1a8bbc10ae8e644c9a70e7c77a8e43abbe31bf5b",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -252,7 +252,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -267,7 +267,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.2.zip",
       "packagePath": "modules/DramaFun-4.0.2.zip",
       "sha256": "97e8e3f133d5b5bc2ac8575b3163f1450367cef207ca769e1be465605a783ded",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -277,7 +277,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -292,7 +292,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.2.zip",
       "packagePath": "modules/JustAnime-1.0.2.zip",
       "sha256": "c0ba31e0d0a3724d500eda35df1a1c99346b5e45d5f2ce5a3371b2a4f3929b9c",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -307,7 +307,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -322,7 +322,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.3.zip",
       "packagePath": "modules/MeowTV-1.1.3.zip",
       "sha256": "3c786eb92c5d8292f676d7f19d5d4c60deac5b79be9057d8d2beddd51fe426e7",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -333,7 +333,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -348,7 +348,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.27.zip",
       "packagePath": "modules/MovieDB-0.1.0-beta.27.zip",
       "sha256": "6ef0739d94118a8cb469bac37104917c94807fdd01d231208ab1dc356f1f1931",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -362,7 +362,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -377,7 +377,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.3.zip",
       "packagePath": "modules/Moviezz-1.2.3.zip",
       "sha256": "2a963b0ec3dbd76c70e1b388ae02822fa03681226a4815a305acfb265fc96b67",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -388,7 +388,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -403,7 +403,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.8.zip",
       "packagePath": "modules/Movy-0.1.0-beta.8.zip",
       "sha256": "98edf893cb2026ad4f180fc51895f7576c1f8aac75d321be14b030887065531c",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -414,7 +414,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -428,8 +428,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.1.zip",
       "packagePath": "modules/PlavioHD-1.2.1.zip",
-      "sha256": "d51aab202c86a12ca8bc40021e75c76babdc016621c7f72179cce5f306dd5549",
-      "publishedAtMs": 1798604657900,
+      "sha256": "8acd87f99219912753cb57e5ba60e01ee2337751b0ec786fe7f634b13fa2d3e8",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -440,7 +440,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -455,7 +455,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/Public-Sports-Live-0.1.0-beta.5.zip",
       "sha256": "cf76dcc8dca508438e53c677a43c1e7e6e9823c8d5b2530ab1874561946dc0d2",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -465,7 +465,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -480,7 +480,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/Public-TV-Live-0.1.0-beta.5.zip",
       "sha256": "4850d60c2334024f129ef1581af84568ec7e56821d055c4cd0ee803c68d440fd",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -490,7 +490,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -504,8 +504,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.2.zip",
       "packagePath": "modules/Raptor-1.2.2.zip",
-      "sha256": "30ae63005f77d9e55c3ca6611602fa523e818f245e0763edc66a95b0bd6800e0",
-      "publishedAtMs": 1798604657900,
+      "sha256": "d7b2669eb525aabac0512dad4c69702d98f05808aa5c013197c175115bdbd90b",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -516,7 +516,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -531,7 +531,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.5.zip",
       "packagePath": "modules/Shahiid-2.1.3-beta.5.zip",
       "sha256": "b53aa5b81bf85c8b36b172eeeb44a8993f7eac504c2b61ea184801a4a61204dc",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -541,7 +541,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -556,7 +556,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.1.zip",
       "packagePath": "modules/ToonTales-4.0.0-beta.1.zip",
       "sha256": "dcce8672e1915e45d55ffe27b1c1e3a60b94430f622b989933bff974d7569388",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -566,7 +566,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -581,7 +581,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.1.zip",
       "packagePath": "modules/Tubi-1.2.1.zip",
       "sha256": "ad0f8eec825a84211df8a1701a6701e090c62f1e94a34dbe5d20c58090a0a46a",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -592,7 +592,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -607,7 +607,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/World-TV-Live-0.1.0-beta.5.zip",
       "sha256": "c61953469dc37c5f87713ea2f2194136aa56dc93df3fc70813d088afae7485b4",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -617,7 +617,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
@@ -632,7 +632,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.6.zip",
       "packagePath": "modules/X-Stream-1.3.5-beta.6.zip",
       "sha256": "b0f5efd5754c63370ef07327c87f6df59331c11e48856b7326967bcce8014bba",
-      "publishedAtMs": 1798604657900,
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -642,12 +642,12 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     },
     {
       "moduleId": "yastream-v1",
-      "name": "Yastream 480p",
+      "name": "Yastream (Asian Drama)",
       "moduleFamilyId": "yastream_v1",
       "moduleIdentity": "SP-VID-200-YASTREAM",
       "moduleIdentityNumber": 200,
@@ -656,8 +656,8 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.0.zip",
       "packagePath": "modules/YASTREAM-1.0.0.zip",
-      "sha256": "cc5b4d76ec3e8c540a0322f6d9e7f3e49f8d98bbf3d077cf2cb3e656c80a1072",
-      "publishedAtMs": 1798604657900,
+      "sha256": "493f0806eded6b95ea6975886b7ea1ed3c7d534b54872a7317e1247a520f581b",
+      "publishedAtMs": 1798606651009,
       "changelog": [
         "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
@@ -671,7 +671,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798604657900,
+      "lastChecked": 1798606651009,
       "notes": "No known issues reported."
     }
   ]

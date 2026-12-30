@@ -2792,3 +2792,25 @@ globalThis.extractStreamUrl = extractStreamUrl;
 globalThis.discoveryHome = discoveryHome;
 globalThis.discoveryFeed = discoveryFeed;
 globalThis.annotateAnikotoFillers = annotateAnikotoFillers;
+
+// Fill missing year/type/poster in search results (max-modules).
+(function () {
+  if (typeof globalThis.searchResults !== 'function') return;
+  var __orig = globalThis.searchResults;
+  globalThis.searchResults = async function () {
+    var r = await __orig.apply(this, arguments);
+    if (!Array.isArray(r)) return r;
+    for (var i = 0; i < r.length; i += 1) {
+      var it = r[i];
+      if (!it) continue;
+      if (it.image == null) it.image = '';
+      if (it.poster == null) it.poster = '';
+      if (it.year == null) it.year = '';
+      if (it.type == null) it.type = it.mediaType || 'series';
+      if (it.mediaType == null) it.mediaType = it.type || 'series';
+      if (!it.poster && it.image) it.poster = it.image;
+      if (!it.image && it.poster) it.image = it.poster;
+    }
+    return r;
+  };
+})();
