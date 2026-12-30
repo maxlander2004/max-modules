@@ -995,10 +995,19 @@ var SBOX_TABLE = [
   // img1.hscow.com stopped resolving (Dec 2026); its routes can only fail validation.
   var VIDROCK_DEAD = /^img1\.hscow\.com$/i;
   async function providerSources(ref) {
-    var path = ref.kind === 'tv' ? '/api/tv/' + ref.tmdb + '/' + ref.season + '/' + ref.episode : '/api/movie/' + ref.tmdb;
-    var res = await request(PROVIDER + path, providerHeaders(), 'GET');
-    if (!res.ok || !res.json || typeof res.json !== 'object') {
-      return { ok: false, status: res.status, parked: res.parked, reason: res.denied ? 'denied' : 'no-api-answer' };
+    var path = ref.kind === 'tv' ? '/api/tv/' + ref.tmdb + '/' + (ref.season || 1) + '/' + (ref.episode || 1) : '/api/movie/' + ref.tmdb;
+    var res = null;
+    for (var attempt = 0; attempt < 2; attempt += 1) {
+      res = await request(PROVIDER + path, providerHeaders(), 'GET');
+      if (res.ok) break;
+      if (attempt === 0 && (res.status === 403 || res.status === 429 || res.status >= 500)) {
+        await new Promise(function (r) { setTimeout(r, 800); });
+        continue;
+      }
+      break;
+    }
+    if (!res || !res.ok || !res.json || typeof res.json !== 'object') {
+      return { ok: false, status: res ? res.status : 0, parked: res ? res.parked : false, reason: res && res.denied ? 'denied' : 'no-api-answer' };
     }
     var out = [];
     for (var name in res.json) {

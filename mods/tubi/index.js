@@ -666,11 +666,7 @@
       if (!row || !row.id || seen[row.id]) return;
       seen[row.id] = true;
       var item = mapItem(row);
-      var yearOk = true;
-      if (item && item.year) {
-        yearOk = String(q || '').indexOf(String(item.year)) >= 0;
-      }
-      if (item && yearOk && (typeof __titleMatch === 'function' ? __titleMatch(item, q) : true)) out.push(item);
+      if (item) out.push(item);
     });
     return out;
   }

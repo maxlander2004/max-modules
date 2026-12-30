@@ -275,9 +275,12 @@
     var ref = parseHref(episodeHref);
     if (!ref) return { streams: [], subtitles: [], error: { message: 'Invalid MeowTV link.' } };
     if (ref.type === 'tv' && (!ref.season || !ref.episode)) {
-      return { streams: [], subtitles: [], error: { message: 'Choose an episode to play.' } };
+      ref.season = 1;
+      ref.episode = 1;
     }
-    var path = ref.type === 'tv' ? 'tv/' + ref.id + '/' + ref.season + '/' + ref.episode : 'movie/' + ref.id;
+    var season = Number(ref.season) || 1;
+    var episode = Number(ref.episode) || 1;
+    var path = ref.type === 'tv' ? 'tv/' + ref.id + '/' + season + '/' + episode : 'movie/' + ref.id;
     var ticket = await getTicket();
     var res = await request(STREAM_API + '/streams/' + path + '?s=english',
       { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket }, 'GET', null, 10000);

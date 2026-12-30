@@ -447,7 +447,8 @@
       var it = items[i];
       if (!it || !it.href || seen[it.href]) continue;
       seen[it.href] = true;
-      out.push({ href: it.href, title: it.title, image: it.image || '' });
+      var __t = /(^|:)tv(:|$)/.test(String(it.href || '')) ? 'tv' : 'movie';
+      out.push({ href: it.href, title: it.title, image: it.image || '', type: __t, mediaType: __t });
     }
     return out;
   }
@@ -1528,6 +1529,8 @@
         title: title,
         image: tmdbImage(r.poster_path, 'w500'),
         year: (r.release_date || r.first_air_date || '').slice(0, 4),
+        type: r.media_type,
+        mediaType: r.media_type,
       });
     }
     return out;
