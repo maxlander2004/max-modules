@@ -3,10 +3,10 @@
   "name": "DramaCool 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
+  "moduleVersion": "1.0.5-beta.1",
   "moduleFamilyId": "dramacool_v1",
-  "moduleIdentity": "SP-VID-100-DRAMACOOL",
-  "moduleIdentityNumber": 100,
+  "moduleIdentity": "SP-VID-066-DRAMACOOL",
+  "moduleIdentityNumber": 66,
   "releaseTrack": "stable",
   "moduleStatus": "active",
   "description": "DramaCool (dramacool9.com.ro) Asian dramas, movies and shows with English subtitles and multi-server adaptive HLS streams.",
@@ -43,5 +43,5 @@
       "Referer": "https://dramacool9.com.ro/"
     }
   },
-  "version": "1.2.1"
+  "version": "1.0.5-beta.1"
 }

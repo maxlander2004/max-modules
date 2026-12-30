@@ -171,10 +171,8 @@
     const items = (await listing(query, n)).items;
     const plain = value => clean(value).toLowerCase().replace(/\s+/g, ' ');
     const wanted = plain(query);
-    if (!wanted) return items;
-    const exact = items.filter(x => plain(x.title) === wanted);
-    // Refuse inexact titles: a search for X must not resolve to a different title.
-    return exact.length ? exact : [];
+    // The exact title goes first; everything else keeps the site's order.
+    return wanted ? items.filter(x => plain(x.title) === wanted).concat(items.filter(x => plain(x.title) !== wanted)) : items;
   }
   async function discoveryHome() {
     const [result, second] = await Promise.all([listing('', 1), listing('', 2).catch(() => ({ items: [] }))]);
@@ -411,29 +409,31 @@
     try { return await promise; } finally { active.delete(url); }
   }
   Object.assign(globalThis, { searchResults, extractDetails, extractEpisodes, extractStreamUrl, discoveryHome, discoveryFeed });
+
+  /* ---- shared title matcher (max-modules) ---- */
+  function __normTitle(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function __titleMatch(candidate, expected, expectedYear, expectedType) {
+    if (!candidate || !expected) return false;
+    const cn = __normTitle(candidate.title || candidate.name || '');
+    const en = __normTitle(expected);
+    if (!cn) return false;
+    if (cn !== en) {
+      const ct = cn.split(' '); const et = en.split(' ');
+      const inter = ct.filter(t => et.includes(t)).length;
+      const sim = inter / Math.max(ct.length, et.length, 1);
+      if (sim < 0.9) return false;
+    }
+    const candAnim = /animat|anime|cartoon/i.test(String(candidate.title||'') + ' ' + String(candidate.description||''));
+    const expAnim = /animat|anime|cartoon/i.test(String(expected));
+    if (candAnim !== expAnim) return false;
+    if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
+    if (expectedYear && candidate.year) {
+      const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
+      if (dy > 1) return false;
+    }
+    return true;
+  }
+
 })();
-
-
-// --- internal stream-step retry wrapper (2 retries) ---
-(function () {
-  try {
-    var _orig = globalThis.extractStreamUrl;
-    if (typeof _orig !== 'function') return;
-    globalThis.extractStreamUrl = async function () {
-      var args = arguments;
-      var last = null;
-      for (var i = 0; i < 3; i++) {
-        try {
-          var r = await _orig.apply(this, args);
-          if (r && !(r && r.error && r.error.message)) return r;
-          last = r;
-        } catch (e) {
-          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
-        }
-        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
-      }
-      return last;
-    };
-  } catch (e) {}
-})();
-

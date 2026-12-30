@@ -1,0 +1,43 @@
+{
+  "id": "goojara-v1",
+  "name": "Goojara",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.1",
+  "version": "1.0.1",
+  "moduleFamilyId": "goojara_v1",
+  "moduleIdentity": "SP-VID-081-GOOJARA",
+  "moduleIdentityNumber": 81,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Free movies and TV from Goojara (ww1.goojara.to) with direct MP4 streams resolved via Wootly. Search, details, all episodes, and a playable/downloadable stream. Links expire in about 4 hours; re-resolve for a fresh one.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Free movies & TV (Goojara)",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://ww1.goojara.to",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:140.0) Gecko/20100101 Firefox/140.0",
+      "Accept": "*/*",
+      "Referer": "https://ww1.goojara.to/"
+    }
+  }
+}

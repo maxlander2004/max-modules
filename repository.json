@@ -1,437 +1,11 @@
 {
+  "contractVersion": "V4",
   "schemaVersion": 1,
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798571730413,
+  "publishedAtMs": 1798591941795,
   "modules": [
-    {
-      "moduleId": "meowtv-v1",
-      "name": "MeowTV 720p",
-      "moduleFamilyId": "meowtv_v1",
-      "moduleIdentity": "SP-VID-078-MEOWTV",
-      "moduleIdentityNumber": 78,
-      "contentType": "video",
-      "version": "1.1.3",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.3.zip",
-      "packagePath": "modules/MeowTV-1.1.3.zip",
-      "sha256": "fc155be19155d2b7090e5045756fc7785f8237004acdbbe96ec7287ea3a7e722",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.",
-        "1.1.1: all seasons and episodes returned for series.",
-        "1.1.2: cached stream ticket and decrypt answer; reduced timeouts; retry decrypt once; target under 8s."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "raptor-v1",
-      "name": "Raptor 2160p",
-      "moduleFamilyId": "raptor_v1",
-      "moduleIdentity": "SP-VID-084-RAPTOR",
-      "moduleIdentityNumber": 84,
-      "contentType": "video",
-      "version": "1.2.2",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.2.zip",
-      "packagePath": "modules/Raptor-1.2.2.zip",
-      "sha256": "02f7e0f9c0a8d586863049fd555d4d7a368b591770c59aecb5d8ac8facc8a453",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.",
-        "1.2.1: retry stream request once on failure; all seasons/episodes returned."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (Raptor)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "plaviohd-v1",
-      "name": "PlavioHD 2160p",
-      "moduleFamilyId": "plaviohd_v1",
-      "moduleIdentity": "SP-VID-086-PLAVIOHD",
-      "moduleIdentityNumber": 86,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.1.zip",
-      "packagePath": "modules/PlavioHD-1.2.1.zip",
-      "sha256": "87bb926dadef8d5f79bf5685d5cbcede849c65bc53f46e8e6647a363c06503a4",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (PlavioHD)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "moviezz-v1",
-      "name": "Moviezz 2160p",
-      "moduleFamilyId": "moviezz_v1",
-      "moduleIdentity": "SP-VID-087-MOVIEZZ",
-      "moduleIdentityNumber": 87,
-      "contentType": "video",
-      "version": "1.2.3",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.3.zip",
-      "packagePath": "modules/Moviezz-1.2.3.zip",
-      "sha256": "3e1bccb744cc23b37583cfa39efe6a9d653a9a3207b9243682cc649b7257120f",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.",
-        "1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (Moviezz)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "yastream-v1",
-      "name": "Yastream 480p",
-      "moduleFamilyId": "yastream_v1",
-      "moduleIdentity": "SP-VID-088-YASTREAM",
-      "moduleIdentityNumber": 88,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Yastream-1.2.1.zip",
-      "packagePath": "modules/Yastream-1.2.1.zip",
-      "sha256": "db2e74af0b6f5c220dc6ba7b04f0753eed5ecc4576e2670280f78012b00cf25e",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (Yastream)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "tubi-v1",
-      "name": "Tubi 1080p",
-      "moduleFamilyId": "tubi_v1",
-      "moduleIdentity": "SP-VID-091-TUBI",
-      "moduleIdentityNumber": 91,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.1.zip",
-      "packagePath": "modules/Tubi-1.2.1.zip",
-      "sha256": "467edee5d21a50311a3e953d21cd281cecfbcdbca2d725c9824629953508d08d",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (Tubi)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "movy-v1",
-      "name": "Movy 1080p",
-      "moduleFamilyId": "movy_v1",
-      "moduleIdentity": "SP-VID-092-MOVY",
-      "moduleIdentityNumber": 92,
-      "contentType": "video",
-      "version": "1.2.2",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-1.2.2.zip",
-      "packagePath": "modules/Movy-1.2.2.zip",
-      "sha256": "2331a34c954afbf0f57efdb866e6b244809ddffb7bcc48bb3d574b43567b13c6",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (Movy)",
-        "recommended": false,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "xstream-v1",
-      "name": "X-Stream 1080p",
-      "moduleFamilyId": "xstream_v1",
-      "moduleIdentity": "SP-VID-093-XSTREAM",
-      "moduleIdentityNumber": 93,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/XStream-1.2.1.zip",
-      "packagePath": "modules/XStream-1.2.1.zip",
-      "sha256": "78dc8df42ad6f5925648ae06f3c8effdf0cd5a107331e95f8a75e57084749134",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (X-Stream)",
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "justanime-v1",
-      "name": "JustAnime 1080p",
-      "moduleFamilyId": "justanime_v1",
-      "moduleIdentity": "SP-VID-094-JUSTANIME",
-      "moduleIdentityNumber": 94,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.2.1.zip",
-      "packagePath": "modules/JustAnime-1.2.1.zip",
-      "sha256": "d803ded3d251c92fbac5f434849f2b44ab21fba7fe46b9e830acfd6fc150052a",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (JustAnime)",
-        "recommended": true,
-        "language": "English",
-        "languages": [
-          "sub",
-          "dub"
-        ]
-      }
-    },
-    {
-      "moduleId": "animeav1-v1",
-      "name": "AnimeAV1 720p",
-      "moduleFamilyId": "animeav1_v1",
-      "moduleIdentity": "SP-VID-095-ANIMEAV1",
-      "moduleIdentityNumber": 95,
-      "contentType": "video",
-      "version": "1.2.2",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.2.2.zip",
-      "packagePath": "modules/AnimeAV1-1.2.2.zip",
-      "sha256": "7664818f8c2eb14311dbdf6c78b7e43a845702729cfc2fb06b761186931cb12e",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (AnimeAV1)",
-        "recommended": false,
-        "language": "Spanish",
-        "languages": [
-          "sub",
-          "dub"
-        ]
-      }
-    },
-    {
-      "moduleId": "animeheaven-v2-1",
-      "name": "AnimeHeaven 720p",
-      "moduleFamilyId": "animeheaven_v2",
-      "moduleIdentity": "SP-VID-096-ANIMEHEAVEN",
-      "moduleIdentityNumber": 96,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-1.2.1.zip",
-      "packagePath": "modules/AnimeHeaven-1.2.1.zip",
-      "sha256": "09d51e5b1176e8225a37e6f9e5b94943ed7904b5419ec1ee25f2a7ad85866ce9",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (AnimeHeaven)",
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "anime-sama-v1",
-      "name": "Anime-Sama 1080p",
-      "moduleFamilyId": "anime_sama_v1",
-      "moduleIdentity": "SP-VID-097-ANIMESAMA",
-      "moduleIdentityNumber": 97,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeSama-1.2.1.zip",
-      "packagePath": "modules/AnimeSama-1.2.1.zip",
-      "sha256": "0e7a7938bd879447c23b401c57f2166ac93ed930a563032d91391e83bcc5c2f8",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (Anime-Sama)",
-        "recommended": false,
-        "language": "French"
-      }
-    },
-    {
-      "moduleId": "shahiid-v1",
-      "name": "Shahiid Anime 480p",
-      "moduleFamilyId": "shahiid_v1",
-      "moduleIdentity": "SP-VID-098-SHAHIID",
-      "moduleIdentityNumber": 98,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ShahiidAnime-1.2.1.zip",
-      "packagePath": "modules/ShahiidAnime-1.2.1.zip",
-      "sha256": "d3d79f8552543911cf961ec1243c4ceff307ebac31da82eeb373b224e7265ecc",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (Shahiid)",
-        "language": "Arabic"
-      }
-    },
-    {
-      "moduleId": "anikoto-v4",
-      "name": "Anikoto 1080p",
-      "moduleFamilyId": "anikoto-v3",
-      "moduleIdentity": "SP-VID-099-ANIKOTO",
-      "moduleIdentityNumber": 99,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anikoto-1.2.1.zip",
-      "packagePath": "modules/Anikoto-1.2.1.zip",
-      "sha256": "a7f9b0dee6563563a7017d86e6398e3700df12927259a538fba122c106962cb1",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (Anikoto)",
-        "recommended": true,
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "dramacool-v1",
-      "name": "DramaCool 1080p",
-      "moduleFamilyId": "dramacool_v1",
-      "moduleIdentity": "SP-VID-100-DRAMACOOL",
-      "moduleIdentityNumber": 100,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.2.1.zip",
-      "packagePath": "modules/DramaCool-1.2.1.zip",
-      "sha256": "f298daea7e015ec1c38840cca1c769d4e57a5f18c6fbf596313e2e0b6b4d22b6",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Dramas (DramaCool)",
-        "recommended": false,
-        "language": "English",
-        "languages": [
-          "sub"
-        ]
-      }
-    },
-    {
-      "moduleId": "dramafun-v3",
-      "name": "DramaFun 480p",
-      "moduleFamilyId": "dramafun-v3",
-      "moduleIdentity": "SP-VID-101-DRAMAFUN",
-      "moduleIdentityNumber": 101,
-      "contentType": "video",
-      "version": "1.2.2",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-1.2.2.zip",
-      "packagePath": "modules/DramaFun-1.2.2.zip",
-      "sha256": "8dc4736237ef5f960105a822f875de9be21df1df0a8eb84c546500f536311302",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Dramas (DramaFun)",
-        "language": "English"
-      }
-    },
-    {
-      "moduleId": "moviedb-wiki-v1",
-      "name": "MovieDB 2160p",
-      "moduleFamilyId": "moviedb_wiki_v1",
-      "moduleIdentity": "SP-VID-103-MOVIEDB",
-      "moduleIdentityNumber": 103,
-      "contentType": "video",
-      "version": "1.2.2",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-1.2.2.zip",
-      "packagePath": "modules/MovieDB-1.2.2.zip",
-      "sha256": "ffc28cbe8a0e5b99452ccb26e9f52f4e533a9973c4451b026efe4a9a61873204",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Movies & TV (MovieDB)",
-        "recommended": false,
-        "language": "English",
-        "languages": [
-          "sub"
-        ]
-      }
-    },
-    {
-      "moduleId": "toontales-v1",
-      "name": "ToonTales 480p",
-      "moduleFamilyId": "toontales-v1",
-      "moduleIdentity": "SP-VID-104-TOONTALES",
-      "moduleIdentityNumber": 104,
-      "contentType": "video",
-      "version": "1.2.1",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-1.2.1.zip",
-      "packagePath": "modules/ToonTales-1.2.1.zip",
-      "sha256": "12b9e4e9b5f34c6c9e2be86459c1b968d9c514825fd0f39e29a6848ea655d7e4",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Cartoons (ToonTales)",
-        "language": "English"
-      }
-    },
     {
       "moduleId": "alpha-movies",
       "name": "Alpha Movies 2160p",
@@ -439,25 +13,134 @@
       "moduleIdentity": "SP-VID-079-ALPHA-MOVIES",
       "moduleIdentityNumber": 79,
       "contentType": "video",
-      "version": "0.2.0-beta.7",
+      "version": "0.2.0-beta.5",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.7.zip",
-      "packagePath": "modules/Alpha-Movies-0.2.0-beta.7.zip",
-      "sha256": "5c212e9547ad0d7676b20b18acf9214ad2c10f2b529d7d002c15518ffe84df9f",
-      "publishedAtMs": 1798571730413,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.5.zip",
+      "packagePath": "modules/Alpha-Movies-0.2.0-beta.5.zip",
+      "sha256": "f66ba33ca8d0782776072057e4f81a51b19c33d43068cb36688b04d3891a17e5",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "0.2.0-beta.6: ported into max-modules; stream labels fixed."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
         "category": "Movies & TV",
-        "purpose": "Movies & TV (Alpha Movies)",
+        "purpose": "Alpha Movies 2160p",
         "recommended": false,
         "language": "English",
         "languages": [
           "sub"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/alpha-movies.png"
-      }
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "anikoto-v4",
+      "name": "Anikoto 1080p",
+      "moduleFamilyId": "anikoto-v3",
+      "moduleIdentity": "SP-VID-036-ANIKOTO",
+      "moduleIdentityNumber": 36,
+      "contentType": "video",
+      "version": "5.0.6-beta.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.4.zip",
+      "packagePath": "modules/AniKoto-5.0.6-beta.4.zip",
+      "sha256": "86ca4e1513dc5a01a71811200acd95334ebfb513e5fa82542d61872546552ceb",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Anikoto 1080p",
+        "recommended": true,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "anime-sama-v1",
+      "name": "Anime-Sama 1080p",
+      "moduleFamilyId": "anime_sama_v1",
+      "moduleIdentity": "SP-VID-047-ANIME-SAMA",
+      "moduleIdentityNumber": 47,
+      "contentType": "video",
+      "version": "1.1.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.4.zip",
+      "packagePath": "modules/Anime-Sama-1.1.4.zip",
+      "sha256": "dfbc894f0d768d1d33af4d5b5d06f4d91ae2fee08c6f154187372fa8d2851d9d",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime-Sama 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "animeav1-v1",
+      "name": "AnimeAV1 720p",
+      "moduleFamilyId": "animeav1_v1",
+      "moduleIdentity": "SP-VID-060-ANIMEAV1",
+      "moduleIdentityNumber": 60,
+      "contentType": "video",
+      "version": "1.3.0-beta.9",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.9.zip",
+      "packagePath": "modules/AnimeAV1-1.3.0-beta.9.zip",
+      "sha256": "7173374e9431c0492350b93e8e836851bd23ff5964931b4f3de30de0b6c5de09",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "AnimeAV1 720p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "animeheaven-v2-1",
+      "name": "AnimeHeaven 720p",
+      "moduleFamilyId": "animeheaven_v2",
+      "moduleIdentity": "SP-VID-003-ANIMEHEAVEN",
+      "moduleIdentityNumber": 3,
+      "contentType": "video",
+      "version": "4.1.1-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "packagePath": "modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "sha256": "f0f10aed513be2bcd03029666e703266f0353ac2ed3e53a2c09b81deb5d55758",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "AnimeHeaven 720p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     },
     {
       "moduleId": "animeworld-v1",
@@ -466,53 +149,28 @@
       "moduleIdentity": "SP-VID-289-ANIMEWORLD",
       "moduleIdentityNumber": 289,
       "contentType": "video",
-      "version": "1.0.0-beta.4",
+      "version": "1.0.0-beta.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.4.zip",
-      "packagePath": "modules/AnimeWorld-1.0.0-beta.4.zip",
-      "sha256": "3eb99cdd85cc54f449577b13b1c854a28d55d47f812153ed9bb6ad901e89a124",
-      "publishedAtMs": 1798571730413,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.2.zip",
+      "packagePath": "modules/AnimeWorld-1.0.0-beta.2.zip",
+      "sha256": "329e4e7322afca4552ea8b66368926e55598d7eb4c222629de80baeb274b8ff8",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "1.0.0-beta.3: ported into max-modules; quality label real 480p."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Anime (AnimeWorld 480p)",
-        "recommended": false,
-        "language": "Italian",
-        "languages": [
-          "sub",
-          "dub"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/animeworld.png"
-      }
-    },
-    {
-      "moduleId": "documentaryarea-v1",
-      "name": "DocumentaryArea 720p",
-      "moduleFamilyId": "documentaryarea_v1",
-      "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
-      "moduleIdentityNumber": 288,
-      "contentType": "video",
-      "version": "1.0.0-beta.6",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.6.zip",
-      "packagePath": "modules/DocumentaryArea-1.0.0-beta.6.zip",
-      "sha256": "00d34e908d6d6c8d143814684a0eec13d3f347e84127c88db0280e05d6e75f86",
-      "publishedAtMs": 1798571730413,
-      "changelog": [
-        "1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Documentaries (DocumentaryArea 480p-720p)",
+        "category": "Anime",
+        "purpose": "AnimeWorld 480p",
         "recommended": false,
         "language": "English",
         "languages": [
-          "sub"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/assets/module-icons/documentaryarea.png"
-      }
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     },
     {
       "moduleId": "dw-live-v1",
@@ -525,60 +183,265 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.4.zip",
       "packagePath": "modules/DW-Live-0.1.0-beta.4.zip",
-      "sha256": "20a1bcee77a5e1f909547431f95912eb23f2d48cb3853d567d77acd547dd6405",
-      "publishedAtMs": 1798571730413,
+      "sha256": "c69309a638daadb1690d68eee47a05d2f93a79d30010fd5afa4ab95ab85b1a3e",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "0.1.0-beta.4: New Live TV module from the Synthetiq-Modules catalogue. Official DW English/Spanish/Arabic live HLS channels; stream resolves in about 1 s."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
         "category": "Live TV",
-        "purpose": "News (DW Live)",
-        "language": "English / Spanish / Arabic"
-      }
+        "purpose": "DW Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     },
     {
-      "moduleId": "world-tv-live-v1",
-      "name": "World TV Live",
-      "moduleFamilyId": "world-tv-live-v1",
-      "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
-      "moduleIdentityNumber": 116,
+      "moduleId": "documentaryarea-v1",
+      "name": "DocumentaryArea 720p",
+      "moduleFamilyId": "documentaryarea_v1",
+      "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
+      "moduleIdentityNumber": 288,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
+      "version": "1.0.0-beta.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.5.zip",
-      "packagePath": "modules/World-TV-Live-0.1.0-beta.5.zip",
-      "sha256": "67e3628ebe4ed0e6dc3f32ad6d713679618b496b7b9774df4deabb577417f179",
-      "publishedAtMs": 1798571730413,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.2.zip",
+      "packagePath": "modules/DocumentaryArea-1.0.0-beta.2.zip",
+      "sha256": "771444113bb190046ef314fbfa2f1a9e19b690c179f9fa34be227667b93d5b44",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. 980 free public TV channels from open lists; stream resolves in about 1 s."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
-        "category": "Live TV",
-        "purpose": "Live TV (World TV Live)",
-        "language": "Multiple languages"
-      }
+        "category": "Movies & TV",
+        "purpose": "DocumentaryArea 720p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     },
     {
-      "moduleId": "public-tv-live-v1",
-      "name": "Public TV Live",
-      "moduleFamilyId": "public_tv_live_v1",
-      "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
-      "moduleIdentityNumber": 113,
+      "moduleId": "dramacool-v1",
+      "name": "DramaCool 1080p",
+      "moduleFamilyId": "dramacool_v1",
+      "moduleIdentity": "SP-VID-066-DRAMACOOL",
+      "moduleIdentityNumber": 66,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
+      "version": "1.0.5-beta.1",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.5.zip",
-      "packagePath": "modules/Public-TV-Live-0.1.0-beta.5.zip",
-      "sha256": "34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c",
-      "publishedAtMs": 1798571730413,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.1.zip",
+      "packagePath": "modules/DramaCool-1.0.5-beta.1.zip",
+      "sha256": "7b7cd06f6412ea96e6ac24c0b818642fe366e7da0568d47800846dc73286f7f3",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Small set of free public TV channels; stream resolves in about 1 s."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
-        "category": "Live TV",
-        "purpose": "Live TV (Public TV Live)",
-        "language": "Multiple languages"
-      }
+        "category": "Movies & TV",
+        "purpose": "DramaCool 1080p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "dramafun-v3",
+      "name": "DramaFun 480p",
+      "moduleFamilyId": "dramafun-v3",
+      "moduleIdentity": "SP-VID-035-DRAMAFUN",
+      "moduleIdentityNumber": 35,
+      "contentType": "video",
+      "version": "4.0.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.2.zip",
+      "packagePath": "modules/DramaFun-4.0.2.zip",
+      "sha256": "9aac0980fc3b54b9ecb62f1d2e7fb2d18f4e950bffba716cf9fe2b04450c90b0",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "DramaFun 480p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "justanime-v1",
+      "name": "JustAnime 1080p",
+      "moduleFamilyId": "justanime_v1",
+      "moduleIdentity": "SP-VID-064-JUSTANIME",
+      "moduleIdentityNumber": 64,
+      "contentType": "video",
+      "version": "1.0.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.2.zip",
+      "packagePath": "modules/JustAnime-1.0.2.zip",
+      "sha256": "23d24aa6d39303304e4eb39e4b0537c7c2da55984e3298c1c5ff433cd60c1bc1",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "JustAnime 1080p",
+        "recommended": true,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "meowtv-v1",
+      "name": "MeowTV 720p",
+      "moduleFamilyId": "meowtv_v1",
+      "moduleIdentity": "SP-VID-078-MEOWTV",
+      "moduleIdentityNumber": 78,
+      "contentType": "video",
+      "version": "1.1.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.3.zip",
+      "packagePath": "modules/MeowTV-1.1.3.zip",
+      "sha256": "bdbf172794e3b338aa351c07a2eabbbde00023852a4082c2f52fdd47e4006db7",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "MeowTV 720p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "moviedb-wiki-v1",
+      "name": "MovieDB 2160p",
+      "moduleFamilyId": "moviedb_wiki_v1",
+      "moduleIdentity": "SP-VID-083-MOVIEDB",
+      "moduleIdentityNumber": 83,
+      "contentType": "video",
+      "version": "0.1.0-beta.27",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.27.zip",
+      "packagePath": "modules/MovieDB-0.1.0-beta.27.zip",
+      "sha256": "effdd2a8b83403cdbd489bb11c1e1eaa5e9f560ef7dccbbb9ac0d32814a4a539",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "MovieDB 2160p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "moviezz-v1",
+      "name": "Moviezz 2160p",
+      "moduleFamilyId": "moviezz_v1",
+      "moduleIdentity": "SP-VID-087-MOVIEZZ",
+      "moduleIdentityNumber": 87,
+      "contentType": "video",
+      "version": "1.2.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.3.zip",
+      "packagePath": "modules/Moviezz-1.2.3.zip",
+      "sha256": "17f347e7f4d481de199a46e0ccb50929376f3ba4a8ef5e6ae09f16c5d0d9ea43",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Moviezz 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "movy-v1",
+      "name": "Movy 1080p",
+      "moduleFamilyId": "movy_v1",
+      "moduleIdentity": "SP-VID-076-MOVY",
+      "moduleIdentityNumber": 76,
+      "contentType": "video",
+      "version": "0.1.0-beta.8",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.8.zip",
+      "packagePath": "modules/Movy-0.1.0-beta.8.zip",
+      "sha256": "891c378b1c35555d145e61635ae19de7f4154eb88d029bfb4417b209be0b7028",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movy 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "plaviohd-v1",
+      "name": "PlavioHD 2160p",
+      "moduleFamilyId": "plaviohd_v1",
+      "moduleIdentity": "SP-VID-086-PLAVIOHD",
+      "moduleIdentityNumber": 86,
+      "contentType": "video",
+      "version": "1.2.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.1.zip",
+      "packagePath": "modules/PlavioHD-1.2.1.zip",
+      "sha256": "995e45701141b4a9f0f33410a1d524d355f1ca95c245888f551e3010c2969e99",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "PlavioHD 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     },
     {
       "moduleId": "public-sports-live-v1",
@@ -591,16 +454,225 @@
       "minAppVersion": "9.0.112",
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/Public-Sports-Live-0.1.0-beta.5.zip",
-      "sha256": "41dff901e53ba0269a04b644b7a59c675dbcab4b4b40198a4b2e4040a596d094",
-      "publishedAtMs": 1798571730413,
+      "sha256": "e2f99bca782852a165fd3f7a5b303061561f672ea55aab0a57544658fb6dfd2a",
+      "publishedAtMs": 1798591941795,
       "changelog": [
-        "0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Free public sports channels; stream resolves in under 1 s."
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
       ],
       "presentation": {
         "category": "Live TV",
-        "purpose": "Sports (Public Sports Live)",
+        "purpose": "Public Sports Live",
         "language": "English"
-      }
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "public-tv-live-v1",
+      "name": "Public TV Live",
+      "moduleFamilyId": "public_tv_live_v1",
+      "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
+      "moduleIdentityNumber": 113,
+      "contentType": "video",
+      "version": "0.1.0-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.5.zip",
+      "packagePath": "modules/Public-TV-Live-0.1.0-beta.5.zip",
+      "sha256": "1e752251ec3fc8e277049a03f705e90a8329e742c9a4b2913f16436c34d3fe81",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Public TV Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "raptor-v1",
+      "name": "Raptor 2160p",
+      "moduleFamilyId": "raptor_v1",
+      "moduleIdentity": "SP-VID-084-RAPTOR",
+      "moduleIdentityNumber": 84,
+      "contentType": "video",
+      "version": "1.2.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.2.zip",
+      "packagePath": "modules/Raptor-1.2.2.zip",
+      "sha256": "9772bdd85be644967c629c60922b9795b010809afb18aa8852886c57b360f988",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Raptor 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "shahiid-v1",
+      "name": "Shahiid Anime 480p",
+      "moduleFamilyId": "shahiid_v1",
+      "moduleIdentity": "SP-VID-055-SHAHIID",
+      "moduleIdentityNumber": 55,
+      "contentType": "video",
+      "version": "2.1.3-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.5.zip",
+      "packagePath": "modules/Shahiid-2.1.3-beta.5.zip",
+      "sha256": "afa343d5a9e15f588068327066e602dc208ea2d244c916eaa64e44c96ccb83b7",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Shahiid Anime 480p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "toontales-v1",
+      "name": "ToonTales 480p",
+      "moduleFamilyId": "toontales-v1",
+      "moduleIdentity": "SP-VID-026-TOONTALES",
+      "moduleIdentityNumber": 26,
+      "contentType": "video",
+      "version": "4.0.0-beta.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.1.zip",
+      "packagePath": "modules/ToonTales-4.0.0-beta.1.zip",
+      "sha256": "b1dae112d09e77732937645a313375ddf66152dbdfbc7f8a64d5eaa31a7c2515",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "ToonTales 480p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "tubi-v1",
+      "name": "Tubi 1080p",
+      "moduleFamilyId": "tubi_v1",
+      "moduleIdentity": "SP-VID-091-TUBI",
+      "moduleIdentityNumber": 91,
+      "contentType": "video",
+      "version": "1.2.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.1.zip",
+      "packagePath": "modules/Tubi-1.2.1.zip",
+      "sha256": "c8bc3aa3ca23bb08f23fc5b65f26cb03f0bb81dc73212617d33144a65e74e9d9",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Tubi 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "world-tv-live-v1",
+      "name": "World TV Live",
+      "moduleFamilyId": "world-tv-live-v1",
+      "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
+      "moduleIdentityNumber": 116,
+      "contentType": "video",
+      "version": "0.1.0-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.5.zip",
+      "packagePath": "modules/World-TV-Live-0.1.0-beta.5.zip",
+      "sha256": "00618f35e288f1878e7fa30e4cdae2f9839917df510765df87b287138c64bd16",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "World TV Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "xstream-v1",
+      "name": "X-Stream 1080p",
+      "moduleFamilyId": "xstream_v1",
+      "moduleIdentity": "SP-VID-048-XSTREAM",
+      "moduleIdentityNumber": 48,
+      "contentType": "video",
+      "version": "1.3.5-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.6.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.6.zip",
+      "sha256": "23026326a87b8657ebcc3c76d130a7351493d392cb6a87c09da71f03b2e098b1",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "X-Stream 1080p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "yastream-v1",
+      "name": "Yastream 480p",
+      "moduleFamilyId": "yastream_v1",
+      "moduleIdentity": "SP-VID-200-YASTREAM",
+      "moduleIdentityNumber": 200,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.0.zip",
+      "packagePath": "modules/YASTREAM-1.0.0.zip",
+      "sha256": "a856401415108d17ac4f9c402fad6f5a66b531ace7060ff62ce0d867cb4bf757",
+      "publishedAtMs": 1798591941795,
+      "changelog": [
+        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Yastream 480p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798591941795,
+      "notes": "No known issues reported."
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "id": "plexfree-v1",
+  "name": "Plex Free",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.0",
+  "version": "1.1.0",
+  "moduleFamilyId": "plexfree_v1",
+  "moduleIdentity": "SP-VID-080-PLEXFREE",
+  "moduleIdentityNumber": 80,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Free movies and TV from Plex (watch.plex.tv free on-demand library) with a fresh anonymous Plex token on every call. Clear titles return HLS masters whose variants are listed by real resolution and bandwidth; DRM-protected titles cannot play and are reported as such. Handles 451/403 region blocks with a short message.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Free movies & TV (Plex on-demand)",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://watch.plex.tv",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Accept": "application/json"
+    }
+  }
+}

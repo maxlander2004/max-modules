@@ -3,10 +3,10 @@
   "name": "MovieDB 2160p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.2",
+  "moduleVersion": "0.1.0-beta.27",
   "moduleFamilyId": "moviedb_wiki_v1",
-  "moduleIdentity": "SP-VID-103-MOVIEDB",
-  "moduleIdentityNumber": 103,
+  "moduleIdentity": "SP-VID-083-MOVIEDB",
+  "moduleIdentityNumber": 83,
   "releaseTrack": "beta",
   "moduleStatus": "trial",
   "description": "Movie and TV catalogue with the site's current player, matching caption tracks and legacy provider fallbacks.",
@@ -52,5 +52,5 @@
       "Referer": "https://player.vidlove.cc/"
     }
   },
-  "version": "1.2.2"
+  "version": "0.1.0-beta.27"
 }

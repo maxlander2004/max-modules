@@ -1,0 +1,43 @@
+{
+  "id": "fibwatch-v1",
+  "name": "FibWatch",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.1",
+  "version": "1.0.1",
+  "moduleFamilyId": "fibwatch_v1",
+  "moduleIdentity": "SP-VID-082-FIBWATCH",
+  "moduleIdentityNumber": 82,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Free movies and TV from FibWatch (fibwatch.art). Catalogue via TMDB; streams via FibWatch's resolution switcher (mp4/m3u8/mkv) with quality labels. Needs a phone test: the site may show a Cloudflare challenge to this server's IP.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Free movies & TV (FibWatch)",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://fibwatch.art",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Accept": "*/*",
+      "Referer": "https://fibwatch.art/"
+    }
+  }
+}

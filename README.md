@@ -30,22 +30,35 @@ module zip from `modules/` and checks it against the `sha256` in
 - `check.cjs`, `flow.cjs` - test harnesses (`node check.cjs <name>`,
   `node flow.cjs <name> "<query>"`; the harness reads `mods/<name>/index.js`)
 
+
+## Schema
+
+`repository.json` and `catalogue.json` carry `contractVersion: "V4"` and
+`minAppVersion`. Each module entry carries `status` (`healthy`/`degraded`/
+`offline`), `lastChecked` (unix ms) and `notes` (short note on known
+problems such as DRM, region block, unstable chains). Existing fields are
+kept so the current app still reads them.
+
+## Signing (optional)
+
+Set `MODULE_REPOSITORY_SIGNING_JWK` to a JWK JSON string (GitHub secret or
+env var) to sign `repository.json`. Unsigned local builds still work and
+print a clear warning:
+
+```
+MODULE_REPOSITORY_SIGNING_JWK not set; writing unsigned repository.json
+```
+
+## Rebuild
+
+```
+node scripts/build_repository.mjs
+node scripts/validate_zips.mjs
+node check.cjs <module>
+```
+
 ## Notes
 
 - Releases are not signed. Vesper Player accepts modules without a `signature`
   field when the zip sha256 is present and correct.
-- This repository ships five modules: `Plex Free`, `MeowTV`, `Cinejoy`, `1Waves`, and `Bingr`.
-- `Plex Free` streams from Plex's own public free on-demand API and keeps
-  the site attribution in `index.js`. It mints a fresh anonymous token on every
-  call, lists every season and episode, keeps audio on the `Auto` stream, and
-  reports DRM-protected and region-blocked titles with a short message.
-- `MeowTV` streams from the meowtv.ru stream API with a single-use ticket and
-  enc-dec.app decrypt; TMDB catalogue. Verified end to end.
-- `Cinejoy` streams from cinejoy.pk via wing.st and enc-dec.app into HLS on
-  lightspeed.st (qualities 360p/720p/1080p/2160p, English audio, subtitles).
-- `1Waves` streams from 1waves.gd via api.wecollege.net and enc-dec.app into
-  HLS on moon.goldenkite.top.
-- `Bingr` streams from bingr.st via the rousav.tech HLS endpoint (qualities
-  1080p/720p/480p, audio English + Hindi, subtitles English). Segments live on
-  simp.rousav.tech with fake extensions (.png/.js) but real media bytes.
 - Rebuild after changing zips: `node scripts/build_repository.mjs`.
