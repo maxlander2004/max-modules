@@ -16,14 +16,6 @@
   const USER_AGENT =
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36';
 
-  // free.nf anti-bot challenge constants (key/iv are site-stable; ciphertext rotates).
-  const FREEHOST_KEY_HEX = 'f655ba9d09a112d4968c63579db590b4';
-  const FREEHOST_IV_HEX = '98344c2eee86c3994890592585b49f80';
-
-  let freehostCookie = '';
-  let freehostCookieAt = 0;
-  const FREEHOST_COOKIE_TTL_MS = 4 * 60 * 60 * 1000;
-
   const detailsCache = Object.create(null);
   const streamCache = Object.create(null);
   const seasonCache = Object.create(null);
@@ -71,184 +63,6 @@
     return Promise.race([promise, new Promise(resolve => {
       timer = setTimeout(() => resolve(fallback), waitMs);
     })]).finally(() => { if (typeof clearTimeout === 'function') clearTimeout(timer); });
-  }
-
-  /* -------------------- compact AES-128-CBC (hex) -------------------- */
-
-  const SBOX = [
-    99, 124, 119, 123, 242, 107, 111, 197, 48, 1, 103, 43, 254, 215, 171, 118, 202, 130, 201, 125, 250, 89, 71, 240, 173,
-    212, 162, 175, 156, 164, 114, 192, 183, 253, 147, 38, 54, 63, 247, 204, 52, 165, 229, 241, 113, 216, 49, 21, 4, 199,
-    35, 195, 24, 150, 5, 154, 7, 18, 128, 226, 235, 39, 178, 117, 9, 131, 44, 26, 27, 110, 90, 160, 82, 59, 214, 179, 41,
-    227, 47, 132, 83, 209, 0, 237, 32, 252, 177, 91, 106, 203, 190, 57, 74, 76, 88, 207, 208, 239, 170, 251, 67, 77, 51,
-    133, 69, 249, 2, 127, 80, 60, 159, 168, 81, 163, 64, 143, 146, 157, 56, 245, 188, 182, 218, 33, 16, 255, 243, 210, 205,
-    12, 19, 236, 95, 151, 68, 23, 196, 167, 126, 61, 100, 93, 25, 115, 96, 129, 79, 220, 34, 42, 144, 136, 70, 238, 184,
-    20, 222, 94, 11, 219, 224, 50, 58, 10, 73, 6, 36, 92, 194, 211, 172, 98, 145, 149, 228, 121, 231, 200, 55, 109, 141,
-    213, 78, 169, 108, 86, 244, 234, 101, 122, 174, 8, 186, 120, 37, 46, 28, 166, 180, 198, 232, 221, 116, 31, 75, 189,
-    139, 138, 112, 62, 181, 102, 72, 3, 246, 14, 97, 53, 87, 185, 134, 193, 29, 158, 225, 248, 152, 17, 105, 217, 142, 148,
-    155, 30, 135, 233, 206, 85, 40, 223, 140, 161, 137, 13, 191, 230, 66, 104, 65, 153, 45, 15, 176, 84, 187, 22,
-  ];
-  const RSBOX = [
-    82, 9, 106, 213, 48, 54, 165, 56, 191, 64, 163, 158, 129, 243, 215, 251, 124, 227, 57, 130, 155, 47, 255, 135, 52, 142,
-    67, 68, 196, 222, 233, 203, 84, 123, 148, 50, 166, 194, 35, 61, 238, 76, 149, 11, 66, 250, 195, 78, 8, 46, 161, 102, 40,
-    217, 36, 178, 118, 91, 162, 73, 109, 139, 209, 37, 114, 248, 246, 100, 134, 104, 152, 22, 212, 164, 92, 204, 93, 101,
-    182, 146, 108, 112, 72, 80, 253, 237, 185, 218, 94, 21, 70, 87, 167, 141, 157, 132, 144, 216, 171, 0, 140, 188, 211,
-    10, 247, 228, 88, 5, 184, 179, 69, 6, 208, 44, 30, 143, 202, 63, 15, 2, 193, 175, 189, 3, 1, 19, 138, 107, 58, 145, 17,
-    65, 79, 103, 220, 234, 151, 242, 207, 206, 240, 180, 230, 115, 150, 172, 116, 34, 231, 173, 53, 133, 226, 249, 55, 232,
-    28, 117, 223, 110, 71, 241, 26, 113, 29, 41, 197, 137, 111, 183, 98, 14, 170, 24, 190, 27, 252, 86, 62, 75, 198, 210,
-    121, 32, 154, 219, 192, 254, 120, 205, 90, 244, 31, 221, 168, 51, 136, 7, 199, 49, 177, 18, 16, 89, 39, 128, 236, 95,
-    96, 81, 127, 169, 25, 181, 74, 13, 45, 229, 122, 159, 147, 201, 156, 239, 160, 224, 59, 77, 174, 42, 245, 176, 200, 235,
-    187, 60, 131, 83, 153, 97, 23, 43, 4, 126, 186, 119, 214, 38, 225, 105, 20, 99, 85, 33, 12, 125,
-  ];
-  const RCON = [0x00, 0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80, 0x1b, 0x36];
-
-  function hexToBytes(hex) {
-    const out = [];
-    const s = String(hex || '').replace(/\s+/g, '');
-    for (let i = 0; i < s.length; i += 2) out.push(parseInt(s.substr(i, 2), 16));
-    return out;
-  }
-
-  function bytesToHex(bytes) {
-    let out = '';
-    for (let i = 0; i < bytes.length; i++) {
-      const h = bytes[i].toString(16);
-      out += h.length === 1 ? '0' + h : h;
-    }
-    return out;
-  }
-
-  function gmul(a, b) {
-    let p = 0;
-    for (let i = 0; i < 8; i++) {
-      if (b & 1) p ^= a;
-      const hi = a & 0x80;
-      a = (a << 1) & 0xff;
-      if (hi) a ^= 0x1b;
-      b >>= 1;
-    }
-    return p;
-  }
-
-  function expandKey(key) {
-    const Nk = 4;
-    const Nr = 10;
-    const w = new Array(4 * (Nr + 1));
-    for (let i = 0; i < Nk; i++) {
-      w[i] = [key[4 * i], key[4 * i + 1], key[4 * i + 2], key[4 * i + 3]];
-    }
-    for (let i = Nk; i < 4 * (Nr + 1); i++) {
-      let temp = w[i - 1].slice();
-      if (i % Nk === 0) {
-        temp = [SBOX[temp[1]], SBOX[temp[2]], SBOX[temp[3]], SBOX[temp[0]]];
-        temp[0] ^= RCON[i / Nk];
-      }
-      w[i] = [
-        w[i - Nk][0] ^ temp[0],
-        w[i - Nk][1] ^ temp[1],
-        w[i - Nk][2] ^ temp[2],
-        w[i - Nk][3] ^ temp[3],
-      ];
-    }
-    return w;
-  }
-
-  function addRoundKey(state, w, round) {
-    for (let c = 0; c < 4; c++) {
-      for (let r = 0; r < 4; r++) state[r][c] ^= w[round * 4 + c][r];
-    }
-  }
-
-  function invSubBytes(state) {
-    for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) state[r][c] = RSBOX[state[r][c]];
-  }
-
-  function invShiftRows(state) {
-    const t = state[1][3];
-    state[1][3] = state[1][2];
-    state[1][2] = state[1][1];
-    state[1][1] = state[1][0];
-    state[1][0] = t;
-    const a = state[2][0];
-    const b = state[2][1];
-    state[2][0] = state[2][2];
-    state[2][1] = state[2][3];
-    state[2][2] = a;
-    state[2][3] = b;
-    const x = state[3][0];
-    state[3][0] = state[3][1];
-    state[3][1] = state[3][2];
-    state[3][2] = state[3][3];
-    state[3][3] = x;
-  }
-
-  function invMixColumns(state) {
-    for (let c = 0; c < 4; c++) {
-      const a0 = state[0][c];
-      const a1 = state[1][c];
-      const a2 = state[2][c];
-      const a3 = state[3][c];
-      state[0][c] = gmul(a0, 0x0e) ^ gmul(a1, 0x0b) ^ gmul(a2, 0x0d) ^ gmul(a3, 0x09);
-      state[1][c] = gmul(a0, 0x09) ^ gmul(a1, 0x0e) ^ gmul(a2, 0x0b) ^ gmul(a3, 0x0d);
-      state[2][c] = gmul(a0, 0x0d) ^ gmul(a1, 0x09) ^ gmul(a2, 0x0e) ^ gmul(a3, 0x0b);
-      state[3][c] = gmul(a0, 0x0b) ^ gmul(a1, 0x0d) ^ gmul(a2, 0x09) ^ gmul(a3, 0x0e);
-    }
-  }
-
-  function decryptBlock(input, w) {
-    const state = [
-      [input[0], input[4], input[8], input[12]],
-      [input[1], input[5], input[9], input[13]],
-      [input[2], input[6], input[10], input[14]],
-      [input[3], input[7], input[11], input[15]],
-    ];
-    const Nr = 10;
-    addRoundKey(state, w, Nr);
-    for (let round = Nr - 1; round >= 1; round--) {
-      invShiftRows(state);
-      invSubBytes(state);
-      addRoundKey(state, w, round);
-      invMixColumns(state);
-    }
-    invShiftRows(state);
-    invSubBytes(state);
-    addRoundKey(state, w, 0);
-    const out = new Array(16);
-    for (let c = 0; c < 4; c++) for (let r = 0; r < 4; r++) out[c * 4 + r] = state[r][c];
-    return out;
-  }
-
-  function aesCbcDecryptHex(cipherHex, keyHex, ivHex) {
-    const key = hexToBytes(keyHex);
-    const iv = hexToBytes(ivHex);
-    const cipher = hexToBytes(cipherHex);
-    if (cipher.length % 16 !== 0 || !cipher.length) return '';
-    const w = expandKey(key);
-    const plain = [];
-    let prev = iv.slice();
-    for (let i = 0; i < cipher.length; i += 16) {
-      const block = cipher.slice(i, i + 16);
-      const dec = decryptBlock(block, w);
-      for (let j = 0; j < 16; j++) plain.push(dec[j] ^ prev[j]);
-      prev = block;
-    }
-    // free.nf uses toHex(decrypt(...)) of the full 16-byte block (padding included).
-    return bytesToHex(plain);
-  }
-
-  function extractChallenge(html) {
-    const nums = String(html || '').match(/toNumbers\(\"([0-9a-f]+)\"\)/gi);
-    if (!nums || nums.length < 3) return null;
-    const values = nums.slice(0, 3).map((n) => {
-      const m = n.match(/toNumbers\(\"([0-9a-f]+)\"\)/i);
-      return m ? m[1] : '';
-    });
-    if (values.some((v) => !v)) return null;
-    return { a: values[0], b: values[1], c: values[2] };
-  }
-
-  function isChallengePage(html) {
-    const text = String(html || '');
-    return text.indexOf('toNumbers') >= 0 && text.indexOf('slowAES') >= 0 && text.length < 4000;
   }
 
   /* -------------------- HTTP -------------------- */
@@ -311,53 +125,10 @@
     return { ok: !!ok, status, body: text || '', headers: resHeaders, url };
   }
 
-  async function ensureFreehostCookie(force) {
-    const now = Date.now();
-    if (!force && freehostCookie && now - freehostCookieAt < FREEHOST_COOKIE_TTL_MS) {
-      return freehostCookie;
-    }
-    const challenge = await rawRequest(SITE + '/?i=1', {
-      accept: 'text/html,*/*',
-      headers: { Referer: SITE + '/' },
-    });
-    const ch = extractChallenge(challenge.body);
-    if (!ch) {
-      // Sometimes the host already lets us through.
-      freehostCookie = freehostCookie || 'ok';
-      freehostCookieAt = now;
-      return freehostCookie;
-    }
-    const key = ch.a || FREEHOST_KEY_HEX;
-    const iv = ch.b || FREEHOST_IV_HEX;
-    const cookie = aesCbcDecryptHex(ch.c, key, iv);
-    if (!cookie) {
-      log('freehost cookie decrypt failed');
-      return freehostCookie || '';
-    }
-    freehostCookie = cookie;
-    freehostCookieAt = now;
-    log('freehost cookie ready');
-    return freehostCookie;
-  }
-
-  async function siteRequest(pathOrUrl, options) {
-    const cfg = options || {};
-    const url = /^https?:\/\//i.test(pathOrUrl) ? pathOrUrl : SITE + (pathOrUrl.charAt(0) === '/' ? pathOrUrl : '/' + pathOrUrl);
-    await ensureFreehostCookie(false);
-    const headers = Object.assign(
-      {
-        Referer: SITE + '/',
-        Cookie: freehostCookie && freehostCookie !== 'ok' ? '__test=' + freehostCookie : '',
-      },
-      cfg.headers || {},
-    );
-    let res = await rawRequest(url, Object.assign({}, cfg, { headers }));
-    if (isChallengePage(res.body)) {
-      await ensureFreehostCookie(true);
-      headers.Cookie = '__test=' + freehostCookie;
-      res = await rawRequest(url, Object.assign({}, cfg, { headers }));
-    }
-    return res;
+  // xstream.free.nf is closed (every page redirects to the host's error page),
+  // so its pages are no longer asked. Titles and episodes come from TMDB.
+  async function siteRequest() {
+    return { ok: false, status: 0, body: '', headers: {} };
   }
 
   async function siteJson(pathOrUrl, options) {
@@ -526,6 +297,7 @@
       description: cleanText(item.overview || ''),
       type,
       mediaType: type,
+      tmdbId: id,
       rating,
       releaseDate: item.release_date || item.first_air_date || '',
       year,
@@ -730,7 +502,7 @@
     if (!q) return [];
     try {
       const data = await tmdbJson(
-        '/search/multi?query=' + encodeURIComponent(q) + '&include_adult=false&page=1',
+        '/search/multi?query=' + encodeURIComponent(String(q||'').replace(/\s*\((?:19|20)\d{2}\)\s*$/,'').trim()||q) + '&include_adult=false&page=1',
       );
       const rows = data && Array.isArray(data.results) ? data.results : [];
       const out = [];
@@ -2811,15 +2583,10 @@
       const results = [];
       let subtitles = [];
 
-      // 1.3.5-beta.3: LookMovie is the only live provider of this module.
-      // Vidzee (HTTP 520 on every call), MoviesAPI (domain gone), the free site
-      // and its Videasy seed (404) were asked on every play and are removed.
-      // LookMovie's movie-access call alone takes 2-10 s, so the job gets 20 s
-      // (was 9 s); the embedded backup starts in parallel after 6 s (see the
-      // extractStreamUrl wrapper at the end of this file).
-      const providerJobs = [
-        { name: 'lookmovie', timeout: 20000, retryWithinMs: 8000, empty: [], resolve: resolveLookmovie },
-      ];
+      // 1.3.5-beta.7: LookMovie is no longer asked. Its new site only plays after
+      // a robot check and within a daily free limit, which this module does not
+      // get around. Streams come from the embedded provider at the end of this file.
+      const providerJobs = [];
 
       const outcomes = await Promise.all(providerJobs.map(function (job) {
         return resolveProviderWithRetries(job, parsed, bypassCache === true).then(
@@ -2919,7 +2686,7 @@
     const subtitles = (pack && pack.subtitles) || [];
     if (!streams.length) {
       log('extractStreamUrl no streams');
-      return { streams: [], subtitles: [], error: { message: 'X-Stream has no stream for this title.' } };
+      return { streams: [], subtitles: [] };
     }
 
     // Reliability gate: real media only. Image HLS is never a last-resort default.
@@ -2931,7 +2698,7 @@
     });
     if (!finalOrder.length) {
       log('extractStreamUrl only unplayable/dead/image candidates — refusing set');
-      return { streams: [], subtitles: [], error: { message: 'X-Stream has no playable stream for this title.' } };
+      return { streams: [], subtitles: [] };
     }
     finalOrder = orderHdFirst(finalOrder);
 
@@ -3098,7 +2865,6 @@
   globalThis.__xstream = {
     parseHref,
     encodeHref,
-    aesCbcDecryptHex,
     mapTmdbCard,
     parseHtmlCards,
     freshRequestUrl,
@@ -3154,9 +2920,8 @@
      * German/French/Hindi/Spanish servers are not used: they are not English dub.
      * beta.7: every probed stream's length is checked against the expected runtime
      * (filler, trailers, wrong cuts and wrong episodes are skipped); dead servers
-     * removed and the reliable ones asked first; 1080p is the default quality (4K
-     * and Auto stay selectable). Embedded in X-Stream without Movy's vidrock
-     * last-resort provider (X-Stream adds no new hosts).
+     * removed and the reliable ones asked first; vidrock "Atlas" is a last-resort
+     * backup; 1080p is the default quality (4K and Auto stay selectable).
      */
     (function () {
       'use strict';
@@ -3207,8 +2972,13 @@
       function serverOrder(path) {
         var flat = [].concat.apply([], SERVER_WAVES).map(function (s) { return s.path; });
         var at = flat.indexOf(path);
-        return at >= 0 ? at : 50;
+        return at >= 0 ? at : (path === 'vidrock' ? 99 : 50);
       }
+      // Last-resort backup provider, used only when no Movy server gives a stream
+      // of the right length: vidrock's "Atlas" server (24/28 right in the sweep).
+      // Its other servers (Nova, Astra) return image filler and are never used.
+      var VIDROCK = 'https://vidrock.net';
+      var VIDROCK_SERVERS = ['Atlas'];
       // The site's language servers. For a film whose original language matches,
       // they carry the original audio and join the first wave. Otherwise they are
       // a labelled last resort when no original-audio stream exists.
@@ -3223,7 +2993,12 @@
       var WAVE_GRACE_MS = 1500;
       var REQUEST_LIMIT = 60;
       var RESOLVE_MS = 26000;
-      var SEED_COOLDOWN_MS = 120000;
+      // beta.9: wait after a "too many requests" answer that names no time. It
+      // doubles on every further refusal (15 s up to 2 min) and starts over once
+      // the host answers again. Before, one refusal blocked every play for 2 min.
+      var COOLDOWN_MIN_MS = 15000;
+      var COOLDOWN_MAX_MS = 120000;
+      var refusals = {};
       var metadataCache = {};
       var seedCache = {};
       var inflight = {};
@@ -3249,10 +3024,12 @@
         return new Promise(function (resolve) { transportQueue.push({ ctx: ctx, token: token, resolve: resolve }); });
       }
 
-      function cooldownUntil(response) {
+      function cooldownUntil(response, host) {
         var value = String(header(response, 'retry-after') || '').trim();
         var delay = /^\d+$/.test(value) ? Number(value) * 1000 : Date.parse(value) - Date.now();
-        return Date.now() + (isFinite(delay) && delay > 0 ? delay : SEED_COOLDOWN_MS);
+        if (isFinite(delay) && delay > 0) return Date.now() + delay;
+        refusals[host] = (refusals[host] || 0) + 1;
+        return Date.now() + Math.min(COOLDOWN_MAX_MS, COOLDOWN_MIN_MS * Math.pow(2, refusals[host] - 1));
       }
 
       function log(msg) {
@@ -3364,7 +3141,7 @@
               { maxBytesHint: stage === 'segment' ? 2500000 : 1500000, responseClass: stage === 'segment' ? 'binary' : 'text' });
             var status = Number(response && response.status) || 0;
             if (status === 429 || (status === 503 && header(response, 'retry-after'))) {
-              var until = cooldownUntil(response);
+              var until = cooldownUntil(response, host);
               hostRetryAt[host] = Math.max(hostRetryAt[host] || 0, until);
               if (host === 'api.wecollege.net') seedRetryAt = Math.max(seedRetryAt, until);
               if (ctx) ctx.failure = failure('rate_limited', stage, status);
@@ -3376,6 +3153,7 @@
             if (status < 200 || status >= 300) {
               return failure(status === 429 ? 'rate_limited' : 'http_error', stage, status, text.slice(0, 200));
             }
+            delete refusals[host];
             var json = null;
             try { json = JSON.parse(text); } catch (_) {}
             return { ok: true, status: status, text: text, json: json, stage: stage,
@@ -3652,7 +3430,7 @@
         var seed = res.ok && res.json && res.json.seed ? String(res.json.seed) : '';
         if (!seed) {
           var limited = res.status === 429 || /rate_limited/.test(res.text || '');
-          if (limited) seedRetryAt = Math.max(seedRetryAt, hostRetryAt['api.wecollege.net'] || Date.now() + SEED_COOLDOWN_MS);
+          if (limited) seedRetryAt = Math.max(seedRetryAt, hostRetryAt['api.wecollege.net'] || Date.now() + COOLDOWN_MIN_MS);
           ctx.failure = limited ? failure('rate_limited', 'seed', res.status || 429) :
             (res.ok ? failure('empty_seed', 'seed', res.status) : res);
           return '';
@@ -4107,6 +3885,187 @@
         return [];
       }
 
+      // ---- Backup provider: vidrock "Atlas" ---------------------------------
+      // GET /api/movie/<tmdbId> or /api/tv/<tmdbId>/<s>/<e> answers
+      // { ServerName: { url } }, where url is AES-256-GCM encrypted (base64url:
+      // 12-byte IV, ciphertext, 16-byte tag) with a 32-byte key the provider ships
+      // in its own web player. The app sandbox has no WebCrypto, so AES (encrypt
+      // direction only, for CTR and the GCM tag) is implemented here.
+
+      var AES_SBOX = [
+        0x63,0x7c,0x77,0x7b,0xf2,0x6b,0x6f,0xc5,0x30,0x01,0x67,0x2b,0xfe,0xd7,0xab,0x76,
+        0xca,0x82,0xc9,0x7d,0xfa,0x59,0x47,0xf0,0xad,0xd4,0xa2,0xaf,0x9c,0xa4,0x72,0xc0,
+        0xb7,0xfd,0x93,0x26,0x36,0x3f,0xf7,0xcc,0x34,0xa5,0xe5,0xf1,0x71,0xd8,0x31,0x15,
+        0x04,0xc7,0x23,0xc3,0x18,0x96,0x05,0x9a,0x07,0x12,0x80,0xe2,0xeb,0x27,0xb2,0x75,
+        0x09,0x83,0x2c,0x1a,0x1b,0x6e,0x5a,0xa0,0x52,0x3b,0xd6,0xb3,0x29,0xe3,0x2f,0x84,
+        0x53,0xd1,0x00,0xed,0x20,0xfc,0xb1,0x5b,0x6a,0xcb,0xbe,0x39,0x4a,0x4c,0x58,0xcf,
+        0xd0,0xef,0xaa,0xfb,0x43,0x4d,0x33,0x85,0x45,0xf9,0x02,0x7f,0x50,0x3c,0x9f,0xa8,
+        0x51,0xa3,0x40,0x8f,0x92,0x9d,0x38,0xf5,0xbc,0xb6,0xda,0x21,0x10,0xff,0xf3,0xd2,
+        0xcd,0x0c,0x13,0xec,0x5f,0x97,0x44,0x17,0xc4,0xa7,0x7e,0x3d,0x64,0x5d,0x19,0x73,
+        0x60,0x81,0x4f,0xdc,0x22,0x2a,0x90,0x88,0x46,0xee,0xb8,0x14,0xde,0x5e,0x0b,0xdb,
+        0xe0,0x32,0x3a,0x0a,0x49,0x06,0x24,0x5c,0xc2,0xd3,0xac,0x62,0x91,0x95,0xe4,0x79,
+        0xe7,0xc8,0x37,0x6d,0x8d,0xd5,0x4e,0xa9,0x6c,0x56,0xf4,0xea,0x65,0x7a,0xae,0x08,
+        0xba,0x78,0x25,0x2e,0x1c,0xa6,0xb4,0xc6,0xe8,0xdd,0x74,0x1f,0x4b,0xbd,0x8b,0x8a,
+        0x70,0x3e,0xb5,0x66,0x48,0x03,0xf6,0x0e,0x61,0x35,0x57,0xb9,0x86,0xc1,0x1d,0x9e,
+        0xe1,0xf8,0x98,0x11,0x69,0xd9,0x8e,0x94,0x9b,0x1e,0x87,0xe9,0xce,0x55,0x28,0xdf,
+        0x8c,0xa1,0x89,0x0d,0xbf,0xe6,0x42,0x68,0x41,0x99,0x2d,0x0f,0xb0,0x54,0xbb,0x16,
+      ];
+      var AES_RCON = [0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80, 0x1b, 0x36];
+      var VIDROCK_KEY = '7f3e9c2a8b5d1f4e6a9c3b7d2e5f8a1c4b6d9e2f5a8c1b4d7e9f2a5c8b1d4e7f';
+
+      function xtime(a) {
+        a <<= 1;
+        return (a & 0x100 ? a ^ 0x11b : a) & 0xff;
+      }
+
+      function aesExpandKey(key) {
+        var nk = key.length / 4, nr = nk + 6, w = [], i;
+        for (i = 0; i < nk; i += 1) w.push(key.slice(4 * i, 4 * i + 4));
+        for (i = nk; i < 4 * (nr + 1); i += 1) {
+          var t = w[i - 1].slice();
+          if (i % nk === 0) {
+            t = [AES_SBOX[t[1]] ^ AES_RCON[i / nk - 1], AES_SBOX[t[2]], AES_SBOX[t[3]], AES_SBOX[t[0]]];
+          } else if (nk > 6 && i % nk === 4) {
+            t = t.map(function (b) { return AES_SBOX[b]; });
+          }
+          w.push([w[i - nk][0] ^ t[0], w[i - nk][1] ^ t[1], w[i - nk][2] ^ t[2], w[i - nk][3] ^ t[3]]);
+        }
+        return { w: w, nr: nr };
+      }
+
+      // state[c][r] holds byte 4c+r (column-major, as the standard defines it).
+      function aesEncryptBlock(rk, block) {
+        var s = [block.slice(0, 4), block.slice(4, 8), block.slice(8, 12), block.slice(12, 16)];
+        function addRoundKey(round) {
+          for (var c = 0; c < 4; c += 1) for (var r = 0; r < 4; r += 1) s[c][r] ^= rk.w[round * 4 + c][r];
+        }
+        addRoundKey(0);
+        for (var round = 1; round <= rk.nr; round += 1) {
+          var c, r;
+          for (c = 0; c < 4; c += 1) for (r = 0; r < 4; r += 1) s[c][r] = AES_SBOX[s[c][r]];
+          for (r = 1; r < 4; r += 1) {
+            var row = [s[0][r], s[1][r], s[2][r], s[3][r]];
+            for (c = 0; c < 4; c += 1) s[c][r] = row[(c + r) % 4];
+          }
+          if (round !== rk.nr) {
+            for (c = 0; c < 4; c += 1) {
+              var a0 = s[c][0], a1 = s[c][1], a2 = s[c][2], a3 = s[c][3], x = a0 ^ a1 ^ a2 ^ a3;
+              s[c][0] ^= x ^ xtime(a0 ^ a1);
+              s[c][1] ^= x ^ xtime(a1 ^ a2);
+              s[c][2] ^= x ^ xtime(a2 ^ a3);
+              s[c][3] ^= x ^ xtime(a3 ^ a0);
+            }
+          }
+          addRoundKey(round);
+        }
+        return s[0].concat(s[1], s[2], s[3]);
+      }
+
+      function gcmMultiply(x, y) {
+        var z = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], v = y.slice();
+        for (var i = 0; i < 128; i += 1) {
+          if ((x[i >> 3] >> (7 - (i & 7))) & 1) for (var j = 0; j < 16; j += 1) z[j] ^= v[j];
+          var lsb = v[15] & 1;
+          for (var k = 15; k > 0; k -= 1) v[k] = ((v[k] >> 1) | ((v[k - 1] & 1) << 7)) & 0xff;
+          v[0] >>= 1;
+          if (lsb) v[0] ^= 0xe1;
+        }
+        return z;
+      }
+
+      /** AES-256-GCM decrypt (no AAD). Returns the plaintext bytes, or null if the tag fails. */
+      function aesGcmDecrypt(key, iv, data, tag) {
+        var rk = aesExpandKey(key);
+        var j0 = iv.concat([0, 0, 0, 1]), counter = j0.slice(), plain = [], i, j;
+        for (i = 0; i < data.length; i += 16) {
+          for (j = 15; j >= 12; j -= 1) { counter[j] = (counter[j] + 1) & 0xff; if (counter[j]) break; }
+          var ks = aesEncryptBlock(rk, counter);
+          for (j = 0; j < 16 && i + j < data.length; j += 1) plain.push(data[i + j] ^ ks[j]);
+        }
+        var h = aesEncryptBlock(rk, [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
+        var y = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+        for (i = 0; i < data.length; i += 16) {
+          for (j = 0; j < 16; j += 1) y[j] ^= i + j < data.length ? data[i + j] : 0;
+          y = gcmMultiply(y, h);
+        }
+        var bits = data.length * 8; // length block: 64-bit AAD bits (0), 64-bit data bits
+        var len = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, (bits >>> 24) & 255, (bits >>> 16) & 255, (bits >>> 8) & 255, bits & 255];
+        for (j = 0; j < 16; j += 1) y[j] ^= len[j];
+        y = gcmMultiply(y, h);
+        var ek = aesEncryptBlock(rk, j0);
+        for (j = 0; j < 16; j += 1) if ((y[j] ^ ek[j]) !== tag[j]) return null;
+        return plain;
+      }
+
+      function vidrockUrl(encoded) {
+        var raw = b64Decode(encoded);
+        if (raw.length < 29) return '';
+        var key = [];
+        for (var i = 0; i < VIDROCK_KEY.length; i += 2) key.push(parseInt(VIDROCK_KEY.substr(i, 2), 16));
+        var plain = aesGcmDecrypt(key, raw.slice(0, 12), raw.slice(12, raw.length - 16), raw.slice(raw.length - 16));
+        return plain ? utf8Decode(plain).trim() : '';
+      }
+
+      // The CDN is hotlink-protected: it wants the provider's Referer and Origin.
+      function vidrockHeaders() {
+        return { 'User-Agent': UA, Accept: 'application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*',
+          Referer: VIDROCK + '/', Origin: VIDROCK };
+      }
+
+      async function askVidrock(ref, originalLanguage, ctx) {
+        var path = ref.type === 'tv' ? '/api/tv/' + ref.id + '/' + ref.season + '/' + ref.episode : '/api/movie/' + ref.id;
+        var apiHeaders = { Accept: 'application/json,*/*', Referer: VIDROCK + '/', Origin: VIDROCK };
+        function listed(answer) {
+          return answer.ok && answer.json && typeof answer.json === 'object' &&
+            VIDROCK_SERVERS.some(function (name) { return answer.json[name] && answer.json[name].url; });
+        }
+        var res = await requestRetry(VIDROCK + path, apiHeaders, ctx, 'sources:Vidrock');
+        // The API lists a different set of servers from call to call: ask once more
+        // when Atlas is missing.
+        if (res.ok && !listed(res) && active(ctx) && ctx.deadline - Date.now() > 6000) {
+          await new Promise(function (resolve) { setTimeout(resolve, 400); });
+          var again = await request(VIDROCK + path, apiHeaders, ctx, 'sources:Vidrock');
+          if (listed(again)) res = again;
+        }
+        if (!res.ok || !res.json || typeof res.json !== 'object') return [];
+        var out = [];
+        for (var i = 0; i < VIDROCK_SERVERS.length && active(ctx); i += 1) {
+          var name = VIDROCK_SERVERS[i];
+          var entry = res.json[name];
+          var url = entry && entry.url ? vidrockUrl(String(entry.url)) : '';
+          if (!safeUrl(url) || FAKE.test(url)) {
+            ctx.diagnostics.push({ stage: 'media:Vidrock ' + name, code: entry && entry.url ? 'bad_url' : 'not_listed' });
+            continue;
+          }
+          var hdrs = vidrockHeaders();
+          var check = await probeLength(url, streamTypeOf(url), hdrs, ctx);
+          if (!check.ok) {
+            ctx.diagnostics.push({ stage: 'media:Vidrock ' + name, code: check.reason });
+            continue;
+          }
+          // The API labels every row "English", yet Atlas carried the original
+          // audio in testing (Parasite: Korean), so it is listed as original audio.
+          out.push({
+            name: name + ' (backup, original audio)',
+            url: url,
+            label: 'Auto',
+            height: 0,
+            master: '',
+            headers: hdrs,
+            streamType: streamTypeOf(url),
+            lang: 'sub',
+            audioLanguage: originalLanguage,
+            original: true,
+            qualities: [],
+            length: check.length,
+            minutes: check.minutes,
+            maxHeight: check.maxHeight || 0,
+            backup: true,
+          });
+        }
+        return out;
+      }
+
       // ---- Resolution -------------------------------------------------------
 
       /** Expected runtime: the film's, or this episode's (none when TMDB has none). */
@@ -4127,6 +4086,7 @@
         try {
           meta = await tmdb('/' + ref.type + '/' + ref.id + '?append_to_response=external_ids,translations', ctx);
         } catch (error) {
+          // The backup provider only needs the TMDB id, so it can still answer.
           ctx.failure = error.result || failure('metadata_unavailable', 'metadata');
         }
         if (meta && String(meta.id) !== ref.id) throw new Error('metadata_identity_mismatch');
@@ -4207,6 +4167,10 @@
           if (originals() >= (w === 0 ? ENOUGH_SERVERS : 1)) break;
           await run(waves[w], askMovy);
           if (Date.now() < seedRetryAt) break;
+        }
+        // Last resort: the backup provider, when Movy has no route of the right length.
+        if (!originals() && active(ctx) && ctx.deadline - Date.now() > 5000) {
+          await run([{ path: 'vidrock', name: 'Vidrock' }], function () { return askVidrock(ref, original, ctx); });
         }
         // No original audio anywhere: offer dubbed servers, labelled, rather than nothing.
         if (!originals() && seeded && active(ctx) && timeLeft() && Date.now() >= seedRetryAt) await run(foreign, askMovy);
@@ -4353,7 +4317,6 @@
             };
           }),
           provider: 'movy',
-          lengthMinutes: primary.minutes || null,
           diagnostics: ctx ? ctx.diagnostics : [],
         };
       }
@@ -4396,7 +4359,7 @@
           }
           var p = Math.max(1, Number(page) || 1);
           var path = q
-            ? '/search/multi?query=' + encodeURIComponent(q) + '&include_adult=false&page=' + p
+            ? '/search/multi?query=' + encodeURIComponent(String(q||'').replace(/\s*\((?:19|20)\d{2}\)\s*$/,'').trim()||q) + '&include_adult=false&page=' + p
             : '/trending/all/week?page=' + p;
           var data = await tmdb(path, ctx);
           if (!Array.isArray(data.results)) throw new Error('Movy returned an invalid catalogue response.');
@@ -4580,9 +4543,9 @@
     });
   }
   function labelBackup(alt) {
-    alt.source = 'X-Stream backup (movy.sx original audio)';
-    (alt.streams || []).forEach(function (s) { if (s && typeof s === 'object') s.title = 'Backup · ' + (s.title || s.label || s.server || 'Original audio'); });
-    (alt.servers || []).forEach(function (s) { if (s && typeof s === 'object' && !/^Backup · /.test(String(s.name || ''))) { s.name = 'Backup · ' + (s.name || 'Original audio'); s.label = s.name; } });
+    alt.source = 'X-Stream (original audio)';
+    (alt.streams || []).forEach(function (s) { if (s && typeof s === 'object') s.title = (s.title || s.label || s.server || 'Original audio'); });
+    (alt.servers || []).forEach(function (s) { if (s && typeof s === 'object' && !/^Backup · /.test(String(s.name || ''))) { s.name = (s.name || 'Original audio'); s.label = s.name; } });
     return alt;
   }
   // The app's JS engine has setTimeout but no clearTimeout. Calling it unguarded threw
@@ -4594,13 +4557,9 @@
       .then(function (v) { stopTimer(timer); return v; }, function () { stopTimer(timer); return fallback; });
   }
 
-  // beta.3 start-up race. The site's own provider (LookMovie) gets up to ~20 s;
-  // the backup starts in parallel after 6 s (or at once if the site answers
-  // nothing earlier). The first validated answer wins; if the other one lands
-  // within 2 s, the higher default quality wins. Everything is bounded at 34 s
-  // (the app waits 60 s). Before, the backup only started after the site path
-  // had given up (p90 ~20 s in the 2026-12-18 audit).
-  var BACKUP_AFTER_MS = 6000;
+  // beta.7: the embedded provider is the only live one, so it starts at once
+  // (it used to wait 6 s for the site's own provider). Everything is bounded at
+  // 34 s (the app waits 60 s).
   var CLOSE_MS = 2000;
   // A first answer without English captions waits this long for the other.
   var NO_CAPTIONS_WAIT_MS = 4000;
@@ -4708,7 +4667,7 @@
         }
       }
 
-      later(startBackup, BACKUP_AFTER_MS);
+      startBackup();
       later(function () { decide('total'); }, TOTAL_MS);
       Promise.resolve()
         .then(function () { return hostResolve(href, lang, bypassCache); })
@@ -4849,117 +4808,272 @@
     }
     try { return cap(out); } catch (_) { return out; }
   };
+})();
 
-  /* ---- shared title matcher (max-modules) ---- */
-  function __normTitle(s) {
-    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+/* max-modules search rank (non-destructive) */
+(function () {
+// Shared, non-destructive search ranking for max-modules.
+// Ranking never deletes a result. It only reorders and fills missing
+// type/year/TMDB id fields from data already present on the item.
+(function (root) {
+  function normTitle(value) {
+    return String(value == null ? '' : value)
+      .normalize('NFKD')
+      .replace(/\p{M}+/gu, '')
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
   }
-  function __titleMatch(candidate, expected, expectedYear, expectedType) {
-    if (!candidate || !expected) return false;
-    const cn = __normTitle(candidate.title || candidate.name || '');
-    const en = __normTitle(expected);
-    if (!cn) return false;
-    if (cn !== en) {
-      const ct = cn.split(' '); const et = en.split(' ');
-      const allExpectedPresent = et.every(function (t) { return ct.indexOf(t) >= 0; });
-      if (!allExpectedPresent) {
-        const inter = ct.filter(function (t) { return et.indexOf(t) >= 0; }).length;
-        const sim = inter / Math.max(et.length, 1);
-        if (sim < 0.9) return false;
+
+  function stripYear(value) {
+    return String(value == null ? '' : value)
+      .replace(/\(\s*(19|20)\d{2}\s*\)/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function queryYear(query) {
+    var text = String(query == null ? '' : query);
+    var m = text.match(/\(\s*((?:19|20)\d{2})\s*\)/);
+    if (!m) m = text.match(/\b((?:19|20)\d{2})\b/);
+    return m ? m[1] : '';
+  }
+
+  function itemYear(item) {
+    if (!item) return '';
+    var y = item.year || item.release_year || item.releaseYear || '';
+    if (!y) y = String(item.release_date || item.first_air_date || '').slice(0, 4);
+    if (!y) {
+      var m = String(item.title || item.name || '').match(/\(\s*((?:19|20)\d{2})\s*\)/);
+      if (m) y = m[1];
+    }
+    return String(y || '').slice(0, 4);
+  }
+
+  function itemType(item) {
+    if (!item) return '';
+    var t = String(item.type || item.media_type || item.mediaType || '').toLowerCase();
+    if (t === 'series' || t === 'show' || t === 'tv') return 'tv';
+    if (t === 'movie' || t === 'film') return 'movie';
+    var ref = String(item.href || item.url || item.id || item.link || '');
+    if (/(?:^|[:/])tv(?:[:/]|$)/i.test(ref)) return 'tv';
+    if (/(?:^|[:/])movie(?:[:/]|$)/i.test(ref)) return 'movie';
+    return t || '';
+  }
+
+  function tmdbIdOf(item) {
+    if (!item) return '';
+    var direct = item.tmdbId || item.tmdb_id || item.tmdbID || item.tmdb;
+    if (direct != null && /^\d+$/.test(String(direct))) return String(direct);
+    var refs = [item.href, item.url, item.id, item.link].filter(Boolean);
+    for (var i = 0; i < refs.length; i += 1) {
+      var ref = String(refs[i]);
+      var m = ref.match(/(?:tmdb|mdb)\s*[:/]\s*(?:movie|tv|series)\s*[:/]\s*(\d+)/i);
+      if (m) return m[1];
+      m = ref.match(/themoviedb\.org\/(?:movie|tv)\/(\d+)/i);
+      if (m) return m[1];
+      m = ref.match(/alpha:(?:movie|tv):(\d+)/i);
+      if (m) return m[1];
+      m = ref.match(/\.php\?[^#]*?\bid=(\d+)/i);
+      if (m) return m[1];
+    }
+    return '';
+  }
+
+  function imdbIdOf(item) {
+    if (!item) return '';
+    var direct = item.imdbId || item.imdb_id || item.imdbID || item.imdb;
+    if (direct) return String(direct);
+    var m = String(item.href || item.id || item.url || '').match(/tt\d{6,}/);
+    return m ? m[0] : '';
+  }
+
+  function altTitlesOf(item) {
+    if (!item) return [];
+    var out = [];
+    var keys = ['alternativeTitles', 'alternative_titles', 'alternate_titles', 'aliases', 'original_title', 'original_name', 'originalTitle'];
+    for (var k = 0; k < keys.length; k += 1) {
+      var v = item[keys[k]];
+      if (!v) continue;
+      if (Array.isArray(v)) {
+        for (var i = 0; i < v.length; i += 1) {
+          if (typeof v[i] === 'string') out.push(v[i]);
+          else if (v[i] && (v[i].title || v[i].name)) out.push(v[i].title || v[i].name);
+        }
+      } else if (typeof v === 'string') {
+        out.push(v);
       }
-      // reject candidates with too many extra tokens (different version/season)
-      if (ct.length > et.length + 1) return false;
     }
-    if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
-    if (expectedYear && candidate.year) {
-      const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
-      if (dy > 1) return false;
-    }
-    return true;
+    return out;
   }
 
+  function idKeys(query, opts) {
+    opts = opts || {};
+    var keys = [];
+    if (opts.tmdbId) keys.push('tmdb:' + String(opts.tmdbId));
+    if (opts.imdbId) keys.push(String(opts.imdbId).toLowerCase());
+    var q = String(query == null ? '' : query).trim();
+    if (!q) return keys;
+    var m = q.match(/^tmdb\s*[:/]\s*(?:movie|tv|series)?\s*[:/]?\s*(\d+)$/i);
+    if (m) keys.push('tmdb:' + m[1]);
+    m = q.match(/^https?:\/\/(?:www\.)?themoviedb\.org\/(?:movie|tv)\/(\d+)/i);
+    if (m) keys.push('tmdb:' + m[1]);
+    m = q.match(/^mdb:(?:movie|tv):(\d+)/i);
+    if (m) keys.push('tmdb:' + m[1]);
+    m = q.match(/^alpha:(?:movie|tv):(\d+)/i);
+    if (m) keys.push('tmdb:' + m[1]);
+    if (/^tt\d{6,}$/i.test(q)) keys.push(q.toLowerCase());
+    return keys;
+  }
 
-  // Wrap searchResults: filter wrong titles, sort exact-first, fill missing posters/year/type.
-  if (typeof globalThis.searchResults === 'function') {
-    var __origSearchResults = globalThis.searchResults;
-    var __tmdbKey = 'e1a8efff4415028c5c266b3fcd50db6e';
-    var __tmdbCache = {};
-    async function __tmdbPoster(title, year, type) {
-      title = String(title || '').trim();
-      if (!title) return '';
-      var cacheKey = title + '|' + (year || '') + '|' + (type || '');
-      if (Object.prototype.hasOwnProperty.call(__tmdbCache, cacheKey)) return __tmdbCache[cacheKey];
-      var result = '';
-      try {
-        var url = 'https://api.themoviedb.org/3/search/multi?api_key=' + __tmdbKey + '&query=' + encodeURIComponent(title) + '&include_adult=false&page=1';
-        var res;
-        if (typeof fetchv2 === 'function') res = await fetchv2(url, { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0' }, 'GET', null);
-        else if (typeof fetch === 'function') res = await fetch(url);
-        if (res) {
-          var text = '';
-          if (typeof res.text === 'function') { try { text = await res.text(); } catch (_) {} }
-          else if (typeof res.body === 'string') text = res.body;
-          var data = null;
-          try { data = JSON.parse(text); } catch (_) { try { data = res.json; } catch (__) {} }
-          var rows = (data && Array.isArray(data.results)) ? data.results : [];
-          var best = null;
-          rows.forEach(function (r) {
-            if (!r || !r.poster_path) return;
-            var rt = String(r.title || r.name || '').trim();
-            if (__normTitle(rt) !== __normTitle(title)) return;
-            var ry = String(r.release_date || r.first_air_date || '').slice(0, 4);
-            if (year && ry && Math.abs(Number(ry) - Number(year)) > 1) return;
-            if (!best) best = r;
-          });
-          if (!best) {
-            for (var i = 0; i < rows.length; i += 1) {
-              if (rows[i] && rows[i].poster_path) { best = rows[i]; break; }
-            }
-          }
-          if (best && best.poster_path) result = 'https://image.tmdb.org/t/p/w500' + best.poster_path;
-        }
-      } catch (_) { result = ''; }
-      __tmdbCache[cacheKey] = result;
-      return result;
+  function itemIdKeys(item) {
+    var keys = [];
+    var tmdb = tmdbIdOf(item);
+    if (tmdb) keys.push('tmdb:' + tmdb);
+    var imdb = imdbIdOf(item);
+    if (imdb) keys.push(String(imdb).toLowerCase());
+    return keys;
+  }
+
+  function rankValue(item, query, opts) {
+    var q = String(query == null ? '' : query).trim();
+    var qNorm = normTitle(stripYear(q));
+    var year = queryYear(q);
+    var wantedIds = idKeys(q, opts);
+    var ids = itemIdKeys(item);
+    var idMatch = wantedIds.some(function (k) { return ids.indexOf(k) >= 0; });
+    var names = [item.title, item.name, item.original_title, item.original_name].concat(altTitlesOf(item))
+      .filter(Boolean)
+      .map(function (v) { return normTitle(stripYear(v)); })
+      .filter(Boolean);
+    var titleRank = 4;
+    if (qNorm) {
+      if (names.indexOf(qNorm) >= 0) titleRank = 1;
+      else if (names.some(function (n) { return n.indexOf(qNorm) === 0; })) titleRank = 2;
+      else if (names.some(function (n) { return n.indexOf(qNorm) >= 0; })) titleRank = 3;
     }
-    globalThis.searchResults = async function (q) {
-      var r = await __origSearchResults.apply(this, arguments);
-      if (!Array.isArray(r)) return r;
-      if (q) r = r.filter(function (it) { return __titleMatch(it, q); });
-      var qNorm = __normTitle(String(q || '').replace(/\s*\(\d{4}\)\s*$/, ''));
-      var qYearMatch = String(q || '').match(/\((\d{4})\)/);
-      var qYear = qYearMatch ? qYearMatch[1] : '';
-      r.sort(function (a, b) {
-        var aExact = __normTitle(String((a && (a.title || a.name)) || '').replace(/\s*\(\d{4}\)\s*$/, '')) === qNorm ? 0 : 1;
-        var bExact = __normTitle(String((b && (b.title || b.name)) || '').replace(/\s*\(\d{4}\)\s*$/, '')) === qNorm ? 0 : 1;
-        if (aExact !== bExact) return aExact - bExact;
-        if (qYear) {
-          var ay = Math.abs(Number((a && a.year) || 0) - Number(qYear));
-          var by = Math.abs(Number((b && b.year) || 0) - Number(qYear));
-          if (ay !== by) return ay - by;
-        }
-        return 0;
-      });
-      for (var i = 0; i < r.length; i += 1) {
-        var it = r[i];
-        if (!it) continue;
-        if (it.image == null) it.image = '';
-        if (it.poster == null) it.poster = '';
-        if (it.year == null) it.year = '';
-        if (it.type == null) it.type = it.mediaType || 'movie';
-        if (it.mediaType == null) it.mediaType = it.type || 'movie';
-        if (!it.poster || !it.image) {
-          var t = String(it.title || it.name || '').replace(/\s*\(\d{4}\)\s*$/, '').trim();
-          var y = it.year || '';
-          var ty = it.type || '';
-          var p = await __tmdbPoster(t, y, ty);
-          if (p) { it.poster = p; it.image = p; }
-        }
-        if (!it.image && it.poster) it.image = it.poster;
-        if (!it.poster && it.image) it.poster = it.image;
+    var rank = idMatch ? 0 : titleRank;
+    // Year is only a tie-breaker inside the same rank; it never removes a result.
+    var yearRank = 1;
+    if (year) {
+      var iy = itemYear(item);
+      if (iy && String(iy) === String(year)) yearRank = 0;
+    }
+    return { rank: rank, yearRank: yearRank };
+  }
+
+  function fillFields(item) {
+    if (!item || typeof item !== 'object') return item;
+    if (item.image == null) item.image = item.poster || '';
+    if (item.poster == null) item.poster = item.image || '';
+    var y = itemYear(item);
+    if (item.year == null || item.year === '') item.year = y || '';
+    var t = itemType(item);
+    if (t) {
+      if (item.type == null || item.type === '') item.type = t;
+      if (item.mediaType == null || item.mediaType === '') item.mediaType = t;
+    } else {
+      if (item.type == null) item.type = '';
+      if (item.mediaType == null) item.mediaType = item.type || '';
+    }
+    var tmdb = tmdbIdOf(item);
+    if (tmdb) {
+      if (item.tmdbId == null || item.tmdbId === '') item.tmdbId = tmdb;
+    } else if (item.tmdbId == null) {
+      item.tmdbId = '';
+    }
+    return item;
+  }
+
+  function rankResults(results, query, opts) {
+    if (!Array.isArray(results)) return results;
+    var list = results.map(function (item, index) {
+      fillFields(item);
+      var r = rankValue(item || {}, query, opts);
+      return { item: item, index: index, rank: r.rank, yearRank: r.yearRank };
+    });
+    list.sort(function (a, b) {
+      if (a.rank !== b.rank) return a.rank - b.rank;
+      if (a.yearRank !== b.yearRank) return a.yearRank - b.yearRank;
+      return a.index - b.index;
+    });
+    return list.map(function (x) { return x.item; });
+  }
+
+  // Pick a candidate for an identity when a site only supports text search.
+  // Returns null when nothing passes. It never falls back to the first row.
+  function pickBestCandidate(candidates, identity, query) {
+    identity = identity || {};
+    var list = Array.isArray(candidates) ? candidates.slice() : [];
+    var wantedType = String(identity.type || identity.mediaType || '').toLowerCase();
+    if (wantedType === 'series') wantedType = 'tv';
+    var wantedYear = Number(identity.year || 0);
+    var wantedAnim = identity.animation;
+    var wantedId = identity.tmdbId || identity.tmdb_id || '';
+    var filtered = list.filter(function (item) {
+      if (!item) return false;
+      var it = itemType(item);
+      if (wantedType && it && it !== wantedType) return false;
+      var iy = Number(itemYear(item) || 0);
+      if (wantedYear && iy && Math.abs(iy - wantedYear) > 1) return false;
+      if (wantedAnim != null) {
+        var ia = item.animation;
+        if (ia == null) ia = item.isAnimation;
+        if (ia == null && Array.isArray(item.genre_ids)) ia = item.genre_ids.indexOf(16) >= 0;
+        if (ia != null && Boolean(ia) !== Boolean(wantedAnim)) return false;
       }
-      return r;
-    };
+      return true;
+    });
+    if (!filtered.length) return null;
+    var ranked = rankResults(filtered, query || identity.title || '', {
+      tmdbId: wantedId || undefined,
+      imdbId: identity.imdbId || undefined,
+    });
+    if (!ranked.length) return null;
+    if (wantedId) {
+      var byId = ranked.filter(function (it) { return String(tmdbIdOf(it)) === String(wantedId); });
+      if (byId.length) return byId[0];
+    }
+    var best = ranked[0];
+    // Require the selected row to have a title signal; a non-matching row is not used.
+    var r = rankValue(best, query || identity.title || '', { tmdbId: wantedId || undefined, imdbId: identity.imdbId || undefined });
+    if (r.rank === 4 && !wantedId) return null;
+    return best;
   }
 
+  var api = {
+    normTitle: normTitle,
+    stripYear: stripYear,
+    queryYear: queryYear,
+    itemYear: itemYear,
+    itemType: itemType,
+    tmdbIdOf: tmdbIdOf,
+    imdbIdOf: imdbIdOf,
+    altTitlesOf: altTitlesOf,
+    fillFields: fillFields,
+    rankResults: rankResults,
+    pickBestCandidate: pickBestCandidate,
+  };
+
+  root.__searchRank = api;
+  root.__normTitle = normTitle;
+  root.__rankSearch = rankResults;
+  root.__pickBestCandidate = pickBestCandidate;
+
+})(typeof globalThis !== 'undefined' ? globalThis : this);
+
+  try {
+    var __api = globalThis.__searchRank;
+    var __orig = globalThis.searchResults;
+    if (typeof __orig === 'function') {
+      globalThis.searchResults = async function (q) {
+        var r = await __orig.apply(this, arguments);
+        return __api ? __api.rankResults(r, q) : r;
+      };
+      if (typeof module !== 'undefined' && module.exports && module.exports.searchResults === __orig) {
+        module.exports.searchResults = globalThis.searchResults;
+      }
+    }
+  } catch (_) {}
 })();

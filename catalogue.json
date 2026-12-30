@@ -12,7 +12,7 @@
   "minAppVersion": "9.0.112",
   "modules": [
     {
-      "file": "modules/Alpha-Movies-0.2.0-beta.5.zip",
+      "file": "modules/Alpha-Movies-0.2.0-beta.6.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Alpha Movies 2160p",
@@ -23,11 +23,11 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
       ]
     },
     {
-      "file": "modules/AniKoto-5.0.6-beta.4.zip",
+      "file": "modules/AniKoto-5.0.6-beta.5.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anikoto 1080p",
@@ -35,11 +35,11 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/Anime-Sama-1.1.4.zip",
+      "file": "modules/Anime-Sama-1.1.5.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Anime-Sama 1080p",
@@ -47,11 +47,11 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/AnimeAV1-1.3.0-beta.9.zip",
+      "file": "modules/AnimeAV1-1.3.0-beta.10.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeAV1 720p",
@@ -63,22 +63,22 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/AnimeHeaven-4.1.1-beta.1.zip",
+      "file": "modules/AnimeHeaven-4.1.1-beta.2.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeHeaven 720p",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/AnimeWorld-1.0.0-beta.2.zip",
+      "file": "modules/AnimeWorld-1.0.0-beta.3.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeWorld 480p",
@@ -90,22 +90,22 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/DW-Live-0.1.0-beta.4.zip",
+      "file": "modules/DW-Live-0.1.0-beta.5.zip",
       "presentation": {
         "category": "Live TV",
         "purpose": "DW Live",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/DocumentaryArea-1.0.0-beta.2.zip",
+      "file": "modules/DocumentaryArea-1.0.0-beta.3.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DocumentaryArea 720p",
@@ -116,11 +116,11 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/DramaCool-1.0.5-beta.1.zip",
+      "file": "modules/DramaCool-1.0.5-beta.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DramaCool 1080p",
@@ -131,22 +131,22 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/DramaFun-4.0.2.zip",
+      "file": "modules/DramaFun-4.0.3.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DramaFun 480p",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/JustAnime-1.0.2.zip",
+      "file": "modules/JustAnime-1.0.3.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "JustAnime 1080p",
@@ -158,11 +158,11 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/MeowTV-1.1.3.zip",
+      "file": "modules/MeowTV-1.1.4.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "MeowTV 720p",
@@ -170,11 +170,11 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/MovieDB-0.1.0-beta.27.zip",
+      "file": "modules/MovieDB-0.1.0-beta.28.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "MovieDB 2160p",
@@ -185,11 +185,11 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/Moviezz-1.2.3.zip",
+      "file": "modules/Moviezz-1.2.4.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Moviezz 2160p",
@@ -197,11 +197,11 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/Movy-0.1.0-beta.8.zip",
+      "file": "modules/Movy-0.1.0-beta.10.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movy 1080p",
@@ -209,11 +209,11 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Updated to upstream 0.1.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/PlavioHD-1.2.1.zip",
+      "file": "modules/PlavioHD-1.2.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "PlavioHD 2160p",
@@ -221,33 +221,33 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/Public-Sports-Live-0.1.0-beta.5.zip",
+      "file": "modules/Public-Sports-Live-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Live TV",
         "purpose": "Public Sports Live",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/Public-TV-Live-0.1.0-beta.5.zip",
+      "file": "modules/Public-TV-Live-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Live TV",
         "purpose": "Public TV Live",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/Raptor-1.2.2.zip",
+      "file": "modules/Raptor-1.2.3.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Raptor 2160p",
@@ -255,33 +255,33 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/Shahiid-2.1.3-beta.5.zip",
+      "file": "modules/Shahiid-2.1.3-beta.6.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Shahiid Anime 480p",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/ToonTales-4.0.0-beta.1.zip",
+      "file": "modules/ToonTales-4.0.0-beta.2.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "ToonTales 480p",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/Tubi-1.2.1.zip",
+      "file": "modules/Tubi-1.2.2.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Tubi 1080p",
@@ -289,33 +289,33 @@
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
       ]
     },
     {
-      "file": "modules/World-TV-Live-0.1.0-beta.5.zip",
+      "file": "modules/World-TV-Live-0.1.0-beta.6.zip",
       "presentation": {
         "category": "Live TV",
         "purpose": "World TV Live",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ]
     },
     {
-      "file": "modules/X-Stream-1.3.5-beta.6.zip",
+      "file": "modules/X-Stream-1.3.5-beta.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "X-Stream 1080p",
         "language": "English"
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ]
     },
     {
-      "file": "modules/YASTREAM-1.0.0.zip",
+      "file": "modules/YASTREAM-1.0.1.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Yastream 480p",
@@ -326,7 +326,7 @@
         ]
       },
       "changelog": [
-        "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+        "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
       ]
     }
   ]

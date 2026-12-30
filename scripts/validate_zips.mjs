@@ -19,20 +19,15 @@ for (const dir of fs.readdirSync(path.join(root, 'mods'))) {
   const mjPath = path.join(modDir, 'module.json');
   if (!fs.existsSync(idxPath) || !fs.existsSync(mjPath)) continue;
   const mj = JSON.parse(fs.readFileSync(mjPath, 'utf8'));
-  const repoIds = new Set(repo.modules.map(m=>m.moduleId));
-  if (!repoIds.has(mj.id)) { continue; }  // skip mods not shipped
-  const ver = mj.moduleVersion || mj.version;
-  const baseName = (mj.name || dir).replace(/ /g, '-').replace(/-+$/, '');
-  // find zip in modules/ containing this module id
-  const zips = fs.readdirSync(path.join(root, 'modules')).filter(f => f.endsWith('.zip'));
-  let found = null;
-  for (const z of zips) {
-    const zp = path.join(root, 'modules', z);
-    const manifest = JSON.parse(zipRead(zp, 'module.json') || 'null' || '{}');
-    if (manifest && (manifest.id === mj.id)) { found = z; break; }
+  const repoEntry = repo.modules.find(m=>m.moduleId === mj.id);
+  if (!repoEntry) { continue; }  // skip mods not shipped
+  const found = path.basename(repoEntry.packagePath);
+  const zp = path.join(root, repoEntry.packagePath);
+  if (!fs.existsSync(zp)) { console.error('NO ZIP for mod', dir, repoEntry.packagePath); ok = false; continue; }
+  // manifest version must match repository.json version
+  if ((mj.moduleVersion || mj.version) !== repoEntry.version) {
+    console.error('VERSION MISMATCH', dir, mj.moduleVersion || mj.version, repoEntry.version); ok = false;
   }
-  if (!found) { console.error('NO ZIP for mod', dir, mj.id); ok = false; continue; }
-  const zp = path.join(root, 'modules', found);
   const zIdx = zipRead(zp, 'index.js');
   const zMj = zipRead(zp, 'module.json');
   const localIdx = fs.readFileSync(idxPath, 'utf8');

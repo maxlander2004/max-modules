@@ -3,7 +3,7 @@
   "name": "Public TV Live",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "0.1.0-beta.5",
+  "moduleVersion": "0.1.0-beta.6",
   "moduleFamilyId": "public_tv_live_v1",
   "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
   "moduleIdentityNumber": 113,

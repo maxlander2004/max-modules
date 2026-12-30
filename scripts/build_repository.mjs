@@ -21,8 +21,55 @@ const MIN_APP_VERSION = '9.0.112';
 const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 
 // Short notes on known problems per module (DRM, region block, unstable chains).
+const MODULE_STATUS = {
+  'alpha-movies': 'degraded',
+  'meowtv-v1': 'degraded',
+  'moviedb-wiki-v1': 'degraded',
+  'plaviohd-v1': 'degraded',
+  'raptor-v1': 'degraded',
+  'shahiid-v1': 'degraded',
+  'tubi-v1': 'degraded',
+  'yastream-v1': 'degraded',
+};
+
 const MODULE_NOTES = {
+  'alpha-movies': 'Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message.',
+  'meowtv-v1': 'Some TMDB titles have no stream on MeowTV.',
+  'moviedb-wiki-v1': 'Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback.',
+  'plaviohd-v1': 'Stream hosts return 401/403 from some cloud IPs; returns a clear busy message.',
+  'raptor-v1': 'Some titles are blocked by the stream host from cloud IPs; returns a clear busy message.',
+  'shahiid-v1': 'Some home cards are landing pages with no episodes; series pages play.',
+  'tubi-v1': 'Some Tubi titles list no video for the current region.',
+  'yastream-v1': 'Asian-drama-only catalogue; backend search only covers the first catalogue page.',
   default: 'No known issues reported.',
+};
+
+const CHANGELOGS = {
+  'alpha-movies': ['Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message.'],
+  'anikoto-v4': ['Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'anime-sama-v1': ['Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeav1-v1': ['Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeheaven-v2-1': ['Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeworld-v1': ['Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dw-live-v1': ['Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'documentaryarea-v1': ['Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dramacool-v1': ['Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dramafun-v3': ['Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'justanime-v1': ['Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'meowtv-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'moviedb-wiki-v1': ['Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'moviezz-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'movy-v1': ['Updated to upstream 0.1.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'plaviohd-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'public-sports-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'public-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'raptor-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'shahiid-v1': ['Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'toontales-v1': ['Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'tubi-v1': ['Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization.'],
+  'world-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'xstream-v1': ['Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'yastream-v1': ['Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
 };
 
 // Modules included in the repository. Zips are unmodified files from the
@@ -32,7 +79,7 @@ const MODULE_NOTES = {
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    "zip": "Alpha-Movies-0.2.0-beta.5.zip",
+    "zip": "Alpha-Movies-0.2.0-beta.6.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Alpha Movies 2160p",
@@ -43,7 +90,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AniKoto-5.0.6-beta.4.zip",
+    "zip": "AniKoto-5.0.6-beta.5.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Anikoto 1080p",
@@ -54,7 +101,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Anime-Sama-1.1.4.zip",
+    "zip": "Anime-Sama-1.1.5.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "Anime-Sama 1080p",
@@ -65,7 +112,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeAV1-1.3.0-beta.9.zip",
+    "zip": "AnimeAV1-1.3.0-beta.10.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeAV1 720p",
@@ -76,7 +123,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeHeaven-4.1.1-beta.1.zip",
+    "zip": "AnimeHeaven-4.1.1-beta.2.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeHeaven 720p",
@@ -87,7 +134,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeWorld-1.0.0-beta.2.zip",
+    "zip": "AnimeWorld-1.0.0-beta.3.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeWorld 480p",
@@ -98,7 +145,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DW-Live-0.1.0-beta.4.zip",
+    "zip": "DW-Live-0.1.0-beta.5.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "DW Live",
@@ -109,7 +156,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DocumentaryArea-1.0.0-beta.2.zip",
+    "zip": "DocumentaryArea-1.0.0-beta.3.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DocumentaryArea 720p",
@@ -120,7 +167,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DramaCool-1.0.5-beta.1.zip",
+    "zip": "DramaCool-1.0.5-beta.2.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DramaCool 1080p",
@@ -131,7 +178,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DramaFun-4.0.2.zip",
+    "zip": "DramaFun-4.0.3.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DramaFun 480p",
@@ -142,7 +189,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "JustAnime-1.0.2.zip",
+    "zip": "JustAnime-1.0.3.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "JustAnime 1080p",
@@ -153,7 +200,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MeowTV-1.1.3.zip",
+    "zip": "MeowTV-1.1.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MeowTV 720p",
@@ -164,7 +211,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MovieDB-0.1.0-beta.27.zip",
+    "zip": "MovieDB-0.1.0-beta.28.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MovieDB 2160p",
@@ -175,7 +222,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Moviezz-1.2.3.zip",
+    "zip": "Moviezz-1.2.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Moviezz 2160p",
@@ -186,7 +233,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Movy-0.1.0-beta.8.zip",
+    "zip": "Movy-0.1.0-beta.10.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Movy 1080p",
@@ -197,7 +244,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "PlavioHD-1.2.1.zip",
+    "zip": "PlavioHD-1.2.2.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "PlavioHD 2160p",
@@ -208,7 +255,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Public-Sports-Live-0.1.0-beta.5.zip",
+    "zip": "Public-Sports-Live-0.1.0-beta.6.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "Public Sports Live",
@@ -219,7 +266,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Public-TV-Live-0.1.0-beta.5.zip",
+    "zip": "Public-TV-Live-0.1.0-beta.6.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "Public TV Live",
@@ -230,7 +277,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Raptor-1.2.2.zip",
+    "zip": "Raptor-1.2.3.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Raptor 2160p",
@@ -241,7 +288,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Shahiid-2.1.3-beta.5.zip",
+    "zip": "Shahiid-2.1.3-beta.6.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "Shahiid Anime 480p",
@@ -252,7 +299,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "ToonTales-4.0.0-beta.1.zip",
+    "zip": "ToonTales-4.0.0-beta.2.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "ToonTales 480p",
@@ -263,7 +310,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Tubi-1.2.1.zip",
+    "zip": "Tubi-1.2.2.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Tubi 1080p",
@@ -274,7 +321,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "World-TV-Live-0.1.0-beta.5.zip",
+    "zip": "World-TV-Live-0.1.0-beta.6.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "World TV Live",
@@ -285,7 +332,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "X-Stream-1.3.5-beta.6.zip",
+    "zip": "X-Stream-1.3.5-beta.8.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "X-Stream 1080p",
@@ -296,7 +343,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "YASTREAM-1.0.0.zip",
+    "zip": "YASTREAM-1.0.1.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Yastream 480p",
@@ -362,12 +409,13 @@ const modules = MODULES.map((item) => {
   const entryPresentation = Object.fromEntries(
     presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]]),
   );
+  const changelog = CHANGELOGS[moduleId] || item.changelog;
 
   return {
     file: packagePath,
     presentation: entryPresentation,
     ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
-    changelog: item.changelog,
+    changelog,
     release: {
       moduleId,
       ...(text(manifest.name) ? { name: text(manifest.name) } : {}),
@@ -381,10 +429,10 @@ const modules = MODULES.map((item) => {
       packagePath,
       sha256: digest,
       publishedAtMs,
-      changelog: item.changelog,
+      changelog,
       ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
       presentation: entryPresentation,
-      status: 'healthy',
+      status: MODULE_STATUS[moduleId] || 'healthy',
       lastChecked: publishedAtMs,
       notes: MODULE_NOTES[moduleId] || 'No known issues reported.',
     },

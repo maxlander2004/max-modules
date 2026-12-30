@@ -3,7 +3,7 @@
   "name": "DramaCool 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.0.5-beta.1",
+  "moduleVersion": "1.0.5-beta.2",
   "moduleFamilyId": "dramacool_v1",
   "moduleIdentity": "SP-VID-066-DRAMACOOL",
   "moduleIdentityNumber": 66,
@@ -43,5 +43,5 @@
       "Referer": "https://dramacool9.com.ro/"
     }
   },
-  "version": "1.0.5-beta.1"
+  "version": "1.0.5-beta.2"
 }
