@@ -1,0 +1,17 @@
+{
+ "tag": "plex-drm",
+ "id": "plexfree-v1",
+ "name": "Plex Free",
+ "version": "1.0.0",
+ "mode": "movie",
+ "q": "Apocalypse Now",
+ "at": 1798358983443,
+ "sources": [],
+ "search": 15,
+ "pick": "Apocalypse Now (1979)",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Movie",
+ "streamErr": "DRM-protected on Plex (Widevine). It cannot play here.",
+ "declared": []
+}

@@ -1,0 +1,40 @@
+{
+ "movie": {
+  "english": {
+   "s": "english",
+   "url": "https://img1.hscow.com/hls_mps/210544560/720/index_287.m3u8?Expires=1798352573&KeyName=Signature&Signature=4dOEdtL0AvZqgucLGeMNxwstRYwzkCE9Ru-BPUeajO082oFzPxRDx3LwDGCThyG0JwRUPFsl4x_wL249KKYtAg==",
+   "lang": "English",
+   "raw": "{\"language\":\"English\",\"url\":\"https://img1.hscow.com/hls_mps/210544560/720/index_287.m3u8?Expires=1798352573&KeyName=Signature&Signature=4dOEdtL0AvZqgucLGeMNxwstRYwzkCE9Ru-BPUeajO082oFzPxRDx3LwDGCThyG0JwRUPFsl4x_wL249KKYtAg==\",\"headers\":{}}"
+  },
+  "acme": {
+   "s": "acme",
+   "url": "https://i-arch-400.shedv455ess.com/stream2/i-arch-400/151d9f08ffa13d8b12fe177f959e40e7/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT25kaZJTTyk1MZRlWq5EVZBjWqh2aOR1a45EVnRTTXlENap2Y550RFVzTXVUP:1798339610:93.159.20.215:b54eefcd8a34a3ce0a78fe760acd2521c032d48a7b49ed5c25895189a1735119:=8EVNVXTUVVNMpWS3xkaJhnTR1TP/index.m3u8",
+   "lang": "Hindi",
+   "raw": "{\"language\":\"Hindi\",\"url\":\"https://i-arch-400.shedv455ess.com/stream2/i-arch-400/151d9f08ffa13d8b12fe177f959e40e7/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT25kaZJTTyk1MZRlWq5EVZBjWqh2aOR1a45EVnRTTXlENap2Y550RFVzTXVUP:1798339610:93.159.20.215:b54eefcd8a34a3ce"
+  },
+  "dcloud": {
+   "s": "dcloud",
+   "url": "https://cdn2.ngcloud.app/movie/qNuYXXIEkW27JrV-addxp9dVroE7uLGrXkWcpzFmuj0.ninCwFeJ/bigtits.m3u8",
+   "lang": "Auto",
+   "raw": "{\"language\":\"Auto\",\"url\":\"https://cdn2.ngcloud.app/movie/qNuYXXIEkW27JrV-addxp9dVroE7uLGrXkWcpzFmuj0.ninCwFeJ/bigtits.m3u8\",\"headers\":{}}"
+  },
+  "tik": {
+   "s": "tik",
+   "err": 404
+  }
+ },
+ "tv": {
+  "english": {
+   "s": "english",
+   "url": "https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/720/index_287.m3u8?Expires=1798353557&KeyName=Signature&Signature=UgfixdGtmU6cOGUzKPMwLuhKT4nkv98t38hXLelx-OQxsoOzTjoWW2qJapv5rQVhyk1xgqhd6uN73_3ZMon1Cg==",
+   "lang": "English",
+   "raw": "{\"language\":\"English\",\"url\":\"https://img1.hscow.com/hls_mps/57ba6bd962339881cd96be7ca2b42efec15f8b8e/720/index_287.m3u8?Expires=1798353557&KeyName=Signature&Signature=UgfixdGtmU6cOGUzKPMwLuhKT4nkv98t38hXLelx-OQxsoOzTjoWW2qJapv5rQVhyk1xgqhd6uN73_3ZMon1Cg==\",\"headers\":{}}"
+  },
+  "acme": {
+   "s": "acme",
+   "url": "https://i-arch-400.shedv455ess.com/stream2/i-arch-400/adca5e8cc9244820b0b64c8456dc8ed1/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT2pFVJdnWEVkMOpmSplleCpWWXVFMa1mSqllaJdnWEpEaadUR610RGtmWXVUP:1798341957:184.180.141.135:7babe8511efca1e23cc28a96d1783fd5c26934c3d6b98dc909df6ab80edd82b4:=0EVnBDTqVENNNEN45ERFVXTU1UM/index.m3u8",
+   "lang": "Hindi",
+   "raw": "{\"language\":\"Hindi\",\"url\":\"https://i-arch-400.shedv455ess.com/stream2/i-arch-400/adca5e8cc9244820b0b64c8456dc8ed1/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT2pFVJdnWEVkMOpmSplleCpWWXVFMa1mSqllaJdnWEpEaadUR610RGtmWXVUP:1798341957:184.180.141.135:7babe8511efca1"
+  }
+ }
+}

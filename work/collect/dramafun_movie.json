@@ -1,0 +1,77 @@
+{
+ "tag": "dramafun_movie",
+ "id": "dramafun-v3",
+ "name": "DramaFun",
+ "version": "4.0.2",
+ "mode": "movie",
+ "q": "Matrix",
+ "at": 1798341162430,
+ "sources": [
+  {
+   "label": "",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://vsped-store4-lwa.cdnz.quest/hls2/04/00120/oic80k8emk30_,l,n,.urlset/master.m3u8?t=UweK2ZwItWkxrlgGwcxeszPOv9a-fpnV23LX2eujSIo&s=1798341163&e=43200&v=201743&i=0.0&sp=0",
+   "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Referer": "https://www.vidspeed.org/",
+    "Origin": "https://www.vidspeed.org"
+   },
+   "streamType": "hls",
+   "host": "vsped-store4-lwa.cdnz.quest",
+   "kind": "hls-master",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 1099,
+   "variants": [
+    {
+     "height": 320,
+     "bw": "283412",
+     "res": "RESOLUTION=768x320"
+    },
+    {
+     "height": 480,
+     "bw": "663908",
+     "res": "RESOLUTION=1152x480"
+    }
+   ],
+   "topVariant": {
+    "height": 480,
+    "status": 200,
+    "ctype": "application/vnd.apple.mpegurl",
+    "isM3u": true,
+    "segments": 86,
+    "acceptRanges": "",
+    "rangeStatus": 200
+   },
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "i",
+    "sp"
+   ],
+   "tokenTime": 1798341163,
+   "expiresInSec": -3
+  }
+ ],
+ "search": 4,
+ "pick": "Ver Matrix 1999 completa online en español latino",
+ "details": true,
+ "episodes": 0,
+ "epPick": "(direct movie)",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "",
+   "quality": "",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

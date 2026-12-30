@@ -1,0 +1,52 @@
+{
+  "id": "documentaryarea-v1",
+  "name": "Documentary Area",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0-beta.2",
+  "version": "1.0.0-beta.2",
+  "moduleFamilyId": "documentaryarea_v1",
+  "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
+  "moduleIdentityNumber": 288,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Free documentaries from Documentary Area: around 2,800 titles across history, nature, science, crime and more, in SD with English and Spanish subtitles where the site provides them.",
+  "presentation": {
+    "category": "Documentaries",
+    "purpose": "Documentaries",
+    "recommended": false,
+    "language": "English",
+    "languages": ["sub"],
+    "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/documentaryarea.png"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://www.documentaryarea.com",
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "presentation": {
+      "category": "Documentaries",
+      "purpose": "Documentaries",
+      "recommended": false,
+      "language": "English",
+      "languages": ["sub"],
+      "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/documentaryarea.png"
+    },
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2097152,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "Referer": "https://www.documentaryarea.com/"
+    }
+  }
+}

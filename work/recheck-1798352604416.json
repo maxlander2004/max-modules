@@ -1,0 +1,42 @@
+[
+ {
+  "tag": "meow-movie",
+  "module": "MeowTV",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/232288",
+  "alive": true,
+  "minsSinceFirst": "13.3",
+  "exp": {
+   "params": [
+    "Expires",
+    "KeyName",
+    "Signature"
+   ]
+  }
+ },
+ {
+  "tag": "meow-tv",
+  "module": "MeowTV",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/100266",
+  "alive": true,
+  "minsSinceFirst": "13.0",
+  "exp": {
+   "params": [
+    "Expires",
+    "KeyName",
+    "Signature"
+   ]
+  }
+ }
+]

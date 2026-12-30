@@ -1,0 +1,85 @@
+{
+ "tag": "xstream_tv",
+ "id": "xstream-v1",
+ "name": "X-Stream",
+ "version": "1.3.5-beta.6",
+ "mode": "tv",
+ "q": "Breaking Bad",
+ "at": 1798341036387,
+ "sources": [
+  {
+   "label": "1080p",
+   "declaredQuality": null,
+   "height": 1080,
+   "quality": 1080,
+   "url": "https://moon.goldenkite.top/vd/ZVQwNjVpX1NpaU03c19ZRmdlenN0dzpDYmRtcXVwemhTRklWZGNtS1ZuVDhCb2FfbDlWVDdGLVRnaTdYT05STlNB/index-s1080p-v1-a1.m3u8?s=s1.1798362639.4.PuRXhCrjDw8gJNPoaT0RSG",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+    "Origin": "https://www.movy.sx",
+    "Referer": "https://www.movy.sx/"
+   },
+   "streamType": "hls",
+   "host": "moon.goldenkite.top",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 4520,
+   "params": [
+    "s"
+   ],
+   "tokenTime": 1798362639,
+   "expiresInSec": 21596
+  },
+  {
+   "label": "720p",
+   "declaredQuality": null,
+   "height": 720,
+   "quality": 720,
+   "url": "https://moon.goldenkite.top/vd/ZVQwNjVpX1NpaU03c19ZRmdlenN0dzpDYmRtcXVwemhTRklWZGNtS1ZuVDhCb2FfbDlWVDdGLVRnaTdYT05STlNB/index-s720p-v1-a1.m3u8?s=s1.1798362639.4.PuRXhCrjDw8gJNPoaT0RSG",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+    "Origin": "https://www.movy.sx",
+    "Referer": "https://www.movy.sx/"
+   },
+   "streamType": "hls",
+   "host": "moon.goldenkite.top",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 4510,
+   "params": [
+    "s"
+   ],
+   "tokenTime": 1798362639,
+   "expiresInSec": 21595
+  }
+ ],
+ "search": 15,
+ "pick": "Breaking Bad",
+ "details": true,
+ "episodes": 62,
+ "epPick": "S1E1 - Pilot",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "1080p",
+   "quality": "",
+   "height": 1080,
+   "type": "hls"
+  },
+  {
+   "i": 1,
+   "label": "720p",
+   "quality": "",
+   "height": 720,
+   "type": "hls"
+  }
+ ]
+}

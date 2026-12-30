@@ -1,0 +1,64 @@
+{
+ "tag": "anime_justanime",
+ "id": "justanime-v1",
+ "name": "JustAnime",
+ "version": "1.0.2",
+ "mode": "tv",
+ "q": "one piece",
+ "at": 1798342874355,
+ "sources": [
+  {
+   "label": "auto",
+   "declaredQuality": "auto",
+   "height": null,
+   "quality": null,
+   "url": "https://fetch1.nexabloom.top/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/master.m3u8?token=MTgwMDY1MjkwNnxmODk5MTM5ZGY1ZTEwNTkzOTY0MzE0MTVlNzcwYzZkZC82MWI4NzE4NmFiMjYwZDA1MDAzNDI3ZTE2Y2NmNTY1Nw.abSrr-FpouSegMf-XRXcWRZHzx8LC-EePg30xTg_4rQ",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://megaplay.buzz/"
+   },
+   "streamType": "",
+   "host": "fetch1.nexabloom.top",
+   "kind": "hls-master",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 257,
+   "variants": [
+    {
+     "height": 1080,
+     "bw": "1201097",
+     "res": "RESOLUTION=1440x1080"
+    }
+   ],
+   "topVariant": {
+    "height": 1080,
+    "status": 200,
+    "ctype": "application/vnd.apple.mpegurl",
+    "isM3u": true,
+    "segments": 0,
+    "acceptRanges": "",
+    "rangeStatus": 200
+   },
+   "params": [
+    "token"
+   ]
+  }
+ ],
+ "search": 24,
+ "pick": "ONE PIECE",
+ "details": true,
+ "episodes": 1180,
+ "epPick": "S1E1: I'm Luffy! The Man Who Will Become the Pirate King!",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "auto",
+   "quality": "auto",
+   "height": null,
+   "type": ""
+  }
+ ]
+}

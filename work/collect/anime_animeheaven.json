@@ -1,0 +1,50 @@
+{
+ "tag": "anime_animeheaven",
+ "id": "animeheaven-v2-1",
+ "name": "AnimeHeaven",
+ "version": "4.1.1-beta.1",
+ "mode": "tv",
+ "q": "one piece",
+ "at": 1798342883106,
+ "sources": [
+  {
+   "label": "",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://cx.animeheaven.me/video.mp4?1455db037f49cc515027fa5a1f6a9aab&195a8e93a9171704cab01e5c8e847635",
+   "headers": {
+    "Referer": "https://animeheaven.me/",
+    "Origin": "https://animeheaven.me",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+   },
+   "streamType": "mp4",
+   "host": "cx.animeheaven.me",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "bytes",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/179874827",
+   "rangeBytes": 1183,
+   "params": [
+    "1455db037f49cc515027fa5a1f6a9aab",
+    "195a8e93a9171704cab01e5c8e847635"
+   ]
+  }
+ ],
+ "search": 4,
+ "pick": "One Piece",
+ "details": true,
+ "episodes": 292,
+ "epPick": "",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "",
+   "quality": "",
+   "height": null,
+   "type": "mp4"
+  }
+ ]
+}

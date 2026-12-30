@@ -1,0 +1,254 @@
+[
+ {
+  "tag": "tubi-movie",
+  "module": "Tubi",
+  "label": "720p · 2584 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/102244",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-movie",
+  "module": "Tubi",
+  "label": "576p · 1970 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/101878",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-movie",
+  "module": "Tubi",
+  "label": "480p · 1357 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/101838",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-movie",
+  "module": "Tubi",
+  "label": "360p · 600 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/101383",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "1080p · 2558 kbps · HEVC",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84982",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "720p · 1689 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84659",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "720p · 1277 kbps · HEVC",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84559",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "576p · 1346 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84565",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "576p · 1084 kbps · HEVC",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84536",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "480p · 1056 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84537",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "480p · 924 kbps · HEVC",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84537",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "360p · 584 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84514",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "360p · 471 kbps · HEVC",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/84426",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ },
+ {
+  "tag": "tubi-tv",
+  "module": "Tubi",
+  "label": "240p · 286 kbps · H.264",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/83972",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "token"
+   ]
+  }
+ }
+]

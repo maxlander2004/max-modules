@@ -1,0 +1,39 @@
+DONE AniPM-0.1.0-beta.11.zip | {"search":0} | streamErr:  | err:  | ms: 414 | first: 
+DONE Anikage-1.1.3.zip | {} | streamErr:  | err: Anikage: request failed (HTTP 403) for https://anikage.cc/api/media/anime/browse?q=One%20Piece | ms: 414 | first: 
+DONE Miruro-4.1.3-beta.8.zip | {"search":24,"details":true,"episodes":0} | streamErr:  | err:  | ms: 914 | first: 
+DONE Synthetiq-Anime-1.0.5-beta.12.zip | {"search":20,"details":true,"episodes":1180,"stream":0} | streamErr: {
+  message: 'Synthetiq Anime has no playable stream for this episode yet.'
+} | err:  | ms: 1467 | first: 
+DONE Synthetiq-Movies-1.2.5.zip | {"search":1,"details":true,"episodes":1,"stream":0} | streamErr: { message: 'No verified video source is available right now.' } | err:  | ms: 1769 | first: 
+DONE 10_miruro_v3.0.15.zip | {"search":12,"details":true} | streamErr:  | err: MIRURO_ERROR_V9: _secureGet Error: Miruro secure pipe failed: HTTP 403 | _secureGet Keys: [] | Keys: [] | ms: 813 | first: 
+DONE KickAssAnime-4.2.2.zip | {"search":0} | streamErr:  | err:  | ms: 1193 | first: 
+DONE Senshi-4.0.1-streaming-only.zip | {"search":0} | streamErr:  | err:  | ms: 403 | first: 
+DONE AnimeKai-4.0.0.zip | {"search":9,"details":true,"episodes":1181,"stream":0} | streamErr:  | err:  | ms: 3113 | first: 
+DONE ReAnime-1.0.6.zip | {"search":20,"details":true,"episodes":30} | streamErr:  | err: ReAnime: all streaming servers failed. Last error: ReAnime: FlixCloud embed payload marker not found | ms: 1925 | first: 
+DONE AnimeUnity-1.1.0-beta.5.zip | {"search":0} | streamErr:  | err:  | ms: 490 | first: 
+DONE An1me-1.1.3.zip | {"search":0} | streamErr:  | err:  | ms: 926 | first: 
+DONE FRAnime-1.1.0-beta.2.zip | {"search":0} | streamErr:  | err:  | ms: 976 | first: 
+DONE Latanime-1.0.4.zip | {"search":0} | streamErr:  | err:  | ms: 1266 | first: 
+DONE One-Pace-3.0.7.zip | {"search":1,"details":true} | streamErr:  | err: Request failed: https://onepace.net/en/watch (403) | ms: 291 | first: 
+DONE Dulo-4.0.14.zip | {"search":20,"details":true,"episodes":1180,"stream":0} | streamErr:  | err:  | ms: 3853 | first: 
+DONE Ev01-1.0.4.zip | {"search":0} | streamErr:  | err:  | ms: 1045 | first: 
+DONE Drama-Direct-0.1.0-beta.9.zip | {"search":12} | streamErr:  | err: Invalid episode response | ms: 1241 | first: 
+DONE Anime4up-1.0.0-beta.10.zip | {"search":14,"details":true,"episodes":94,"stream":0} | streamErr: {
+  message: 'Anime4up: no playable media. Trace: episode page → 200 | servers found: generic,generic,generic,generic,generic,generic | generic https://animee4up.com → 200 | generic https://animee4up.com → 404 | generic https://animee4up.com → 404 | generic https://animee4up.com → 404 | generic https://animee4up.com → 404 | generic https://animee4up.com → 404'
+} | err:  | ms: 6032 | first: 
+DONE OnlyFlix-0.1.0-beta.1.zip | {} | streamErr:  | err: OnlyFlix returned HTTP 403. | ms: 1240 | first: 
+DONE SerienStream-0.2.0-beta.3.zip | {"search":1,"details":true,"episodes":16} | streamErr:  | err: SERIENSTREAM_GATE_EXPIRED | ms: 3376 | first: 
+DONE STCine-1.1.1.zip | {"search":1,"details":true,"episodes":1,"stream":0} | streamErr:  | err:  | ms: 2590 | first: 
+DONE StreamingUnity-1.0.5-beta.5.zip | {"search":1,"details":true,"episodes":1,"stream":0} | streamErr: {
+  message: 'StreamingUnity has no playable Italian stream right now: VixSrc api HTTP 403'
+} | err:  | ms: 717 | first: 
+DONE MyFlixer-0.1.0.zip | {"search":1,"details":true,"episodes":1,"stream":0} | streamErr: {
+  message: 'MyFlixer has no playable stream for this title right now.'
+} | err:  | ms: 3315 | first: 
+DONE Kartoons-1.1.6.zip | {"search":0} | streamErr:  | err:  | ms: 941 | first: 
+DONE YFlix-1.1.3-beta.2.zip | {"search":1,"details":true,"episodes":1} | streamErr:  | err: No playable stream found for Spider-Man: Brand New Day | ms: 2039 | first: 
+DONE CimaClub-1.2.0.zip | {"search":0} | streamErr:  | err:  | ms: 890 | first: 
+DONE Mugiwara-1.1.0-beta.6.zip | {"search":2,"details":true,"episodes":1220,"stream":0} | streamErr: {
+  message: 'Mugiwara: no validated server available for this episode and language.'
+} | err:  | ms: 7878 | first: 
+DONE Aniworld-1.3.3.zip | {"search":3,"details":true,"episodes":893,"stream":0} | streamErr:  | err:  | ms: 45257 | first: 

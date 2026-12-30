@@ -1,0 +1,194 @@
+[
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "720p · 2184 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/38672",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "540p · 1891 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/38672",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "540p · 1392 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/38672",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "360p · 1093 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/38672",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "360p · 891 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/37753",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "270p · 643 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/37753",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "720p · 2187 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/18176",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "540p · 1889 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/17745",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "540p · 1391 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/17745",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "360p · 1091 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/17745",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "360p · 893 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/17745",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "270p · 644 kbps",
+  "kind": "hls-media",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "application/octet-stream",
+  "acceptRanges": "bytes",
+  "contentRange": "bytes 0-1023/17745",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ }
+]

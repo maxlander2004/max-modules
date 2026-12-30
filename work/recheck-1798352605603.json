@@ -1,0 +1,50 @@
+[
+ {
+  "tag": "ia-movie",
+  "module": "Internet Archive",
+  "label": "480p · H.264",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/575274912",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "ia-movie",
+  "module": "Internet Archive",
+  "label": "240p · MP4",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/401207987",
+  "alive": true,
+  "minsSinceFirst": "11.6",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "ia-tv",
+  "module": "Internet Archive",
+  "label": "240p · MP4",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/118544272",
+  "alive": true,
+  "minsSinceFirst": "11.5",
+  "exp": {
+   "params": []
+  }
+ }
+]

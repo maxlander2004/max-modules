@@ -1,0 +1,72 @@
+{
+ "tag": "dramafun_tv",
+ "id": "dramafun-v3",
+ "name": "DramaFun",
+ "version": "4.0.2",
+ "mode": "tv",
+ "q": "Rubí",
+ "at": 1798341166394,
+ "sources": [
+  {
+   "label": "",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://strm2.uqload.vc/hls2/04/02137/605ewn4i3h76_n/master.m3u8?t=5teVfU1k4x21U3HKw3XPbQVF4mcKf3XVYpQ9bl4tjuw&s=1798341167&e=14400&v=1317187&i=51.81&sp=0",
+   "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Referer": "https://uqload.co/",
+    "Origin": "https://uqload.co"
+   },
+   "streamType": "hls",
+   "host": "strm2.uqload.vc",
+   "kind": "hls-master",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 535,
+   "variants": [
+    {
+     "height": 360,
+     "bw": "489063",
+     "res": "RESOLUTION=640x360"
+    }
+   ],
+   "topVariant": {
+    "height": 360,
+    "status": 200,
+    "ctype": "application/vnd.apple.mpegurl",
+    "isM3u": true,
+    "segments": 91,
+    "acceptRanges": "",
+    "rangeStatus": 200
+   },
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "i",
+    "sp"
+   ],
+   "tokenTime": 1798341167,
+   "expiresInSec": -4
+  }
+ ],
+ "search": 2,
+ "pick": "Rubí 2020",
+ "details": true,
+ "episodes": 26,
+ "epPick": "Rubí 2020 Capítulo 1 Completo HD",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "",
+   "quality": "",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

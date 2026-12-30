@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const code = fs.readFileSync('nuvio/netmirror.js','utf8');
+const mod = { exports: {} };
+const ctx = { console, fetch: globalThis.fetch, URL, URLSearchParams, setTimeout, clearTimeout, AbortController, AbortSignal };
+const fn = new Function('module','exports','require', code + '\nreturn module.exports;');
+const e = fn(mod, mod.exports, () => ({}));
+console.log('exports', Object.keys(e));
+const gs = e.getStreams;
+const r = await gs(27205, 'movie');
+console.log('RESULT', JSON.stringify(r).slice(0,2000));

@@ -1155,13 +1155,15 @@ globalThis.__trioMedia = (() => {
     if (!cn) return false;
     if (cn !== en) {
       const ct = cn.split(' '); const et = en.split(' ');
-      const inter = ct.filter(t => et.includes(t)).length;
-      const sim = inter / Math.max(ct.length, et.length, 1);
-      if (sim < 0.9) return false;
+      const allExpectedPresent = et.every(function (t) { return ct.indexOf(t) >= 0; });
+      if (!allExpectedPresent) {
+        const inter = ct.filter(function (t) { return et.indexOf(t) >= 0; }).length;
+        const sim = inter / Math.max(et.length, 1);
+        if (sim < 0.9) return false;
+      }
+      // reject candidates with too many extra tokens (different version/season)
+      if (ct.length > et.length + 1) return false;
     }
-    const candAnim = /animat|anime|cartoon/i.test(String(candidate.title||'') + ' ' + String(candidate.description||''));
-    const expAnim = /animat|anime|cartoon/i.test(String(expected));
-    if (candAnim !== expAnim) return false;
     if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
     if (expectedYear && candidate.year) {
       const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
@@ -1170,4 +1172,14 @@ globalThis.__trioMedia = (() => {
     return true;
   }
 
+
+  // Wrap searchResults so wrong titles are filtered out (shared matcher).
+  if (typeof globalThis.searchResults === 'function') {
+    var __origSearchResults = globalThis.searchResults;
+    globalThis.searchResults = async function (q) {
+      var r = await __origSearchResults.apply(this, arguments);
+      if (q && Array.isArray(r)) r = r.filter(function (it) { return __titleMatch(it, q); });
+      return r;
+    };
+  }
 })();

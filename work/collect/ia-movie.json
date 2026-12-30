@@ -1,0 +1,75 @@
+{
+ "tag": "ia-movie",
+ "id": "internetarchive-v1",
+ "name": "Internet Archive",
+ "version": "1.0.0",
+ "mode": "movie",
+ "q": "His Girl Friday",
+ "at": 1798351912304,
+ "sources": [
+  {
+   "label": "480p · H.264",
+   "declaredQuality": "480p · H.264",
+   "height": 480,
+   "quality": 480,
+   "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://archive.org/",
+    "Accept": "video/mp4,video/*,*/*"
+   },
+   "streamType": "mp4",
+   "host": "archive.org",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/575274912",
+   "rangeBytes": 1178,
+   "params": []
+  },
+  {
+   "label": "240p · MP4",
+   "declaredQuality": "240p · MP4",
+   "height": 240,
+   "quality": 240,
+   "url": "https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://archive.org/",
+    "Accept": "video/mp4,video/*,*/*"
+   },
+   "streamType": "mp4",
+   "host": "archive.org",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/401207987",
+   "rangeBytes": 1228,
+   "params": []
+  }
+ ],
+ "search": 12,
+ "pick": "His Girl Friday (1940)",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Movie",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "480p · H.264",
+   "quality": "480p · H.264",
+   "height": 480,
+   "type": "mp4"
+  },
+  {
+   "i": 1,
+   "label": "240p · MP4",
+   "quality": "240p · MP4",
+   "height": 240,
+   "type": "mp4"
+  }
+ ]
+}

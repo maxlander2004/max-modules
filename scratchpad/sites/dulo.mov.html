@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://dulo.foo/">
+<noscript><meta http-equiv="refresh" content="0; url=https://dulo.foo/"></noscript>
+<title>Dulo has a new address</title>
+<style>
+	html, body { margin: 0; height: 100%; background: #0b0b10; color: #e8e8f0; font: 16px/1.5 system-ui, sans-serif; }
+	main { display: grid; place-items: center; height: 100%; text-align: center; padding: 0 16px; }
+	a { color: #c9b6ff; }
+</style>
+</head>
+<body>
+<main><p><strong>Dulo is now at dulo.foo.</strong><br>Taking you there with your watch history and settings&hellip;<br><a id="go" href="https://dulo.foo/">Continue to dulo.foo</a></p></main>
+<script>
+// Departure half of the move: what this browser saved for the old address (watch history, settings, lists, the page's
+// own cookies, and the sign-in) goes with the viewer, packed into the link after "#" (never sent to any server);
+// dulo.foo/move.html unpacks it. The sign-in cookie cannot be read by a page, so the server hands it over (/_move/session).
+(async () => {
+	const NEW = 'https://dulo.foo';
+	const to = location.pathname + location.search;
+	const plain = NEW + (to.startsWith('/') ? to : '/');
+	document.getElementById('go').href = plain;
+	const LIMIT = 1_500_000; // links stay under ~1.5 MB
+	const ONE_MAX = 300_000; // one oversized value (a custom ringtone, say) stays behind rather than blocking the rest
+	const cookies = {};
+	for (const part of document.cookie ? document.cookie.split('; ') : []) {
+		const i = part.indexOf('=');
+		const name = i < 0 ? part : part.slice(0, i);
+		if (name && name !== 'turnstile_token') cookies[name] = i < 0 ? '' : part.slice(i + 1);
+	}
+	const pack = async (obj) => {
+		const gz = await new Response(new Blob([JSON.stringify(obj)]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+		let bin = '';
+		const bytes = new Uint8Array(gz);
+		for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+		return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+	};
+	try {
+		const items = {};
+		for (let i = 0; i < localStorage.length; i += 1) {
+			const k = localStorage.key(i);
+			const v = k === null ? null : localStorage.getItem(k);
+			if (v !== null && v.length <= ONE_MAX) items[k] = v;
+		}
+		let session = '';
+		try {
+			const r = await fetch('/_move/session', { cache: 'no-store', credentials: 'same-origin' });
+			const t = (await r.text()).trim();
+			if (r.ok && /^[A-Za-z0-9_-]{43}$/.test(t)) session = t;
+		} catch { /* not signed in, or offline: nothing to hand over */ }
+		if (!Object.keys(items).length && !Object.keys(cookies).length && !session) return location.replace(plain);
+		const d = await pack({ v: 1, items, cookies, session });
+		if (d.length > LIMIT) return location.replace(plain);
+		location.replace(`${NEW}/move.html#d=${d}&to=${encodeURIComponent(to)}`);
+	} catch {
+		location.replace(plain);
+	}
+})();
+</script>
+</body>
+</html>

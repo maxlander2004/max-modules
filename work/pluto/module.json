@@ -1,0 +1,35 @@
+{
+  "id": "pluto-tv-live-v1",
+  "name": "Pluto TV Live",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0",
+  "version": "0.1.0",
+  "moduleFamilyId": "pluto_tv_live_v1",
+  "moduleIdentity": "SP-VID-117-PLUTO-TV-LIVE",
+  "moduleIdentityNumber": 117,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Free Pluto TV live channels from the official public channel list (api.pluto.tv). Stitched HLS streams, no login, no key, no DRM. Channel availability depends on region (US catalogue).",
+  "presentation": {
+    "category": "Live TV",
+    "purpose": "General",
+    "language": "English"
+  },
+  "config": {
+    "baseUrl": "https://api.pluto.tv",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "live_discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 120,
+      "maxResponseBytes": 2097152,
+      "timeoutMs": 20000,
+      "maxConcurrentRequests": 4
+    }
+  }
+}

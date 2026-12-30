@@ -1,0 +1,6 @@
+[
+ {"zip":"DW-Live-0.1.0-beta.4.zip","mode":"live","q":"DW"},
+ {"zip":"Public-TV-Live-0.1.0-beta.5.zip","mode":"live","q":"news"},
+ {"zip":"World-TV-Live-0.1.0-beta.5.zip","mode":"live","q":"news"},
+ {"zip":"Public-Sports-Live-0.1.0-beta.5.zip","mode":"live","q":"sport"}
+]

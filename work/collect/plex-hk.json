@@ -1,0 +1,88 @@
+{
+ "tag": "plex-hk",
+ "id": "plexfree-v1",
+ "name": "Plex Free",
+ "version": "1.0.0",
+ "mode": "tv",
+ "q": "Hell's Kitchen",
+ "at": 1798358967527,
+ "sources": [
+  {
+   "label": "Auto",
+   "declaredQuality": "Auto",
+   "height": null,
+   "quality": null,
+   "url": "https://vod.provider.plex.tv/library/parts/63b5ee070c3b7dbb05a4ecfb-hls.m3u8?X-Plex-Token=vHJDXGJzhZNE_VYrc98v",
+   "headers": {
+    "Accept": "*/*",
+    "X-Plex-Client-Identifier": "22a4a26f-e918-b0a6-e4c0-bc9e3bd672f0",
+    "X-Plex-Product": "Plex Web",
+    "X-Plex-Version": "4.145.1",
+    "X-Plex-Platform": "Chrome",
+    "X-Plex-Platform-Version": "131.0",
+    "X-Plex-Device": "Linux",
+    "X-Plex-Device-Name": "Chrome",
+    "X-Plex-Language": "en",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "X-Plex-Token": "vHJDXGJzhZNE_VYrc98v"
+   },
+   "streamType": "hls",
+   "host": "vod.provider.plex.tv",
+   "kind": "hls-master",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 1904,
+   "variants": [
+    {
+     "height": 480,
+     "bw": "1624905",
+     "res": "RESOLUTION=640x480"
+    },
+    {
+     "height": 360,
+     "bw": "659979",
+     "res": "RESOLUTION=480x360"
+    },
+    {
+     "height": 480,
+     "bw": "2475473",
+     "res": "RESOLUTION=640x480"
+    },
+    {
+     "height": 480,
+     "bw": "1118254",
+     "res": "RESOLUTION=640x480"
+    }
+   ],
+   "topVariant": {
+    "height": 480,
+    "status": 206,
+    "ctype": "application/octet-stream",
+    "isM3u": true,
+    "segments": 21,
+    "acceptRanges": "bytes",
+    "rangeStatus": 206
+   },
+   "params": [
+    "X-Plex-Token"
+   ]
+  }
+ ],
+ "search": 5,
+ "pick": "Hell's Kitchen (US) (2005)",
+ "details": true,
+ "episodes": 360,
+ "epPick": "Day 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "Auto",
+   "quality": "Auto",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

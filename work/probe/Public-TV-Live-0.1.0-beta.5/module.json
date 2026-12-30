@@ -1,0 +1,40 @@
+{
+  "id": "public-tv-live-v1",
+  "name": "Public TV Live",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0-beta.5",
+  "moduleFamilyId": "public_tv_live_v1",
+  "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
+  "moduleIdentityNumber": 113,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "A tested selection from the public IPTV catalogue. Only approved channels and routes are shown. Availability and regional restrictions depend on the broadcaster; no programme schedule or live-match guarantee.",
+  "presentation": {
+    "category": "Live TV",
+    "purpose": "General",
+    "language": "Multiple languages"
+  },
+  "config": {
+    "baseUrl": "https://iptv-org.github.io",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "live_discovery_v1": true
+    },
+    "liveCategories": [
+      "News",
+      "Sports",
+      "Documentary",
+      "Entertainment"
+    ],
+    "caps": {
+      "homeMaxResults": 30,
+      "maxResponseBytes": 4194304,
+      "timeoutMs": 25000,
+      "maxConcurrentRequests": 1
+    }
+  }
+}

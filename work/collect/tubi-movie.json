@@ -1,0 +1,143 @@
+{
+ "tag": "tubi-movie",
+ "id": "tubi-v1",
+ "name": "Tubi",
+ "version": "1.0.0",
+ "mode": "movie",
+ "q": "The 39 Steps",
+ "at": 1798351800786,
+ "sources": [
+  {
+   "label": "720p · 2584 kbps · H.264",
+   "declaredQuality": "720p · 2584 kbps · H.264",
+   "height": 720,
+   "quality": 720,
+   "url": "https://nc-fa2.tubi.video/44c29b88-b42b-4e6c-9d39-4db127d3b48f/7qur7jvo.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1mYTIudHViaS52aWRlbyIsImV4cCI6MTc5ODkyMDAwMCwibWVkaWFfc2lnIjo5NTUwNjA1fQ.smLzjHTiAlXT8U-_U2hOigOPL5qYIv5cBV9BJI6TE70",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://tubitv.com/",
+    "Origin": "https://tubitv.com",
+    "Accept": "*/*"
+   },
+   "streamType": "hls",
+   "host": "nc-fa2.tubi.video",
+   "kind": "hls-media",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "bytes",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/102244",
+   "rangeBytes": 1024,
+   "params": [
+    "token"
+   ]
+  },
+  {
+   "label": "576p · 1970 kbps · H.264",
+   "declaredQuality": "576p · 1970 kbps · H.264",
+   "height": 576,
+   "quality": 576,
+   "url": "https://nc-fa2.tubi.video/44c29b88-b42b-4e6c-9d39-4db127d3b48f/q89lx97l.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1mYTIudHViaS52aWRlbyIsImV4cCI6MTc5ODkyMDAwMCwibWVkaWFfc2lnIjo5NTUwNjA1fQ.smLzjHTiAlXT8U-_U2hOigOPL5qYIv5cBV9BJI6TE70",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://tubitv.com/",
+    "Origin": "https://tubitv.com",
+    "Accept": "*/*"
+   },
+   "streamType": "hls",
+   "host": "nc-fa2.tubi.video",
+   "kind": "hls-media",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "bytes",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/101878",
+   "rangeBytes": 1024,
+   "params": [
+    "token"
+   ]
+  },
+  {
+   "label": "480p · 1357 kbps · H.264",
+   "declaredQuality": "480p · 1357 kbps · H.264",
+   "height": 480,
+   "quality": 480,
+   "url": "https://nc-fa2.tubi.video/44c29b88-b42b-4e6c-9d39-4db127d3b48f/uiqij2jw.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1mYTIudHViaS52aWRlbyIsImV4cCI6MTc5ODkyMDAwMCwibWVkaWFfc2lnIjo5NTUwNjA1fQ.smLzjHTiAlXT8U-_U2hOigOPL5qYIv5cBV9BJI6TE70",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://tubitv.com/",
+    "Origin": "https://tubitv.com",
+    "Accept": "*/*"
+   },
+   "streamType": "hls",
+   "host": "nc-fa2.tubi.video",
+   "kind": "hls-media",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "bytes",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/101838",
+   "rangeBytes": 1024,
+   "params": [
+    "token"
+   ]
+  },
+  {
+   "label": "360p · 600 kbps · H.264",
+   "declaredQuality": "360p · 600 kbps · H.264",
+   "height": 360,
+   "quality": 360,
+   "url": "https://nc-fa2.tubi.video/44c29b88-b42b-4e6c-9d39-4db127d3b48f/ug0u7a8p.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1mYTIudHViaS52aWRlbyIsImV4cCI6MTc5ODkyMDAwMCwibWVkaWFfc2lnIjo5NTUwNjA1fQ.smLzjHTiAlXT8U-_U2hOigOPL5qYIv5cBV9BJI6TE70",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://tubitv.com/",
+    "Origin": "https://tubitv.com",
+    "Accept": "*/*"
+   },
+   "streamType": "hls",
+   "host": "nc-fa2.tubi.video",
+   "kind": "hls-media",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "bytes",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/101383",
+   "rangeBytes": 1024,
+   "params": [
+    "token"
+   ]
+  }
+ ],
+ "search": 10,
+ "pick": "The 39 Steps (1935)",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Movie",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "720p · 2584 kbps · H.264",
+   "quality": "720p · 2584 kbps · H.264",
+   "height": 720,
+   "type": "hls"
+  },
+  {
+   "i": 1,
+   "label": "576p · 1970 kbps · H.264",
+   "quality": "576p · 1970 kbps · H.264",
+   "height": 576,
+   "type": "hls"
+  },
+  {
+   "i": 2,
+   "label": "480p · 1357 kbps · H.264",
+   "quality": "480p · 1357 kbps · H.264",
+   "height": 480,
+   "type": "hls"
+  },
+  {
+   "i": 3,
+   "label": "360p · 600 kbps · H.264",
+   "quality": "360p · 600 kbps · H.264",
+   "height": 360,
+   "type": "hls"
+  }
+ ]
+}

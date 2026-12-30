@@ -1,0 +1,25 @@
+const fs=require('fs'),vm=require('vm');
+const code=fs.readFileSync('/tmp/pubzip/plexfree/index.js','utf8');
+const sb={console:{log:()=>{},warn:()=>{},error:()=>{}},fetch:globalThis.fetch,URL,URLSearchParams,TextEncoder,TextDecoder,atob,btoa,setTimeout,clearTimeout};
+sb.globalThis=sb;sb.self=sb;const ctx=vm.createContext(sb);vm.runInContext(code,ctx,{timeout:8000});
+(async()=>{
+  const sr=await ctx.searchResults('Life, Animated');
+  const su=await ctx.extractStreamUrl(sr[0].id);
+  const master=su.url;
+  const mr=await fetch(master,{headers:su.headers});
+  console.log('master',mr.status);
+  const mt=await mr.text();
+  const vline=mt.split('\n').find(l=>/^https?:\/\/.*\.m3u8/i.test(l.trim()));
+  console.log('variant playlist url present:',!!vline);
+  const vr=await fetch(vline.trim());
+  const vt=await vr.text();
+  const segRel=vt.split('\n').map(s=>s.trim()).find(l=>l&&!l.startsWith('#')&&/\.m4s|\.ts/i.test(l));
+  const base=vline.trim().replace(/[^/]*$/,'');
+  const seg=/^https?:\/\//.test(segRel)?segRel:(base+segRel);
+  console.log('segment url present:',!!seg, seg && seg.slice(0,80));
+  const sr2=await fetch(seg,{headers:{Range:'bytes=0-99'}});
+  console.log('segment Range status:',sr2.status,'Content-Range:',sr2.headers.get('content-range'),'Accept-Ranges:',sr2.headers.get('accept-ranges'));
+  await sr2.arrayBuffer();
+  const su2=await ctx.extractStreamUrl(sr[0].id);
+  console.log('fresh url minted (token differs):', su.url.split('X-Plex-Token=')[1] !== su2.url.split('X-Plex-Token=')[1]);
+})();

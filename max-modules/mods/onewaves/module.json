@@ -1,0 +1,43 @@
+{
+  "id": "onewaves-v1",
+  "name": "1Waves",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.1",
+  "version": "1.1.1",
+  "moduleFamilyId": "onewaves_v1",
+  "moduleIdentity": "SP-VID-082-ONEWAVES",
+  "moduleIdentityNumber": 82,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from 1Waves (1waves.gd, vidy.st player). Catalogue from TMDB; streams are HLS from moon.goldenkite.top with multiple qualities.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://1waves.gd",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://vidy.st/",
+      "Origin": "https://vidy.st"
+    }
+  }
+}

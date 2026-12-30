@@ -1,0 +1,15 @@
+HTTP/2 401 
+content-type: text/plain; charset=utf-8
+content-length: 12
+server: nginx/1.29.8
+date: Sun, 27 Dec 2026 04:38:59 GMT
+x-envoy-decorator-operation: titan-manifest-server-istio.production-titan.svc.cluster.local:8800/*
+cache-control: max-age=0, private, must-revalidate
+x-request-id: 46b14e3c-5e46-47b4-8c8d-7fe5672baf08
+x-envoy-upstream-service-time: 0
+vary: accept-encoding
+x-cache: Error from cloudfront
+via: 1.1 d68bd25f59a68492f9cefc2f64ca2888.cloudfront.net (CloudFront)
+x-amz-cf-pop: SEA900-P4
+x-amz-cf-id: XDjwsI9ffnmbr-BEBYhOUkTO8M0rJnAGbLZXWZGs0z6ULLvXNEIBjw==
+

@@ -1,0 +1,22 @@
+const crypto=require('crypto');
+const CID=crypto.randomUUID();
+const BH={'Accept':'application/json','X-Plex-Client-Identifier':CID,'X-Plex-Product':'Plex Web','X-Plex-Version':'4.145.1','X-Plex-Platform':'Chrome','X-Plex-Platform-Version':'131.0','X-Plex-Device':'Linux','X-Plex-Device-Name':'Chrome','X-Plex-Language':'en'};
+(async()=>{
+  const tok=(await (await fetch('https://plex.tv/api/v2/users/anonymous',{method:'POST',headers:BH})).json()).authToken;
+  const H={...BH,'X-Plex-Token':tok};
+  const md=await (await fetch('https://vod.provider.plex.tv/library/metadata/5d776c097a53e9001e737a58?includeMarkers=1',{headers:H})).json();
+  const it=md.MediaContainer.Metadata[0];const media=it.Media.find(m=>m.protocol==='hls'&&!m.drm);
+  const url='https://vod.provider.plex.tv'+media.Part[0].key;
+  const m=await (await fetch(url,{headers:H})).text();
+  const lines=m.split('\n');
+  console.log('master headers:');lines.filter(l=>l.startsWith('#EXT')).forEach(l=>console.log('  '+l.slice(0,170)));
+  const vi=lines.findIndex(l=>l.startsWith('#EXT-X-STREAM-INF'));
+  const vu=lines[vi+1];
+  const vt=await (await fetch(vu)).text();
+  console.log('variant playlist lines:',vt.split('\n').slice(0,7).join(' | '),'... total',vt.split('\n').length,'lines');
+  console.log('variant seg names sample:',vt.split('\n').filter(l=>l&&!l.startsWith('#')).slice(0,3).join(', '));
+  const audioLine=lines.find(l=>l.startsWith('#EXT-X-MEDIA:TYPE=AUDIO'));
+  const au=(audioLine.match(/URI="([^"]+)"/)||[])[1];
+  const at=await (await fetch(au)).text();
+  console.log('audio playlist sample:',at.split('\n').filter(l=>l&&!l.startsWith('#')).slice(0,3).join(', '));
+})().catch(e=>console.log('ERR',e.message));

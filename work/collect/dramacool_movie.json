@@ -1,0 +1,47 @@
+{
+ "tag": "dramacool_movie",
+ "id": "dramacool-v1",
+ "name": "DramaCool",
+ "version": "1.0.5-beta.1",
+ "mode": "movie",
+ "q": "Parasite",
+ "at": 1798341496799,
+ "sources": [
+  {
+   "label": "KissKH HD (Sub)",
+   "declaredQuality": 720,
+   "height": null,
+   "quality": null,
+   "url": "https://kisskh.megaplay.su/vid/BeKXnsFOqxPAijnU_fb8j53aq6wFsFm6gD63fUhLzd-Zet1ReC5zpc6FiCt3QkrdKZbAEMcNyhoe2LzqHJL_oZz98IQjpWUrcAfackMGpsOWe4gDCOVnj1C9ISlMOdJL/hLZCMfzx8HNkgwxeFVD1D132qVZP8xyQgM4Nbv7UfKdDn7lMVG0yqRgqABPdfir-EJhuGhPG6mxaHygKRoVi0g/ep.1.v0.1678151583.720.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://kisskh.megaplay.su/",
+    "Origin": "https://kisskh.megaplay.su"
+   },
+   "streamType": "hls",
+   "host": "kisskh.megaplay.su",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 2408,
+   "params": []
+  }
+ ],
+ "search": 2,
+ "pick": "Parasite",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Parasite Episode 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "KissKH HD (Sub)",
+   "quality": 720,
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

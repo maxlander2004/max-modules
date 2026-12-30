@@ -1,0 +1,49 @@
+{
+ "tag": "dramadirect_movie",
+ "id": "drama-direct-v1",
+ "name": "Drama Direct (Private Prototype)",
+ "version": "0.1.0-beta.9",
+ "mode": "movie",
+ "q": "Train to Busan",
+ "at": 1798341210681,
+ "sources": [
+  {
+   "label": "KissKH via MegaVid",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://megavid.buzz/vid/GlSOtYtEjj0PU8M4NiAuXcrbTQHEqyscyaQFzLlTau6w9_avRHmvxrxIYdNc55Gp03ILo9hWSOHmeg5mexfqZg/BfjO0v1DMaun35o9LWwQJ4CU_xtSF42kpMPdUphGP8SOwb1mk7d-uW-QuV8nkHVsvim-nfxcyjOhiy_p7-ni2A/Ep1_index.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "*/*",
+    "Referer": "https://megavid.buzz/",
+    "Origin": "https://megavid.buzz",
+    "Connection": "close"
+   },
+   "streamType": "hls",
+   "host": "megavid.buzz",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 2328,
+   "params": []
+  }
+ ],
+ "search": 12,
+ "pick": "Train to Busan",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Episode 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "KissKH via MegaVid",
+   "quality": "",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

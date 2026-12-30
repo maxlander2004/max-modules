@@ -1,0 +1,41 @@
+{
+  "id": "onlyflix-v1",
+  "name": "OnlyFlix",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0-beta.1",
+  "version": "0.1.0-beta.1",
+  "moduleFamilyId": "onlyflix_v1",
+  "moduleIdentity": "SP-VID-089-ONLYFLIX",
+  "moduleIdentityNumber": 89,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Movies and TV from onlyflix.to. Movies play from the site's Cineby server (1080p/720p HLS); series play from its Balance server, with cached English subtitles when the source has them.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "Original audio; English subtitles when cached"
+  },
+  "config": {
+    "language": "Original audio",
+    "contentLanguage": "und",
+    "baseUrl": "https://onlyflix.to",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+    }
+  }
+}

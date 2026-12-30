@@ -1,0 +1,36 @@
+{
+  "id": "senshi-v1",
+  "name": "Senshi",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "4.0.1",
+  "description": "Senshi.live anime catalog with sub/dub HLS streams via REST API.",
+  "moduleFamilyId": "senshi-v1",
+  "moduleIdentity": "SP-VID-043-SENSHI",
+  "moduleIdentityNumber": 43,
+  "releaseTrack": "beta",
+  "config": {
+    "capabilities": { "discovery_v1": true },
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "caps": {
+      "homeMaxResults": 30,
+      "maxResponseBytes": 900000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "baseUrl": "https://senshi.live",
+    "streamHeaders": {
+      "Referer": "https://senshi.live/",
+      "Origin": "https://senshi.live",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+    },
+    "imageHeaders": {
+      "Referer": "https://senshi.live/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+    }
+  },
+  "moduleStatus": "trial"
+}

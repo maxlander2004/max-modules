@@ -1,0 +1,57 @@
+{
+ "tag": "anime_animesama",
+ "id": "anime-sama-v1",
+ "name": "Anime-Sama",
+ "version": "1.1.4",
+ "mode": "tv",
+ "q": "one piece",
+ "at": 1798342886894,
+ "sources": [
+  {
+   "label": "",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://prx-1331-ant-q.vmpx.online/hls2/01/03080/i18njeqxljc8_n/index-v1-a1.m3u8?t=UUMZtzj9jf68Nz65qKxEVAzGslJF52JAnlcIYOdeevw=&s=1798342903&e=43200&v=&srv=s-box-c-13&i=0.4&sp=0&asn=16276",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+    "Referer": "https://ansembed.net/embed-i18njeqxljc8.html"
+   },
+   "streamType": "hls",
+   "host": "prx-1331-ant-q.vmpx.online",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 16002,
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "srv",
+    "i",
+    "sp",
+    "asn"
+   ],
+   "tokenTime": 1798342903,
+   "expiresInSec": -13
+  }
+ ],
+ "search": 16,
+ "pick": "One Piece",
+ "details": true,
+ "episodes": 1198,
+ "epPick": "Saga 1 East Blue [Episode 1 à 61] · Épisode 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "",
+   "quality": "",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

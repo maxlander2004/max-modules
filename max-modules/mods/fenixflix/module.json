@@ -1,0 +1,43 @@
+{
+  "id": "fenixflix-v1",
+  "name": "FenixFlix",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
+  "moduleFamilyId": "fenixflix_v1",
+  "moduleIdentity": "SP-VID-085-FENIXFLIX",
+  "moduleIdentityNumber": 85,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV via the FenixFlix Stremio addon. Direct MP4 streams at 1080p.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://fenixflix.fenixhub.online",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://fenixflix.fenixhub.online/",
+      "Origin": "https://fenixflix.fenixhub.online"
+    }
+  }
+}

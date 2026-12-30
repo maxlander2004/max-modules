@@ -1,0 +1,530 @@
+[
+ {
+  "tag": "docsarea_movie",
+  "module": "Documentary Area",
+  "label": "SD",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/345741772",
+  "alive": true,
+  "minsSinceFirst": "10.4",
+  "exp": {
+   "params": [
+    "playback"
+   ]
+  }
+ },
+ {
+  "tag": "docsarea_tv",
+  "module": "Documentary Area",
+  "label": "SD",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/345741772",
+  "alive": true,
+  "minsSinceFirst": "10.3",
+  "exp": {
+   "params": [
+    "playback"
+   ]
+  }
+ },
+ {
+  "tag": "dramacool_movie",
+  "module": "DramaCool",
+  "label": "KissKH HD (Sub)",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "6.3",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "dramacool_tv",
+  "module": "DramaCool",
+  "label": "Vidmoly HD (Sub)",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "11.2",
+  "exp": {
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "srv",
+    "i",
+    "sp",
+    "asn"
+   ],
+   "e": 43200,
+   "eType": "durationSeconds",
+   "sEpoch": 1798341208,
+   "sInSec": -670
+  },
+  "topVariant": {
+   "h": 640,
+   "status": 200,
+   "isM3u": false
+  }
+ },
+ {
+  "tag": "dramadirect_movie",
+  "module": "Drama Direct (Private Prototype)",
+  "label": "KissKH via MegaVid",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "11.2",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "dramadirect_tv",
+  "module": "Drama Direct (Private Prototype)",
+  "label": "KissKH via MegaVid",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "11.1",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "dramafun_movie",
+  "module": "DramaFun",
+  "label": "",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "12.0",
+  "exp": {
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "i",
+    "sp"
+   ],
+   "e": 43200,
+   "eType": "durationSeconds",
+   "sEpoch": 1798341163,
+   "sInSec": -718
+  },
+  "topVariant": {
+   "h": 480,
+   "status": 200,
+   "isM3u": false
+  }
+ },
+ {
+  "tag": "dramafun_tv",
+  "module": "DramaFun",
+  "label": "",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "11.9",
+  "exp": {
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "i",
+    "sp"
+   ],
+   "e": 14400,
+   "eType": "durationSeconds",
+   "sEpoch": 1798341167,
+   "sInSec": -715
+  },
+  "topVariant": {
+   "h": 360,
+   "status": 200,
+   "isM3u": false
+  }
+ },
+ {
+  "tag": "moviedb_movie",
+  "module": "MovieDB",
+  "label": "Auto",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.7",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362679,
+   "sInSec": 20793
+  },
+  "topVariant": {
+   "h": 2160,
+   "status": 200,
+   "isM3u": true
+  }
+ },
+ {
+  "tag": "moviedb_movie",
+  "module": "MovieDB",
+  "label": "2160p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.7",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362679,
+   "sInSec": 20793
+  }
+ },
+ {
+  "tag": "moviedb_movie",
+  "module": "MovieDB",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.7",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362679,
+   "sInSec": 20792
+  }
+ },
+ {
+  "tag": "moviedb_movie",
+  "module": "MovieDB",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.7",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362679,
+   "sInSec": 20792
+  }
+ },
+ {
+  "tag": "moviedb_tv",
+  "module": "MovieDB",
+  "label": "Auto",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362696,
+   "sInSec": 20809
+  },
+  "topVariant": {
+   "h": 2160,
+   "status": 200,
+   "isM3u": true
+  }
+ },
+ {
+  "tag": "moviedb_tv",
+  "module": "MovieDB",
+  "label": "2160p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362696,
+   "sInSec": 20808
+  }
+ },
+ {
+  "tag": "moviedb_tv",
+  "module": "MovieDB",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362696,
+   "sInSec": 20808
+  }
+ },
+ {
+  "tag": "moviedb_tv",
+  "module": "MovieDB",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "13.4",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362696,
+   "sInSec": 20808
+  }
+ },
+ {
+  "tag": "movy_movie",
+  "module": "Movy",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.1",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362644,
+   "sInSec": 20755
+  }
+ },
+ {
+  "tag": "movy_movie",
+  "module": "Movy",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.1",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362644,
+   "sInSec": 20755
+  }
+ },
+ {
+  "tag": "movy_tv",
+  "module": "Movy",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.0",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362648,
+   "sInSec": 20759
+  }
+ },
+ {
+  "tag": "movy_tv",
+  "module": "Movy",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.0",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362648,
+   "sInSec": 20759
+  }
+ },
+ {
+  "tag": "toontales_tv",
+  "module": "ToonTales",
+  "label": "Original",
+  "kind": "progressive",
+  "firstRange": 206,
+  "recheckStatus": 206,
+  "recheckCtype": "video/mp4",
+  "acceptRanges": "",
+  "contentRange": "bytes 0-1023/79778713",
+  "alive": true,
+  "minsSinceFirst": "10.6",
+  "exp": {
+   "params": []
+  }
+ },
+ {
+  "tag": "xstream_movie",
+  "module": "X-Stream",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.3",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362632,
+   "sInSec": 20742
+  }
+ },
+ {
+  "tag": "xstream_movie",
+  "module": "X-Stream",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.4",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362632,
+   "sInSec": 20742
+  }
+ },
+ {
+  "tag": "xstream_tv",
+  "module": "X-Stream",
+  "label": "1080p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.2",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362639,
+   "sInSec": 20748
+  }
+ },
+ {
+  "tag": "xstream_tv",
+  "module": "X-Stream",
+  "label": "720p",
+  "kind": "hls-media",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/vnd.apple.mpegurl",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "14.2",
+  "exp": {
+   "params": [
+    "s"
+   ],
+   "sEpoch": 1798362639,
+   "sInSec": 20748
+  }
+ }
+]

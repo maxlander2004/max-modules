@@ -1,0 +1,44 @@
+[
+ {
+  "tag": "plex-movie",
+  "module": "Plex Free",
+  "label": "Auto",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "10.5",
+  "exp": {
+   "params": []
+  },
+  "topVariant": {
+   "h": 720,
+   "status": 206,
+   "isM3u": true
+  }
+ },
+ {
+  "tag": "plex-tv",
+  "module": "Plex Free",
+  "label": "Auto",
+  "kind": "hls-master",
+  "firstRange": 200,
+  "recheckStatus": 200,
+  "recheckCtype": "application/x-mpegURL",
+  "acceptRanges": "",
+  "contentRange": "",
+  "alive": true,
+  "minsSinceFirst": "10.5",
+  "exp": {
+   "params": []
+  },
+  "topVariant": {
+   "h": 720,
+   "status": 206,
+   "isM3u": true
+  }
+ }
+]

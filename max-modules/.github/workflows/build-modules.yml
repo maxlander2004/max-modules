@@ -1,0 +1,52 @@
+name: Build modules
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'chunks/**'
+      - 'scripts/build_repository.mjs'
+      - '.github/workflows/build-modules.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Reassemble zips from chunks
+        run: |
+          set -e
+          mkdir -p modules
+          if [ -d chunks ]; then
+            for d in chunks/*/; do
+              [ -d "$d" ] || continue
+              name=$(basename "$d")
+              [ "$name" = "test" ] && continue
+              zipname="$name"
+              cat "$d"* | base64 -d > "modules/$zipname"
+              echo "reassembled $zipname ($(wc -c < modules/$zipname) bytes)"
+            done
+          fi
+      - name: Build repository metadata
+        run: node scripts/build_repository.mjs
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add modules/*.zip repository.json catalogue.json SHA256SUMS
+          # remove chunk files after reassembly
+          if [ -d chunks ]; then git rm -r --cached chunks >/dev/null 2>&1 || true; fi
+          rm -rf chunks
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Rebuild modules from chunks"
+            git push
+          fi

@@ -1,0 +1,26 @@
+{
+  "id": "miruro-v3",
+  "name": "Miruro",
+  "contentType": "video",
+  "contractVersion": 3,
+  "moduleVersion": "3.0.15",
+  "description": "Anime streaming from Miruro using AniList metadata and Miruro secure source pipe.",
+  "releaseTrack": "beta",
+  "moduleFamilyId": "miruro",
+  "moduleIdentity": "SP-VID-010-MIRURO",
+  "moduleIdentityNumber": 10,
+  "config": {
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "caps": {
+      "homeMaxResults": 30,
+      "maxResponseBytes": 5242880,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "baseUrl": "https://www.miruro.to"
+  },
+  "moduleStatus": "active"
+}

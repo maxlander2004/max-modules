@@ -1,0 +1,77 @@
+{
+ "tag": "anime_animeav1",
+ "id": "animeav1-v1",
+ "name": "AnimeAV1",
+ "version": "1.3.0-beta.9",
+ "mode": "tv",
+ "q": "one piece",
+ "at": 1798342915876,
+ "sources": [
+  {
+   "label": "Auto",
+   "declaredQuality": "Auto",
+   "height": null,
+   "quality": null,
+   "url": "https://usercontent-media-cdn-w6d2n5wvdbjf8ku1nhxd.latencywriter-uplink.com/engine/hls2-c/01/17814/sbbjmmvv6xpm_,n,.urlset/master.m3u8?t=DWbqWywzFkE7m2h0o0R-pcj5S9J0smfEcqqbIFa0vRI&s=1798342918&e=14400&f=90338870&node=h5tE4LSr7J9tBC4EOnGqGAeiW82C7BpNfbgCUE9LHIw=&i=51.81&sp=2500&asn=16276&q=n&rq=xD9YDyIERH2HRDN5Q1fX3SyUMTQXHlGp6WSOXjqB",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://brittanytotalunder.com/",
+    "Origin": "https://brittanytotalunder.com",
+    "Accept": "*/*"
+   },
+   "streamType": "hls",
+   "host": "usercontent-media-cdn-w6d2n5wvdbjf8ku1nhxd.latencywriter-uplink.com",
+   "kind": "hls-master",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 1044,
+   "variants": [
+    {
+     "height": 720,
+     "bw": "2155594",
+     "res": "RESOLUTION=1280x720"
+    }
+   ],
+   "topVariant": {
+    "height": 720,
+    "status": 200,
+    "ctype": "application/vnd.apple.mpegurl",
+    "isM3u": true,
+    "segments": 33,
+    "acceptRanges": "",
+    "rangeStatus": 200
+   },
+   "params": [
+    "t",
+    "s",
+    "e",
+    "f",
+    "node",
+    "i",
+    "sp",
+    "asn",
+    "q",
+    "rq"
+   ],
+   "tokenTime": 1798342918,
+   "expiresInSec": -3
+  }
+ ],
+ "search": 20,
+ "pick": "One Piece",
+ "details": true,
+ "episodes": 1180,
+ "epPick": "Episodio 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "Auto",
+   "quality": "Auto",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "myflixer-v1",
+  "name": "MyFlixer",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0",
+  "version": "0.1.0",
+  "moduleFamilyId": "myflixer_v1",
+  "moduleIdentity": "SP-VID-102-MYFLIXER",
+  "moduleIdentityNumber": 102,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "myflixer.win catalogue with VidMoly/kaembed HLS resolution. Movies and TV series, English audio, embedded English subtitles.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://myflixer.win",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 60,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 25000,
+      "maxConcurrentRequests": 3
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://kaembed.net/",
+      "Origin": "https://kaembed.net"
+    }
+  }
+}

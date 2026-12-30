@@ -1,0 +1,43 @@
+{
+  "id": "bingr-v1",
+  "name": "Bingr",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.1",
+  "version": "1.1.1",
+  "moduleFamilyId": "bingr_v1",
+  "moduleIdentity": "SP-VID-083-BINGR",
+  "moduleIdentityNumber": 83,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from Bingr (bingr.st). Catalogue from TMDB plus Bingr search; streams are HLS from api.rousav.tech with multiple qualities, multiple audio languages (e.g. English, Hindi) and subtitles.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://bingr.st",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://bingr.st/",
+      "Origin": "https://bingr.st"
+    }
+  }
+}

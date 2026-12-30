@@ -1,0 +1,49 @@
+{
+ "tag": "dramadirect_tv",
+ "id": "drama-direct-v1",
+ "name": "Drama Direct (Private Prototype)",
+ "version": "0.1.0-beta.9",
+ "mode": "tv",
+ "q": "The Glory Fades",
+ "at": 1798341214458,
+ "sources": [
+  {
+   "label": "KissKH via MegaVid",
+   "declaredQuality": null,
+   "height": null,
+   "quality": null,
+   "url": "https://megavid.buzz/vid/0z24hBjcN36EpUx8MZNeMYLSELeyn5RbQRuBuY4r96ZhuvSH287Rg2sAi_NUzcLUJPwsGB9Vpx7UhY_K3UfHTIDbfUbZzLD3_9xV_9z1n9E/g0ItQ5a1nOd9OyEmG3b9ZqdBc86MYCOBnkzsav4AlYzmXsDF8bnrVlAJq4GxRtffnx8lQ6i97zEzGVe_JUHubAqpIgfCqmirzGn0ykSy0ITsGt4vJMwf_rYOs63bKFVFUhxwwLOMQk00WvJuRv0DbA/index.m3u8",
+   "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "*/*",
+    "Referer": "https://megavid.buzz/",
+    "Origin": "https://megavid.buzz",
+    "Connection": "close"
+   },
+   "streamType": "hls",
+   "host": "megavid.buzz",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 2625,
+   "params": []
+  }
+ ],
+ "search": 12,
+ "pick": "The Glory Fades",
+ "details": true,
+ "episodes": 34,
+ "epPick": "Episode 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "KissKH via MegaVid",
+   "quality": "",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

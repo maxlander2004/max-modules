@@ -1,0 +1,28 @@
+HTTP/1.1 302 Found
+Server: nginx/1.26.3
+Date: Sun, 27 Dec 2026 05:03:20 GMT
+Content-Type: video/mp4
+Transfer-Encoding: chunked
+Connection: keep-alive
+Accept-Ranges: bytes
+Location: https://dn800306.us.archive.org/0/items/his_girl_friday/his_girl_friday_512kb.mp4
+Strict-Transport-Security: max-age=15724800
+Onion-Location: https://archivep75mbjunhxc6x4j5mwjmomyxb573v42baldlqu56ruil2oiad.onion/download/his_girl_friday/his_girl_friday_512kb.mp4
+Content-Security-Policy: report-uri https://archive.org/services/csp-report; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data:; style-src 'unsafe-inline' https://archive.org/ https://archive.org https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/; script-src 'nonce-70c734bdf13412add7f7f56e6caeba65' https://archive.org/includes/ https://archive.org/includes/ https://archive.org/components/ https://archive.org/components/ https://archive.org/v/ https://archive.org/v/ https://archive.org/upload/app/ https://archive.org/offshoot_assets/ https://archive.org/offshoot_assets/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://av.archive.org/ https://av.dev.archive.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://archive.org/services/emularity/ 'wasm-unsafe-eval' 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://apollo.archive.org
+X-Fastcgi-Cache: MISS
+
+HTTP/1.1 206 Partial Content
+Server: nginx/1.30.7
+Date: Sun, 27 Dec 2026 05:03:20 GMT
+Content-Type: video/mp4
+Content-Length: 1024
+Last-Modified: Wed, 26 Nov 2008 01:14:53 GMT
+Connection: keep-alive
+ETag: "492ca30d-17e9f2b3"
+Strict-Transport-Security: max-age=15724800
+Content-Security-Policy-Report-Only: report-uri https://archive.org/services/csp-report; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data:; style-src 'unsafe-inline' https://archive.org/ https://dn800306.us.archive.org https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/; script-src 'nonce-a3b176180ea03c67ca4d695a448973c8' https://archive.org/includes/ https://dn800306.us.archive.org/includes/ https://archive.org/components/ https://dn800306.us.archive.org/components/ https://archive.org/v/ https://dn800306.us.archive.org/v/ https://dn800306.us.archive.org/upload/app/ https://archive.org/offshoot_assets/ https://dn800306.us.archive.org/offshoot_assets/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://av.archive.org/ https://av.dev.archive.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://dn800306.us.archive.org/services/emularity/ 'wasm-unsafe-eval' 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://apollo.archive.org
+Expires: Sun, 27 Dec 2026 11:03:20 GMT
+Cache-Control: max-age=21600
+Referrer-Policy: no-referrer-when-downgrade
+Content-Range: bytes 0-1023/401207987
+

@@ -1,0 +1,74 @@
+{
+ "tag": "dramacool_tv",
+ "id": "dramacool-v1",
+ "name": "DramaCool",
+ "version": "1.0.5-beta.1",
+ "mode": "tv",
+ "q": "My Demon",
+ "at": 1798341206530,
+ "sources": [
+  {
+   "label": "Vidmoly HD (Sub)",
+   "declaredQuality": 1080,
+   "height": null,
+   "quality": null,
+   "url": "https://prx-1560-ant-t.vmpx.online/hls2/03/02151/ggqpohbcavs4_n/master.m3u8?t=l6aPSpGXjy6xhY-pQ_OpqfowLG63qJqDkCyOzR5OAc0=&s=1798341208&e=43200&v=&srv=bck-rex4-r&i=0.4&sp=0&asn=16276",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://vidmoly.net/",
+    "Origin": "https://vidmoly.net"
+   },
+   "streamType": "hls",
+   "host": "prx-1560-ant-t.vmpx.online",
+   "kind": "hls-master",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 595,
+   "variants": [
+    {
+     "height": 640,
+     "bw": "1016492",
+     "res": "RESOLUTION=1280x640"
+    }
+   ],
+   "topVariant": {
+    "height": 640,
+    "status": 200,
+    "ctype": "application/vnd.apple.mpegurl",
+    "isM3u": true,
+    "segments": 78,
+    "acceptRanges": "",
+    "rangeStatus": 200
+   },
+   "params": [
+    "t",
+    "s",
+    "e",
+    "v",
+    "srv",
+    "i",
+    "sp",
+    "asn"
+   ],
+   "tokenTime": 1798341208,
+   "expiresInSec": -3
+  }
+ ],
+ "search": 17,
+ "pick": "My Demon (2023)",
+ "details": true,
+ "episodes": 16,
+ "epPick": "My Demon (2023) Episode 1",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "Vidmoly HD (Sub)",
+   "quality": 1080,
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "moviezz-v1",
+  "name": "Moviezz",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
+  "moduleFamilyId": "moviezz_v1",
+  "moduleIdentity": "SP-VID-087-MOVIEZZ",
+  "moduleIdentityNumber": 87,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from Moviezz (moviezz.pxxl.pro). HLS and direct streams with quality and size info.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV (Moviezz)",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://moviezz.pxxl.pro",
+    "runtime": { "entry": "index.js", "mode": "local" },
+    "capabilities": { "discovery_v1": true },
+    "caps": { "homeMaxResults": 40, "maxResponseBytes": 2500000, "timeoutMs": 30000, "maxConcurrentRequests": 4 },
+    "streamHeaders": { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36" }
+  }
+}

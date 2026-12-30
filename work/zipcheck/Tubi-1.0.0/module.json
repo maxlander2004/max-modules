@@ -1,0 +1,43 @@
+{
+  "id": "tubi-v1",
+  "name": "Tubi",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0",
+  "version": "1.0.0",
+  "moduleFamilyId": "tubi_v1",
+  "moduleIdentity": "SP-VID-077-TUBI",
+  "moduleIdentityNumber": 77,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from Tubi (tubitv.com) using its public anonymous API. Every HLS variant in the master playlist is listed by real resolution and bandwidth.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://tubitv.com",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://tubitv.com/",
+      "Origin": "https://tubitv.com"
+    }
+  }
+}

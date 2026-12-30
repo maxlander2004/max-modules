@@ -1,0 +1,85 @@
+{
+ "tag": "movy_movie",
+ "id": "movy-v1",
+ "name": "Movy",
+ "version": "0.1.0-beta.8",
+ "mode": "movie",
+ "q": "The Matrix",
+ "at": 1798341043797,
+ "sources": [
+  {
+   "label": "1080p",
+   "declaredQuality": null,
+   "height": 1080,
+   "quality": 1080,
+   "url": "https://moon.goldenkite.top/vd/YUNlNUg3YjNmdUVjLXU4NDZEREdkdzpLY3REVHc5Njc3cGl4OHl3Sl9aWEJR/index-s1080p-v1-a1.m3u8?s=s1.1798362644.4.IeTK1CW8fpOqozanESsD8e",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+    "Origin": "https://www.movy.sx",
+    "Referer": "https://www.movy.sx/"
+   },
+   "streamType": "hls",
+   "host": "moon.goldenkite.top",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 4518,
+   "params": [
+    "s"
+   ],
+   "tokenTime": 1798362644,
+   "expiresInSec": 21596
+  },
+  {
+   "label": "720p",
+   "declaredQuality": null,
+   "height": 720,
+   "quality": 720,
+   "url": "https://moon.goldenkite.top/vd/YUNlNUg3YjNmdUVjLXU4NDZEREdkdzpLY3REVHc5Njc3cGl4OHl3Sl9aWEJR/index-s720p-v1-a1.m3u8?s=s1.1798362644.4.IeTK1CW8fpOqozanESsD8e",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+    "Origin": "https://www.movy.sx",
+    "Referer": "https://www.movy.sx/"
+   },
+   "streamType": "hls",
+   "host": "moon.goldenkite.top",
+   "kind": "hls-media",
+   "ctype": "application/vnd.apple.mpegurl",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 4524,
+   "params": [
+    "s"
+   ],
+   "tokenTime": 1798362644,
+   "expiresInSec": 21596
+  }
+ ],
+ "search": 20,
+ "pick": "The Matrix (1999)",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Movie",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "1080p",
+   "quality": "",
+   "height": 1080,
+   "type": "hls"
+  },
+  {
+   "i": 1,
+   "label": "720p",
+   "quality": "",
+   "height": 720,
+   "type": "hls"
+  }
+ ]
+}

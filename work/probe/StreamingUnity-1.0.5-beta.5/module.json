@@ -1,0 +1,59 @@
+{
+  "id": "streamingunity-v1",
+  "name": "StreamingUnity",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.5-beta.5",
+  "version": "1.0.5-beta.5",
+  "moduleFamilyId": "streamingunity_v1",
+  "moduleIdentity": "SP-VID-065-STREAMINGUNITY",
+  "moduleIdentityNumber": 65,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Movie and TV catalogue with adaptive VixSrc HLS playback. Streams carry Italian audio and are labelled Dub; subtitle tracks are exposed when the HLS master playlist provides them.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "Italian",
+    "languages": [
+      "sub",
+      "dub"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/streamingunity.png"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://streamingunity.vip/",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "StreamingUnity Movies & TV",
+      "recommended": false,
+      "language": "Italian",
+      "languages": [
+        "sub",
+        "dub"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/streamingunity.png"
+    },
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 60,
+      "maxResponseBytes": 4194304,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 2
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://vixsrc.to/",
+      "Origin": "https://vixsrc.to"
+    }
+  }
+}

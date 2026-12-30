@@ -1,0 +1,23 @@
+{
+ "tokenA": "siHUH1zKHW5RBzncoS8C",
+ "tokenB": "nNTYMdM3xKuUK9G3o8u5",
+ "sid": "435fcbb3-85e0-4645-b69e-9b58353c2cd8",
+ "at": 1798357472138,
+ "atIso": "2026-12-27T07:44:32.138Z",
+ "master": "https://vod.provider.plex.tv/library/parts/62be19165e5872e950f1f918-hls.m3u8",
+ "variant": "https://vod-content.plexvideos.com/streams/62be19165e5872e950f1f918/435fcbb3-85e0-4645-b69e-9b58353c2cd8/stream_3.m3u8",
+ "audio": "https://vod-content.plexvideos.com/streams/62be19165e5872e950f1f918/435fcbb3-85e0-4645-b69e-9b58353c2cd8/stream_5.m3u8",
+ "vSeg": "https://vod-content.plexvideos.com/streams/62be19165e5872e950f1f918/435fcbb3-85e0-4645-b69e-9b58353c2cd8/video_931_1/video_1.m4s",
+ "aSeg": "https://vod-content.plexvideos.com/streams/62be19165e5872e950f1f918/435fcbb3-85e0-4645-b69e-9b58353c2cd8/audio_64_0/audio_1.m4s",
+ "headers": {
+  "Accept": "application/json",
+  "X-Plex-Client-Identifier": "274272b8-b852-4abf-89b9-c83963f1d685",
+  "X-Plex-Product": "Plex Web",
+  "X-Plex-Version": "4.145.1",
+  "X-Plex-Platform": "Chrome",
+  "X-Plex-Platform-Version": "131.0",
+  "X-Plex-Device": "Linux",
+  "X-Plex-Device-Name": "Chrome",
+  "X-Plex-Language": "en"
+ }
+}

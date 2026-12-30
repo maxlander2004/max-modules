@@ -1,0 +1,43 @@
+{
+  "id": "meowtv-v1",
+  "name": "MeowTV",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.1",
+  "version": "1.1.1",
+  "moduleFamilyId": "meowtv_v1",
+  "moduleIdentity": "SP-VID-078-MEOWTV",
+  "moduleIdentityNumber": 78,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV from MeowTV (meowtv.ru) with English audio. Catalogue from TMDB; streams are single-quality HLS playlists (720p) with a signed URL valid for about 2 hours.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://meowtv.ru",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://meowtv.ru/",
+      "Origin": "https://meowtv.ru"
+    }
+  }
+}

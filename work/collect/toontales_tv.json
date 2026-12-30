@@ -1,0 +1,47 @@
+{
+ "tag": "toontales_tv",
+ "id": "toontales-v1",
+ "name": "ToonTales",
+ "version": "4.0.0-beta.1",
+ "mode": "tv",
+ "q": "Tom and Jerry",
+ "at": 1798341253059,
+ "sources": [
+  {
+   "label": "Original",
+   "declaredQuality": "Original",
+   "height": null,
+   "quality": null,
+   "url": "https://www.toontales.net/mgm/the-a-tom-inable-snowman.mp4",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://www.toontales.net/",
+    "Origin": "https://www.toontales.net"
+   },
+   "streamType": "mp4",
+   "host": "www.toontales.net",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/79778713",
+   "rangeBytes": 1225,
+   "params": []
+  }
+ ],
+ "search": 3,
+ "pick": "Tom and Jerry",
+ "details": true,
+ "episodes": 161,
+ "epPick": "The A-Tom-inable Snowman",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "Original",
+   "quality": "Original",
+   "height": null,
+   "type": "mp4"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "tag": "plex-tv",
+ "id": "plexfree-v1",
+ "name": "Plex Free",
+ "version": "1.0.0",
+ "mode": "tv",
+ "q": "Hannibal",
+ "at": 1798353285254,
+ "sources": [
+  {
+   "label": "Auto",
+   "declaredQuality": "Auto",
+   "height": null,
+   "quality": null,
+   "url": "https://vod.provider.plex.tv/library/parts/62d191f7700e44e586c3b134-hls.m3u8",
+   "headers": {
+    "Accept": "*/*",
+    "X-Plex-Client-Identifier": "65705345-778e-7867-6d37-87bf6c49d2d0",
+    "X-Plex-Product": "Plex Web",
+    "X-Plex-Version": "4.145.1",
+    "X-Plex-Platform": "Chrome",
+    "X-Plex-Platform-Version": "131.0",
+    "X-Plex-Device": "Linux",
+    "X-Plex-Device-Name": "Chrome",
+    "X-Plex-Language": "en",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "X-Plex-Token": "f3xpkamYdpfip7Ts8aGb"
+   },
+   "streamType": "hls",
+   "host": "vod.provider.plex.tv",
+   "kind": "hls-master",
+   "ctype": "application/x-mpegURL",
+   "acceptRanges": "",
+   "rangeStatus": 200,
+   "contentRange": "",
+   "rangeBytes": 3124,
+   "variants": [
+    {
+     "height": 540,
+     "bw": "3005739",
+     "res": "RESOLUTION=960x540"
+    },
+    {
+     "height": 360,
+     "bw": "1752709",
+     "res": "RESOLUTION=640x360"
+    },
+    {
+     "height": 360,
+     "bw": "1363648",
+     "res": "RESOLUTION=640x360"
+    },
+    {
+     "height": 270,
+     "bw": "967764",
+     "res": "RESOLUTION=480x270"
+    },
+    {
+     "height": 720,
+     "bw": "3579648",
+     "res": "RESOLUTION=1280x720"
+    },
+    {
+     "height": 540,
+     "bw": "2178473",
+     "res": "RESOLUTION=960x540"
+    }
+   ],
+   "topVariant": {
+    "height": 720,
+    "status": 206,
+    "ctype": "application/octet-stream",
+    "isM3u": true,
+    "segments": 21,
+    "acceptRanges": "bytes",
+    "rangeStatus": 206
+   },
+   "params": []
+  }
+ ],
+ "search": 40,
+ "pick": "Hannibal (2013)",
+ "details": true,
+ "episodes": 39,
+ "epPick": "Apéritif",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "Auto",
+   "quality": "Auto",
+   "height": null,
+   "type": "hls"
+  }
+ ]
+}

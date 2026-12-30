@@ -1,0 +1,19 @@
+{
+ "status": 200,
+ "result": {
+  "sources": [
+   {
+    "server": "alpha",
+    "url": "https://fuckme.dragonballzfans.xyz/7d9f3a78fd68c0b8c0ab89688cc60b2e/a4d7544f06d251fe2e30018586894464.m3u8"
+   },
+   {
+    "server": "charlie",
+    "url": "https://shrek.dragonballzfans.xyz/proxy?data=7VZ3332C97lEvAOT-SCXUG6xteN2gWtcUJfntPHvj5OfZsH0fI5pKthgFvL6sEQMldnqeiuwKL4wWB4mMeB5c6mwpwFCAcoRdBPx5KxbzzTPRt2o2QLAOIYKAczAJ4sDXY141hsMrveYo5uPTBJ1f_h0kRRVV6XGi6rANfPP4OwACSFC6bZyH_bb9dNGEiBIqnaER5Q_U6VU9VmozIOh9XI6vCdd8n-a0KHi7GgFr56yhMLsj-ATo9WwsdF_yYEaeXp5ChoZF_AT2606LUs1FonvbfvcthM1-vRC6NQjWzaWgesv3fFv5TD2ce9TKD12iECfLW_k6gN98R-0pS8axdiMyAHPm731kea-8P95JItSXd-tZ6XaqgCB2BcX4MS8aMjLvk7VCBB3"
+   },
+   {
+    "server": "delta",
+    "url": "https://shrek.dragonballzfans.xyz/proxy?data=w9ucUQa6BwB8PeP89t2mSgG25Uxz9_LOcyP9L39gXHc03BHQ80gb00gEwPSSCRbfB4mlhApwfwzYRLg0C6Ro--OexPRPpA-8QCsqPkadzvkhaZq_91SwX3V6fjWrf65jBwPZ9dyEu4B-Lja0TQqlobxrzZX2QFx582eHIWvVhcLFiHmfqQ9skdTLOIJ-Dk3NFNri16uwLLxmb2SkVcW-_YMbp08YlIIljSnUNViUz9OuQ88CM_aduWLNyXDo-0o77SZ_HBsEHwM"
+   }
+  ]
+ }
+}

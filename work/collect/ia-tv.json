@@ -1,0 +1,47 @@
+{
+ "tag": "ia-tv",
+ "id": "internetarchive-v1",
+ "name": "Internet Archive",
+ "version": "1.0.0",
+ "mode": "tv",
+ "q": "Dragnet",
+ "at": 1798351914114,
+ "sources": [
+  {
+   "label": "240p · MP4",
+   "declaredQuality": "240p · MP4",
+   "height": 240,
+   "quality": 240,
+   "url": "https://archive.org/download/Dragnet1951/Dragnet/Season%201/Dragnet%20(1951)%20-%20S01E01%20-%20The%20Human%20Bomb.mp4",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+    "Referer": "https://archive.org/",
+    "Accept": "video/mp4,video/*,*/*"
+   },
+   "streamType": "mp4",
+   "host": "archive.org",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/118544272",
+   "rangeBytes": 1228,
+   "params": []
+  }
+ ],
+ "search": 20,
+ "pick": "Dragnet ( 1951) (1951)",
+ "details": true,
+ "episodes": 56,
+ "epPick": "The Human Bomb",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "240p · MP4",
+   "quality": "240p · MP4",
+   "height": 240,
+   "type": "mp4"
+  }
+ ]
+}

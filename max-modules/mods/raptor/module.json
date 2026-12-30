@@ -1,0 +1,43 @@
+{
+  "id": "raptor-v1",
+  "name": "Raptor",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.2.1",
+  "version": "1.2.1",
+  "moduleFamilyId": "raptor_v1",
+  "moduleIdentity": "SP-VID-084-RAPTOR",
+  "moduleIdentityNumber": 84,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and TV via the Raptor Stremio addon. HLS streams with multiple qualities (480p to 2160p) and required proxy headers.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://7e2a912be9c9-addon5.baby-beamup.club",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://7e2a912be9c9-addon5.baby-beamup.club/",
+      "Origin": "https://7e2a912be9c9-addon5.baby-beamup.club"
+    }
+  }
+}

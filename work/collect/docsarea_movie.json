@@ -1,0 +1,50 @@
+{
+ "tag": "docsarea_movie",
+ "id": "documentaryarea-v1",
+ "name": "Documentary Area",
+ "version": "1.0.0-beta.2",
+ "mode": "movie",
+ "q": "The Social Dilemma",
+ "at": 1798341254990,
+ "sources": [
+  {
+   "label": "SD",
+   "declaredQuality": "SD",
+   "height": null,
+   "quality": null,
+   "url": "https://www.documentaryarea.com/video.php?playback=83c06a474ff965fd7351fecb9dea9ac4",
+   "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+    "Referer": "https://www.documentaryarea.com/video/Lesotho%3A%20Confronting%20Sexual%20Violence/",
+    "Cookie": "PHPSESSID=sqye25noncb1zekjshhfwhx75y",
+    "Accept": "video/mp4,video/*,*/*"
+   },
+   "streamType": "mp4",
+   "host": "www.documentaryarea.com",
+   "kind": "progressive",
+   "ctype": "video/mp4",
+   "acceptRanges": "",
+   "rangeStatus": 206,
+   "contentRange": "bytes 0-1023/345741772",
+   "rangeBytes": 1216,
+   "params": [
+    "playback"
+   ]
+  }
+ ],
+ "search": 1,
+ "pick": "The Social Dilemma",
+ "details": true,
+ "episodes": 1,
+ "epPick": "(movie) Lesotho: Confronting Sexual Violence",
+ "streamErr": null,
+ "declared": [
+  {
+   "i": 0,
+   "label": "SD",
+   "quality": "SD",
+   "height": null,
+   "type": "mp4"
+  }
+ ]
+}
