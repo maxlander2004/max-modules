@@ -2919,7 +2919,7 @@
     const subtitles = (pack && pack.subtitles) || [];
     if (!streams.length) {
       log('extractStreamUrl no streams');
-      return { streams: [], subtitles: [] };
+      return { streams: [], subtitles: [], error: { message: 'X-Stream has no stream for this title.' } };
     }
 
     // Reliability gate: real media only. Image HLS is never a last-resort default.
@@ -2931,7 +2931,7 @@
     });
     if (!finalOrder.length) {
       log('extractStreamUrl only unplayable/dead/image candidates — refusing set');
-      return { streams: [], subtitles: [] };
+      return { streams: [], subtitles: [], error: { message: 'X-Stream has no playable stream for this title.' } };
     }
     finalOrder = orderHdFirst(finalOrder);
 

@@ -282,7 +282,7 @@
     var res = await request(STREAM_API + '/streams/' + path + '?s=english',
       { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket }, 'GET', null, 10000);
     if (res.status !== 200) {
-      return { streams: [], subtitles: [], error: { message: 'MeowTV has no English stream for this title (HTTP ' + res.status + ').' } };
+      return { streams: [], subtitles: [], error: { message: 'MeowTV has no stream for this title.' } };
     }
     var payload;
     try { payload = JSON.parse(res.text); } catch (_) { payload = res.text; }
