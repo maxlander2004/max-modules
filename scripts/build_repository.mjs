@@ -57,18 +57,18 @@ const CHANGELOGS = {
   'dramafun-v3': ['Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'justanime-v1': ['Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'meowtv-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'moviedb-wiki-v1': ['Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'moviedb-wiki-v1': ['Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.29.'],
   'moviezz-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'movy-v1': ['Updated to upstream 0.1.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'plaviohd-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'movy-v1': ['Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11.'],
+  'plaviohd-v1': ['Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3.'],
   'public-sports-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'public-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'raptor-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'raptor-v1': ['Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4.'],
   'shahiid-v1': ['Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'toontales-v1': ['Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'tubi-v1': ['Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization.'],
   'world-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'xstream-v1': ['Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'xstream-v1': ['Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.9.'],
   'yastream-v1': ['Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
 };
 
@@ -211,7 +211,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MovieDB-0.1.0-beta.28.zip",
+    "zip": "MovieDB-0.1.0-beta.29.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MovieDB 2160p",
@@ -233,7 +233,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Movy-0.1.0-beta.10.zip",
+    "zip": "Movy-0.1.0-beta.11.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Movy 1080p",
@@ -244,7 +244,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "PlavioHD-1.2.2.zip",
+    "zip": "PlavioHD-1.2.3.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "PlavioHD 2160p",
@@ -277,7 +277,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Raptor-1.2.3.zip",
+    "zip": "Raptor-1.2.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Raptor 2160p",
@@ -332,7 +332,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "X-Stream-1.3.5-beta.8.zip",
+    "zip": "X-Stream-1.3.5-beta.9.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "X-Stream 1080p",

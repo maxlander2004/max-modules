@@ -10,6 +10,7 @@
   var SEARCH_API = 'https://api.bingr.st';
   var STREAM_HOST = 'https://api.rousav.tech';
   var TMDB = 'https://api.themoviedb.org/3';
+  var TMDB_MIRROR = 'https://db.wecollege.net/3';
   var TMDB_KEY = 'e1a8efff4415028c5c266b3fcd50db6e';
   var IMG = 'https://image.tmdb.org/t/p/';
   var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36';
@@ -55,18 +56,46 @@
   var STREAM_H = { 'User-Agent': UA, Accept: '*/*', Origin: SITE, Referer: SITE + '/' };
 
   var tmdbCache = {};
+  var tmdbUrlCache = {};
   async function tmdb(path, timeoutMs) {
     var cached = tmdbCache[path];
     if (cached && cached.expires > Date.now()) return cached.data;
     var sep = path.indexOf('?') >= 0 ? '&' : '?';
-    var url = TMDB + path + sep + 'api_key=' + enc(TMDB_KEY) + '&language=en-US';
-    var res = await request(url, { Accept: 'application/json', 'User-Agent': UA }, 'GET', null, timeoutMs || 15000);
-    var data = parseJson(res, 'TMDB');
-    if (!data || typeof data !== 'object' || data.status_code) throw new Error(MODULE + ': TMDB has no such title.');
-    var keys = Object.keys(tmdbCache);
-    if (keys.length >= 40) delete tmdbCache[keys[0]];
-    tmdbCache[path] = { data: data, expires: Date.now() + 300000 };
-    return data;
+    var urls = [
+      TMDB + path + sep + 'api_key=' + enc(TMDB_KEY) + '&language=en-US',
+      TMDB_MIRROR + path + sep + 'language=en',
+    ];
+    var lastError = null;
+    for (var i = 0; i < urls.length; i += 1) {
+      var url = urls[i];
+      var res = await request(url, { Accept: 'application/json', 'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.9' }, 'GET', null, timeoutMs || 15000);
+      var status = Number(res && res.status) || 0;
+      if (!res.ok) {
+        lastError = new Error(MODULE + ': TMDB answered HTTP ' + status);
+        lastError.status = status;
+        lastError.url = url;
+        continue;
+      }
+      var data = null;
+      try { data = JSON.parse(res.text); } catch (_) {
+        lastError = new Error(MODULE + ': TMDB returned invalid JSON');
+        lastError.status = status;
+        lastError.url = url;
+        continue;
+      }
+      if (!data || typeof data !== 'object' || data.status_code) {
+        lastError = new Error(MODULE + ': TMDB has no such title.');
+        lastError.status = status;
+        lastError.url = url;
+        continue;
+      }
+      var keys = Object.keys(tmdbCache);
+      if (keys.length >= 40) delete tmdbCache[keys[0]];
+      tmdbCache[path] = { data: data, expires: Date.now() + 300000 };
+      tmdbUrlCache[path] = url;
+      return data;
+    }
+    throw lastError || new Error(MODULE + ': Metadata is unavailable.');
   }
 
   function href(type, id, season, episode) {
@@ -408,15 +437,20 @@
   };
 
   async function discoveryHome() {
-    var ids = Object.keys(FEEDS), sections = [];
-    for (var i = 0; i < ids.length; i += 1) {
-      var feed = FEEDS[ids[i]];
+    var ids = Object.keys(FEEDS);
+    var sections = await Promise.all(ids.map(async function (id) {
+      var feed = FEEDS[id];
+      var urlPath = feed.path + '?page=1';
       try {
-        var data = await tmdb(feed.path + '?page=1', 12000);
+        var data = await tmdb(urlPath, 10000);
+        var actualUrl = tmdbUrlCache[urlPath] || (TMDB + urlPath);
         var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
-        if (items.length) sections.push({ id: ids[i], title: feed.title, style: feed.style || 'poster', items: feed.style === 'hero' ? items.slice(0, 8) : items });
-      } catch (_) {}
-    }
+        if (!items.length) return { id: id, title: feed.title, style: feed.style || 'poster', items: [], error: 'no home data', url: actualUrl, status: 200 };
+        return { id: id, title: feed.title, style: feed.style || 'poster', items: feed.style === 'hero' ? items.slice(0, 8) : items, url: actualUrl, status: 200 };
+      } catch (e) {
+        return { id: id, title: feed.title, style: feed.style || 'poster', items: [], error: (e && e.message) || 'Bad answer from provider', url: (e && e.url) || (TMDB + urlPath), status: (e && e.status) || 0 };
+      }
+    }));
     return { sections: sections };
   }
 

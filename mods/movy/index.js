@@ -88,6 +88,7 @@
   var COOLDOWN_MAX_MS = 120000;
   var refusals = {};
   var metadataCache = {};
+  var metadataUrlCache = {};
   var seedCache = {};
   var inflight = {};
   var seedRetryAt = 0;
@@ -211,7 +212,7 @@
     }
     if (ctx) ctx.requests += 1;
     var start = Date.now();
-    var cap = ctx && ctx.catalogue ? 3500 : (stage === 'segment' || stage === 'variant' || stage === 'playlist' ? 6000 : 9000);
+    var cap = ctx && ctx.catalogue ? 9000 : (stage === 'segment' || stage === 'variant' || stage === 'playlist' ? 6000 : 9000);
     // Subtitle lookups never hold playback for long: 1.5 s each, within a shared budget.
     if (/^caption/.test(stage)) {
       if (ctx && ctx.captionDeadline && start >= ctx.captionDeadline) return failure('caption_budget', stage);
@@ -295,11 +296,13 @@
     ];
     if (Date.now() < mirrorPreferredUntil) urls.reverse();
     var last = null;
+    var lastUrlTried = urls[urls.length - 1];
     for (var i = 0; i < urls.length; i += 1) {
+      lastUrlTried = urls[i];
       if (!active(ctx)) break;
       var mirror = urls[i].indexOf(TMDB_MIRROR) === 0;
       // The first host gets one retry on a 5xx/network failure; the second is the fallback.
-      var res = await (i === 0 ? requestRetry : request)(urls[i], mirror ? apiHeaders() : { Accept: 'application/json' }, ctx, 'metadata');
+      var res = await (i === 0 ? requestRetry : request)(urls[i], mirror ? apiHeaders() : { Accept: 'application/json', 'Accept-Language': 'en-US,en;q=0.9' }, ctx, 'metadata');
       var identity = path.match(/^\/(?:movie|tv)\/(\d+)(?:\?|$)/);
       var seasonIdentity = path.match(/^\/tv\/\d+\/season\/(\d+)(?:\?|$)/);
       if (res.ok && res.json && ((identity && String(res.json.id) !== identity[1]) ||
@@ -314,12 +317,16 @@
         var keys = Object.keys(metadataCache);
         if (keys.length >= 40) delete metadataCache[keys[0]];
         metadataCache[path] = { data: res.json, expires: Date.now() + 300000 };
+        metadataUrlCache[path] = urls[i];
         return res.json;
       }
       last = res.ok ? failure('invalid_json', 'metadata', res.status) : res;
     }
-    var error = new Error('Metadata is unavailable.');
+    var lastStatus = Number(last && last.status) || 0;
+    var error = new Error(lastStatus === 0 ? 'Timed out.' : 'Metadata is unavailable.');
     error.result = last;
+    error.status = lastStatus;
+    error.url = lastUrlTried;
     throw error;
   }
 
@@ -1580,17 +1587,24 @@
   async function discoveryHome() {
     var ids = Object.keys(FEEDS);
     return catalogueOperation(async function (ctx) {
-    var sections = await catalogueMap(ids, async function (id) {
-      var feed = FEEDS[id];
-      try {
-        var data = await tmdb(feed.path + '?page=1', ctx);
-        var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
-        return { id: id, title: feed.title, style: feed.style || 'poster',
-          items: feed.style === 'hero' ? items.slice(0, 8) : items };
-      } catch (_) { return null; }
-    }, ctx);
-    return { sections: sections.filter(function (s) { return s && s.items.length; }) };
-    }, 12000);
+      var sections = await catalogueMap(ids, async function (id) {
+        var feed = FEEDS[id];
+        var urlPath = feed.path + '?page=1';
+        try {
+          var data = await tmdb(urlPath, ctx);
+          var actualUrl = metadataUrlCache[urlPath] || (TMDB + urlPath);
+          var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
+          if (!items.length) return { id: id, title: feed.title, style: feed.style || 'poster', items: [], error: 'no home data', url: actualUrl, status: 200 };
+          return { id: id, title: feed.title, style: feed.style || 'poster', url: actualUrl, status: 200,
+            items: feed.style === 'hero' ? items.slice(0, 8) : items };
+        } catch (e) {
+          return { id: id, title: feed.title, style: feed.style || 'poster', items: [],
+            error: (e && e.message) || 'Bad answer from provider',
+            url: (e && e.url) || (TMDB + urlPath), status: (e && e.status) || 0 };
+        }
+      }, ctx);
+      return { sections: sections };
+    }, 30000);
   }
 
   async function discoveryFeed(feedId, page) {
@@ -1600,7 +1614,7 @@
       var data = await tmdb(feed.path + '?page=' + p, ctx);
       var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
       return { feedId: feedId || 'movy-trending', page: p, items: items, hasMore: items.length >= 18 };
-    }, 10000);
+    }, 15000);
   }
 
   globalThis.searchResults = searchResults;
