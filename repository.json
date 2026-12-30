@@ -1,1 +1,678 @@
-<“®
+{
+  "contractVersion": "V4",
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "publishedAtMs": 1798668792968,
+  "modules": [
+    {
+      "moduleId": "alpha-movies",
+      "name": "Alpha Movies 2160p",
+      "moduleFamilyId": "alpha_movies_v1",
+      "moduleIdentity": "SP-VID-079-ALPHA-MOVIES",
+      "moduleIdentityNumber": 79,
+      "contentType": "video",
+      "version": "0.2.0-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.6.zip",
+      "packagePath": "modules/Alpha-Movies-0.2.0-beta.6.zip",
+      "sha256": "af079601d6fedef7b48cea07e7f3664149c4197301aeea75a3b4594370ed83db",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Alpha Movies 2160p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message."
+    },
+    {
+      "moduleId": "anikoto-v4",
+      "name": "Anikoto 1080p",
+      "moduleFamilyId": "anikoto-v3",
+      "moduleIdentity": "SP-VID-036-ANIKOTO",
+      "moduleIdentityNumber": 36,
+      "contentType": "video",
+      "version": "5.0.6-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.5.zip",
+      "packagePath": "modules/AniKoto-5.0.6-beta.5.zip",
+      "sha256": "9ca0b25fa285fa5daf1ce8129ca837ae05b4d0500045245666eaa0783399673b",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Anikoto 1080p",
+        "recommended": true,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "anime-sama-v1",
+      "name": "Anime-Sama 1080p",
+      "moduleFamilyId": "anime_sama_v1",
+      "moduleIdentity": "SP-VID-047-ANIME-SAMA",
+      "moduleIdentityNumber": 47,
+      "contentType": "video",
+      "version": "1.1.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.5.zip",
+      "packagePath": "modules/Anime-Sama-1.1.5.zip",
+      "sha256": "05eeee7811145ebbb0b88295fe3d70fb86f53964f7428ebd0dadb5306e234ecf",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime-Sama 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "animeav1-v1",
+      "name": "AnimeAV1 720p",
+      "moduleFamilyId": "animeav1_v1",
+      "moduleIdentity": "SP-VID-060-ANIMEAV1",
+      "moduleIdentityNumber": 60,
+      "contentType": "video",
+      "version": "1.3.0-beta.10",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.10.zip",
+      "packagePath": "modules/AnimeAV1-1.3.0-beta.10.zip",
+      "sha256": "87c7f742956b40665ab1a7545ddf9f461122d1959ffb2e3fa3b02f46790e5c52",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "AnimeAV1 720p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "animeheaven-v2-1",
+      "name": "AnimeHeaven 720p",
+      "moduleFamilyId": "animeheaven_v2",
+      "moduleIdentity": "SP-VID-003-ANIMEHEAVEN",
+      "moduleIdentityNumber": 3,
+      "contentType": "video",
+      "version": "4.1.1-beta.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.2.zip",
+      "packagePath": "modules/AnimeHeaven-4.1.1-beta.2.zip",
+      "sha256": "0fd5535cf5ae5ae4f6bd8e4092b761d20184119384adb2f6722931b46d131a39",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "AnimeHeaven 720p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "animeworld-v1",
+      "name": "AnimeWorld 480p",
+      "moduleFamilyId": "animeworld_v1",
+      "moduleIdentity": "SP-VID-289-ANIMEWORLD",
+      "moduleIdentityNumber": 289,
+      "contentType": "video",
+      "version": "1.0.0-beta.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.3.zip",
+      "packagePath": "modules/AnimeWorld-1.0.0-beta.3.zip",
+      "sha256": "e56c19bd3a666cfb8bfc092e2e22a35ee5ec7b06f7be88b477cafb4ef0f74c17",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "AnimeWorld 480p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "dw-live-v1",
+      "name": "DW Live",
+      "moduleFamilyId": "dw_live_v1",
+      "moduleIdentity": "SP-VID-110-DW-LIVE",
+      "moduleIdentityNumber": 110,
+      "contentType": "video",
+      "version": "0.1.0-beta.5",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.5.zip",
+      "packagePath": "modules/DW-Live-0.1.0-beta.5.zip",
+      "sha256": "dd4f026f020a02378f5e3e564dcfda8d54c56baea2536d0a0f3e2c6e3298356f",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "DW Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "documentaryarea-v1",
+      "name": "DocumentaryArea 720p",
+      "moduleFamilyId": "documentaryarea_v1",
+      "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
+      "moduleIdentityNumber": 288,
+      "contentType": "video",
+      "version": "1.0.0-beta.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.3.zip",
+      "packagePath": "modules/DocumentaryArea-1.0.0-beta.3.zip",
+      "sha256": "ac87476d50b3a56e8dfd3020d1a7fb0cdffdc72e50805b49aa12267dd493a00f",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "DocumentaryArea 720p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "dramacool-v1",
+      "name": "DramaCool 1080p",
+      "moduleFamilyId": "dramacool_v1",
+      "moduleIdentity": "SP-VID-066-DRAMACOOL",
+      "moduleIdentityNumber": 66,
+      "contentType": "video",
+      "version": "1.0.5-beta.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.2.zip",
+      "packagePath": "modules/DramaCool-1.0.5-beta.2.zip",
+      "sha256": "bfdc01b60fd2aa7d536ad0b5b023bd0847e8d6c750a71230936b703819b104d9",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "DramaCool 1080p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "dramafun-v3",
+      "name": "DramaFun 480p",
+      "moduleFamilyId": "dramafun-v3",
+      "moduleIdentity": "SP-VID-035-DRAMAFUN",
+      "moduleIdentityNumber": 35,
+      "contentType": "video",
+      "version": "4.0.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.3.zip",
+      "packagePath": "modules/DramaFun-4.0.3.zip",
+      "sha256": "f6ae065f34839de9d210730fcf95ffbd77cab888861120242a6176f749eaa9af",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "DramaFun 480p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "justanime-v1",
+      "name": "JustAnime 1080p",
+      "moduleFamilyId": "justanime_v1",
+      "moduleIdentity": "SP-VID-064-JUSTANIME",
+      "moduleIdentityNumber": 64,
+      "contentType": "video",
+      "version": "1.0.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.3.zip",
+      "packagePath": "modules/JustAnime-1.0.3.zip",
+      "sha256": "d5bdc6bfb68d05b56a50da20cacb83ce05d6a1cfa71e4ad542a9820c46a68a38",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "JustAnime 1080p",
+        "recommended": true,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "meowtv-v1",
+      "name": "MeowTV 720p",
+      "moduleFamilyId": "meowtv_v1",
+      "moduleIdentity": "SP-VID-078-MEOWTV",
+      "moduleIdentityNumber": 78,
+      "contentType": "video",
+      "version": "1.1.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.4.zip",
+      "packagePath": "modules/MeowTV-1.1.4.zip",
+      "sha256": "625d12aa8eb2b16a9573804a3d70f4d2c30687b63f914beda8c742e44e18d008",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "MeowTV 720p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Some TMDB titles have no stream on MeowTV."
+    },
+    {
+      "moduleId": "moviedb-wiki-v1",
+      "name": "MovieDB 2160p",
+      "moduleFamilyId": "moviedb_wiki_v1",
+      "moduleIdentity": "SP-VID-083-MOVIEDB",
+      "moduleIdentityNumber": 83,
+      "contentType": "video",
+      "version": "0.1.0-beta.30",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.30.zip",
+      "packagePath": "modules/MovieDB-0.1.0-beta.30.zip",
+      "sha256": "d68a4c7a3c427dd33989a250ac759d2f4b8cb84b0ace674d31394dfa4b3a6059",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.29."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "MovieDB 2160p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback."
+    },
+    {
+      "moduleId": "moviezz-v1",
+      "name": "Moviezz 2160p",
+      "moduleFamilyId": "moviezz_v1",
+      "moduleIdentity": "SP-VID-087-MOVIEZZ",
+      "moduleIdentityNumber": 87,
+      "contentType": "video",
+      "version": "1.2.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.4.zip",
+      "packagePath": "modules/Moviezz-1.2.4.zip",
+      "sha256": "1b16b365fb91e03f83d8509c4a36f6684e56b2446db4e4af4211a81806dd9280",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Moviezz 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "movy-v1",
+      "name": "Movy 1080p",
+      "moduleFamilyId": "movy_v1",
+      "moduleIdentity": "SP-VID-076-MOVY",
+      "moduleIdentityNumber": 76,
+      "contentType": "video",
+      "version": "0.1.0-beta.11",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.11.zip",
+      "packagePath": "modules/Movy-0.1.0-beta.11.zip",
+      "sha256": "c03a56e790d86409040d6bef54652f613688c0a9f244468e81c47ad086b50c06",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movy 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "plaviohd-v1",
+      "name": "PlavioHD 2160p",
+      "moduleFamilyId": "plaviohd_v1",
+      "moduleIdentity": "SP-VID-086-PLAVIOHD",
+      "moduleIdentityNumber": 86,
+      "contentType": "video",
+      "version": "1.2.3",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.3.zip",
+      "packagePath": "modules/PlavioHD-1.2.3.zip",
+      "sha256": "084767f901de7308320d647735841a4054bd167a8960bf4ca6a7639e587eb3a1",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "PlavioHD 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
+    },
+    {
+      "moduleId": "public-sports-live-v1",
+      "name": "Public Sports Live",
+      "moduleFamilyId": "public_sports_live_v1",
+      "moduleIdentity": "SP-VID-111-PUBLIC-SPORTS-LIVE",
+      "moduleIdentityNumber": 111,
+      "contentType": "video",
+      "version": "0.1.0-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.6.zip",
+      "packagePath": "modules/Public-Sports-Live-0.1.0-beta.6.zip",
+      "sha256": "15e13fa1db96bc04b2a494830a82f81b517abb105535442f3845722a9b9b8909",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Public Sports Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "public-tv-live-v1",
+      "name": "Public TV Live",
+      "moduleFamilyId": "public_tv_live_v1",
+      "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
+      "moduleIdentityNumber": 113,
+      "contentType": "video",
+      "version": "0.1.0-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.6.zip",
+      "packagePath": "modules/Public-TV-Live-0.1.0-beta.6.zip",
+      "sha256": "f53bd4c75f79a9795b0c669f61c248cf13934952668847844ec28c1c93814cb7",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "Public TV Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "raptor-v1",
+      "name": "Raptor 2160p",
+      "moduleFamilyId": "raptor_v1",
+      "moduleIdentity": "SP-VID-084-RAPTOR",
+      "moduleIdentityNumber": 84,
+      "contentType": "video",
+      "version": "1.2.4",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.4.zip",
+      "packagePath": "modules/Raptor-1.2.4.zip",
+      "sha256": "984a6a17538e7781a97a813a3e913950f1c690f410ad2b6199b311fa25765005",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Raptor 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Some titles are blocked by the stream host from cloud IPs; returns a clear busy message."
+    },
+    {
+      "moduleId": "shahiid-v1",
+      "name": "Shahiid Anime 480p",
+      "moduleFamilyId": "shahiid_v1",
+      "moduleIdentity": "SP-VID-055-SHAHIID",
+      "moduleIdentityNumber": 55,
+      "contentType": "video",
+      "version": "2.1.3-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.6.zip",
+      "packagePath": "modules/Shahiid-2.1.3-beta.6.zip",
+      "sha256": "6cd1b27c15ebcd5f109f82f0b1fcad18e75c8cbb0084c97f823e3d09b7926d01",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Shahiid Anime 480p",
+        "language": "English"
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Some home cards are landing pages with no episodes; series pages play."
+    },
+    {
+      "moduleId": "toontales-v1",
+      "name": "ToonTales 480p",
+      "moduleFamilyId": "toontales-v1",
+      "moduleIdentity": "SP-VID-026-TOONTALES",
+      "moduleIdentityNumber": 26,
+      "contentType": "video",
+      "version": "4.0.0-beta.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.2.zip",
+      "packagePath": "modules/ToonTales-4.0.0-beta.2.zip",
+      "sha256": "0ace4a2a2f6cf5b696c49b60a563760fb552df652e8ad1320ec4592a1b4a9985",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "ToonTales 480p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "tubi-v1",
+      "name": "Tubi 1080p",
+      "moduleFamilyId": "tubi_v1",
+      "moduleIdentity": "SP-VID-091-TUBI",
+      "moduleIdentityNumber": 91,
+      "contentType": "video",
+      "version": "1.2.2",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.2.zip",
+      "packagePath": "modules/Tubi-1.2.2.zip",
+      "sha256": "3cd9cc8109649f1effc40e42b1b4bb22ed41bd08a5467d27ea01b84bc3d307d9",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Tubi 1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Some Tubi titles list no video for the current region."
+    },
+    {
+      "moduleId": "world-tv-live-v1",
+      "name": "World TV Live",
+      "moduleFamilyId": "world-tv-live-v1",
+      "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
+      "moduleIdentityNumber": 116,
+      "contentType": "video",
+      "version": "0.1.0-beta.6",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.6.zip",
+      "packagePath": "modules/World-TV-Live-0.1.0-beta.6.zip",
+      "sha256": "3915378ba6d8e13a6c013125c30c6a5cd4357ff7f550819dd34536722c0fe1f2",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "World TV Live",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "xstream-v1",
+      "name": "X-Stream 1080p",
+      "moduleFamilyId": "xstream_v1",
+      "moduleIdentity": "SP-VID-048-XSTREAM",
+      "moduleIdentityNumber": 48,
+      "contentType": "video",
+      "version": "1.3.5-beta.10",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.10.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.10.zip",
+      "sha256": "7ae1dc490992193e533e45ee6f5ebf2acc8bf3e5026f72b8cdfc3aed21303e92",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.9."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "X-Stream 1080p",
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798668792968,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "yastream-v1",
+      "name": "Yastream (Asian Drama)",
+      "moduleFamilyId": "yastream_v1",
+      "moduleIdentity": "SP-VID-200-YASTREAM",
+      "moduleIdentityNumber": 200,
+      "contentType": "video",
+      "version": "1.0.1",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.1.zip",
+      "packagePath": "modules/YASTREAM-1.0.1.zip",
+      "sha256": "0fea12350f1f2e722873dd9ce12c4fac7f948bbd16c1a278ef07a33f5759e9ba",
+      "publishedAtMs": 1798668792968,
+      "changelog": [
+        "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Yastream 480p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "status": "degraded",
+      "lastChecked": 1798668792968,
+      "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
+    }
+  ]
+}
