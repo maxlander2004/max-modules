@@ -556,13 +556,87 @@
   }
 
 
-  // Wrap searchResults so wrong titles are filtered out (shared matcher).
+  // Wrap searchResults: filter wrong titles, sort exact-first, fill missing posters/year/type.
   if (typeof globalThis.searchResults === 'function') {
     var __origSearchResults = globalThis.searchResults;
+    var __tmdbKey = 'e1a8efff4415028c5c266b3fcd50db6e';
+    var __tmdbCache = {};
+    async function __tmdbPoster(title, year, type) {
+      title = String(title || '').trim();
+      if (!title) return '';
+      var cacheKey = title + '|' + (year || '') + '|' + (type || '');
+      if (Object.prototype.hasOwnProperty.call(__tmdbCache, cacheKey)) return __tmdbCache[cacheKey];
+      var result = '';
+      try {
+        var url = 'https://api.themoviedb.org/3/search/multi?api_key=' + __tmdbKey + '&query=' + encodeURIComponent(title) + '&include_adult=false&page=1';
+        var res;
+        if (typeof fetchv2 === 'function') res = await fetchv2(url, { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0' }, 'GET', null);
+        else if (typeof fetch === 'function') res = await fetch(url);
+        if (res) {
+          var text = '';
+          if (typeof res.text === 'function') { try { text = await res.text(); } catch (_) {} }
+          else if (typeof res.body === 'string') text = res.body;
+          var data = null;
+          try { data = JSON.parse(text); } catch (_) { try { data = res.json; } catch (__) {} }
+          var rows = (data && Array.isArray(data.results)) ? data.results : [];
+          var best = null;
+          rows.forEach(function (r) {
+            if (!r || !r.poster_path) return;
+            var rt = String(r.title || r.name || '').trim();
+            if (__normTitle(rt) !== __normTitle(title)) return;
+            var ry = String(r.release_date || r.first_air_date || '').slice(0, 4);
+            if (year && ry && Math.abs(Number(ry) - Number(year)) > 1) return;
+            if (!best) best = r;
+          });
+          if (!best) {
+            for (var i = 0; i < rows.length; i += 1) {
+              if (rows[i] && rows[i].poster_path) { best = rows[i]; break; }
+            }
+          }
+          if (best && best.poster_path) result = 'https://image.tmdb.org/t/p/w500' + best.poster_path;
+        }
+      } catch (_) { result = ''; }
+      __tmdbCache[cacheKey] = result;
+      return result;
+    }
     globalThis.searchResults = async function (q) {
       var r = await __origSearchResults.apply(this, arguments);
-      if (q && Array.isArray(r)) r = r.filter(function (it) { return __titleMatch(it, q); });
+      if (!Array.isArray(r)) return r;
+      if (q) r = r.filter(function (it) { return __titleMatch(it, q); });
+      var qNorm = __normTitle(String(q || '').replace(/\s*\(\d{4}\)\s*$/, ''));
+      var qYearMatch = String(q || '').match(/\((\d{4})\)/);
+      var qYear = qYearMatch ? qYearMatch[1] : '';
+      r.sort(function (a, b) {
+        var aExact = __normTitle(String((a && (a.title || a.name)) || '').replace(/\s*\(\d{4}\)\s*$/, '')) === qNorm ? 0 : 1;
+        var bExact = __normTitle(String((b && (b.title || b.name)) || '').replace(/\s*\(\d{4}\)\s*$/, '')) === qNorm ? 0 : 1;
+        if (aExact !== bExact) return aExact - bExact;
+        if (qYear) {
+          var ay = Math.abs(Number((a && a.year) || 0) - Number(qYear));
+          var by = Math.abs(Number((b && b.year) || 0) - Number(qYear));
+          if (ay !== by) return ay - by;
+        }
+        return 0;
+      });
+      for (var i = 0; i < r.length; i += 1) {
+        var it = r[i];
+        if (!it) continue;
+        if (it.image == null) it.image = '';
+        if (it.poster == null) it.poster = '';
+        if (it.year == null) it.year = '';
+        if (it.type == null) it.type = it.mediaType || 'movie';
+        if (it.mediaType == null) it.mediaType = it.type || 'movie';
+        if (!it.poster || !it.image) {
+          var t = String(it.title || it.name || '').replace(/\s*\(\d{4}\)\s*$/, '').trim();
+          var y = it.year || '';
+          var ty = it.type || '';
+          var p = await __tmdbPoster(t, y, ty);
+          if (p) { it.poster = p; it.image = p; }
+        }
+        if (!it.image && it.poster) it.image = it.poster;
+        if (!it.poster && it.image) it.poster = it.image;
+      }
       return r;
     };
   }
+
 })();
