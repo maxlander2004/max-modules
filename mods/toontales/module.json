@@ -3,10 +3,10 @@
   "name": "ToonTales 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
+  "moduleVersion": "4.0.0-beta.1",
   "moduleFamilyId": "toontales-v1",
-  "moduleIdentity": "SP-VID-104-TOONTALES",
-  "moduleIdentityNumber": 104,
+  "moduleIdentity": "SP-VID-026-TOONTALES",
+  "moduleIdentityNumber": 26,
   "releaseTrack": "beta",
   "description": "Classic cartoons including Looney Tunes, Tom & Jerry, Pink Panther, Disney shorts, Popeye, and more.",
   "config": {
@@ -26,6 +26,6 @@
       "discovery_v1": true
     }
   },
-  "version": "1.2.1",
+  "version": "4.0.0-beta.1",
   "moduleStatus": "active"
 }

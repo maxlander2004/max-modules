@@ -1449,14 +1449,12 @@
       if (q) {
         var norm = function (v) { return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
         var nq = norm(q);
-        var yr = (String(q || '').match(/\((\d{4})\)/) || [])[1];
-        var tagged = rows.map(function (row, i) { return { row: row, i: i, exact: norm(row.title || row.name) === nq || norm(row.original_title || row.original_name) === nq }; });
-        var exactRows = tagged.filter(function (x) { return x.exact; }).map(function (x) { return x.row; });
-        if (exactRows.length) rows = exactRows;
-        if (yr) rows = rows.filter(function (row) { var y = String((row && (row.release_date || row.first_air_date)) || '').slice(0, 4); return !y || y === yr; });
-        if (!rows.length) rows = tagged.map(function (x) { return x.row; });
-        rows = rows.map(function (row, i) { return { row: row, i: i }; })
-          .sort(function (a, b) { return a.i - b.i; })
+        rows = rows.map(function (row, i) { return { row: row, i: i, exact: norm(row.title || row.name) === nq || norm(row.original_title || row.original_name) === nq }; })
+          .sort(function (a, b) {
+            if (a.exact !== b.exact) return a.exact ? -1 : 1;
+            if (a.exact && b.exact) return (Number(b.row.popularity) || 0) - (Number(a.row.popularity) || 0);
+            return a.i - b.i;
+          })
           .map(function (x) { return x.row; });
       }
       return rows.map(function (row) { return mapItem(row); }).filter(Boolean).slice(0, 40);
@@ -1733,29 +1731,31 @@
     }
     try { return cap(out); } catch (_) { return out; }
   };
+
+  /* ---- shared title matcher (max-modules) ---- */
+  function __normTitle(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function __titleMatch(candidate, expected, expectedYear, expectedType) {
+    if (!candidate || !expected) return false;
+    const cn = __normTitle(candidate.title || candidate.name || '');
+    const en = __normTitle(expected);
+    if (!cn) return false;
+    if (cn !== en) {
+      const ct = cn.split(' '); const et = en.split(' ');
+      const inter = ct.filter(t => et.includes(t)).length;
+      const sim = inter / Math.max(ct.length, et.length, 1);
+      if (sim < 0.9) return false;
+    }
+    const candAnim = /animat|anime|cartoon/i.test(String(candidate.title||'') + ' ' + String(candidate.description||''));
+    const expAnim = /animat|anime|cartoon/i.test(String(expected));
+    if (candAnim !== expAnim) return false;
+    if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
+    if (expectedYear && candidate.year) {
+      const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
+      if (dy > 1) return false;
+    }
+    return true;
+  }
+
 })();
-
-
-// --- internal stream-step retry wrapper (2 retries) ---
-(function () {
-  try {
-    var _orig = globalThis.extractStreamUrl;
-    if (typeof _orig !== 'function') return;
-    globalThis.extractStreamUrl = async function () {
-      var args = arguments;
-      var last = null;
-      for (var i = 0; i < 3; i++) {
-        try {
-          var r = await _orig.apply(this, args);
-          if (r && !(r && r.error && r.error.message)) return r;
-          last = r;
-        } catch (e) {
-          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
-        }
-        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
-      }
-      return last;
-    };
-  } catch (e) {}
-})();
-

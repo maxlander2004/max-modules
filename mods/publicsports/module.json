@@ -10,12 +10,28 @@
   "releaseTrack": "beta",
   "moduleStatus": "trial",
   "description": "Small public IPTV sports selection. Programming may include replays or studio coverage; regional restrictions and availability depend on each broadcaster. Adaptive source quality, no premium-league guarantee.",
-  "presentation": {"category": "Live TV", "purpose": "Sports", "language": "English"},
+  "presentation": {
+    "category": "Live TV",
+    "purpose": "Sports",
+    "language": "English"
+  },
   "config": {
     "baseUrl": "https://iptv-org.github.io",
-    "runtime": {"entry": "index.js", "mode": "local"},
-    "capabilities": {"live_discovery_v1": true},
-    "liveCategories": ["Sports"],
-    "caps": {"homeMaxResults": 10, "maxResponseBytes": 1048576, "timeoutMs": 25000, "maxConcurrentRequests": 1}
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "live_discovery_v1": true
+    },
+    "liveCategories": [
+      "Sports"
+    ],
+    "caps": {
+      "homeMaxResults": 10,
+      "maxResponseBytes": 1048576,
+      "timeoutMs": 25000,
+      "maxConcurrentRequests": 1
+    }
   }
 }

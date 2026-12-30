@@ -3,7 +3,7 @@
   "name": "Alpha Movies 2160p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "0.2.0-beta.7",
+  "moduleVersion": "0.2.0-beta.5",
   "moduleFamilyId": "alpha_movies_v1",
   "moduleIdentity": "SP-VID-079-ALPHA-MOVIES",
   "moduleIdentityNumber": 79,
@@ -52,5 +52,5 @@
       "Origin": "https://vidrock.net"
     }
   },
-  "version": "0.2.0-beta.7"
+  "version": "0.2.0-beta.5"
 }

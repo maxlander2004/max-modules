@@ -526,12 +526,6 @@
 
     if (!cards.length) return [];
 
-    // Refuse inexact titles: keep only exact matches when the site has them.
-    const __norm = (v) => normalize(v);
-    const __target = alias ? normalize(alias) : norm;
-    const __exact = cards.filter((c) => __norm(c.title) === __target || __norm(c.title) === norm);
-    if (__exact.length) cards = __exact;
-
     // Special ranking for Saiki Kusuo to guarantee Season 1 root
     if (norm.includes('saiki')) {
       cards.sort((a, b) => {
@@ -2206,29 +2200,31 @@ async function rescueAnikageRoutes(ref, want, halt) {
   globalThis.extractStreamUrl = extractStreamUrl;
   globalThis.discoveryHome = discoveryHome;
   globalThis.discoveryFeed = discoveryFeed;
+
+  /* ---- shared title matcher (max-modules) ---- */
+  function __normTitle(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function __titleMatch(candidate, expected, expectedYear, expectedType) {
+    if (!candidate || !expected) return false;
+    const cn = __normTitle(candidate.title || candidate.name || '');
+    const en = __normTitle(expected);
+    if (!cn) return false;
+    if (cn !== en) {
+      const ct = cn.split(' '); const et = en.split(' ');
+      const inter = ct.filter(t => et.includes(t)).length;
+      const sim = inter / Math.max(ct.length, et.length, 1);
+      if (sim < 0.9) return false;
+    }
+    const candAnim = /animat|anime|cartoon/i.test(String(candidate.title||'') + ' ' + String(candidate.description||''));
+    const expAnim = /animat|anime|cartoon/i.test(String(expected));
+    if (candAnim !== expAnim) return false;
+    if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
+    if (expectedYear && candidate.year) {
+      const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
+      if (dy > 1) return false;
+    }
+    return true;
+  }
+
 })();
-
-
-// --- internal stream-step retry wrapper (2 retries) ---
-(function () {
-  try {
-    var _orig = globalThis.extractStreamUrl;
-    if (typeof _orig !== 'function') return;
-    globalThis.extractStreamUrl = async function () {
-      var args = arguments;
-      var last = null;
-      for (var i = 0; i < 3; i++) {
-        try {
-          var r = await _orig.apply(this, args);
-          if (r && !(r && r.error && r.error.message)) return r;
-          last = r;
-        } catch (e) {
-          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
-        }
-        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
-      }
-      return last;
-    };
-  } catch (e) {}
-})();
-

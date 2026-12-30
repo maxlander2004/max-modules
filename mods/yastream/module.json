@@ -3,24 +3,38 @@
   "name": "Yastream 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
-  "version": "1.2.1",
+  "moduleVersion": "1.0.0",
+  "version": "1.0.0",
   "moduleFamilyId": "yastream_v1",
-  "moduleIdentity": "SP-VID-088-YASTREAM",
-  "moduleIdentityNumber": 88,
-  "releaseTrack": "stable",
-  "moduleStatus": "active",
-  "description": "Movies and TV from Yastream (yastream.tamthai.de). HLS streams requiring Dalvik User-Agent header.",
+  "moduleIdentity": "SP-VID-200-YASTREAM",
+  "moduleIdentityNumber": 200,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Asian drama and movie catalogue adapter for the public YASTREAM Stremio service, with provider-aware metadata, HLS streams, and subtitle tracks.",
   "presentation": {
     "category": "Movies & TV",
-    "purpose": "Movies & TV (Yastream)",
+    "purpose": "Asian Movies & TV",
     "recommended": false,
-    "language": "English"
+    "language": "Original audio",
+    "languages": [
+      "sub"
+    ],
+    "iconUrl": "https://yastream.tamthai.de/img/yas.png"
   },
   "config": {
-    "language": "English",
-    "contentLanguage": "en",
-    "baseUrl": "https://yastream.tamthai.de",
+    "language": "Original audio",
+    "contentLanguage": "multi",
+    "baseUrl": "https://yastream.tamthai.de/",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "YASTREAM Asian Movies & TV",
+      "recommended": false,
+      "language": "Original audio",
+      "languages": [
+        "sub"
+      ],
+      "iconUrl": "https://yastream.tamthai.de/img/yas.png"
+    },
     "runtime": {
       "entry": "index.js",
       "mode": "local"
@@ -29,13 +43,15 @@
       "discovery_v1": true
     },
     "caps": {
-      "homeMaxResults": 40,
-      "maxResponseBytes": 2500000,
+      "homeMaxResults": 60,
+      "maxResponseBytes": 4194304,
       "timeoutMs": 30000,
-      "maxConcurrentRequests": 4
+      "maxConcurrentRequests": 2
     },
     "streamHeaders": {
-      "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 7; SM-S883B Build/UP657)"
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+      "Referer": "https://yastream.tamthai.de/",
+      "Origin": "https://yastream.tamthai.de"
     }
   }
 }

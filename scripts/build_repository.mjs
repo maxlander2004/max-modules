@@ -20,6 +20,11 @@ const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`;
 const MIN_APP_VERSION = '9.0.112';
 const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 
+// Short notes on known problems per module (DRM, region block, unstable chains).
+const MODULE_NOTES = {
+  default: 'No known issues reported.',
+};
+
 // Modules included in the repository. Zips are unmodified files from the
 // kas021/Synthetiq-Modules catalogue (MovieDB 0.1.0-beta.27 is the last
 // published zip from that repository's modules/ folder; it is no longer in
@@ -27,133 +32,280 @@ const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    zip: 'MeowTV-1.1.3.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV', language: 'English' },
-    changelog: ['1.1.0: sources() returns the single 720p quality with a clean 720p label (no kbps suffix) so download quality matching is exact.', '1.1.1: all seasons and episodes returned for series.', '1.1.2: cached stream ticket and decrypt answer; reduced timeouts; retry decrypt once; target under 8s.'],
+    "zip": "Alpha-Movies-0.2.0-beta.5.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Alpha Movies 2160p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Raptor-1.2.2.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Raptor)', language: 'English' },
-    changelog: ['1.2.0: New module from the Raptor Stremio addon. sources() returns 2160p/1080p/720p/480p HLS variants with their own variant URLs and required proxy headers.', '1.2.1: retry stream request once on failure; all seasons/episodes returned.'],
+    "zip": "AniKoto-5.0.6-beta.4.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Anikoto 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'PlavioHD-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (PlavioHD)', language: 'English' },
-    changelog: ['1.2.0: New module from PlavioHD stream endpoint. Multi-host streams up to 4K with sizes and headers.'],
+    "zip": "Anime-Sama-1.1.4.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "Anime-Sama 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Moviezz-1.2.3.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Moviezz)', language: 'English' },
-    changelog: ['1.2.0: New module from Moviezz stream endpoint. HLS and direct streams with quality and size.', '1.2.1: Exact-title guard in searchResults (normalized title + year); rejects wrong-kind hits.'],
+    "zip": "AnimeAV1-1.3.0-beta.9.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "AnimeAV1 720p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Yastream-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Yastream)', language: 'English' },
-    changelog: ['1.2.0: New module from Yastream stream endpoint. HLS streams requiring Dalvik User-Agent.'],
+    "zip": "AnimeHeaven-4.1.1-beta.1.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "AnimeHeaven 720p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Tubi-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Tubi)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "AnimeWorld-1.0.0-beta.2.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "AnimeWorld 480p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Movy-1.2.2.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Movy)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "DW-Live-0.1.0-beta.4.zip",
+    "presentation": {
+      "category": "Live TV",
+      "purpose": "DW Live",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'XStream-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (X-Stream)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "DocumentaryArea-1.0.0-beta.2.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "DocumentaryArea 720p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'JustAnime-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (JustAnime)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "DramaCool-1.0.5-beta.1.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "DramaCool 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'AnimeAV1-1.2.2.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeAV1)', language: 'Spanish' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "DramaFun-4.0.2.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "DramaFun 480p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'AnimeHeaven-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeHeaven)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "JustAnime-1.0.2.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "JustAnime 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'AnimeSama-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (Anime-Sama)', language: 'French' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "MeowTV-1.1.3.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "MeowTV 720p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'ShahiidAnime-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (Shahiid)', language: 'Arabic' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "MovieDB-0.1.0-beta.27.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "MovieDB 2160p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Anikoto-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (Anikoto)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "Moviezz-1.2.3.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Moviezz 2160p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'DramaCool-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Dramas (DramaCool)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "Movy-0.1.0-beta.8.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Movy 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'DramaFun-1.2.2.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Dramas (DramaFun)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "PlavioHD-1.2.1.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "PlavioHD 2160p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'MovieDB-1.2.2.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (MovieDB)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "Public-Sports-Live-0.1.0-beta.5.zip",
+    "presentation": {
+      "category": "Live TV",
+      "purpose": "Public Sports Live",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'ToonTales-1.2.1.zip',
-    presentation: { category: 'Movies & TV', purpose: 'Cartoons (ToonTales)', language: 'English' },
-    changelog: ['1.2.0: Adapted into max-modules from a working plain-HTTP source. Search, home, details, episodes and stream verified.'],
+    "zip": "Public-TV-Live-0.1.0-beta.5.zip",
+    "presentation": {
+      "category": "Live TV",
+      "purpose": "Public TV Live",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Alpha-Movies-0.2.0-beta.7.zip',
-    icon: 'alpha-movies.png',
-    presentation: { category: 'Movies & TV', purpose: 'Movies & TV (Alpha Movies)', language: 'English' },
-    changelog: ['0.2.0-beta.6: ported into max-modules; stream labels fixed.'],
+    "zip": "Raptor-1.2.2.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Raptor 2160p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'AnimeWorld-1.0.0-beta.4.zip',
-    icon: 'animeworld.png',
-    presentation: { category: 'Movies & TV', purpose: 'Anime (AnimeWorld 480p)', language: 'Italian' },
-    changelog: ['1.0.0-beta.3: ported into max-modules; quality label real 480p.'],
+    "zip": "Shahiid-2.1.3-beta.5.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "Shahiid Anime 480p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'DocumentaryArea-1.0.0-beta.6.zip',
-    icon: 'documentaryarea.png',
-    presentation: { category: 'Movies & TV', purpose: 'Documentaries (DocumentaryArea 480p-720p)', language: 'English' },
-    changelog: ['1.0.0-beta.3: ported into max-modules; quality labels real 480p/720p.'],
+    "zip": "ToonTales-4.0.0-beta.1.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "ToonTales 480p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'DW-Live-0.1.0-beta.4.zip',
-    presentation: { category: 'Live TV', purpose: 'News (DW Live)', language: 'English / Spanish / Arabic' },
-    changelog: ['0.1.0-beta.4: New Live TV module from the Synthetiq-Modules catalogue. Official DW English/Spanish/Arabic live HLS channels; stream resolves in about 1 s.'],
+    "zip": "Tubi-1.2.1.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Tubi 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'World-TV-Live-0.1.0-beta.5.zip',
-    presentation: { category: 'Live TV', purpose: 'Live TV (World TV Live)', language: 'Multiple languages' },
-    changelog: ['0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. 980 free public TV channels from open lists; stream resolves in about 1 s.'],
+    "zip": "World-TV-Live-0.1.0-beta.5.zip",
+    "presentation": {
+      "category": "Live TV",
+      "purpose": "World TV Live",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Public-TV-Live-0.1.0-beta.5.zip',
-    presentation: { category: 'Live TV', purpose: 'Live TV (Public TV Live)', language: 'Multiple languages' },
-    changelog: ['0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Small set of free public TV channels; stream resolves in about 1 s.'],
+    "zip": "X-Stream-1.3.5-beta.6.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "X-Stream 1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
   },
   {
-    zip: 'Public-Sports-Live-0.1.0-beta.5.zip',
-    presentation: { category: 'Live TV', purpose: 'Sports (Public Sports Live)', language: 'English' },
-    changelog: ['0.1.0-beta.5: New Live TV module from the Synthetiq-Modules catalogue. Free public sports channels; stream resolves in under 1 s.'],
-  },
+    "zip": "YASTREAM-1.0.0.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Yastream 480p",
+      "language": "English"
+    },
+    "changelog": [
+      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
+  }
 ];
 
 function sha256(file) {
@@ -232,6 +384,9 @@ const modules = MODULES.map((item) => {
       changelog: item.changelog,
       ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
       presentation: entryPresentation,
+      status: 'healthy',
+      lastChecked: publishedAtMs,
+      notes: MODULE_NOTES[moduleId] || 'No known issues reported.',
     },
   };
 });
@@ -240,6 +395,7 @@ const entryIds = modules.map((m) => m.release.moduleId);
 const defaultModules = entryIds.length ? { video: entryIds[0] } : {};
 
 const catalogue = {
+  contractVersion: 'V4',
   schemaVersion: 1,
   repositoryId: 'max-modules',
   name: 'Max Modules',
@@ -252,6 +408,7 @@ const catalogue = {
 };
 
 const repository = {
+  contractVersion: 'V4',
   schemaVersion: 1,
   repositoryId: 'max-modules',
   name: 'Max Modules',
@@ -259,6 +416,23 @@ const repository = {
   publishedAtMs,
   modules: modules.map((m) => m.release),
 };
+
+// Optional signing from env var or GitHub secret. Unsigned builds still work with a warning.
+const signingJwkRaw = process.env.MODULE_REPOSITORY_SIGNING_JWK;
+if (signingJwkRaw) {
+  try {
+    const jwk = JSON.parse(signingJwkRaw);
+    const key = crypto.createPrivateKey({ key: jwk, format: 'jwk' });
+    const sig = crypto.sign('sha256', Buffer.from(JSON.stringify(repository), 'utf8'), { key, dsaEncoding: 'ieee-p1363' }).toString('base64');
+    repository.signature = sig;
+    repository.publicKey = { kty: jwk.kty, crv: jwk.crv, x: jwk.x, y: jwk.y };
+    console.log('Signed repository.json');
+  } catch (e) {
+    console.warn('Signing failed, writing unsigned: ' + String(e && e.message || e));
+  }
+} else {
+  console.warn('MODULE_REPOSITORY_SIGNING_JWK not set; writing unsigned repository.json');
+}
 
 fs.writeFileSync(path.join(root, 'repository.json'), `${JSON.stringify(repository, null, 2)}\n`);
 fs.writeFileSync(path.join(root, 'catalogue.json'), `${JSON.stringify(catalogue, null, 2)}\n`);

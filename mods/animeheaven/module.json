@@ -3,11 +3,11 @@
   "name": "AnimeHeaven 720p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.2.1",
+  "moduleVersion": "4.1.1-beta.1",
   "description": "Anime source with curated discovery and a paginated browse feed. Returns available episodes for partial long-running catalogs.",
   "moduleFamilyId": "animeheaven_v2",
-  "moduleIdentity": "SP-VID-096-ANIMEHEAVEN",
-  "moduleIdentityNumber": 96,
+  "moduleIdentity": "SP-VID-003-ANIMEHEAVEN",
+  "moduleIdentityNumber": 3,
   "releaseTrack": "beta",
   "presentation": {
     "category": "Anime",
@@ -45,6 +45,5 @@
     "supportsEpisodeMarkers": true,
     "markerFamily": "episode"
   },
-  "moduleStatus": "active",
-  "version": "1.2.1"
+  "moduleStatus": "active"
 }

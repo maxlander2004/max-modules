@@ -1,288 +1,531 @@
-/**
- * Yastream module - streams from yastream.tamthai.de (Stremio addon stream endpoint).
- */
 (function () {
   'use strict';
 
-  var MODULE = 'Yastream';
-  var SITE = 'https://yastream.tamthai.de';
-  var BASE = 'https://yastream.tamthai.de';
-  var TMDB = 'https://api.themoviedb.org/3';
-  var TMDB_KEY = 'e1a8efff4415028c5c266b3fcd50db6e';
-  var IMG = 'https://image.tmdb.org/t/p/';
-  var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36';
-  var DALVIK_UA = 'Dalvik/2.1.0 (Linux; U; Android 7; SM-S883B Build/UP657)';
+  var MODULE_NAME = 'YASTREAM';
+  var BASE_URL = 'https://yastream.tamthai.de';
+  var USER_AGENT =
+    'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36';
+  var PAGE_ACCEPT = 'application/json,text/plain,*/*;q=0.8';
+  var HLS_ACCEPT = 'application/vnd.apple.mpegurl,application/x-mpegURL,text/plain,*/*;q=0.8';
+  var feedFirstIds = Object.create(null);
 
-  function log(msg) { try { console.log('[' + MODULE + '] ' + String(msg || '')); } catch (_) {} }
-  function clean(v) { return String(v == null ? '' : v).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); }
-  function enc(v) { return encodeURIComponent(String(v == null ? '' : v)); }
+  var FEEDS = {
+    'kisskh-korean': { type: 'series', id: 'kisskh.Korean', title: 'KissKH Korean' },
+    'onetouchtv-korean': { type: 'series', id: 'onetouchtv.Korean', title: 'OneTouchTV Korean' },
+    'kisskh-movies': { type: 'movie', id: 'kisskh.Search', title: 'KissKH Movies' }
+  };
 
-  function withTimeout(promise, ms, label) {
-    var timer;
-    return Promise.race([
-      promise,
-      new Promise(function (_, reject) { timer = setTimeout(function () { reject(new Error(MODULE + ' ' + (label || 'request') + ' timed out')); }, Math.max(1, ms)); })
-    ]).then(function (v) { clearTimeout(timer); return v; }, function (e) { clearTimeout(timer); throw e; });
+  function clean(value) {
+    return String(value === null || value === undefined ? '' : value)
+      .replace(/&quot;/gi, '"')
+      .replace(/&#039;|&#x27;/gi, "'")
+      .replace(/&amp;/gi, '&')
+      .replace(/\s+/g, ' ')
+      .trim();
   }
 
-  async function readText(res) {
-    if (!res) return '';
-    if (typeof res.body === 'string' && res.body) return res.body;
-    if (typeof res.text === 'function') { try { var t = await res.text(); if (typeof t === 'string' && t) return t; } catch (_) {} }
-    if (res.body && typeof res.body === 'object') { try { return JSON.stringify(res.body); } catch (_) {} }
-    return '';
-  }
-
-  async function request(url, headers, method, body, timeoutMs) {
-    var call;
-    if (typeof fetchv2 === 'function') call = fetchv2(url, headers, method || 'GET', body == null ? null : body);
-    else if (typeof fetch === 'function') call = fetch(url, method === 'POST' ? { method: 'POST', headers: headers, body: body } : { headers: headers });
-    else throw new Error(MODULE + ': no HTTP transport available');
-    var res = await withTimeout(call, timeoutMs || 25000, 'request');
-    var text = await readText(res);
-    var status = Number(res && res.status) || 0;
-    return { status: status, ok: status >= 200 && status < 300, text: text, headers: (res && res.headers) || {} };
-  }
-
-  function parseJson(res, what) {
-    if (!res.ok) throw new Error(MODULE + ': ' + (what || 'API') + ' answered HTTP ' + res.status);
-    try { return JSON.parse(res.text); } catch (_) { throw new Error(MODULE + ': ' + (what || 'API') + ' returned invalid JSON'); }
-  }
-
-  var H = { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9', Origin: SITE, Referer: SITE + '/' };
-  var STREAM_H = { 'User-Agent': DALVIK_UA, Accept: '*/*', Origin: SITE, Referer: SITE + '/' };
-
-  var tmdbCache = {};
-  async function tmdb(path, timeoutMs) {
-    var cached = tmdbCache[path];
-    if (cached && cached.expires > Date.now()) return cached.data;
-    var sep = path.indexOf('?') >= 0 ? '&' : '?';
-    var url = TMDB + path + sep + 'api_key=' + enc(TMDB_KEY) + '&language=en-US';
-    var res = await request(url, { Accept: 'application/json', 'User-Agent': UA }, 'GET', null, timeoutMs || 15000);
-    var data = parseJson(res, 'TMDB');
-    if (!data || typeof data !== 'object' || data.status_code) throw new Error(MODULE + ': TMDB has no such title.');
-    var keys = Object.keys(tmdbCache);
-    if (keys.length >= 40) delete tmdbCache[keys[0]];
-    tmdbCache[path] = { data: data, expires: Date.now() + 300000 };
-    return data;
-  }
-
-  function href(type, id, season, episode) {
-    if (type === 'tv') {
-      if (season && episode) return 'https://www.themoviedb.org/tv/' + id + '/season/' + season + '/episode/' + episode;
-      return 'https://www.themoviedb.org/tv/' + id;
+  function log(message) {
+    if (typeof console !== 'undefined' && console.log) {
+      console.log('[' + MODULE_NAME + '] ' + String(message));
     }
-    return 'https://www.themoviedb.org/movie/' + id;
   }
 
-  function parseHref(value) {
-    var raw = String(value || '').trim();
-    var m = raw.match(/^(movie|tv):([1-9][0-9]*)(?::([1-9][0-9]*):([1-9][0-9]*))?$/i);
-    if (!m) m = raw.match(/^(?:https?:\/\/)?(?:www\.)?themoviedb\.org\/(movie|tv)\/([1-9][0-9]*)(?:\/season\/([1-9][0-9]*)\/episode\/([1-9][0-9]*))?\/?(?:[?#].*)?$/i);
-    if (!m) return null;
-    var type = m[1].toLowerCase();
-    if (type === 'movie' && (m[3] || m[4])) return null;
-    return { type: type, id: String(m[2]), season: m[3] ? Number(m[3]) : null, episode: m[4] ? Number(m[4]) : null };
+  function isHttp(value) {
+    return /^https?:\/\//i.test(String(value || '').trim());
   }
 
-  function mapItem(row, forcedType) {
-    if (!row) return null;
-    var type2 = String(forcedType || row.media_type || '').toLowerCase();
-    if (type2 !== 'movie' && type2 !== 'tv') {
-      if (row.type === 'movie' || row.type === 'tv') type2 = row.type;
-    }
-    if (type2 !== 'movie' && type2 !== 'tv') return null;
-    if (row.adult === true) return null;
-    var id2 = Number(row.id);
-    var title2 = clean(row.title || row.name || row.original_title || row.original_name);
-    if (!Number.isSafeInteger(id2) || id2 < 1 || !title2) return null;
-    var year2 = String(row.release_date || row.first_air_date || '').slice(0, 4);
-    var poster2 = row.poster_path ? IMG + 'w500' + row.poster_path : (row.poster || '');
-    return { id: href(type2, id2), href: href(type2, id2), title: title2 + (year2 ? ' (' + year2 + ')' : ''), image: poster2, poster: poster2, backdrop: row.backdrop_path ? IMG + 'w1280' + row.backdrop_path : '', type: type2, mediaType: type2, year: year2 || undefined };
+  function absoluteUrl(value, base) {
+    var text = clean(value).replace(/\\\//g, '/');
+    if (!text) return '';
+    if (/^\/\//.test(text)) return 'https:' + text;
+    if (isHttp(text)) return text;
+    if (text.charAt(0) === '/') return String(base || BASE_URL).replace(/\/$/, '') + text;
+    return String(base || BASE_URL).replace(/\/$/, '') + '/' + text;
   }
 
-  async function searchResults(query) {
-    var q = clean(query);
-    if (!q) return [];
-    var direct = parseHref(q);
-    if (direct) {
-      var meta = await tmdb('/' + direct.type + '/' + direct.id, 12000);
-      var t = direct.type;
-      var id = Number(meta.id);
-      var title = clean(meta.title || meta.name);
-      if (!Number.isSafeInteger(id) || id < 1 || !title) return [];
-      var year = String((meta.release_date || meta.first_air_date || '')).slice(0, 4);
-      var poster = meta.poster_path ? IMG + 'w500' + meta.poster_path : '';
-      return [{ id: href(t, id), href: href(t, id), title: title + (year ? ' (' + year + ')' : ''), image: poster, poster: poster, type: t, mediaType: t, year: year || undefined }];
-    }
-    var data = await tmdb('/search/multi?query=' + enc(q) + '&include_adult=false&page=1', 15000);
-    var rows = (data.results || []).filter(function (r) { return r && (r.media_type === 'movie' || r.media_type === 'tv'); });
-    var qn = String(q || '').toLowerCase().replace(/\(\d{4}\)/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-    var exactRows = rows.filter(function (r) { var t = String((r && (r.title || r.name)) || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); return t === qn; });
-    var useRows = exactRows.length ? exactRows : rows;
-    var yr = (String(q || '').match(/\((\d{4})\)/) || [])[1];
-    if (yr) useRows = useRows.filter(function (r) { var y = String((r && (r.release_date || r.first_air_date)) || '').slice(0, 4); return !y || y === yr; });
-    return useRows.map(function (r) { return mapItem(r); }).filter(Boolean).slice(0, 40);
+  function resolveRelativeUrl(value, base) {
+    var text = clean(value).replace(/\\\//g, '/');
+    if (!text) return '';
+    if (isHttp(text)) return text;
+    var baseText = clean(base).split(/[?#]/)[0];
+    var schemeMatch = baseText.match(/^([a-z][a-z0-9+.-]*:)/i);
+    var scheme = schemeMatch ? schemeMatch[1] : 'https:';
+    if (/^\/\//.test(text)) return scheme + text;
+    var originMatch = baseText.match(/^([a-z][a-z0-9+.-]*:\/\/[^/]+)/i);
+    var origin = originMatch ? originMatch[1] : BASE_URL;
+    if (text.charAt(0) === '/') return origin + text;
+    var slash = baseText.lastIndexOf('/');
+    return (slash >= 0 ? baseText.slice(0, slash + 1) : baseText + '/') + text;
   }
 
-  async function extractDetails(urlOrId) {
-    var ref = parseHref(urlOrId);
-    if (!ref) return { title: 'Unavailable', description: 'Select an exact TMDB entry.' };
-    var meta = await tmdb('/' + ref.type + '/' + ref.id + '?append_to_response=external_ids', 12000);
-    var t = ref.type;
-    var id = Number(meta.id);
-    var title = clean(meta.title || meta.name);
-    var item = { title: 'Unavailable', description: '' };
-    if (Number.isSafeInteger(id) && id >= 1 && title) {
-      var year = String((meta.release_date || meta.first_air_date || '')).slice(0, 4);
-      var poster = meta.poster_path ? IMG + 'w500' + meta.poster_path : '';
-      item = { id: href(t, id), href: href(t, id), title: title + (year ? ' (' + year + ')' : ''), image: poster, poster: poster, type: t, mediaType: t, year: year || undefined };
-    }
-    item.description = clean(meta.overview);
-    item.synopsis = item.description;
-    item.genres = (meta.genres || []).map(function (g) { return g && g.name; }).filter(Boolean);
-    item.status = clean(meta.status);
-    item.airdate = clean(meta.release_date || meta.first_air_date);
-    if (meta.runtime) item.runtime = Number(meta.runtime);
-    item.imdbId = (meta.external_ids && meta.external_ids.imdb_id) || meta.imdb_id || '';
-    return item;
+  function asPositiveInt(value, fallback) {
+    var number = parseInt(value, 10);
+    return isFinite(number) && number > 0 ? number : (fallback || 0);
   }
 
-  async function extractEpisodes(seriesId) {
-    var ref = parseHref(seriesId);
-    if (!ref) return [];
-    if (ref.type === 'movie') {
-      return [{ id: href('movie', ref.id), href: href('movie', ref.id), number: 1, episodeNumber: 1, title: 'Movie' }];
-    }
-    var meta = await tmdb('/tv/' + ref.id, 12000);
-    var seasons = (meta.seasons || []).filter(function (s) { return s && Number(s.season_number) > 0; });
-    var out = [];
-    for (var i = 0; i < seasons.length; i += 1) {
-      var num = Number(seasons[i].season_number);
-      try {
-        var season = await tmdb('/tv/' + ref.id + '/season/' + num, 15000);
-        (season.episodes || []).forEach(function (ep) {
-          var n = Number(ep && ep.episode_number);
-          if (!Number.isSafeInteger(n) || n < 1) return;
-          var h = href('tv', ref.id, num, n);
-          out.push({ id: h, href: h, season: num, number: n, episodeNumber: n, title: clean(ep.name) || ('S' + num + 'E' + n), description: clean(ep.overview), image: ep.still_path ? IMG + 'w300' + ep.still_path : undefined });
-        });
-      } catch (e) { log('season ' + num + ': ' + (e && e.message)); }
-      if (out.length >= 5000) break;
-    }
-    return out.sort(function (a, b) { return a.season - b.season || a.number - b.number; });
+  function yearOf(value) {
+    var text = clean(value);
+    var match = text.match(/(?:19|20)\d{2}/);
+    return match ? parseInt(match[0], 10) : 0;
   }
 
-  function detectQuality(text) {
-    var s = String(text || '');
-    var m = s.match(/(2160p|1080p|720p|480p|360p)/i);
-    if (m) return m[1].toLowerCase();
-    m = s.match(/\b4k\b/i);
-    if (m) return '2160p';
-    m = s.match(/(\d{3,4})p/i);
-    if (m) return m[1] + 'p';
-    return '';
-  }
-
-  async function extractStreamUrl(episodeHref) {
-    var ref = parseHref(episodeHref);
-    if (!ref) return { streams: [], subtitles: [], error: { message: 'Invalid Yastream link.' } };
-    if (ref.type === 'tv' && (!ref.season || !ref.episode)) {
-      return { streams: [], subtitles: [], error: { message: 'Choose an episode to play.' } };
-    }
-    var meta = await tmdb('/' + ref.type + '/' + ref.id + '?append_to_response=external_ids', 12000);
-    var title = clean(meta.title || meta.name || '');
-    var imdb = (meta.external_ids && meta.external_ids.imdb_id) || meta.imdb_id || '';
-    var idForApi = imdb ? imdb : ('tmdb:' + ref.id);
-    var isTv = ref.type === 'tv';
-    var path = isTv ? 'series' : 'movie';
-    var id = isTv ? (idForApi + ':' + ref.season + ':' + ref.episode) : idForApi;
-
-    // Yastream accepts tmdb: ids too; prefer tmdb if no imdb
-    if (!imdb) id = isTv ? ('tmdb:' + ref.id + ':' + ref.season + ':' + ref.episode) : ('tmdb:' + ref.id);
-
-    var apiUrl = BASE + '/stream/' + path + '/' + id + '.json';
-    var res = null;
-    for (var attempt = 0; attempt < 2; attempt += 1) {
-      try {
-        res = await request(apiUrl, { 'User-Agent': UA, Accept: 'application/json' }, 'GET', null, 25000);
-        if (res.ok) break;
-      } catch (e) { log('attempt ' + (attempt + 1) + ': ' + (e && e.message)); }
-      if (attempt === 0) await new Promise(function (r) { setTimeout(r, 1000); });
-    }
-    if (!res || !res.ok) {
-      return { streams: [], subtitles: [], error: { message: 'Yastream stream unavailable.' } };
-    }
-    var data = null;
-    try { data = JSON.parse(res.text); } catch (_) { return { streams: [], subtitles: [], error: { message: 'Yastream returned invalid JSON.' } }; }
-    var rawStreams = (data.streams || []).filter(function (s) { return s && s.url; });
-
-    var entries = [];
-    var seenQ = {};
-    for (var i = 0; i < rawStreams.length; i += 1) {
-      var s = rawStreams[i];
-      var bh = s.behaviorHints || {};
-      var headers = (bh.proxyHeaders && bh.proxyHeaders.request) ? bh.proxyHeaders.request : {};
-      if (!headers || typeof headers !== 'object') headers = {};
-      if (!headers['User-Agent']) headers['User-Agent'] = DALVIK_UA;
-      var name = clean((s.name || '') + ' ' + (s.title || '') + ' ' + (s.description || ''));
-      var q = detectQuality(name);
-      if (!q) q = 'Quality unknown';
-      var url = s.url;
-      var isHls = /\.m3u8(\?|$)/i.test(url);
-      var type = isHls ? 'hls' : (/\.mpd(\?|$)/i.test(url) ? 'dash' : 'mp4');
-      var entry = { url: url, type: type, streamType: type, quality: q, label: q, headers: headers, requiresHeaders: Object.keys(headers).length > 0, lang: 'en' };
-      entries.push(entry);
-    }
-
-    if (!entries.length) {
-      return { streams: [], subtitles: [], error: { message: 'Yastream returned no playable streams.' } };
-    }
-    entries.sort(function (a, b) { return (parseInt(String(b.quality)) || 0) - (parseInt(String(a.quality)) || 0); });
-
-    var primary = entries[0];
+  function streamHeaders() {
     return {
-      url: primary.url,
-      streams: entries,
-      headers: primary.headers || {},
-      streamType: primary.streamType || 'hls',
-      quality: primary.label || primary.quality,
-      defaultQuality: primary.label || primary.quality,
-      qualities: entries,
-      subtitles: [],
-      lang: 'en',
-      provider: 'yastream'
+      'User-Agent': USER_AGENT,
+      Referer: BASE_URL + '/',
+      Origin: BASE_URL
     };
   }
 
-  var FEEDS = {
-    'yastream-trending': { title: 'Trending this week', path: '/trending/all/week', style: 'hero' },
-    'yastream-movies': { title: 'Popular movies', path: '/movie/popular', type: 'movie' },
-    'yastream-tv': { title: 'Popular series', path: '/tv/popular', type: 'tv' },
-    'yastream-top-movies': { title: 'Top rated movies', path: '/movie/top_rated', type: 'movie' },
-    'yastream-top-tv': { title: 'Top rated series', path: '/tv/top_rated', type: 'tv' }
-  };
+  async function readBody(response) {
+    if (!response) return '';
+    var bodyText = typeof response.body === 'string' ? response.body : null;
+    if (bodyText) return bodyText;
+    if (response.json && typeof response.json === 'object') {
+      try { return JSON.stringify(response.json); } catch (_) {}
+    }
+    var textValue = null;
+    if (typeof response.text === 'function') {
+      try {
+        var text = await response.text();
+        if (typeof text === 'string') {
+          textValue = text;
+          if (text) return text;
+        }
+      } catch (_) {}
+    }
+    if (typeof response.json === 'function') {
+      try {
+        var json = await response.json();
+        return json === null || json === undefined ? '' : JSON.stringify(json);
+      } catch (_) {}
+    }
+    if (bodyText !== null) return bodyText;
+    if (textValue !== null) return textValue;
+    if (response.body && typeof response.body === 'object') {
+      try { return JSON.stringify(response.body); } catch (_) {}
+    }
+    return '';
+  }
+
+  async function requestText(url, extraHeaders) {
+    var headers = {
+      'User-Agent': USER_AGENT,
+      Accept: PAGE_ACCEPT,
+      Referer: BASE_URL + '/'
+    };
+    var extras = extraHeaders || {};
+    Object.keys(extras).forEach(function (key) { headers[key] = extras[key]; });
+    var response;
+    try {
+      if (typeof globalThis.fetchv2 === 'function') {
+        response = await globalThis.fetchv2(url, headers, 'GET', null);
+      } else if (typeof fetch === 'function') {
+        response = await fetch(url, { method: 'GET', headers: headers });
+      } else {
+        throw new Error('fetch bridge unavailable');
+      }
+    } catch (error) {
+      return { ok: false, status: 0, text: '', error: error && error.message ? error.message : 'request failed' };
+    }
+    var status = Number(response && response.status) || 0;
+    return {
+      ok: status >= 200 && status < 400,
+      status: status,
+      text: await readBody(response),
+      error: ''
+    };
+  }
+
+  async function requestJson(url) {
+    var response = await requestText(url, { Accept: PAGE_ACCEPT });
+    if (!response.ok || !response.text) {
+      throw new Error('YASTREAM request failed (' + response.status + ')');
+    }
+    try {
+      return JSON.parse(response.text);
+    } catch (_) {
+      throw new Error('YASTREAM returned invalid JSON');
+    }
+  }
+
+  function encodeId(value) {
+    return encodeURIComponent(clean(value));
+  }
+
+  function makeRoute(kind, type, id) {
+    return BASE_URL + '/' + kind + '/' + type + '/' + encodeId(id) + '.json';
+  }
+
+  function parseRoute(value) {
+    var raw = clean(value);
+    var withoutQuery = raw.split('?')[0].split('#')[0];
+    var match = withoutQuery.match(/\/(meta|stream|subtitles)\/(movie|series)\/([^/]+?)(?:\.json)?$/i);
+    if (match) {
+      var decoded = match[3];
+      try { decoded = decodeURIComponent(decoded); } catch (_) {}
+      return { kind: match[1].toLowerCase(), type: match[2].toLowerCase(), id: decoded };
+    }
+    if (raw) {
+      return { kind: '', type: /^onetouchtv:/i.test(raw) ? 'series' : 'series', id: raw };
+    }
+    return null;
+  }
+
+  function catalogUrl(type, catalogId, query, page) {
+    var skip = Math.max(0, (asPositiveInt(page, 1) - 1) * 20);
+    var url = BASE_URL + '/catalog/' + type + '/' + encodeURIComponent(catalogId) + '.json?skip=' + skip;
+    if (query) url += '&search=' + encodeURIComponent(query);
+    return url;
+  }
+
+  function rawMetas(payload) {
+    return payload && Array.isArray(payload.metas) ? payload.metas : [];
+  }
+
+  function mapCard(raw, fallbackType) {
+    if (!raw || typeof raw !== 'object') return null;
+    var type = clean(raw.type || fallbackType || 'series').toLowerCase();
+    if (type !== 'movie' && type !== 'series') type = fallbackType || 'series';
+    var id = clean(raw.id);
+    var title = clean(raw.name || raw.title);
+    if (!id || !title) return null;
+    var image = absoluteUrl(raw.poster || raw.image || raw.thumbnail, BASE_URL);
+    var backdrop = absoluteUrl(raw.background || raw.backdrop || image, BASE_URL);
+    return {
+      id: makeRoute('meta', type, id),
+      href: makeRoute('meta', type, id),
+      url: makeRoute('meta', type, id),
+      title: title,
+      name: title,
+      image: image,
+      poster: image,
+      thumbnail: image,
+      backdrop: backdrop,
+      description: clean(raw.description || raw.overview || raw.synopsis),
+      year: yearOf(raw.releaseInfo || raw.year || raw.released),
+      rating: Number(raw.rating || raw.score || 0) || 0,
+      tags: raw.country ? [clean(raw.country)] : [],
+      type: type,
+      isMovie: type === 'movie',
+      subAvailable: true,
+      dubAvailable: false
+    };
+  }
+
+  function dedupeCards(items) {
+    var seen = Object.create(null);
+    return (items || []).filter(function (item) {
+      var key = item && (item.href || item.id);
+      if (!key || seen[key]) return false;
+      seen[key] = true;
+      return true;
+    });
+  }
+
+  function queryMatches(item, query) {
+    var q = clean(query).toLowerCase();
+    if (!q) return true;
+    var title = clean(item && (item.title || item.name)).toLowerCase();
+    if (title.indexOf(q) >= 0) return true;
+    var tokens = q.split(/\s+/).filter(Boolean);
+    return tokens.every(function (token) { return title.indexOf(token) >= 0; });
+  }
+
+  async function fetchCatalog(type, id, query, page) {
+    var payload = await requestJson(catalogUrl(type, id, query, page));
+    return rawMetas(payload).map(function (raw) { return mapCard(raw, type); }).filter(Boolean);
+  }
+
+  async function searchResults(query, page) {
+    var q = clean(query);
+    if (!q) {
+      var home = await discoveryFeed('kisskh-korean', 1);
+      return home.items || [];
+    }
+    var results = [];
+    var routes = [
+      { type: 'series', id: 'kisskh.Search' },
+      { type: 'series', id: 'onetouchtv.Search' },
+      { type: 'movie', id: 'kisskh.Search' }
+    ];
+    for (var i = 0; i < routes.length; i += 1) {
+      try {
+        var cards = await fetchCatalog(routes[i].type, routes[i].id, q, page || 1);
+        results = results.concat(cards.filter(function (item) { return queryMatches(item, q); }));
+      } catch (error) {
+        log('search route failed: ' + routes[i].id);
+      }
+    }
+    return dedupeCards(results).slice(0, 40);
+  }
 
   async function discoveryHome() {
-    var ids = Object.keys(FEEDS), sections = [];
-    for (var i = 0; i < ids.length; i += 1) {
-      var feed = FEEDS[ids[i]];
+    var configs = [
+      { feedId: 'kisskh-korean', type: 'series', id: 'kisskh.Korean', title: 'KissKH Korean' },
+      { feedId: 'onetouchtv-korean', type: 'series', id: 'onetouchtv.Korean', title: 'OneTouchTV Korean' },
+      { feedId: 'kisskh-movies', type: 'movie', id: 'kisskh.Search', title: 'KissKH Movies' }
+    ];
+    var sections = [];
+    for (var i = 0; i < configs.length; i += 1) {
       try {
-        var data = await tmdb(feed.path + '?page=1', 12000);
-        var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
-        if (items.length) sections.push({ id: ids[i], title: feed.title, style: feed.style || 'poster', items: feed.style === 'hero' ? items.slice(0, 8) : items });
-      } catch (_) {}
+        var items = (await fetchCatalog(configs[i].type, configs[i].id, '', 1)).slice(0, 12);
+        if (items.length) sections.push({ id: configs[i].feedId, title: configs[i].title, items: items });
+      } catch (error) {
+        log('home route failed: ' + configs[i].id);
+      }
     }
     return { sections: sections };
   }
 
   async function discoveryFeed(feedId, page) {
-    var key = FEEDS[feedId] ? feedId : 'yastream-trending';
-    var feed = FEEDS[key];
-    var p = Math.max(1, Number(page) || 1);
-    var data = await tmdb(feed.path + '?page=' + p, 12000);
-    var items = (data.results || []).map(function (r) { return mapItem(r, feed.type); }).filter(Boolean);
-    return { feedId: key, page: p, items: items, hasMore: p < Math.min(500, Number(data.total_pages) || 1) };
+    var config = FEEDS[feedId] || FEEDS['kisskh-korean'];
+    var pageNumber = asPositiveInt(page, 1);
+    try {
+      var items = await fetchCatalog(config.type, config.id, '', pageNumber);
+      var first = items.length ? items[0].href : '';
+      if (pageNumber > 1 && first && feedFirstIds[feedId] === first) {
+        return { feedId: feedId, page: pageNumber, items: [], hasMore: false };
+      }
+      if (pageNumber === 1) feedFirstIds[feedId] = first;
+      return { feedId: feedId, page: pageNumber, items: items, hasMore: items.length >= 20 };
+    } catch (error) {
+      return { feedId: feedId, page: pageNumber, items: [], hasMore: false, error: String(error && error.message || error) };
+    }
+  }
+
+  async function fetchMeta(ref) {
+    var candidates = [];
+    if (ref && ref.kind === 'meta' && ref.type && ref.id) candidates.push(makeRoute('meta', ref.type, ref.id));
+    if (ref && ref.id) {
+      candidates.push(makeRoute('meta', 'series', ref.id));
+      candidates.push(makeRoute('meta', 'movie', ref.id));
+    }
+    var lastError = null;
+    for (var i = 0; i < candidates.length; i += 1) {
+      try {
+        var payload = await requestJson(candidates[i]);
+        if (payload && payload.meta) return { type: candidates[i].indexOf('/movie/') >= 0 ? 'movie' : 'series', meta: payload.meta };
+      } catch (error) { lastError = error; }
+    }
+    throw lastError || new Error('metadata unavailable');
+  }
+
+  function mapMeta(meta, type, ref) {
+    var title = clean(meta && (meta.name || meta.title)) || 'Unavailable';
+    var image = absoluteUrl(meta && (meta.poster || meta.image || meta.thumbnail), BASE_URL);
+    var backdrop = absoluteUrl(meta && (meta.background || meta.backdrop || image), BASE_URL);
+    var id = clean(meta && meta.id) || clean(ref && ref.id);
+    var href = makeRoute('meta', type, id);
+    var tags = [];
+    if (meta && meta.country) tags.push(clean(meta.country));
+    if (meta && Array.isArray(meta.genres)) tags = tags.concat(meta.genres.map(clean).filter(Boolean));
+    return {
+      id: href,
+      href: href,
+      url: href,
+      title: title,
+      name: title,
+      image: image,
+      poster: image,
+      thumbnail: image,
+      backdrop: backdrop,
+      description: clean(meta && (meta.description || meta.overview || meta.synopsis)),
+      year: yearOf(meta && (meta.released || meta.releaseInfo || meta.year)),
+      rating: Number(meta && (meta.rating || meta.score || 0)) || 0,
+      tags: tags,
+      type: type,
+      isMovie: type === 'movie',
+      subAvailable: true,
+      dubAvailable: false
+    };
+  }
+
+  async function extractDetails(urlOrId) {
+    var ref = parseRoute(urlOrId);
+    try {
+      var loaded = await fetchMeta(ref);
+      return mapMeta(loaded.meta, loaded.type, ref);
+    } catch (error) {
+      return {
+        id: clean(urlOrId), href: clean(urlOrId), title: 'Unavailable', name: 'Unavailable',
+        image: '', poster: '', backdrop: '', description: '', year: 0, tags: [],
+        type: 'series', isMovie: false, subAvailable: true, dubAvailable: false,
+        error: String(error && error.message || error)
+      };
+    }
+  }
+
+  function mapEpisode(meta, type, video, index) {
+    var rawId = clean(video && video.id) || clean(meta && meta.id);
+    if (!rawId) return null;
+    var season = asPositiveInt(video && (video.season || video.seasonNumber), type === 'movie' ? 1 : 0);
+    var number = asPositiveInt(video && (video.episode || video.number || video.episodeNumber), index + 1);
+    var streamHref = makeRoute('stream', type, rawId);
+    var poster = absoluteUrl(video && (video.thumbnail || video.poster || video.background), BASE_URL) ||
+      absoluteUrl(meta && meta.poster, BASE_URL);
+    var baseTitle = clean(video && (video.title || video.name)) || (type === 'movie' ? clean(meta.name) : 'Episode ' + number);
+    var displayTitle = type === 'movie' ? baseTitle : 'S' + (season || 1) + 'E' + number + ' - ' + baseTitle;
+    return {
+      id: streamHref,
+      href: streamHref,
+      number: number,
+      episodeNumber: number,
+      season: season || 1,
+      seasonNumber: season || 1,
+      title: displayTitle,
+      name: baseTitle,
+      image: poster,
+      poster: poster,
+      thumbnail: poster,
+      description: clean(video && (video.description || video.overview)),
+      subAvailable: true,
+      dubAvailable: false
+    };
+  }
+
+  async function extractEpisodes(seriesId) {
+    var ref = parseRoute(seriesId);
+    try {
+      var loaded = await fetchMeta(ref);
+      var videos = loaded.meta && Array.isArray(loaded.meta.videos) ? loaded.meta.videos : [];
+      if (!videos.length) videos = [{ id: loaded.meta && loaded.meta.id, title: loaded.meta && loaded.meta.name, season: 1, episode: 1 }];
+      var seen = Object.create(null);
+      var output = videos.map(function (video, index) {
+        var episode = mapEpisode(loaded.meta, loaded.type, video, index);
+        if (!episode || seen[episode.href]) return null;
+        seen[episode.href] = true;
+        return episode;
+      }).filter(Boolean);
+      output.sort(function (a, b) {
+        return (a.season - b.season) || (a.number - b.number);
+      });
+      return output;
+    } catch (error) {
+      log('extractEpisodes failed');
+      return [];
+    }
+  }
+
+  function languageLabel(code) {
+    var text = clean(code).toLowerCase();
+    var labels = { eng: 'English', en: 'English', ara: 'Arabic', ar: 'Arabic', khm: 'Khmer', km: 'Khmer', ind: 'Indonesian', id: 'Indonesian', fra: 'French', fr: 'French', spa: 'Spanish', es: 'Spanish', ita: 'Italian', it: 'Italian', msa: 'Malay', may: 'Malay', vie: 'Vietnamese', vie: 'Vietnamese', zho: 'Chinese', zh: 'Chinese', tha: 'Thai', th: 'Thai' };
+    return labels[text] || (text ? text.toUpperCase() : 'Subtitle');
+  }
+
+  function mapSubtitles(list) {
+    if (!Array.isArray(list)) return [];
+    return list.map(function (raw) {
+      if (!raw || typeof raw !== 'object') return null;
+      var url = absoluteUrl(raw.url || raw.file, BASE_URL);
+      if (!url) return null;
+      var lang = clean(raw.lang || raw.language || 'und');
+      return { url: url, file: url, lang: lang, language: lang, label: clean(raw.label) || languageLabel(lang), headers: streamHeaders() };
+    }).filter(Boolean);
+  }
+
+  function dedupeSubtitles(items) {
+    var seen = Object.create(null);
+    return (items || []).filter(function (item) {
+      var key = item.url + '|' + item.lang;
+      if (seen[key]) return false;
+      seen[key] = true;
+      return true;
+    });
+  }
+
+  function masterVariantUrl(playlist, base) {
+    var lines = String(playlist || '').split(/\r?\n/);
+    var variants = [];
+    for (var i = 0; i < lines.length; i += 1) {
+      var line = clean(lines[i]);
+      if (line.toUpperCase().indexOf('#EXT-X-STREAM-INF:') !== 0) continue;
+      var bandwidthMatch = line.match(/BANDWIDTH=(\d+)/i);
+      var bandwidth = bandwidthMatch ? parseInt(bandwidthMatch[1], 10) : 0;
+      for (var j = i + 1; j < lines.length; j += 1) {
+        var candidate = clean(lines[j]);
+        if (!candidate || candidate.charAt(0) === '#') continue;
+        var resolved = resolveRelativeUrl(candidate, base);
+        if (resolved) variants.push({ url: resolved, bandwidth: bandwidth });
+        break;
+      }
+    }
+    variants.sort(function (a, b) { return b.bandwidth - a.bandwidth; });
+    return variants.length ? variants[0].url : '';
+  }
+
+  async function prepareHlsUrl(url) {
+    var response = await requestText(url, { Accept: HLS_ACCEPT });
+    if (!response.ok) {
+      // Keep an unprobed URL only for transport failures. An explicit HTTP
+      // error is a bad candidate and should not win the player race.
+      return { url: url, valid: response.status === 0 };
+    }
+    var body = String(response.text || '').trim();
+    if (body.indexOf('#EXTM3U') < 0) return { url: url, valid: true };
+    var child = masterVariantUrl(body, url);
+    return { url: child || url, valid: true };
+  }
+
+  function streamPreference(stream) {
+    var url = clean(stream && stream.url).toLowerCase();
+    var score = 0;
+    // Prefer a directly addressable media playlist. Some older decoders do
+    // not follow protocol-relative child playlists in a master manifest.
+    if (url.indexOf('/master/') >= 0) score -= 20;
+    if (url.indexOf('/child/') >= 0) score += 10;
+    if (url.indexOf('.m3u8') >= 0) score += 2;
+    return score;
+  }
+
+  async function extractStreamUrl(episodeHref, lang) {
+    var requested = clean(lang || 'sub').toLowerCase() || 'sub';
+    if (requested === 'dub' || requested === 'vf') {
+      return { streams: [], subtitles: [], lang: requested, error: { message: 'YASTREAM exposes original-audio streams; no verified dub route is available.' } };
+    }
+    var ref = parseRoute(episodeHref);
+    if (!ref || !ref.id) return { streams: [], subtitles: [], lang: requested, error: { message: 'Invalid YASTREAM episode reference' } };
+    var loaded;
+    try {
+      loaded = await requestJson(ref.kind === 'stream' ? makeRoute('stream', ref.type, ref.id) : makeRoute('stream', ref.type || 'series', ref.id));
+    } catch (error) {
+      return { streams: [], subtitles: [], lang: requested, error: { message: String(error && error.message || error) } };
+    }
+    var rawStreams = loaded && Array.isArray(loaded.streams) ? loaded.streams : [];
+    var streams = [];
+    for (var index = 0; index < rawStreams.length; index += 1) {
+      var raw = rawStreams[index];
+      var url = absoluteUrl(raw && (raw.url || raw.file || raw.stream), BASE_URL);
+      if (!url) continue;
+      var type = /\.m3u8(?:$|[?#])/i.test(url) ? 'hls' : (/\.mp4(?:$|[?#])/i.test(url) ? 'mp4' : 'hls');
+      var label = clean(raw.name || raw.title || raw.description) || ('Source ' + (index + 1));
+      if (type === 'hls') {
+        var prepared = await prepareHlsUrl(url);
+        if (!prepared.valid) continue;
+        url = prepared.url;
+      }
+      streams.push({ label: label, title: label, url: url, quality: clean(raw.title) || 'Auto', streamType: type, kind: type, headers: streamHeaders() });
+    }
+    streams.sort(function (a, b) { return streamPreference(b) - streamPreference(a); });
+    if (!streams.length) return { streams: [], subtitles: [], lang: requested, error: { message: 'YASTREAM returned no media URL' } };
+    var subtitles = [];
+    rawStreams.forEach(function (raw) { subtitles = subtitles.concat(mapSubtitles(raw && raw.subtitles)); });
+    try {
+      var subtitlePayload = await requestJson(makeRoute('subtitles', ref.type || 'series', ref.id));
+      subtitles = subtitles.concat(mapSubtitles(subtitlePayload && subtitlePayload.subtitles));
+    } catch (_) {}
+    var primary = streams[0];
+    return {
+      url: primary.url,
+      stream: primary.url,
+      streams: streams,
+      headers: primary.headers,
+      streamType: primary.streamType,
+      quality: primary.quality,
+      lang: 'sub',
+      audioLanguage: 'original',
+      subtitles: dedupeSubtitles(subtitles)
+    };
   }
 
   globalThis.searchResults = searchResults;
@@ -291,28 +534,35 @@
   globalThis.extractStreamUrl = extractStreamUrl;
   globalThis.discoveryHome = discoveryHome;
   globalThis.discoveryFeed = discoveryFeed;
-})();
 
-// --- internal stream-step retry wrapper (2 retries) ---
-(function () {
-  try {
-    var _orig = globalThis.extractStreamUrl;
-    if (typeof _orig !== 'function') return;
-    globalThis.extractStreamUrl = async function () {
-      var args = arguments;
-      var last = null;
-      for (var i = 0; i < 3; i++) {
-        try {
-          var r = await _orig.apply(this, args);
-          if (r && !(r && r.error && r.error.message)) return r;
-          last = r;
-        } catch (e) {
-          last = { streams: [], subtitles: [], error: { message: String((e && e.message) || e) } };
-        }
-        if (i < 2) await new Promise(function (res) { setTimeout(res, 400); });
-      }
-      return last;
-    };
-  } catch (e) {}
-})();
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { searchResults: searchResults, extractDetails: extractDetails, extractEpisodes: extractEpisodes, extractStreamUrl: extractStreamUrl, discoveryHome: discoveryHome, discoveryFeed: discoveryFeed };
+  }
 
+  /* ---- shared title matcher (max-modules) ---- */
+  function __normTitle(s) {
+    return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').replace(/\b(the|a|an)\b/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function __titleMatch(candidate, expected, expectedYear, expectedType) {
+    if (!candidate || !expected) return false;
+    const cn = __normTitle(candidate.title || candidate.name || '');
+    const en = __normTitle(expected);
+    if (!cn) return false;
+    if (cn !== en) {
+      const ct = cn.split(' '); const et = en.split(' ');
+      const inter = ct.filter(t => et.includes(t)).length;
+      const sim = inter / Math.max(ct.length, et.length, 1);
+      if (sim < 0.9) return false;
+    }
+    const candAnim = /animat|anime|cartoon/i.test(String(candidate.title||'') + ' ' + String(candidate.description||''));
+    const expAnim = /animat|anime|cartoon/i.test(String(expected));
+    if (candAnim !== expAnim) return false;
+    if (expectedType && candidate.type && String(candidate.type).toLowerCase() !== String(expectedType).toLowerCase()) return false;
+    if (expectedYear && candidate.year) {
+      const dy = Math.abs(Number(candidate.year) - Number(expectedYear));
+      if (dy > 1) return false;
+    }
+    return true;
+  }
+
+})();
