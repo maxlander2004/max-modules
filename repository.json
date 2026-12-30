@@ -1,1 +1,26 @@
-CONTENT_REPO
+{
+  "contractVersion": "V4",
+  "schemaVersion": 1,
+  "repositoryId": "max-modules",
+  "name": "Max Modules",
+  "enabled": true,
+  "publishedAtMs": 1798668792968,
+  "modules": [
+    {
+      "moduleId": "moviedb-wiki-v1",
+      "name": "MovieDB 2160p",
+      "version": "0.1.0-beta.30",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.30.zip",
+      "packagePath": "modules/MovieDB-0.1.0-beta.30.zip",
+      "sha256": "d68a4c7a3c427dd33989a250ac759d2f4b8cb84b0ace674d31394dfa4b3a6059"
+    },
+    {
+      "moduleId": "xstream-v1",
+      "name": "X-Stream 1080p",
+      "version": "1.3.5-beta.10",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.10.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.10.zip",
+      "sha256": "7ae1dc490992193e533e45ee6f5ebf2acc8bf3e5026f72b8cdfc3aed21303e92"
+    }
+  ]
+}
