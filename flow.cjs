@@ -12,7 +12,7 @@ sb.globalThis=sb;sb.self=sb;const ctx=vm.createContext(sb);
 vm.runInContext(code,ctx,{timeout:8000});
 (async()=>{
  try{
-  const s=await sb.searchResults(q); console.log('search',Array.isArray(s)?s.length:typeof s, (JSON.stringify(s&&s[0])||'').slice(0,200));
+  const s=await sb.searchResults(q); console.log('search',Array.isArray(s)?s.length:typeof s, (JSON.stringify(s&&s[0])||'').slice(0,500));
   if(!s||!s.length){process.exit(0)}
   const d=await sb.extractDetails(s[0].href||s[0]); console.log('details',(JSON.stringify(d)||'').slice(0,200));
   const e=await sb.extractEpisodes(typeof d==='object'&&d?(d.href||d.id||s[0].href):s[0].href); console.log('episodes',Array.isArray(e)?e.length:typeof e, (JSON.stringify(e&&e[0])||'').slice(0,160));

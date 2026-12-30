@@ -2056,8 +2056,17 @@ function sha256Bytes(bytes) {
       throw new Error('MovieDB: an explicit season and episode are required');
     }
     log('resolve ' + resolveKey(ref));
-    var data = await resolveStream(ref, false, bypassCache);
-    return data;
+    var data = null;
+    var lastErr = null;
+    for (var attempt = 0; attempt < 2; attempt++) {
+      try {
+        data = await resolveStream(ref, false, bypassCache);
+        if (data && (data.url || (data.streams && data.streams.length))) return data;
+      } catch (e) { lastErr = e; }
+      if (attempt < 1) await new Promise(function (r) { setTimeout(r, 1500); });
+    }
+    if (data) return data;
+    return { streams: [], subtitles: [], error: { code: 'no_verified_stream', stage: 'resolution', message: 'MovieDB has no stream for this title.' }, diagnostics: [] };
   }
 
   async function discoveryHome() {
