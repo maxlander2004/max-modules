@@ -4,7 +4,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798631637445,
+  "publishedAtMs": 1798680638468,
   "modules": [
     {
       "moduleId": "alpha-movies",
@@ -18,7 +18,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.6.zip",
       "packagePath": "modules/Alpha-Movies-0.2.0-beta.6.zip",
       "sha256": "af079601d6fedef7b48cea07e7f3664149c4197301aeea75a3b4594370ed83db",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
       ],
@@ -32,7 +32,7 @@
         ]
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message."
     },
     {
@@ -47,7 +47,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.5.zip",
       "packagePath": "modules/AniKoto-5.0.6-beta.5.zip",
       "sha256": "9ca0b25fa285fa5daf1ce8129ca837ae05b4d0500045245666eaa0783399673b",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -58,7 +58,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -73,7 +73,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.5.zip",
       "packagePath": "modules/Anime-Sama-1.1.5.zip",
       "sha256": "05eeee7811145ebbb0b88295fe3d70fb86f53964f7428ebd0dadb5306e234ecf",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -84,7 +84,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -99,7 +99,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.10.zip",
       "packagePath": "modules/AnimeAV1-1.3.0-beta.10.zip",
       "sha256": "87c7f742956b40665ab1a7545ddf9f461122d1959ffb2e3fa3b02f46790e5c52",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -114,7 +114,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -129,7 +129,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.2.zip",
       "packagePath": "modules/AnimeHeaven-4.1.1-beta.2.zip",
       "sha256": "0fd5535cf5ae5ae4f6bd8e4092b761d20184119384adb2f6722931b46d131a39",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -139,7 +139,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -154,7 +154,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.3.zip",
       "packagePath": "modules/AnimeWorld-1.0.0-beta.3.zip",
       "sha256": "e56c19bd3a666cfb8bfc092e2e22a35ee5ec7b06f7be88b477cafb4ef0f74c17",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -169,7 +169,33 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "castletv-v1",
+      "name": "Castle TV 480p-720p",
+      "moduleFamilyId": "castletv_v1",
+      "moduleIdentity": "SP-VID-301-CASTLETV",
+      "moduleIdentityNumber": 301,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Castle-TV-1.0.0.zip",
+      "packagePath": "modules/Castle-TV-1.0.0.zip",
+      "sha256": "a4dc8fd7149ad84f56ab1f1a6b066719ba496a5c1b8a4a18342ab0ed77724086",
+      "publishedAtMs": 1798680638468,
+      "changelog": [
+        "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
+      ],
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Castle TV 480p-720p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -184,7 +210,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.5.zip",
       "packagePath": "modules/DW-Live-0.1.0-beta.5.zip",
       "sha256": "dd4f026f020a02378f5e3e564dcfda8d54c56baea2536d0a0f3e2c6e3298356f",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -194,7 +220,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -209,7 +235,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.3.zip",
       "packagePath": "modules/DocumentaryArea-1.0.0-beta.3.zip",
       "sha256": "ac87476d50b3a56e8dfd3020d1a7fb0cdffdc72e50805b49aa12267dd493a00f",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -223,7 +249,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -238,7 +264,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.2.zip",
       "packagePath": "modules/DramaCool-1.0.5-beta.2.zip",
       "sha256": "bfdc01b60fd2aa7d536ad0b5b023bd0847e8d6c750a71230936b703819b104d9",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -252,7 +278,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -267,7 +293,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.3.zip",
       "packagePath": "modules/DramaFun-4.0.3.zip",
       "sha256": "f6ae065f34839de9d210730fcf95ffbd77cab888861120242a6176f749eaa9af",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -277,7 +303,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -292,7 +318,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.3.zip",
       "packagePath": "modules/JustAnime-1.0.3.zip",
       "sha256": "d5bdc6bfb68d05b56a50da20cacb83ce05d6a1cfa71e4ad542a9820c46a68a38",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -307,7 +333,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -322,7 +348,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.4.zip",
       "packagePath": "modules/MeowTV-1.1.4.zip",
       "sha256": "625d12aa8eb2b16a9573804a3d70f4d2c30687b63f914beda8c742e44e18d008",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
@@ -333,7 +359,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Some TMDB titles have no stream on MeowTV."
     },
     {
@@ -343,14 +369,14 @@
       "moduleIdentity": "SP-VID-083-MOVIEDB",
       "moduleIdentityNumber": 83,
       "contentType": "video",
-      "version": "0.1.0-beta.28",
+      "version": "0.1.0-beta.29",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.28.zip",
-      "packagePath": "modules/MovieDB-0.1.0-beta.28.zip",
-      "sha256": "bdc67d9680bbeb6b1c1a3a44970e32c4664aaceed7e8760ce06568d9548f1699",
-      "publishedAtMs": 1798631637445,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.29.zip",
+      "packagePath": "modules/MovieDB-0.1.0-beta.29.zip",
+      "sha256": "f8d1e6e4bf62864a5b0193cfbe1c5c080f8a4226e6cff6dbe89559823b500f57",
+      "publishedAtMs": 1798680638468,
       "changelog": [
-        "Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker."
+        "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -362,7 +388,7 @@
         ]
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback."
     },
     {
@@ -377,7 +403,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.4.zip",
       "packagePath": "modules/Moviezz-1.2.4.zip",
       "sha256": "1b16b365fb91e03f83d8509c4a36f6684e56b2446db4e4af4211a81806dd9280",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
@@ -388,7 +414,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -403,7 +429,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.10.zip",
       "packagePath": "modules/Movy-0.1.0-beta.10.zip",
       "sha256": "985a5ab57d6dc260b75747f8c9025300fd89a349da06abfbc1b45f023cdb6d63",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Updated to upstream 0.1.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
@@ -414,7 +440,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -429,7 +455,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.2.zip",
       "packagePath": "modules/PlavioHD-1.2.2.zip",
       "sha256": "9a1378b31a98bf32dc1eff4081a81a0034c587509e890e2d2f444cd7e081fdaa",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
@@ -440,7 +466,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
     },
     {
@@ -455,7 +481,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.6.zip",
       "packagePath": "modules/Public-Sports-Live-0.1.0-beta.6.zip",
       "sha256": "15e13fa1db96bc04b2a494830a82f81b517abb105535442f3845722a9b9b8909",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -465,7 +491,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -480,7 +506,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.6.zip",
       "packagePath": "modules/Public-TV-Live-0.1.0-beta.6.zip",
       "sha256": "f53bd4c75f79a9795b0c669f61c248cf13934952668847844ec28c1c93814cb7",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -490,7 +516,33 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
+      "notes": "No known issues reported."
+    },
+    {
+      "moduleId": "rareanimes-v1",
+      "name": "RareAnimes 480p-1080p",
+      "moduleFamilyId": "rareanimes_v1",
+      "moduleIdentity": "SP-VID-303-RAREANIMES",
+      "moduleIdentityNumber": 303,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/RareAnimes-1.0.0.zip",
+      "packagePath": "modules/RareAnimes-1.0.0.zip",
+      "sha256": "73dca2fe1872a57781934a1b926df35f244522269e252470c621e72890417f13",
+      "publishedAtMs": 1798680638468,
+      "changelog": [
+        "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "RareAnimes 480p-1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "status": "healthy",
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -505,7 +557,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.3.zip",
       "packagePath": "modules/Raptor-1.2.3.zip",
       "sha256": "49e046b3964e1f4c65322674556b91ee9a07f84880d86ecdc42461473c091b19",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
@@ -516,7 +568,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Some titles are blocked by the stream host from cloud IPs; returns a clear busy message."
     },
     {
@@ -531,7 +583,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.6.zip",
       "packagePath": "modules/Shahiid-2.1.3-beta.6.zip",
       "sha256": "6cd1b27c15ebcd5f109f82f0b1fcad18e75c8cbb0084c97f823e3d09b7926d01",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -541,7 +593,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Some home cards are landing pages with no episodes; series pages play."
     },
     {
@@ -556,7 +608,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.2.zip",
       "packagePath": "modules/ToonTales-4.0.0-beta.2.zip",
       "sha256": "0ace4a2a2f6cf5b696c49b60a563760fb552df652e8ad1320ec4592a1b4a9985",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -566,7 +618,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -581,7 +633,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.2.zip",
       "packagePath": "modules/Tubi-1.2.2.zip",
       "sha256": "3cd9cc8109649f1effc40e42b1b4bb22ed41bd08a5467d27ea01b84bc3d307d9",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
       ],
@@ -592,7 +644,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Some Tubi titles list no video for the current region."
     },
     {
@@ -607,7 +659,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.6.zip",
       "packagePath": "modules/World-TV-Live-0.1.0-beta.6.zip",
       "sha256": "3915378ba6d8e13a6c013125c30c6a5cd4357ff7f550819dd34536722c0fe1f2",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -617,7 +669,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -627,14 +679,14 @@
       "moduleIdentity": "SP-VID-048-XSTREAM",
       "moduleIdentityNumber": 48,
       "contentType": "video",
-      "version": "1.3.5-beta.8",
+      "version": "1.3.5-beta.9",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.8.zip",
-      "packagePath": "modules/X-Stream-1.3.5-beta.8.zip",
-      "sha256": "c92534c450a73e8e3d69f16402b3a06fb1633253636d12d8f9733560622afa36",
-      "publishedAtMs": 1798631637445,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.9.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.9.zip",
+      "sha256": "925736b3f676aa467e1c6381faf34f32299e28ac6c4a719008c00bab6b0eadb8",
+      "publishedAtMs": 1798680638468,
       "changelog": [
-        "Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
+        "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards."
       ],
       "presentation": {
         "category": "Movies & TV",
@@ -642,7 +694,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "No known issues reported."
     },
     {
@@ -657,7 +709,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.1.zip",
       "packagePath": "modules/YASTREAM-1.0.1.zip",
       "sha256": "0fea12350f1f2e722873dd9ce12c4fac7f948bbd16c1a278ef07a33f5759e9ba",
-      "publishedAtMs": 1798631637445,
+      "publishedAtMs": 1798680638468,
       "changelog": [
         "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
       ],
@@ -671,7 +723,7 @@
         ]
       },
       "status": "degraded",
-      "lastChecked": 1798631637445,
+      "lastChecked": 1798680638468,
       "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
     }
   ]

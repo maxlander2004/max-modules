@@ -1,0 +1,42 @@
+{
+  "id": "rareanimes-v1",
+  "name": "RareAnimes 480p-1080p",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0",
+  "version": "1.0.0",
+  "moduleFamilyId": "rareanimes_v1",
+  "moduleIdentity": "SP-VID-303-RAREANIMES",
+  "moduleIdentityNumber": 303,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Anime movies and series from RareAnimes (rareanimes.click). Public WordPress site, no account or login. Plain HTTP follows the site's zipper and HubCloud links to direct files (Pixeldrain, CF Storage, FastDl) with real quality and size.",
+  "presentation": {
+    "category": "Anime",
+    "purpose": "Anime",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://www.rareanimes.click",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Referer": "https://www.rareanimes.click/"
+    }
+  }
+}

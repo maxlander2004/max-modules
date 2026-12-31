@@ -57,7 +57,9 @@ const CHANGELOGS = {
   'dramafun-v3': ['Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'justanime-v1': ['Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'meowtv-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'moviedb-wiki-v1': ['Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'moviedb-wiki-v1': ['Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking.'],
+  'castletv-v1': ['New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name.'],
+  'rareanimes-v1': ['New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain.'],
   'moviezz-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
   'movy-v1': ['Updated to upstream 0.1.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker.'],
   'plaviohd-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
@@ -68,7 +70,7 @@ const CHANGELOGS = {
   'toontales-v1': ['Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'tubi-v1': ['Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization.'],
   'world-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'xstream-v1': ['Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'xstream-v1': ['Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards.'],
   'yastream-v1': ['Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
 };
 
@@ -145,6 +147,17 @@ const MODULES = [
     ]
   },
   {
+    "zip": "Castle-TV-1.0.0.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Castle TV 480p-720p",
+      "language": "English"
+    },
+    "changelog": [
+      "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p."
+    ]
+  },
+  {
     "zip": "DW-Live-0.1.0-beta.5.zip",
     "presentation": {
       "category": "Live TV",
@@ -211,7 +224,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MovieDB-0.1.0-beta.28.zip",
+    "zip": "MovieDB-0.1.0-beta.29.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MovieDB 2160p",
@@ -277,6 +290,17 @@ const MODULES = [
     ]
   },
   {
+    "zip": "RareAnimes-1.0.0.zip",
+    "presentation": {
+      "category": "Anime",
+      "purpose": "RareAnimes 480p-1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
+    ]
+  },
+  {
     "zip": "Raptor-1.2.3.zip",
     "presentation": {
       "category": "Movies & TV",
@@ -332,7 +356,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "X-Stream-1.3.5-beta.8.zip",
+    "zip": "X-Stream-1.3.5-beta.9.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "X-Stream 1080p",

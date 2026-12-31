@@ -1,0 +1,41 @@
+{
+  "id": "castletv-v1",
+  "name": "Castle TV 480p-720p",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "1.0.0",
+  "version": "1.0.0",
+  "moduleFamilyId": "castletv_v1",
+  "moduleIdentity": "SP-VID-301-CASTLETV",
+  "moduleIdentityNumber": 301,
+  "releaseTrack": "stable",
+  "moduleStatus": "active",
+  "description": "Movies and series from Castle TV (api.hlowb.com). Public API, no account or login. HLS streams in 480p and 720p with English and original audio tracks where the title has them.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "English"
+  },
+  "config": {
+    "language": "English",
+    "contentLanguage": "en",
+    "baseUrl": "https://api.hlowb.com",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "okhttp/4.9.0"
+    }
+  }
+}

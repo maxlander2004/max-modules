@@ -14,7 +14,7 @@ const SHIPPED = [
   'alphamovies', 'anikoto', 'animesama', 'animeav1', 'animeheaven', 'animeworld',
   'dwlive', 'documentaryarea', 'dramacool', 'dramafun', 'justanime', 'meowtv',
   'moviedb', 'moviezz', 'movy', 'plaviohd', 'publicsports', 'publictv', 'raptor',
-  'shahiid', 'toontales', 'tubi', 'worldtv', 'xstream', 'yastream',
+  'shahiid', 'toontales', 'castle', 'tubi', 'worldtv', 'xstream', 'yastream',
 ];
 
 const FIXTURE = [
@@ -151,3 +151,27 @@ for (const name of tmdbModules) {
     assert.ok(japanese.length > 0, `${name} emptied Japanese query`);
   });
 }
+
+test('Continuum (2012): the 2012 tv series ranks above all junk rows', () => {
+  const rows = [
+    { title: 'Continuum FM', year: '2012', type: 'tv', tmdbId: 901 },
+    { title: 'Continuum 1', year: '2012', type: 'movie', tmdbId: 902 },
+    { title: 'Continuum: A Jaron Ikner Film', year: '2021', type: 'movie', tmdbId: 903 },
+    { title: 'Continuum (1987)', year: '1987', type: 'movie', tmdbId: 904 },
+    { title: 'Continuum (2012)', year: '2012', type: 'tv', tmdbId: 43020 },
+  ];
+  const out = rank.rankResults(rows.map((r) => ({ ...r })), 'Continuum (2012)');
+  assert.equal(String(out[0].tmdbId), '43020');
+  assert.equal(out[0].type, 'tv');
+  assert.equal(String(out[0].year), '2012');
+  for (const junk of [901, 902, 903, 904]) {
+    const at = out.findIndex((r) => r.tmdbId === junk);
+    assert.ok(at > 0, 'junk row kept but not first: ' + junk);
+  }
+  // The 1987 film stays below the 2012 series even when year fields are missing.
+  const noYear = [
+    { title: 'Continuum (1987)', type: 'movie' },
+    { title: 'Continuum', type: 'tv', year: '2012', tmdbId: 43020 },
+  ];
+  assert.equal(String(rank.rankResults(noYear, 'Continuum (2012)')[0].tmdbId), '43020');
+});

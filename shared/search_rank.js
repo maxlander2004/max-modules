@@ -145,6 +145,7 @@
     if (year) {
       var iy = itemYear(item);
       if (iy && String(iy) === String(year)) yearRank = 0;
+      else if (iy) yearRank = 2;
     }
     return { rank: rank, yearRank: yearRank };
   }

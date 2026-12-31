@@ -94,6 +94,18 @@
       ]
     },
     {
+      "file": "modules/Castle-TV-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Castle TV 480p-720p",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
+      ]
+    },
+    {
       "file": "modules/DW-Live-0.1.0-beta.5.zip",
       "presentation": {
         "category": "Live TV",
@@ -174,7 +186,7 @@
       ]
     },
     {
-      "file": "modules/MovieDB-0.1.0-beta.28.zip",
+      "file": "modules/MovieDB-0.1.0-beta.29.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "MovieDB 2160p",
@@ -185,7 +197,7 @@
         ]
       },
       "changelog": [
-        "Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking. Query year is stripped before TMDB search and used as a tie-breaker."
+        "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Rebased on upstream 0.1.0-beta.27; removed the destructive title filter and poster fallback; kept type/mediaType tags and TMDB href direct identity; non-destructive Unicode-safe search ranking."
       ]
     },
     {
@@ -247,6 +259,18 @@
       ]
     },
     {
+      "file": "modules/RareAnimes-1.0.0.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "RareAnimes 480p-1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "changelog": [
+        "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
+      ]
+    },
+    {
       "file": "modules/Raptor-1.2.3.zip",
       "presentation": {
         "category": "Movies & TV",
@@ -304,14 +328,14 @@
       ]
     },
     {
-      "file": "modules/X-Stream-1.3.5-beta.8.zip",
+      "file": "modules/X-Stream-1.3.5-beta.9.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "X-Stream 1080p",
         "language": "English"
       },
       "changelog": [
-        "Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
+        "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Updated to upstream 1.3.5-beta.7; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; TMDB id kept on cards."
       ]
     },
     {

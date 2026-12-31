@@ -14,7 +14,7 @@ const SHIPPED = [
   'alphamovies', 'anikoto', 'animesama', 'animeav1', 'animeheaven', 'animeworld',
   'dwlive', 'documentaryarea', 'dramacool', 'dramafun', 'justanime', 'meowtv',
   'moviedb', 'moviezz', 'movy', 'plaviohd', 'publicsports', 'publictv', 'raptor',
-  'shahiid', 'toontales', 'tubi', 'worldtv', 'xstream', 'yastream',
+  'shahiid', 'toontales', 'castle', 'tubi', 'worldtv', 'xstream', 'yastream',
 ];
 const modsDir = path.join(root, 'mods');
 let count = 0;
