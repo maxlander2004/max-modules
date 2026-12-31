@@ -24,6 +24,7 @@
   var VIDZEN = 'https://vidzen.fun';
   var PLAYER_REF = 'https://player.vidlove.cc/';
   var TMDB = 'https://api.themoviedb.org/3';
+  var TMDB_MIRROR = 'https://db.wecollege.net/3';
   var TMDB_KEY = 'e716f19ab4d25edc5247239a8f3494f8';
   var VIDORA = 'https://moviesapi.to/api/vidora';
   var VIDORA_KEY = '3a67e8866ae1d2bb9e81fe7f73315a56eb3bdf5e3e755c7554c8be6910aa6b13';
@@ -47,6 +48,11 @@
       Referer: SITE + '/',
       Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
       'Accept-Language': 'en-US,en;q=0.9',
+      'Upgrade-Insecure-Requests': '1',
+      'Sec-Fetch-Site': 'none',
+      'Sec-Fetch-Mode': 'navigate',
+      'Sec-Fetch-User': '?1',
+      'Sec-Fetch-Dest': 'document',
     };
   }
 
@@ -1508,12 +1514,33 @@
     return path ? 'https://image.tmdb.org/t/p/' + (size || 'w500') + path : '';
   }
 
+  var tmdbUrlByPath = {};
   async function tmdbGet(path) {
-    var res = await request(TMDB + path + (path.indexOf('?') >= 0 ? '&' : '?') + 'api_key=' + TMDB_KEY, {
-      headers: { 'User-Agent': USER_AGENT, Accept: 'application/json' },
-    });
-    if (!res.ok || !res.json) throw new Error('TMDB ' + res.status);
-    return res.json;
+    var sep = path.indexOf('?') >= 0 ? '&' : '?';
+    var urls = [
+      TMDB + path + sep + 'api_key=' + TMDB_KEY + '&language=en-US',
+      TMDB_MIRROR + path + sep + 'language=en',
+    ];
+    var lastError = null;
+    for (var i = 0; i < urls.length; i += 1) {
+      var url = urls[i];
+      var res = await request(url, {
+        headers: {
+          'User-Agent': USER_AGENT,
+          Accept: 'application/json',
+          'Accept-Language': 'en-US,en;q=0.9',
+        },
+      });
+      var status = Number(res && res.status) || 0;
+      if (res.ok && res.json && typeof res.json === 'object' && !res.json.status_code) {
+        tmdbUrlByPath[path] = url;
+        return res.json;
+      }
+      lastError = new Error(res.ok ? 'Bad answer from provider' : 'TMDB answered HTTP ' + status);
+      lastError.status = status;
+      lastError.url = url;
+    }
+    throw lastError || new Error('Metadata is unavailable.');
   }
 
   async function tmdbSearch(q, pageIndex) {
@@ -2066,10 +2093,12 @@ function sha256Bytes(bytes) {
   }
 
   async function discoveryHome() {
+    var siteError = null;
     try {
+      // The provider's own listing data is always asked first.
       var home = await fetchPage(SITE + '/home/');
       var sections = parseHomeSections(home);
-      if (!sections.length) throw new Error('no home sections');
+      if (!sections.length) throw new Error('no home data');
       registerFeedViews(sections);
       var out = [];
       // hero first (app inserts Continue Watching after the first hero)
@@ -2088,6 +2117,8 @@ function sha256Bytes(bytes) {
         title: first.title || 'Featured',
         style: 'hero',
         items: heroItems,
+        url: SITE + '/home/',
+        status: 200,
       });
       for (var i = 1; i < sections.length; i++) {
         var sec = sections[i];
@@ -2098,6 +2129,8 @@ function sha256Bytes(bytes) {
           title: (sec.title || 'Section').slice(0, 80),
           style: 'poster',
           items: items,
+          url: SITE + '/home/',
+          status: 200,
         };
         if (sec.viewAll) {
           var fid = feedIdFor(sec.viewAll);
@@ -2108,17 +2141,37 @@ function sha256Bytes(bytes) {
       }
       return { sections: out };
     } catch (e) {
+      siteError = e;
       log('discoveryHome site failed, TMDB fallback: ' + (e && e.message ? e.message : e));
-      try {
-        var movies = await tmdbTrending('movie');
-        var shows = await tmdbTrending('tv');
-        var fb = [];
-        if (movies.length) fb.push({ id: 'trending-movies', title: 'Trending Movies', style: 'poster', items: movies });
-        if (shows.length) fb.push({ id: 'trending-tv', title: 'Trending TV', style: 'poster', items: shows });
-        if (fb.length) return { sections: fb };
-      } catch (_) {}
-      return { sections: [] };
     }
+    // Metadata fallback: TMDB (and its mirror), one row at a time so one
+    // failing feed never blanks the whole Home.
+    var feeds = [
+      { id: 'trending-movies', title: 'Trending Movies', kind: 'movie' },
+      { id: 'trending-tv', title: 'Trending TV', kind: 'tv' },
+    ];
+    var fb = [];
+    for (var f = 0; f < feeds.length; f += 1) {
+      var feed = feeds[f];
+      var metaUrl = TMDB + '/trending/' + feed.kind + '/week';
+      try {
+        var items = await tmdbTrending(feed.kind);
+        var actualUrl = tmdbUrlByPath['/trending/' + feed.kind + '/week'] || metaUrl;
+        if (!items.length) fb.push({ id: feed.id, title: feed.title, style: 'poster', items: [], error: 'no home data', url: actualUrl, status: 200 });
+        else fb.push({ id: feed.id, title: feed.title, style: 'poster', items: items, url: actualUrl, status: 200 });
+      } catch (err) {
+        fb.push({
+          id: feed.id,
+          title: feed.title,
+          style: 'poster',
+          items: [],
+          error: (err && err.message) || 'Bad answer from provider',
+          url: (err && err.url) || metaUrl,
+          status: (err && err.status) || 0,
+        });
+      }
+    }
+    return { sections: fb };
   }
 
   async function discoveryFeed(feedId, page) {

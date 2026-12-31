@@ -5,6 +5,7 @@
   const SITE = 'https://xstream.free.nf';
   const IMG = 'https://image.tmdb.org/t/p';
   const TMDB = 'https://api.themoviedb.org/3';
+  const TMDB_MIRROR = 'https://db.wecollege.net/3';
   // Public TMDB v3 key used by several Synthetiq movie modules for metadata only.
   const TMDB_KEY = 'e1a8efff4415028c5c266b3fcd50db6e';
   // Main stream provider. Its own captions are forwarded (1.3.5-beta.3).
@@ -368,31 +369,68 @@
     return out;
   }
 
-  async function tmdbJson(path, options) {
-    const url =
-      TMDB +
-      path +
-      (path.indexOf('?') >= 0 ? '&' : '?') +
-      'api_key=' +
-      encodeURIComponent(TMDB_KEY) +
-      '&language=en-US';
-    const res = await settleWithin(
-      externalRequest(url, Object.assign(
-        {
-        accept: 'application/json,*/*',
-        headers: { 'User-Agent': USER_AGENT, Referer: 'https://www.themoviedb.org/' },
-        },
-        options && options.fresh ? { fresh: true, attempt: options.attempt || 1 } : {},
-      )),
-      10000,
-      null,
-    );
-    if (!res || !res.body) return null;
-    try {
-      return JSON.parse(res.body);
-    } catch (_) {
-      return null;
+  async function tmdbFetch(path, options) {
+    const sep = path.indexOf('?') >= 0 ? '&' : '?';
+    const urls = [
+      TMDB + path + sep + 'api_key=' + encodeURIComponent(TMDB_KEY) + '&language=en-US',
+      TMDB_MIRROR + path + sep + 'language=en',
+    ];
+    let last = {
+      ok: false,
+      status: 0,
+      url: urls[0],
+      error: 'timeout',
+      data: null,
+    };
+    for (let i = 0; i < urls.length; i += 1) {
+      const url = urls[i];
+      const res = await settleWithin(
+        externalRequest(url, Object.assign(
+          {
+            accept: 'application/json,*/*',
+            headers: {
+              'User-Agent': USER_AGENT,
+              Accept: 'application/json,*/*',
+              'Accept-Language': 'en-US,en;q=0.9',
+              Referer: 'https://www.themoviedb.org/',
+            },
+          },
+          options && options.fresh ? { fresh: true, attempt: options.attempt || 1 } : {},
+        )),
+        9000,
+        null,
+      );
+      const status = Number(res && res.status) || 0;
+      let data = null;
+      if (res && res.body) {
+        try {
+          data = JSON.parse(res.body);
+        } catch (_) {}
+      }
+      if (res && (res.ok || (status >= 200 && status < 300)) && data && typeof data === 'object') {
+        return { ok: true, status: status || 200, url, data, error: '' };
+      }
+      const body = String((res && res.body) || '');
+      last = {
+        ok: false,
+        status,
+        url,
+        data: null,
+        error: status === 0
+          ? 'timeout'
+          : status === 403 || status === 429 || /cloudflare|just a moment/i.test(body)
+            ? 'blocked'
+            : data
+              ? 'bad response'
+              : 'invalid JSON',
+      };
     }
+    return last;
+  }
+
+  async function tmdbJson(path, options) {
+    const fetched = await tmdbFetch(path, options);
+    return fetched.ok ? fetched.data : null;
   }
 
   /* -------------------- catalogue -------------------- */
@@ -410,7 +448,14 @@
         '/discover/tv?with_genres=16&with_origin_country=JP&sort_by=popularity.desc&page=' +
         pageNum;
     else path = '/trending/all/week?page=' + pageNum;
-    const data = await tmdbJson(path);
+    const fetched = await tmdbFetch(path);
+    if (!fetched.ok) {
+      const error = new Error(fetched.error || 'Bad answer from provider');
+      error.status = fetched.status;
+      error.url = fetched.url;
+      throw error;
+    }
+    const data = fetched.data;
     const rows = data && Array.isArray(data.results) ? data.results : [];
     const forcedType =
       type === 'anime' ? 'tv' : type === 'movie' || type === 'tv' ? type : '';
@@ -428,6 +473,8 @@
       page: Number((data && data.page) || pageNum),
       hasMore: totalPages ? pageNum < totalPages : items.length >= 15,
       totalPages,
+      url: fetched.url,
+      status: fetched.status,
     };
   }
 
@@ -563,23 +610,61 @@
 
   async function discoveryHome() {
     log('discoveryHome');
-    // IMPORTANT: each section's seed items must be page 1 of its feedId.
-    // The app always requests nextPage=2 next. Seeding page 3 while paging
-    // from 2 causes all-duplicate pages and stops endless scroll.
-    const [trending, movies, tv, anime] = await Promise.all([
-      loadMorePage(1),
-      loadMorePage(1, 'movie'),
-      loadMorePage(1, 'tv'),
-      loadMorePage(1, 'anime'),
-    ]);
-    const animeItems = (anime.items || []).slice(0, 20);
+    // Each row loads on its own. One failed feed keeps its title and real
+    // reason in the result instead of blanking the whole Home.
+    const feeds = [
+      { id: 'trending', title: 'Trending on X-Stream', type: undefined, style: 'hero' },
+      { id: 'movies', title: 'Popular Movies', type: 'movie', style: 'poster' },
+      { id: 'tv', title: 'Popular TV Shows', type: 'tv', style: 'poster' },
+      { id: 'anime', title: 'Anime', type: 'anime', style: 'poster' },
+    ];
+    const results = await Promise.all(feeds.map(async (feed) => {
+      try {
+        const res = await loadMorePage(1, feed.type);
+        const items = res.items || [];
+        if (!items.length) {
+          return {
+            id: feed.id,
+            title: feed.title,
+            style: feed.style,
+            items: [],
+            url: res.url,
+            status: res.status,
+            error: 'no home data',
+          };
+        }
+        return {
+          id: feed.id,
+          title: feed.title,
+          style: feed.style,
+          items: feed.id === 'trending' ? items.slice(0, 10) : items.slice(0, 20),
+          url: res.url,
+          status: res.status,
+        };
+      } catch (error) {
+        return {
+          id: feed.id,
+          title: feed.title,
+          style: feed.style,
+          items: [],
+          error: (error && error.message) || 'Bad answer from provider',
+          url: error && error.url,
+          status: error && error.status,
+        };
+      }
+    }));
+    const byId = {};
+    results.forEach((row) => { byId[row.id] = row; });
     const sections = [];
-    if (trending.items && trending.items.length) {
+    const trending = byId.trending;
+    if (trending && trending.items && trending.items.length) {
       sections.push({
         id: 'trending',
         title: 'Trending on X-Stream',
         style: 'hero',
         items: trending.items.slice(0, 8),
+        url: trending.url,
+        status: trending.status,
         viewAll: { mode: 'feed', feedId: 'trending' },
       });
       sections.push({
@@ -587,43 +672,30 @@
         title: 'Top 10 Today',
         style: 'top10',
         items: trending.items.slice(0, 10),
+        url: trending.url,
+        status: trending.status,
         viewAll: { mode: 'feed', feedId: 'trending' },
       });
+    } else if (trending) {
+      sections.push(trending);
     }
-    if (movies.items && movies.items.length) {
-      sections.push({
-        id: 'movies',
-        title: 'Popular Movies',
-        style: 'poster',
-        items: movies.items.slice(0, 20),
-        viewAll: { mode: 'feed', feedId: 'movies' },
-      });
-    }
-    if (tv.items && tv.items.length) {
-      sections.push({
-        id: 'tv',
-        title: 'Popular TV Shows',
-        style: 'poster',
-        items: tv.items.slice(0, 20),
-        viewAll: { mode: 'feed', feedId: 'tv' },
-      });
-    }
-    if (animeItems.length) {
-      sections.push({
-        id: 'anime',
-        title: 'Anime',
-        style: 'poster',
-        items: animeItems,
-        viewAll: { mode: 'feed', feedId: 'anime' },
-      });
-    }
-    // Endless workhorse: last section, seed = page 1 of catalog feed.
-    if (trending.items && trending.items.length) {
+    ['movies', 'tv', 'anime'].forEach((id) => {
+      const row = byId[id];
+      if (!row) return;
+      if (row.error || !row.items || !row.items.length) {
+        sections.push(row);
+      } else {
+        sections.push({ ...row, items: row.items.slice(0, 20), viewAll: { mode: 'feed', feedId: id } });
+      }
+    });
+    if (trending && trending.items && trending.items.length) {
       sections.push({
         id: 'catalog',
         title: 'Browse All',
         style: 'poster',
         items: trending.items.slice(0, 20),
+        url: trending.url,
+        status: trending.status,
         viewAll: { mode: 'feed', feedId: 'catalog' },
       });
     }
