@@ -188,7 +188,7 @@
     var desc = decode((page.html.match(/<meta name="Description" content="([^"]*)"/) || [])[1] || ld.description || '');
     var poster = 'https://www.documentaryarea.com/iconos/' + encodeURIComponent(title).replace(/%20/g, '%20') + '.jpg';
     return {
-      title: decode(ld.name || title),
+      title: decode(title || ld.name),
       description: desc.replace(/\.{3,}$/, '…'),
       image: poster,
       poster: poster,

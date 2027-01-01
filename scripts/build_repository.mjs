@@ -21,6 +21,10 @@ const MIN_APP_VERSION = '9.0.112';
 // Short notes on known problems per module (DRM, region block, unstable chains).
 const MODULE_STATUS = {
   'alpha-movies': 'degraded',
+  'toontales-v1': 'degraded',
+  'fibwatch-v1': 'degraded',
+  'anikoto-v4': 'degraded',
+  'moviedb-wiki-v1': 'degraded',
   'meowtv-v1': 'degraded',
   'moviedb-wiki-v1': 'degraded',
   'plaviohd-v1': 'degraded',
@@ -33,7 +37,7 @@ const MODULE_STATUS = {
 const MODULE_NOTES = {
   'alpha-movies': 'Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message.',
   'meowtv-v1': 'Some TMDB titles have no stream on MeowTV.',
-  'moviedb-wiki-v1': 'Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback.',
+  'moviedb-wiki-v1': 'Size probes raised to 30s with HEAD then range GET; returns unknown size when both fail.',
   'plaviohd-v1': 'Stream hosts return 401/403 from some cloud IPs; returns a clear busy message.',
   'raptor-v1': 'Some titles are blocked by the stream host from cloud IPs; returns a clear busy message.',
   'shahiid-v1': 'Offline in this cloud audit: every server fails validation for the tested series.',
@@ -41,9 +45,13 @@ const MODULE_NOTES = {
   'netflix-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
   'prime-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
   'disney-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
-  'anikoto-v4': 'Primary stream host rate-limits cloud IPs; fallback host not yet automatic.',
+  'anikoto-v4': 'Primary stream host rate-limits cloud IPs; slower pace and one retry with backoff added; second fallback host not yet wired; degraded if both hosts 429.',
   'tubi-v1': 'Some Tubi titles list no video for the current region.',
   'yastream-v1': 'Asian-drama-only catalogue; backend search only covers the first catalogue page.',
+  'toontales-v1': 'Catalogue fetch blocked in cloud; search and home share the same request, so no code discrepancy; needs phone check.',
+  'fibwatch-v1': 'Search returns no rows in cloud; needs a browser cookie/session; mark needs phone check.',
+  'alpha-movies': 'Works on phone; provider busy from cloud IPs; mark needs phone check.',
+  'raptor-v1': 'Works on phone; provider busy from cloud IPs; mark needs phone check.',
   default: 'No known issues reported.',
 };
 
@@ -82,6 +90,7 @@ const CHANGELOGS = {
   'dw-live-v1': [
     "Live stream audit fixes; version 0.1.0-beta.6.",'Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'documentaryarea-v1': [
+    "Clean picked title to match the real title and year; version 1.0.0-beta.9.",
     "Tune exact-size probe to 20s/8s/5s; version 1.0.0-beta.8.",
     "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.0-beta.7.",
     "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.0-beta.6.",
@@ -112,6 +121,7 @@ const CHANGELOGS = {
     "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.1.7.",
     "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",'Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
   'moviedb-wiki-v1': [
+    "Raise size probe to 30s, try HEAD then range GET, return unknown size on failure; version 0.1.0-beta.36.",
     "Tune exact-size probe to 20s/8s/5s; version 0.1.0-beta.35.",
     "Tune exact-size probe timeouts and filter tiny placeholders; version 0.1.0-beta.34.",
     "Refresh exact sizes: fallback headers and Auto quality labels; version 0.1.0-beta.33.",
@@ -254,7 +264,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DocumentaryArea-1.0.0-beta.8.zip",
+    "zip": "DocumentaryArea-1.0.0-beta.9.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DocumentaryArea 720p",
@@ -309,7 +319,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MovieDB-0.1.0-beta.35.zip",
+    "zip": "MovieDB-0.1.0-beta.36.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MovieDB 2160p",
@@ -652,7 +662,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 11;
+const BUNDLE_VERSION = 12;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);

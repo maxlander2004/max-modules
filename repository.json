@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798818876784,
+  "publishedAtMs": 1798847130308,
   "publicKeyJwk": {
     "kty": "EC",
     "crv": "P-256",
@@ -11,12 +11,12 @@
     "y": "Nc5f8bxRZ7xG4BXU831iViwtb1_mjm_YTFt_p6M0xrQ"
   },
   "bundle": {
-    "version": 11,
+    "version": 12,
     "minAppVersion": "9.0.112",
-    "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/bundles/Max-Modules-Bundle-11.zip",
-    "packagePath": "/maxlander2004/max-modules/main/bundles/Max-Modules-Bundle-11.zip",
-    "sha256": "ee6aec82be7322b1e25998866fc9419eac77fe044d3a60ebe7f869bc1219cf98",
-    "signature": "N14DZTNqO7+475A5wFPEaKkSrKWHCKfwyqYTmXDqWTG3+7mhLXVrtMbU3RPX/uT2Yn5jzisxmDcGXjlTmYM7XA=="
+    "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/bundles/Max-Modules-Bundle-12.zip",
+    "packagePath": "/maxlander2004/max-modules/main/bundles/Max-Modules-Bundle-12.zip",
+    "sha256": "856a6017189195ef400f036c78e7769f33fc5a8c5257b0cd814a8800b56cb1a0",
+    "signature": "mAaVlouKuevSw36SvrOmruMDEzKmN73jDA40yCVpws1tV4Q0NDB/fg4sc44zIHq/J6jebDZT+TjeMM9SzDE0oQ=="
   },
   "modules": [
     {
@@ -31,8 +31,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.10.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.10.zip",
       "sha256": "e30f2cc850478ac0a6ccf5bbcc523409405b79b1a6913253983340255ca80eed",
-      "signature": "BAAEv6X4xhUP2ofpeuCIA1YDmP6Iz58E//WHkR9a0gdE6Lp8YhxPOFG1L0mgimevQHkDwCQoRzRrIyW3pum5Wg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "p6uA9NI9WPK25PWHjkmmMj5xi/a40o6/TVEqfEPMwx4a1VdJjwGrp+X1SLO5ygZEUTk35gdl5BEckHEt2fWpgg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 5.0.6-beta.10.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 5.0.6-beta.9.",
@@ -61,8 +61,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.10.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.10.zip",
       "sha256": "1674dbe3a9458df0ad83be014724bb8eaa546ee7fd6eb020abff28d62f1a83e3",
-      "signature": "vyQPQ98prZRLFfxWKgRWJMHee24tLkXMDA0SE+DfB2POxcyGXkCOHrZv1V/cpaUXgVXsURU0xXkcoKyKl7a0jA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "LDPHjtba4iGQgjktKClab/b5lFBWTEdFD0Y9y0H74iK1P7KeXUEAZYWkyl64imjJ/KmhGhcPTbZfJNM/mgNtVA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.1.10.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.1.9.",
@@ -91,8 +91,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.15.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.15.zip",
       "sha256": "a80ba856c681adb1cc0b86783b77c9711289f7a56c758ef00c84e9d852a5fe1b",
-      "signature": "WoA/kFEg3S/sDriTqiMDfjhiD1UQ8xvKUz9MUqdLr20yEg1+MuGMH/0xvVvT2FZ81TmEoiDxVcGuBRynsPjmBg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "kz/IzT/h/MsSbIf4Rhv+UOW35eio8xW6ABIdAcPtwxOdboOt6Nx4uXXYWep2r/erAj2P/UHi3Xq+STX7PDqeTg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.3.0-beta.15.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.3.0-beta.14.",
@@ -125,8 +125,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.7.zip",
       "sha256": "116cdc9b0d664972769f2eafd1199eea61843ea8eb465259c76f119bd5a9c678",
-      "signature": "L6+q0OvLCayJ2cpwIu10ItL3tcQ6vtYsEWdzE/mqALWUPHztwJo9rkrNQEne70IOJipfiHEba/Mijjgnghefuw==",
-      "publishedAtMs": 1798818876784,
+      "signature": "H+XdyK7U2f9/8+DBRpdyB+MhOfvyR22EqysnbhcMgeMnkgprsSX0V+woP62I/xjsAFo1UgF40pnrOjguqYtX9w==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 4.1.1-beta.7.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 4.1.1-beta.6.",
@@ -154,8 +154,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.8.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.8.zip",
       "sha256": "ff095c42749f30bd0f48aa3a0daada079b6f40be2594493e00e5e560cd87e9cb",
-      "signature": "9NQdYyvpNoSD/qyUPPcV41zZAX3sEfn2UhIcuQmzXHffB1qZDNnnz4wInLEYG0iFJFNCTJOwkgKWz3YeFGGyMA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "qLevR3aI1o9xLHjEUq2CGW+FdgiFW+B25KTzBzUS2Y+PVts65Re0ZAiztojAdbCfMLDxciKlXx8DfAufWPl6qw==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.0.0-beta.8.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.0-beta.7.",
@@ -188,8 +188,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.6.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.6.zip",
       "sha256": "6ba787d88d78ef86bea6fe971a22cd7faba4c9f6890c4379e4ffbdc69d86bc86",
-      "signature": "P+76troGL8RWApDtGoXOPYqGLLl6E6ij8qmWAN+9cfI3Dg9IdBX6QRk4qUOAUKGYOUcBZCeG8hOmIYIQULQBzQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "RaDpfnBGrK1lY3pjacwfaFJtF4K14DMCqTypMzfKSqgbx11Z0PHPedIIVF/IHJHan6zyPn5lhak0N7HmOkljKw==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.6.",
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -208,14 +208,15 @@
       "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
       "moduleIdentityNumber": 288,
       "contentType": "video",
-      "version": "1.0.0-beta.8",
+      "version": "1.0.0-beta.9",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.8.zip",
-      "packagePath": "/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.8.zip",
-      "sha256": "0085cafa0576dc7b9e6cf86e7c91d5f27a98fbaabd3e90b30db4ab078d41073a",
-      "signature": "6EFxvOKvlXhYCt7ayuVNPSvHhEsvBtbr8/PX/ZqS/5P9Mu1oZxHzvVg/u32E0cUezkTj+ZfR+Dfj8Kcy/UaC7A==",
-      "publishedAtMs": 1798818876784,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.9.zip",
+      "packagePath": "/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.9.zip",
+      "sha256": "57a4ee7ee80ff3e55b87cc3d6f853a5ca5dce62b2ee0f0f3f9904815859a8e9f",
+      "signature": "0ohby8xHrvTLc1PuVMP7CS07Ls4qhsufEt9CjxMsUbjhWUwGcEa1RmejcPYouYgFDZwSjSAJ0GWRUPqPJ4iFeQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
+        "Clean picked title to match the real title and year; version 1.0.0-beta.9.",
         "Tune exact-size probe to 20s/8s/5s; version 1.0.0-beta.8.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.0-beta.7.",
         "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.0-beta.6.",
@@ -246,8 +247,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.8.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.8.zip",
       "sha256": "fe049bf7c87aaf22b851f558cb80bfd47901343d848d7c453065620069a91f55",
-      "signature": "NONF0k4SYikcVzV0Rs7PsJlrwkwHEU3ApqC/hGoWstg3pdquGRGnYbWPcbKReRQK9ukydqbSJ0yo5r+s5nTZKA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "kleczjPHUbiJLn3RniWlPT5THmvi76bQn27ymu3vBGaGth02oDL7xtc2WbJgROsCMC1q+faYxsaUKR7oU49Jsg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.0.5-beta.8.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.5-beta.7.",
@@ -279,8 +280,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.8.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/DramaFun-4.0.8.zip",
       "sha256": "dc097f73af5366f2c064e5b102ec6535348197f37e03c8fc988f7d7fe3ecb411",
-      "signature": "MmY4UcXOUUXy6u1eFBImjiTDuzefm/NrIgcgAzZOctnX7XWtrS4/zqr3CnQoaoRcsMRNCqbM+3nzYG9evqjELg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "FXTFq+936z/v6lMU4AB5W8P7xQty3G2UdzBEDhcpfqE5SaVNDZZjOA8Gi7eQ+Z6tDGONu2BjjdNP1s3wnyo+BA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 4.0.8.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 4.0.7.",
@@ -308,8 +309,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.10.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/MeowTV-1.1.10.zip",
       "sha256": "2ec43e21c7863dd828f07527ca321d1e0f3107239fe2202d942bd4a713ad95bb",
-      "signature": "YRuqcbJkLZMlchtP3ReeaHurztGW4nFex4PXS+TDrky2m1ZwF3kRJG2wVt3KtBVO/3hqrodEkkmHhkQky0a5aA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "lvNqvz4YJj/IBDL6ir9LDFuZQm8QopcpeZhlA3AJjZUreZbd3jGLj5kfrQnb7a4TaIuXJT/p3kwbNTeJgGAdQA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.1.10.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.1.9.",
@@ -338,8 +339,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MegaKino-1.1.6-beta.10.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/MegaKino-1.1.6-beta.10.zip",
       "sha256": "4d75fd74b735c91f9552f536822196758d87ab22331281b0ec2a7468789a8c10",
-      "signature": "yA9dDX2b3qRu4PFLbFWN2cHWTrSG09H8M23LfreYaQVcforK4AsUm7xqH8mNFQR2jmZcXQgVBw9D+e8ak6C0Zg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "XU7bnSmmqRU8hjRNUv1xjwr60K4d4ccyrHdIL4mCfLsiTgxYomEAfe+/rVWZPtBYIfjH19wiBuitwocegVq+1Q==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.1.6-beta.10.",
         "Tune exact-size probe timeouts; version 1.1.6-beta.9.",
@@ -360,14 +361,15 @@
       "moduleIdentity": "SP-VID-083-MOVIEDB",
       "moduleIdentityNumber": 83,
       "contentType": "video",
-      "version": "0.1.0-beta.35",
+      "version": "0.1.0-beta.36",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.35.zip",
-      "packagePath": "/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.35.zip",
-      "sha256": "4720684fa70ff4d2c978a82da473aa55c135fd84f5a12dacb6e4825abbc761e8",
-      "signature": "lANPWjvXtcRKDQlmg2ZK1POyJYVR+fwlBlKhvkC0pwTo8KI9lmQ/Y/ZccR7HwtynNKjDrsegxS3WznfXJdRxBg==",
-      "publishedAtMs": 1798818876784,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.36.zip",
+      "packagePath": "/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.36.zip",
+      "sha256": "7b1d3535ab0e7577df46726d2749bf574bf909509868cd1192f75262bb454865",
+      "signature": "lerFPHzo29l8YaWn1aCkgc686S1FqDdOf91+NgwO5tSg9Rby98XcGX29w5MAwuW3UdmsvDxSZX8epa/4GOhRtA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
+        "Raise size probe to 30s, try HEAD then range GET, return unknown size on failure; version 0.1.0-beta.36.",
         "Tune exact-size probe to 20s/8s/5s; version 0.1.0-beta.35.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 0.1.0-beta.34.",
         "Refresh exact sizes: fallback headers and Auto quality labels; version 0.1.0-beta.33.",
@@ -398,8 +400,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.9.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Moviezz-1.2.9.zip",
       "sha256": "f3fff0c2ea8db0ae0fdbbd15301f5c3072e0e4d7fd4a0a8da3a0f3704c16e38a",
-      "signature": "GQ5GtoJl3tldSP8LH4GLyQPdFooPFUUiiicXetI8YqSEUKBPHmdeUFzj6HfGSJxnvuzg3cofY027Ec1NAzek1g==",
-      "publishedAtMs": 1798818876784,
+      "signature": "I17NiMAx7/NC1i69aNQHIo11/o3sgHr2jYNxFzdI3DU+BrskRfqOOc/SGy66AJgUMmqgm/XR5bPokHBClzLvcg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.2.9.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.8.",
@@ -428,8 +430,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.17.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.17.zip",
       "sha256": "35874a57b0db49d25ce57c33b2b4e3a610b55b7449e55f11c7f31c751ef8f73b",
-      "signature": "KprLavegcuGmCriCO6cUOYKWxK9t6KYq/g5+UtCbdevkgJ3nBYKUp3gsJmAPPXNoWCQ6BIsNKjjswY4FmL6Z2g==",
-      "publishedAtMs": 1798818876784,
+      "signature": "5dSOossAgbisstvwclr69KlgPOSRb3h1cM3ERas4b7PBmnDIietGyi8DorF/AkKeMyOwek/ZZ+w2qPmA5EW9EQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 0.1.0-beta.17.",
         "Tune exact-size probe timeouts; version 0.1.0-beta.16.",
@@ -459,8 +461,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.8.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/PlavioHD-1.2.8.zip",
       "sha256": "ef7449bf969598d2abb21d9c8c1cf723d996674d7f1314844d67e709c0d49466",
-      "signature": "TrKxJhMIvNSI2H8kudcyWAakYSAg9d9v+YBLXfkBbMYlz5eA+YYKgNYc+SDk5QGRisBTsCPAoZGtzHroAvi3jA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "xvjdElgUFT/1g+mQHCrFp2hk2j9P9QWbvZHaNEGqOGLHTlquwLrj9L/w1i8hEFZ4kqiVO9ac/P7DaEYpZXlJZQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.2.8.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.7.",
@@ -489,8 +491,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.7.zip",
       "sha256": "6cb5fb8150608b3d5d056a2599a15fe031a23034dad387ec1b445d8ffc107e85",
-      "signature": "SfMTYCp0glJ51dKeXTTCabhFNw2Sf5bEKpMICx/C2K5aSDSFpKPEsor0dv4wC3NXdh5/0gi9Aq3DVEiSgBeQYQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "2ZHuMoHpKYpuGifxBs4BnXjhY/4iCxWQ50XvMelKS0GVHONaslY16cSZ0RMVrblbXcn77rCgck4YhKjjMGS2iQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -514,8 +516,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.7.zip",
       "sha256": "a25fce96e8b4065fae27d13cc53ae171897b26a975140e3151dacebf18eb971d",
-      "signature": "23YOSyNj/IkJyyi8ZtNODBWZviY9MmM1gEJswpR0vTNcGzyR+4ypTcMEqu0TGnsawzzUDuqGJCRtfDMIpz9m/Q==",
-      "publishedAtMs": 1798818876784,
+      "signature": "PieAAKdAoW+LCxHfMvYbwBjaFRb0xgDXw+/ORA/8+B2zCuaUcVUOdw7N2lvoe5oXvUp4Eohmuq3QOXnGeDFMGQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -539,8 +541,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/RareAnimes-1.0.4.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/RareAnimes-1.0.4.zip",
       "sha256": "95c3134656f1964627ac8ed89da174e286a5afe47f672eb0ae1064e03176674b",
-      "signature": "WMny29NNCOSl0owGMkSRO8l6706ARIrR/mybftx89lVmcNeGmTdKCh5BcVDTkbSBoxgRzHKnwd6bSCJCjjT62A==",
-      "publishedAtMs": 1798818876784,
+      "signature": "0xqF1+pzjMUmGsgaRIcDkEuhW2OHsafzFCcJ4nts3CrTFdW9VmnzDuhy2uoIU+WwfRU4Glxw34oYRxNOZ2RvdA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.0.4.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.3.",
@@ -568,8 +570,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.11.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.11.zip",
       "sha256": "2b60b1ab0d64dd924293c636f6298c92356ecbf03f7d8d3196716e6a511dca2b",
-      "signature": "enqGhZTy10PrJJ6Pi++IBlE9XrpXHGp24ytLZ55nlBrGPpzT+nd783MgyPGepBC+8jKrzuMJkD2vPJ1+Wox/lg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "hO+EaB5hqicAx97re5t9RkkILObkf0629kZnTpQsGLEYotrybtpe15HydKJahxax+gl2IFa2wzTXq/QpoQ705g==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 2.1.3-beta.11.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 2.1.3-beta.10.",
@@ -597,8 +599,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.7.zip",
       "sha256": "42368a1fa98d7567f77c6e38b4670b9ae28ae5143422bef6a4cbc98b15df24a9",
-      "signature": "YUO5TUPmdCciAAgl40S1YvNYHiawz28YdNO5c6I11scBdlU1tMRQwScvqGfQzYTp3GkPFn8OQ9OVdXR3AYi3lg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "vsAxzxwTCJ3nuDeQSwbDoR7hBvy0u8sCFrFkiFwH4cFlFLYaBTrmjU0PZOxvv4AR1tigC7bpEZlbFjWSajVH0g==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 4.0.0-beta.7.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 4.0.0-beta.6.",
@@ -626,8 +628,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Tubi-1.2.7.zip",
       "sha256": "2ff9addafc5e9726c7f0b69787bf36f872413a10f7f220a6e08d1a94fce05b38",
-      "signature": "C1nKSzOz5rZqRu1jGVU5ahIfRkWl9vTnFvwaSk/wlehlbcqSUvfivXbuOMjw0fUoAfKgJWsaQUKRx5Rw77AjWQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "w03srXPSSA0BBpQz6ZD+czjUHO7p/6gSBs4bM+6V19PhjJxbJsUtNp5zkEPgARI0cjMa2Oei7IbGgmGc44GPIA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.2.7.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.6.",
@@ -656,8 +658,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.7.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.7.zip",
       "sha256": "1edb48c835912b215650539ace1b31fa49e73cdf550fa7d9ef43e69204d31437",
-      "signature": "GlkrtFpzmjFDtxLD588oNQd2K+OGXG4IuySWwKA7o7UorRqMESe7dyUIoyLb+favOWa+6gKXcnNP3EyHtRTsRw==",
-      "publishedAtMs": 1798818876784,
+      "signature": "+JQYqWYap36Lu+HVYYnlNAoMPuPGXLfV+wJzA4tq9VUNc+kqPeOxRUgvTHRvr4uErFuPXt437TB2rVs984EOPA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -681,8 +683,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.15.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.15.zip",
       "sha256": "d1b9ead00d00c978f4bf4a90ca0d16394007f3bdc0bcfc29924c77e0526457b0",
-      "signature": "MFZ+nuDpujwgodgdw9i9ToWnHzId6aqw2gcwYQBgH8LQWzDbBXB6PfCkhgzOkkeO+zOcIo9JY4g1B/n/s7Wqhg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "O0e+qaUaNc3BopUy0Aq6bLCLcsp5XYR2AtMUBwlBiVqcyuM4oYV2bmhBrb/SG9+dEAEU5Jid1XARvWOyGxT4Eg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.3.5-beta.15.",
         "Tune exact-size probe timeouts; version 1.3.5-beta.14.",
@@ -710,8 +712,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.6.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/YASTREAM-1.0.6.zip",
       "sha256": "16baf52e17ae4e4fe127fc3c04ddf653ffc834e7d138df132697519a84b787ef",
-      "signature": "DClkuJsd5VgwqCqCOmy4VSrC5/nLUNArPVhmvh9xdlt0babm9fUtx1l8Z4l8SmdqD5WHDIGc512Na9iyxuPVhg==",
-      "publishedAtMs": 1798818876784,
+      "signature": "1k2ADnuEpUGfEhy1B+Xb9InCHuTbx19UUwOT2jxdr6Vgc9Bs5Bv3ByjlOlSVUTrHHIQROUvdBw2eMGrzDJs4vg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Tune exact-size probe to 20s/8s/5s; version 1.0.6.",
         "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.5.",
@@ -743,8 +745,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/NetflixMirror-1.0.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/NetflixMirror-1.0.0.zip",
       "sha256": "7e2f516954708eaa6be021e4da08a084eaf88872db34a3444b78ef9342385ff2",
-      "signature": "57ZgV/jwYYWr/oi9WbyEX8sJupACcUmnx3RLsMJb5VLQjL/9AZoOFzpprSXB2DFy3WJRSjove1xNGobwr0uUlQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "CtUok3vhrLWbsGViZSoRO4eHIf+3hNt5VAlFQZHIzZ0Oa/6rbJTzGy1gI5qweKywBITUIuQAzCfoXnqChCdzmA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
@@ -768,8 +770,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PrimeMirror-1.0.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/PrimeMirror-1.0.0.zip",
       "sha256": "c1e1419cb8749887ed641659faf460c9f8f82dfe92f8ec862825484160fe802a",
-      "signature": "+PYQOzwhoWZDHdqqqCEYcPFt7lum/eRlQT3bsGlXxAR55WZt/KjjBB7hRlLUGEGQQsOuQFHQ1TCVRw2cDZJMDQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "fZNpb+BeQmbK95BsNYprRJsMWwEIPwLZheOx2kKPBtkiXjlnQmnnh/YJrlU1g6sjBcRKFq7gJQh/OUJQ45rc0w==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
@@ -793,8 +795,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DisneyMirror-1.0.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/DisneyMirror-1.0.0.zip",
       "sha256": "187817154f2df4fa41bef2c3ceef8fd711d1b3fd038e156fae3fcf0ba236a7b3",
-      "signature": "tvtAqUFznLv0Tzsy9wOXZMQtVikM4w7EUcSZc/RMP1hK+QKP0T2b1ggfHLNMiIWZLua54OaHRwzvJUycE5R0UQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "WF3ifsg8jgJVMGF01GZRXKkBiddiA3tC0lHVNbf6wbm8FLL1F2DNuOcDv8wegCIreeU7LNxuGXXfYvf7lJToHw==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
@@ -818,8 +820,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.6.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.6.zip",
       "sha256": "ecbbfdbe7cc98a071fe792ea16e885785c4eb1a85affb6e1ee7fd297b9293aa9",
-      "signature": "fhV2kYx83evh6L3DuGHyxJZG34hhJU5aci/i4nUAh9vvb5lzB3Di48G7ESt6P7BLMRu0hVA8MJGevOzzmFh0ug==",
-      "publishedAtMs": 1798818876784,
+      "signature": "7lS98fw/H+zf8FKNrjJ+EuMxqJP8AqhrvXcbqCIM8/y+pB7+zQqhMr61ulZ2x0OkziSdSnqZGn35LVsnmyizAg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
       ],
@@ -846,8 +848,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Castle-TV-1.0.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Castle-TV-1.0.0.zip",
       "sha256": "c9d020c667e9f598d5f79d8f3c96fba3a3cd47e3f93b6a259eab7e66a26dafff",
-      "signature": "4U65tv9/1+C1DYC9KmT+O6XUpg8kaTtL1SG6ibKf7baeUNs4yRh9alUfGesZKNs1eiwNgTSZpevDyQkPuxQlEQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "nOR+jRbEFOb1w15UJHe6Dna47ASQ8aqV2LnrfUzbBFDTNn5cxDvr2t1RL8vn5CF9l5N3OPiJKt4YA3lcrE9wZQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
       ],
@@ -871,8 +873,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/FibWatch-1.0.1.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/FibWatch-1.0.1.zip",
       "sha256": "7e787d59bbb4120f3f1cb168af8db95f1ee1b96b2a377d0a1f3bcff1995104af",
-      "signature": "BhpyJZWRwvlP1REg3VnjgtkuRxVj5wzJE75pvs7RPF8Ie2kD2L8xjPEmSPZbYz2O2sJyXgQtko7jw/eRgaKqkA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "ahL3GtT8r3ALR35S/qzv1KO1doXv3xT7dmS/XzsFm2shRTTfTZf6MrFKCsntWDmfSvbiJPE3jJWRXsNj0hX9jg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module."
       ],
@@ -896,8 +898,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Goojara-1.0.1.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Goojara-1.0.1.zip",
       "sha256": "df4ae615b53f4cd77e2b92f5e8d00fbe0d8d32c2dab992fed479d81535ca8eae",
-      "signature": "J1PxHDL/m/Ikb/uBTjd34fRRD7AKIwqNVfX4ov9788vgYRcLX41vkO1GIXX7VkoZkTAf4+C+TdwBEBTge4PynA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "FHvFSNnIXMxPnk/ZFUKuDH0VCkN2MY+NRbycVVsOvG7DpKX0CJ5tCsBUt93ZF4wObdCVJ3yP70QSdr+Q6c1zGQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module."
       ],
@@ -921,8 +923,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Internet-Archive-1.0.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Internet-Archive-1.0.0.zip",
       "sha256": "c19eb8635d011cc4338a8528a7b4dfc2f4f0e6ba44a1381957dfc1f1df82832c",
-      "signature": "Hi+k9pygvJBIKdWEJr9CFDN51xiOQpGlPBcBkWCrvN2O4oD5DjP1zUATni898eZnpJxSL5gVssFO0zeo1B4kzQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "Vu50Q/LW2bmuSJ5ehFzTCilCe3nNpOlwudPIczz4DLY2rgHP639OcrxRqt7S63oUrivEGiePVX50RTFlpPgziA==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module."
       ],
@@ -946,8 +948,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.3.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/JustAnime-1.0.3.zip",
       "sha256": "78de88d9eb92153531b6f9a929ccaec1e7d11c7ebac0bdbd5b96e655d6631bba",
-      "signature": "zJZCuMlkgXwG9G1lxhr9T3l9OgLKoKGvpK6sBWH+PgSre9ErWCaykMnKYKD5sXJOI6x0NEoI7JPSzxn7LKIFJQ==",
-      "publishedAtMs": 1798818876784,
+      "signature": "kphpZ9qUBFPzyUHB1RIkjwgwGkixyOWNpl7qlvaoGntV47MiotmC01U1T8Ir3qO8AlgMihEeEbe6jzMlPUMZOQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
@@ -975,8 +977,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Plex-Free-1.1.0.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Plex-Free-1.1.0.zip",
       "sha256": "9457443dfac4eff910e676dd829004f8814692038eac272b52509d97b0f1b342",
-      "signature": "DjUqHllRg6odXIg/8lpguHQMDsNYLB4PkxQ5foEaAzdsCuucD2tky+7t2/2u+UiZWGcpfCwH79qRKcan0orE6A==",
-      "publishedAtMs": 1798818876784,
+      "signature": "yxq1F53oPMwYXudysVGSxmyZhsRm1LoqRtt2B0tyu28DJ7Kb76fsfCjekwL42yZbmqlP/ZrE+JjuAQA4e3Tbzg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "New module."
       ],
@@ -1000,8 +1002,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.4.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Raptor-1.2.4.zip",
       "sha256": "972157ed6f423a5035c9e42e2ba1943ed23d8d706ce3f0e3c0facd042adebdad",
-      "signature": "wFMlmyq+BzZEH3DrdZ48prq2Jp1zl0DdjgGIg2uv5wvFgxi4fB4dsc+0BV0BbuP4g7cKDgRg9t89zyZLIB/FSw==",
-      "publishedAtMs": 1798818876784,
+      "signature": "fcRf1xZ/Rm+e6nNG44BsUHGwQkKqFhMvnD2qPKuoQZX6gyvAnBH8E0y9UWs7NbMCT8Y67ewVzsOXmZE5YsogaQ==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4."
       ],
@@ -1025,8 +1027,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Synthetiq-Anime-1.0.5-beta.12.zip",
       "packagePath": "/maxlander2004/max-modules/main/modules/Synthetiq-Anime-1.0.5-beta.12.zip",
       "sha256": "869492747649f9fc7430fee641c8e3322174400e84da424f7ce7b3caa8664d73",
-      "signature": "jGqui7Vf/roWydcxA5bc6CEsQqyk32saXFC67QNjqSegiSyT9XxZBLT/2xGBDkjIksXKzuJyJ0Jir2KzgiihSA==",
-      "publishedAtMs": 1798818876784,
+      "signature": "ec5oSDHoYAqFIYXSoveFPbAzP4DdXn33FQN/EAq90niouNcpoMSez8A7dmAzmGuBpTi1+9Hg7DGsVn8EWWR+bg==",
+      "publishedAtMs": 1798847130308,
       "changelog": [
         "Rebased on upstream 1.0.5-beta.12."
       ],
@@ -1046,7 +1048,7 @@
   "defaultModules": {
     "video": "anikoto-v4"
   },
-  "defaultModulesSignature": "zIukfv7Fn35X2Svp1irIstRUnXbiO8PWXj+DI3RTjMQHKNh+TajdyFTpXqXbo2xLUQcaYN+7DknZQLAKZ/Xjdw==",
+  "defaultModulesSignature": "R04vCW2xEKABpf9PxjcAqLUJrqlPFjU7mBSyF2ekuHiSOGpkR65U4RTal3W5c1nQ9k/oT0d3oVeekIZX607MYg==",
   "metadataProviders": [],
-  "signature": "LH0SFtHxEQ6iVPF7gd7fIu6e+g/Ex+cdlQIYGeTMokAAWUHQUiegDa5ZGKuCoYfafAfsgiGaUYT5MQvQX8e7YQ=="
+  "signature": "VRl7oUnDM9H5CZzsHaLvndE2PS2M5P8T6nZ+M0Iyb0x9knZj+O8YnfmGvrk5S5Nd9jd7YaJek0lspqrVDijo6g=="
 }
