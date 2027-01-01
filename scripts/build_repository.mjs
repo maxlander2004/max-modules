@@ -90,6 +90,7 @@ const CHANGELOGS = {
   'world-tv-live-v1': [
     "Live stream audit fixes; version 0.1.0-beta.7.",'Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'xstream-v1': [
+    "Show true exact byte sizes for each quality: sum the host's Content-Range/Content-Length for every HLS segment and init map, with a 6-hour cache; version 1.3.5-beta.12.",
     "Live stream audit fixes; version 1.3.5-beta.11.",'Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10.'],
   'yastream-v1': [
     "Live stream audit fixes; version 1.0.2.",'Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
@@ -333,7 +334,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "X-Stream-1.3.5-beta.11.zip",
+    "zip": "X-Stream-1.3.5-beta.12.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "X-Stream 1080p",
@@ -475,7 +476,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 3;
+const BUNDLE_VERSION = 4;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);

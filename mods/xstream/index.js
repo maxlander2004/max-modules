@@ -3072,6 +3072,7 @@
       var COOLDOWN_MAX_MS = 120000;
       var refusals = {};
       var metadataCache = {};
+  var sizeCache = {};
       var seedCache = {};
       var inflight = {};
       var seedRetryAt = 0;
@@ -3658,7 +3659,8 @@
         var segment = await request(seg, Object.assign({}, hdrs, { Range: 'bytes=0-4095' }), ctx, 'segment');
         if (!segment.ok) return { ok: false, reason: 'seg_' + (segment.status || segment.code) };
         var reason = looksLikeMedia(segment);
-        return reason ? { ok: false, reason: reason } : { ok: true, seconds: seconds, maxHeight: maxHeight };
+        return reason ? { ok: false, reason: reason } : { ok: true, seconds: seconds, maxHeight: maxHeight,
+          segments: mediaSegments(body, mediaUrl) };
       }
 
       /** probe() plus the length check; a 'bad' length is a failed probe. */
@@ -3669,6 +3671,122 @@
         check.minutes = check.seconds ? Math.round(check.seconds / 6) / 10 : null;
         if (check.length === 'bad') return { ok: false, reason: 'wrong_length_' + check.minutes + 'min', minutes: check.minutes };
         return check;
+      }
+
+      /** Ordered media URLs (init map plus segments) from one HLS media playlist. */
+      function mediaSegments(text, base) {
+        var body = String(text || '');
+        if (body.indexOf('#EXT-X-STREAM-INF') >= 0) return [];
+        var out = [];
+        var map = body.match(/#EXT-X-MAP:URI="([^"]+)"/);
+        if (map) {
+          var init = joinUrl(base, map[1]);
+          if (init) out.push(init);
+        }
+        var lines = body.split(/\r?\n/);
+        for (var i = 0; i < lines.length; i += 1) {
+          var line = lines[i].trim();
+          if (!line || line.charAt(0) === '#') continue;
+          var url = joinUrl(base, line);
+          if (url) out.push(url);
+        }
+        return out;
+      }
+
+      function sizeKey(url) {
+        var m = String(url || '').match(/^(https:\/\/[^/]+)(\/[^?#]*)/);
+        return m ? m[1] + m[2] : String(url || '').split(/[?#]/)[0];
+      }
+
+      async function rangeTotal(url, hdrs, waitMs) {
+        if (typeof fetchv2 !== 'function' || !safeUrl(url)) return 0;
+        try {
+          var extra = Object.assign({}, hdrs, { Range: 'bytes=0-0' });
+          var response = await withTimeout(fetchv2(url, headers(extra), 'GET', null,
+            { maxBytesHint: 2048, responseClass: 'binary' }), waitMs || 5000, null);
+          if (!response) return 0;
+          var status = Number(response.status) || 0;
+          if (status !== 206 && status !== 200) return 0;
+          try {
+            if (typeof response.text === 'function') await response.text();
+            else if (typeof response.arrayBuffer === 'function') await response.arrayBuffer();
+          } catch (_) {}
+          var cr = String(header(response, 'content-range') || '');
+          var total = Number((cr.match(/\/(\d+)\s*$/) || [])[1] || 0);
+          if (!total && status === 206) total = Number(header(response, 'content-length') || 0) || 0;
+          return Number.isSafeInteger(total) && total > 0 ? total : 0;
+        } catch (_) { return 0; }
+      }
+
+      async function attachGroupSizes(row, ctx) {
+        if (!row || !Array.isArray(row.qualities) || !row.qualities.length) return;
+        if (typeof fetchv2 !== 'function') return;
+        var hdrs = row.headers || {};
+        var keys = row.qualities.map(function (q) { return sizeKey(q.url); });
+        var hasLower = row.qualities.some(function (q) { return q.height && q.height <= 1080; });
+        var cached = {};
+        row.qualities.forEach(function (q, qi) {
+          var hit = sizeCache[keys[qi]];
+          if (hit && hit.expires > Date.now()) {
+            q.size = hit.bytes; q.videoSize = hit.bytes; cached[qi] = true;
+          }
+        });
+        var pending = [];
+        row.qualities.forEach(function (q, qi) {
+          if (!cached[qi] && !(hasLower && q.height > 1080)) pending.push(qi);
+        });
+        if (pending.length) {
+          var hardDeadline = Math.min(Date.now() + 15000, ctx.deadline - 4000);
+          if (hardDeadline <= Date.now()) return;
+          var tasks = [], expected = {}, sums = {}, bad = {}, done = {};
+          for (var pi = 0; pi < pending.length; pi += 1) {
+            var qi = pending[pi], q = row.qualities[qi];
+            expected[qi] = 0; sums[qi] = 0; bad[qi] = false; done[qi] = 0;
+            if (q.streamType === 'mp4') {
+              var direct = await rangeTotal(q.url, hdrs, Math.min(6000, hardDeadline - Date.now()));
+              if (direct) { sums[qi] = direct; expected[qi] = 1; done[qi] = 1; }
+              else bad[qi] = true;
+              continue;
+            }
+            var segments = [];
+            if (q.url === row.url && Array.isArray(row.segments) && row.segments.length) {
+              segments = row.segments;
+            } else {
+              if (ctx.requests >= REQUEST_LIMIT - 3 || Date.now() > hardDeadline - 1500) { bad[qi] = true; continue; }
+              var pl = await request(q.url, hdrs, ctx, 'playlist');
+              if (!pl.ok || pl.text.indexOf('#EXTM3U') < 0) { bad[qi] = true; continue; }
+              segments = mediaSegments(pl.text, q.url);
+            }
+            if (!segments.length) { bad[qi] = true; continue; }
+            expected[qi] = segments.length;
+            for (var si = 0; si < segments.length; si += 1) tasks.push({ qi: qi, url: segments[si] });
+          }
+          if (tasks.length) {
+            var next = 0;
+            async function worker() {
+              while (next < tasks.length && Date.now() < hardDeadline && !ctx.closed) {
+                var task = tasks[next++];
+                var bytes = await rangeTotal(task.url, hdrs, Math.min(6000, hardDeadline - Date.now()));
+                if (bytes > 0) { sums[task.qi] += bytes; done[task.qi] += 1; }
+                else bad[task.qi] = true;
+              }
+            }
+            var workers = [];
+            for (var wi = 0; wi < 20; wi += 1) workers.push(worker());
+            await Promise.all(workers);
+          }
+          for (var pj = 0; pj < pending.length; pj += 1) {
+            var qj = pending[pj];
+            if (bad[qj] || !expected[qj] || done[qj] !== expected[qj] || !(sums[qj] > 0)) continue;
+            row.qualities[qj].size = sums[qj];
+            row.qualities[qj].videoSize = sums[qj];
+            sizeCache[keys[qj]] = { bytes: sums[qj], expires: Date.now() + 6 * 3600 * 1000 };
+          }
+        }
+        for (var i = 0; i < row.qualities.length; i += 1) {
+          var qq = row.qualities[i];
+          if (qq.url === row.url && qq.size) { row.size = qq.size; row.videoSize = qq.size; break; }
+        }
       }
 
       function heightOf(value) {
@@ -3826,6 +3944,7 @@
             qualities: qualities,
             length: check.length,
             minutes: check.minutes,
+            segments: check.segments || [],
             maxHeight: Math.max(check.maxHeight || 0, primary.height || 0,
               qualities.reduce(function (m, q) { return Math.max(m, q.height || 0); }, 0)),
           },
@@ -4256,6 +4375,7 @@
         servers.forEach(function (s) {
           if (s.length === 'suspect') s.name += ' (length differs: ' + s.minutes + ' min)';
         });
+        if (servers.length && active(ctx)) await attachGroupSizes(servers[0], ctx);
         function collectCaptions() {
           var seenFiles = {}, list = [];
           ctx.captionRows.forEach(function (rows) { mapCaptions(rows, seenFiles, list); });
@@ -4326,9 +4446,10 @@
           seen[q.url] = true;
           var item = { label: q.label, url: q.url, headers: row.headers, streamType: q.streamType || row.streamType };
           if (q.height) item.height = q.height;
+          if (q.size) { item.size = q.size; item.videoSize = q.size; }
           menu.push(item);
         }
-        add({ label: row.label || 'Auto', height: row.height || 0, url: row.url, streamType: row.streamType });
+        add({ label: row.label || 'Auto', height: row.height || 0, url: row.url, streamType: row.streamType, size: row.size });
         var rest = (row.qualities || []).filter(function (q) { return q.url !== row.url; });
         rest.filter(function (q) { return q.height && q.height <= 1080; }).forEach(add);
         if (row.height) {
@@ -4364,7 +4485,7 @@
         // be 360p. Only offer 720p and up (and Auto) for automatic choice; every
         // rendition stays in `qualities` for manual selection.
         var streams = menu.filter(function (q, i) { return i === 0 || q.height >= 720 || q.label === 'Auto'; });
-        return {
+        var out = {
           url: primary.url,
           streams: streams,
           headers: primary.headers,
@@ -4391,6 +4512,8 @@
           provider: 'movy',
           diagnostics: ctx ? ctx.diagnostics : [],
         };
+        if (menu[0] && menu[0].size) { out.size = menu[0].size; out.videoSize = menu[0].size; }
+        return out;
       }
 
       // ---- Module API -------------------------------------------------------
