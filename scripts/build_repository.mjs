@@ -1,10 +1,9 @@
-// Builds repository.json, catalogue.json and SHA256SUMS for max-modules.
-//
-// Format follows the Vesper Player / Synthetiq Contract V4 repository layout
-// (see kas021/Synthetiq-Modules scripts/build_repository.mjs). This repository
-// does NOT sign releases: Vesper Player accepts modules that have no
-// `signature` field as long as `sha256` matches the downloaded zip, and rejects
-// only signatures that are present and invalid.
+// Builds a signed Synthetiq Player repository index for max-modules.
+// Format matches kas021/Synthetiq-Modules repository.json: publicKeyJwk,
+// signed bundle, per-module signatures and compatibility blocks,
+// defaultModules with defaultModulesSignature, and an index signature.
+// The ECDSA P-256 private JWK comes from MODULE_REPOSITORY_SIGNING_JWK or the
+// local untracked file scratchpad/max-modules-signing-jwk.json.
 //
 // Usage: node scripts/build_repository.mjs
 // Optional: PUBLISHED_AT_MS=<unix ms> to pin publishedAtMs.
@@ -18,7 +17,6 @@ const OWNER = 'maxlander2004';
 const REPO = 'max-modules';
 const RAW_BASE = `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`;
 const MIN_APP_VERSION = '9.0.112';
-const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Date.now());
 
 // Short notes on known problems per module (DRM, region block, unstable chains).
 const MODULE_STATUS = {
@@ -382,7 +380,30 @@ function readManifest(zipFile) {
   throw new Error(`${path.basename(zipFile)} has no module.json`);
 }
 
+
+const repositoryId = 'max-modules';
+const signingJwkRaw = process.env.MODULE_REPOSITORY_SIGNING_JWK ||
+  (fs.existsSync(path.join(root, 'scratchpad', 'max-modules-signing-jwk.json'))
+    ? fs.readFileSync(path.join(root, 'scratchpad', 'max-modules-signing-jwk.json'), 'utf8')
+    : '');
+if (!signingJwkRaw) throw new Error('MODULE_REPOSITORY_SIGNING_JWK is required (or scratchpad/max-modules-signing-jwk.json)');
+const privateJwk = JSON.parse(signingJwkRaw);
+if (!privateJwk.d) throw new Error('Signing key must be a private P-256 JWK');
+const privateKey = crypto.createPrivateKey({ key: privateJwk, format: 'jwk' });
+const publicKeyJwk = { kty: privateJwk.kty, crv: privateJwk.crv, x: privateJwk.x, y: privateJwk.y };
+const existingIndex = fs.existsSync(path.join(root, 'repository.json'))
+  ? JSON.parse(fs.readFileSync(path.join(root, 'repository.json'), 'utf8')) : null;
+const existingPublishedAtMs = Number(existingIndex?.publishedAtMs || 0);
+const publishedAtMs = Number(process.env.PUBLISHED_AT_MS || Math.max(Date.now(), existingPublishedAtMs + 1));
+function signMessage(message) {
+  return crypto.sign('sha256', Buffer.from(message, 'utf8'), {
+    key: privateKey,
+    dsaEncoding: 'ieee-p1363',
+  }).toString('base64');
+}
 const ids = new Set();
+const identities = new Set();
+const identityNumbers = new Set();
 const modules = MODULES.map((item) => {
   const zipPath = path.join(root, 'modules', item.zip);
   if (!fs.existsSync(zipPath)) throw new Error(`Missing modules/${item.zip}`);
@@ -390,10 +411,20 @@ const modules = MODULES.map((item) => {
   const manifest = readManifest(zipPath);
   const moduleId = text(manifest.id) || text(manifest.moduleId);
   const version = text(manifest.moduleVersion) || text(manifest.version);
+  const moduleFamilyId = text(manifest.moduleFamilyId ?? manifest.config?.moduleFamilyId);
+  const moduleIdentity = text(manifest.moduleIdentity ?? manifest.config?.moduleIdentity);
+  const rawNumber = manifest.moduleIdentityNumber ?? manifest.config?.moduleIdentityNumber;
+  const moduleIdentityNumber = rawNumber == null ? null : Number(rawNumber);
   const contentType = (text(manifest.contentType) || 'video').toLowerCase();
   if (!moduleId || !version) throw new Error(`${item.zip} lacks id or version`);
+  if (!['video', 'image', 'text', 'music'].includes(contentType)) throw new Error(`${item.zip} has invalid contentType`);
   if (ids.has(moduleId)) throw new Error(`Duplicate module id: ${moduleId}`);
   ids.add(moduleId);
+  if (moduleIdentity && identities.has(moduleIdentity)) throw new Error(`Duplicate identity: ${moduleIdentity}`);
+  if (moduleIdentity) identities.add(moduleIdentity);
+  const numberKey = moduleIdentityNumber == null ? null : `${contentType}:${moduleIdentityNumber}`;
+  if (numberKey && identityNumbers.has(numberKey)) throw new Error(`Duplicate identity number: ${numberKey}`);
+  if (numberKey) identityNumbers.add(numberKey);
   if ((manifest.contractVersion ?? 4) !== 4) throw new Error(`${item.zip} is not contract v4`);
 
   const presentation = { ...(manifest.presentation || {}), ...(item.presentation || {}) };
@@ -403,8 +434,6 @@ const modules = MODULES.map((item) => {
     if (!fs.existsSync(iconPath)) throw new Error(`Missing icon assets/module-icons/${item.icon}`);
     presentation.iconUrl = `${RAW_BASE}/assets/module-icons/${item.icon}`;
   }
-  const rawNumber = manifest.moduleIdentityNumber ?? manifest.config?.moduleIdentityNumber;
-  const moduleIdentityNumber = rawNumber == null ? null : Number(rawNumber);
   const digest = sha256(zipPath);
   const packagePath = `modules/${item.zip}`;
   const presentationKeys = ['category', 'purpose', 'recommended', 'language', 'languages', 'iconUrl'];
@@ -412,82 +441,109 @@ const modules = MODULES.map((item) => {
     presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]]),
   );
   const changelog = CHANGELOGS[moduleId] || item.changelog;
+  const compatibility = manifest.compatibility && typeof manifest.compatibility === 'object' && !Array.isArray(manifest.compatibility)
+    ? { ...manifest.compatibility } : {};
+
+  const signedMessage = [moduleId, version, moduleFamilyId ?? '', moduleIdentity ?? '',
+    moduleIdentityNumber == null ? '' : String(moduleIdentityNumber), contentType, MIN_APP_VERSION,
+    String(publishedAtMs), packagePath, digest].join('\n');
 
   return {
-    file: packagePath,
-    presentation: entryPresentation,
-    ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
+    moduleId,
+    ...(text(manifest.name) ? { name: text(manifest.name) } : {}),
+    moduleFamilyId,
+    moduleIdentity,
+    moduleIdentityNumber,
+    contentType,
+    version,
+    minAppVersion: MIN_APP_VERSION,
+    packageUrl: `${RAW_BASE}/${packagePath}`,
+    packagePath,
+    sha256: digest,
+    signature: signMessage(signedMessage),
+    publishedAtMs,
     changelog,
-    release: {
-      moduleId,
-      ...(text(manifest.name) ? { name: text(manifest.name) } : {}),
-      moduleFamilyId: text(manifest.moduleFamilyId ?? manifest.config?.moduleFamilyId),
-      moduleIdentity: text(manifest.moduleIdentity ?? manifest.config?.moduleIdentity),
-      moduleIdentityNumber,
-      contentType,
-      version,
-      minAppVersion: MIN_APP_VERSION,
-      packageUrl: `${RAW_BASE}/${packagePath}`,
-      packagePath,
-      sha256: digest,
-      publishedAtMs,
-      changelog,
-      ...(manifest.compatibility ? { compatibility: manifest.compatibility } : {}),
-      presentation: entryPresentation,
-      status: MODULE_STATUS[moduleId] || 'healthy',
-      lastChecked: publishedAtMs,
-      notes: MODULE_NOTES[moduleId] || 'No known issues reported.',
-    },
+    presentation: entryPresentation,
+    compatibility,
   };
 });
 
-const entryIds = modules.map((m) => m.release.moduleId);
-const defaultModules = entryIds.length ? { video: entryIds[0] } : {};
+const defaultModules = { video: modules[0].moduleId };
+const defaultModulesMessage = [repositoryId, String(publishedAtMs),
+  defaultModules.video ?? '', '', ''].join('\n');
 
-const catalogue = {
-  contractVersion: 'V4',
-  schemaVersion: 1,
-  repositoryId: 'max-modules',
-  name: 'Max Modules',
-  enabled: true,
-  defaultModules,
-  bundleVersion: 0,
-  bundleFile: '',
+// Bundle: a zip of all module zips, as in the official catalogue.
+const BUNDLE_VERSION = 1;
+const bundlePath = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
+const bundleAbsolute = path.join(root, bundlePath);
+fs.mkdirSync(path.dirname(bundleAbsolute), { recursive: true });
+fs.rmSync(bundleAbsolute, { force: true });
+execFileSync('zip', ['-q', '-X', '-j', bundleAbsolute,
+  ...MODULES.map((item) => path.join('modules', item.zip))], { cwd: root });
+const bundleHash = sha256(bundleAbsolute);
+const bundleMessage = ['bundle', String(BUNDLE_VERSION), MIN_APP_VERSION,
+  String(publishedAtMs), bundlePath, bundleHash].join('\n');
+const bundle = {
+  version: BUNDLE_VERSION,
   minAppVersion: MIN_APP_VERSION,
-  modules: modules.map(({ release, ...entry }) => entry),
+  packageUrl: `${RAW_BASE}/${bundlePath}`,
+  packagePath: bundlePath,
+  sha256: bundleHash,
+  signature: signMessage(bundleMessage),
 };
 
 const repository = {
-  contractVersion: 'V4',
   schemaVersion: 1,
-  repositoryId: 'max-modules',
+  repositoryId,
   name: 'Max Modules',
   enabled: true,
   publishedAtMs,
-  modules: modules.map((m) => m.release),
+  publicKeyJwk,
+  bundle,
+  modules,
+  defaultModules,
+  defaultModulesSignature: signMessage(defaultModulesMessage),
+  metadataProviders: [],
 };
+const indexMessage = [String(repository.schemaVersion), repository.repositoryId, repository.name,
+  String(repository.enabled), String(repository.publishedAtMs), repository.bundle.signature,
+  ...repository.modules.map((module) => module.signature)].join('\n');
+repository.signature = signMessage(indexMessage);
 
-// Optional signing from env var or GitHub secret. Unsigned builds still work with a warning.
-const signingJwkRaw = process.env.MODULE_REPOSITORY_SIGNING_JWK;
-if (signingJwkRaw) {
-  try {
-    const jwk = JSON.parse(signingJwkRaw);
-    const key = crypto.createPrivateKey({ key: jwk, format: 'jwk' });
-    const sig = crypto.sign('sha256', Buffer.from(JSON.stringify(repository), 'utf8'), { key, dsaEncoding: 'ieee-p1363' }).toString('base64');
-    repository.signature = sig;
-    repository.publicKey = { kty: jwk.kty, crv: jwk.crv, x: jwk.x, y: jwk.y };
-    console.log('Signed repository.json');
-  } catch (e) {
-    console.warn('Signing failed, writing unsigned: ' + String(e && e.message || e));
-  }
-} else {
-  console.warn('MODULE_REPOSITORY_SIGNING_JWK not set; writing unsigned repository.json');
-}
+// catalogue.json is a local build input for the next run; extra status notes live here,
+// not in repository.json, so the app only sees official fields.
+const catalogue = {
+  schemaVersion: 1,
+  repositoryId,
+  name: 'Max Modules',
+  enabled: true,
+  publishedAtMs,
+  bundleVersion: BUNDLE_VERSION,
+  bundleFile: bundlePath,
+  minAppVersion: MIN_APP_VERSION,
+  defaultModules,
+  metadataProviders: [],
+  modules: modules.map((m, i) => {
+    const zip = MODULES[i].zip;
+    return {
+      file: `modules/${zip}`,
+      presentation: m.presentation,
+      compatibility: m.compatibility,
+      changelog: m.changelog,
+      status: MODULE_STATUS[m.moduleId] || 'healthy',
+      lastChecked: publishedAtMs,
+      notes: MODULE_NOTES[m.moduleId] || 'No known issues reported.',
+    };
+  }),
+};
 
 fs.writeFileSync(path.join(root, 'repository.json'), `${JSON.stringify(repository, null, 2)}\n`);
 fs.writeFileSync(path.join(root, 'catalogue.json'), `${JSON.stringify(catalogue, null, 2)}\n`);
 fs.writeFileSync(
   path.join(root, 'SHA256SUMS'),
-  `${modules.map((m) => `${m.release.sha256}  ${m.release.packagePath}`).join('\n')}\n`,
+  [
+    `${bundleHash}  ${bundlePath}`,
+    ...modules.map((m) => `${m.sha256}  ${m.packagePath}`),
+  ].join('\n') + '\n',
 );
-console.log(`Built repository.json with ${modules.length} modules, publishedAtMs=${publishedAtMs}`);
+console.log(`Built signed repository.json with ${modules.length} modules, bundle ${BUNDLE_VERSION}, publishedAtMs=${publishedAtMs}`);

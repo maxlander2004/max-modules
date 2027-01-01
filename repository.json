@@ -1,10 +1,23 @@
 {
-  "contractVersion": "V4",
   "schemaVersion": 1,
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798775122000,
+  "publishedAtMs": 1798808302796,
+  "publicKeyJwk": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "3fpKBjGpzEAbruobcjtF52l05_P1FVtRxzD7jWqfdPQ",
+    "y": "Nc5f8bxRZ7xG4BXU831iViwtb1_mjm_YTFt_p6M0xrQ"
+  },
+  "bundle": {
+    "version": 1,
+    "minAppVersion": "9.0.112",
+    "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/bundles/Max-Modules-Bundle-1.zip",
+    "packagePath": "bundles/Max-Modules-Bundle-1.zip",
+    "sha256": "646908550f2bea918fe81412548dbb4eb9c60c8d44104ceed548d6d893d76bb8",
+    "signature": "m7kBIGD6JgYjsEZvzqhlU27aYX98HWqh6T64Ni8fEhkajk+p9/x3pRY53lGJMjDy/nT161/TWgjz4IzQILe7uQ=="
+  },
   "modules": [
     {
       "moduleId": "anikoto-v4",
@@ -18,7 +31,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.6.zip",
       "packagePath": "modules/AniKoto-5.0.6-beta.6.zip",
       "sha256": "5ac0e4bd06e50cd7c6aa10319f8b898ae71037cf4b60ca9837649387c21daac9",
-      "publishedAtMs": 1798775122000,
+      "signature": "eEhbHAMJD8hNa3YMWwSy7ho9P2d5VI4Nj0FugFeQC6gmCa181a7AFoW2rNDvSv08Nch76cS3FSP0HAW4e0bj7g==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 5.0.6-beta.6.",
         "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -29,9 +43,7 @@
         "recommended": true,
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "anime-sama-v1",
@@ -45,7 +57,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.6.zip",
       "packagePath": "modules/Anime-Sama-1.1.6.zip",
       "sha256": "95628449f740de8f8fbcfb909bc01c3d549e3497147483ec01fd3c26da9238c5",
-      "publishedAtMs": 1798775122000,
+      "signature": "ygaDqok/Zd069JJK9m1jhzjLi6Y6W5OfWJrUHVAYXVDmnzC5JML6upF969qfQr7Ayn5SfFIXlH3zd8Q6Lcyzzg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.1.6.",
         "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -56,9 +69,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "animeav1-v1",
@@ -72,7 +83,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.11.zip",
       "packagePath": "modules/AnimeAV1-1.3.0-beta.11.zip",
       "sha256": "b18d498befc17dad6740f470928ec7f9377be8d59772fe1dc1abc1b95d716163",
-      "publishedAtMs": 1798775122000,
+      "signature": "28qYebyDD5ThLFh7SCEzWh3NUUyQfRXmE4AyzHAkJ+Vjts9z/7agM9vb14HFJTj0PY925foiKUHMecgzg3W6Gg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.3.0-beta.11.",
         "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -87,9 +99,7 @@
           "dub"
         ]
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "animeheaven-v2-1",
@@ -103,7 +113,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.3.zip",
       "packagePath": "modules/AnimeHeaven-4.1.1-beta.3.zip",
       "sha256": "11cbd87bb13812f6b3195bb950c92613bafcaf1537394e3612fa31bb128243b1",
-      "publishedAtMs": 1798775122000,
+      "signature": "WSdNZooE/urJiND8sRuNoZDXtWxAwaBUhjqAasKb/6/3mSwEk3uu9pYtoBWc3HjYPa0QTpqO1ze1X0cY7zdhDA==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 4.1.1-beta.3.",
         "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -113,9 +124,7 @@
         "purpose": "AnimeHeaven 720p",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "animeworld-v1",
@@ -129,7 +138,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.4.zip",
       "packagePath": "modules/AnimeWorld-1.0.0-beta.4.zip",
       "sha256": "6434cf61600d14eaa8f0787da3b57ef1e39febb2fe393a86984db9f3cb8a3729",
-      "publishedAtMs": 1798775122000,
+      "signature": "gkhHWeOfgQdCONIIHmILVXMT0Hi1/Da/HDBBt3wfNJZENvSZJuyUTX+WSWgrzMgFDbycXdoK61VbzvOFZ3w02g==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -144,9 +154,7 @@
           "dub"
         ]
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "dw-live-v1",
@@ -160,7 +168,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.6.zip",
       "packagePath": "modules/DW-Live-0.1.0-beta.6.zip",
       "sha256": "6ba787d88d78ef86bea6fe971a22cd7faba4c9f6890c4379e4ffbdc69d86bc86",
-      "publishedAtMs": 1798775122000,
+      "signature": "sw1r0UI26xwYbmXwmzZJqf0EOsKuCxXVnoYIIl3+6ZXgU076++/U/q9dP4Izc5DiGNguGitD6AxzCpzOtELDZQ==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.6.",
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -170,9 +179,7 @@
         "purpose": "DW Live",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "documentaryarea-v1",
@@ -186,7 +193,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.4.zip",
       "packagePath": "modules/DocumentaryArea-1.0.0-beta.4.zip",
       "sha256": "4df11df0c008a68bf2ec98469a28b2268e3d575b85814e167ce8b11810cea3e7",
-      "publishedAtMs": 1798775122000,
+      "signature": "RwjznXo/PfZ5drrmIJOrK/mN1KgbjmWUezfKPLyRLwi6d8ccirPloW2BgbvezogYpYXFJf/lHoIAd0RIZw794g==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -200,9 +208,7 @@
           "sub"
         ]
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "dramacool-v1",
@@ -216,7 +222,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.4.zip",
       "packagePath": "modules/DramaCool-1.0.5-beta.4.zip",
       "sha256": "71ff79d2d839825988db4dfc27282ceb6f3232e858ed274624bcb7f90095f297",
-      "publishedAtMs": 1798775122000,
+      "signature": "D26ESiLf8gFYJsYhqmJT2i2q+RSAXKrT00+x+feCLcS1OO60B27X9Olv6Ie8+epZlX/vedIFXSH35crQlyMNJA==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Search now strips an episode suffix and year, so \"Family Register (2026) Episode 113\" finds the show; version 1.0.5-beta.4.",
         "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -230,9 +237,7 @@
           "sub"
         ]
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "dramafun-v3",
@@ -246,7 +251,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.4.zip",
       "packagePath": "modules/DramaFun-4.0.4.zip",
       "sha256": "cd0b9749f21ae1c1c23241d93458b0aabe750ed1e06011563e992f271ff47717",
-      "publishedAtMs": 1798775122000,
+      "signature": "Ossp6UukHtDYJePXelnk10FXBjNs6GwAVvvDOVhyrKp36O4U8DWnIPSnpl6J2DXxHWRb6XxR9eM9S6NJmJ7CNw==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Catalogue search now sends a full browser User-Agent so the site search endpoint answers; version 4.0.4.",
         "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -256,9 +262,7 @@
         "purpose": "DramaFun 480p",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "meowtv-v1",
@@ -272,7 +276,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.6.zip",
       "packagePath": "modules/MeowTV-1.1.6.zip",
       "sha256": "9cb452181075f182afb835ebf0f4a0a63b49692c5b7a625223e21fcde008cc03",
-      "publishedAtMs": 1798775122000,
+      "signature": "H+ngF6ZDJeDqhae2ozJGOTCB9Rpu4wAIlzSOk/Cgvff6ARUMInEkAz6emN9Yzspc5S8dJZqUYDuUmEVQzxXThQ==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
@@ -283,9 +288,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Some TMDB titles have no stream on MeowTV."
+      "compatibility": {}
     },
     {
       "moduleId": "moviedb-wiki-v1",
@@ -299,7 +302,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.31.zip",
       "packagePath": "modules/MovieDB-0.1.0-beta.31.zip",
       "sha256": "684b53e414275d757c48c75cbe41038fc58e95e8983ca2e71b1394903b05ff26",
-      "publishedAtMs": 1798775122000,
+      "signature": "q9yl90bAX01XB7YMLZajjZVn7R1/33frL4ZYqQ63j1RGa48PhxpQvaKKtTPIjuoc1oPmFKiF24XhGineh4aXqg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.31.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30."
@@ -313,9 +317,7 @@
           "sub"
         ]
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback."
+      "compatibility": {}
     },
     {
       "moduleId": "moviezz-v1",
@@ -329,7 +331,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.5.zip",
       "packagePath": "modules/Moviezz-1.2.5.zip",
       "sha256": "399dcae82d1921494d46e0626b500df6f7fddca8fc38c47fd5624398dbeb99f7",
-      "publishedAtMs": 1798775122000,
+      "signature": "9pWbovY18wSlXCbpsHkPgOJ7ecJymI2rLXZZaGGnszvYm9/6WrG7cCsN73EX7NFrpEuArbPh0FiUEIJe8rX3/Q==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.2.5.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
@@ -340,9 +343,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "movy-v1",
@@ -356,7 +357,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.12.zip",
       "packagePath": "modules/Movy-0.1.0-beta.12.zip",
       "sha256": "d679cb39606536ff1487160152665e1d934093f71081f874683070efa4add535",
-      "publishedAtMs": 1798775122000,
+      "signature": "+gMW5BSRhay4bZ+HBS+fZt9wS8zlTH0hWyKADz71qothr4HtG6pHa3KHSt7x67Lf7MJyXxSp8Uff9N40gkiiOg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.12.",
         "Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11."
@@ -367,9 +369,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "plaviohd-v1",
@@ -383,7 +383,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.4.zip",
       "packagePath": "modules/PlavioHD-1.2.4.zip",
       "sha256": "9086adf06f3b407fe4958b5dfdfa7efdf99eed41713cdba68177793cb0edb94c",
-      "publishedAtMs": 1798775122000,
+      "signature": "n7JOhUdrzXvBn2oi4ewUHGUje6fWRQJkUB6cx/B9fLaDc6qH7kcdr01H2GQWJ6WqxzGEZtCHIQ7emDUTOVNYeA==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.2.4.",
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3."
@@ -394,9 +395,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
+      "compatibility": {}
     },
     {
       "moduleId": "public-sports-live-v1",
@@ -410,7 +409,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.7.zip",
       "packagePath": "modules/Public-Sports-Live-0.1.0-beta.7.zip",
       "sha256": "6cb5fb8150608b3d5d056a2599a15fe031a23034dad387ec1b445d8ffc107e85",
-      "publishedAtMs": 1798775122000,
+      "signature": "eXwCRVBkVBHuIHF4LbQuI77Jo4LClByyRMeonMr1mWF1ZbRPjAAPZMmJAUbI+yshhEAvINTM+JsFh5Obu3DTSg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -420,9 +420,7 @@
         "purpose": "Public Sports Live",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "public-tv-live-v1",
@@ -436,7 +434,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.7.zip",
       "packagePath": "modules/Public-TV-Live-0.1.0-beta.7.zip",
       "sha256": "a25fce96e8b4065fae27d13cc53ae171897b26a975140e3151dacebf18eb971d",
-      "publishedAtMs": 1798775122000,
+      "signature": "eEGj5hgY0EHINScTwm1wQTAH6PGVD+v5IfbYcB8bYbFNSmC+dYvbYmfDbeKJ8RwGX4ktXaO0/6teEhgjpLdzbw==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -446,9 +445,7 @@
         "purpose": "Public TV Live",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "rareanimes-v1",
@@ -462,7 +459,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/RareAnimes-1.0.0.zip",
       "packagePath": "modules/RareAnimes-1.0.0.zip",
       "sha256": "73dca2fe1872a57781934a1b926df35f244522269e252470c621e72890417f13",
-      "publishedAtMs": 1798775122000,
+      "signature": "OM0vAivLu55j7PH8tQN/Y242Nd8blvAGVstEozILN8Pepd+sqBeE04tfvwQfC6+F8E1Uw0ZTc298RWx+ErYy6A==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
       ],
@@ -472,9 +470,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "shahiid-v1",
@@ -488,7 +484,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.7.zip",
       "packagePath": "modules/Shahiid-2.1.3-beta.7.zip",
       "sha256": "b99d2419e413fd1f0bd6aa9fe8ce9a83b9dcbd885226d6056d1478e93ef24286",
-      "publishedAtMs": 1798775122000,
+      "signature": "thyPQS/GTa47TTnf/V02KjlTDweYVXEF5ryUBgjKZt5RQlMmuQRZysAesmWspGj2R3mmiqIjiPIz6n53W4moGw==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 2.1.3-beta.7.",
         "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -498,9 +495,7 @@
         "purpose": "Shahiid Anime 480p",
         "language": "English"
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Some home cards are landing pages with no episodes; series pages play."
+      "compatibility": {}
     },
     {
       "moduleId": "toontales-v1",
@@ -514,7 +509,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.3.zip",
       "packagePath": "modules/ToonTales-4.0.0-beta.3.zip",
       "sha256": "02d0405b3d07ae147cb52cf60b3b6c2190854938ee49887fbd086b6a69aa0cd9",
-      "publishedAtMs": 1798775122000,
+      "signature": "CCCakcg+BJow018+vSZwVBHIbYNQ9VxXWIRVTRy26uWfNGmeUMqFJQSSo8otmkgjF7vDMFE3H0CLdju0qNFr8g==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; short items keep their range/size checks; version 4.0.0-beta.3.",
         "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -524,9 +520,7 @@
         "purpose": "ToonTales 480p",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "tubi-v1",
@@ -540,7 +534,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.3.zip",
       "packagePath": "modules/Tubi-1.2.3.zip",
       "sha256": "fd53e9dbc39c77160371e47b9e3fd195844e1b37591158320ab1ed5d80e6a151",
-      "publishedAtMs": 1798775122000,
+      "signature": "F0E2elmSIrXcW0x8Ls0H9PTx6Bkftp8c/NbCYYRygrq/vo2AdNOYhQYBrU9olkW6W2m1FOo13tvxfiWaFLEgGg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.2.3.",
         "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
@@ -551,9 +546,7 @@
         "recommended": false,
         "language": "English"
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Some Tubi titles list no video for the current region."
+      "compatibility": {}
     },
     {
       "moduleId": "world-tv-live-v1",
@@ -567,7 +560,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.7.zip",
       "packagePath": "modules/World-TV-Live-0.1.0-beta.7.zip",
       "sha256": "1edb48c835912b215650539ace1b31fa49e73cdf550fa7d9ef43e69204d31437",
-      "publishedAtMs": 1798775122000,
+      "signature": "DEIFSp3QOnZEEZyPMS+rCV3hZw1KwimczogqDpoG5EuX3fBrt6VgLl70mCOOuWCNFvvFfFuU1l03FF0H6rl/cQ==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
@@ -577,9 +571,7 @@
         "purpose": "World TV Live",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "xstream-v1",
@@ -593,7 +585,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.11.zip",
       "packagePath": "modules/X-Stream-1.3.5-beta.11.zip",
       "sha256": "4d59e250ad131d45f7bcd4e1ded112e6fb87e4d4ad221623b89e27d106fa2a17",
-      "publishedAtMs": 1798775122000,
+      "signature": "/BxXYTU9lE4V4h5fFrf9OMJbOebc8CZhc4983bTpHJaMoUt0VVeRpRTZf49xiOrm5q8HUo0RKRW08k+z9RZoMg==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.3.5-beta.11.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10."
@@ -603,9 +596,7 @@
         "purpose": "X-Stream 1080p",
         "language": "English"
       },
-      "status": "healthy",
-      "lastChecked": 1798775122000,
-      "notes": "No known issues reported."
+      "compatibility": {}
     },
     {
       "moduleId": "yastream-v1",
@@ -619,7 +610,8 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.2.zip",
       "packagePath": "modules/YASTREAM-1.0.2.zip",
       "sha256": "7151813b2969eca27d4054243fa9f3b2289645c0d7a0af51a62921664375054d",
-      "publishedAtMs": 1798775122000,
+      "signature": "nbsM2goI0c65ozbSOkESl91sSEdx/2Km3kfrlikRbBtU6uwAYCR02nYEMRWgktA3vb4EyxubxDXcr+3lbsM+sw==",
+      "publishedAtMs": 1798808302796,
       "changelog": [
         "Live stream audit fixes; version 1.0.2.",
         "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
@@ -633,9 +625,13 @@
           "sub"
         ]
       },
-      "status": "degraded",
-      "lastChecked": 1798775122000,
-      "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
+      "compatibility": {}
     }
-  ]
+  ],
+  "defaultModules": {
+    "video": "anikoto-v4"
+  },
+  "defaultModulesSignature": "nueV1mNVEvoMMaOgT7Hueg8dInECUmyJ87dorgovQd/oKDON1GNSdGUc5xjBlmVVKUf+Y65k0huGKTIVp5isgg==",
+  "metadataProviders": [],
+  "signature": "m95NtfTLnisUthPdwYtZ267Xg363ayiq9NkwrEBTJlGzq8zMWNBj22zmm7WBZ07f5OmV80HcKlz15Nh1KgDuzw=="
 }
