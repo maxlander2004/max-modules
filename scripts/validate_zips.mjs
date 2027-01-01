@@ -22,7 +22,8 @@ for (const dir of fs.readdirSync(path.join(root, 'mods'))) {
   const repoEntry = repo.modules.find(m=>m.moduleId === mj.id);
   if (!repoEntry) { continue; }  // skip mods not shipped
   const found = path.basename(repoEntry.packagePath);
-  const zp = path.join(root, repoEntry.packagePath);
+  const relPath = repoEntry.packagePath.replace(/^\/maxlander2004\/max-modules\/main\//, '');
+  const zp = path.join(root, relPath);
   if (!fs.existsSync(zp)) { console.error('NO ZIP for mod', dir, repoEntry.packagePath); ok = false; continue; }
   // manifest version must match repository.json version
   if ((mj.moduleVersion || mj.version) !== repoEntry.version) {
@@ -40,10 +41,10 @@ for (const dir of fs.readdirSync(path.join(root, 'mods'))) {
 const sums = fs.readFileSync(path.join(root, 'SHA256SUMS'), 'utf8').trim().split('\n');
 const sumMap = Object.fromEntries(sums.map(l => { const [h,p]=l.split(/\s+/); return [p,h]; }));
 for (const m of repo.modules) {
-  const p = m.packagePath;
-  const actual = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, p))).digest('hex');
-  if (actual !== m.sha256) { console.error('HASH DRIFT (repo)', p); ok = false; }
-  if (sumMap[p] && sumMap[p] !== actual) { console.error('HASH DRIFT (SHA256SUMS)', p); ok = false; }
+  const rel = m.packagePath.replace(/^\/maxlander2004\/max-modules\/main\//, '');
+  const actual = crypto.createHash('sha256').update(fs.readFileSync(path.join(root, rel))).digest('hex');
+  if (actual !== m.sha256) { console.error('HASH DRIFT (repo)', rel); ok = false; }
+  if (sumMap[rel] && sumMap[rel] !== actual) { console.error('HASH DRIFT (SHA256SUMS)', rel); ok = false; }
 }
 if (!ok) { console.error('VALIDATION FAILED'); process.exit(1); }
 console.log('Validation OK');

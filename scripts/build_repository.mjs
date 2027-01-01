@@ -435,7 +435,8 @@ const modules = MODULES.map((item) => {
     presentation.iconUrl = `${RAW_BASE}/assets/module-icons/${item.icon}`;
   }
   const digest = sha256(zipPath);
-  const packagePath = `modules/${item.zip}`;
+  const packageRelative = `modules/${item.zip}`;
+  const packagePath = `/maxlander2004/max-modules/main/${packageRelative}`;
   const presentationKeys = ['category', 'purpose', 'recommended', 'language', 'languages', 'iconUrl'];
   const entryPresentation = Object.fromEntries(
     presentationKeys.filter((k) => presentation[k] !== undefined).map((k) => [k, presentation[k]]),
@@ -457,7 +458,7 @@ const modules = MODULES.map((item) => {
     contentType,
     version,
     minAppVersion: MIN_APP_VERSION,
-    packageUrl: `${RAW_BASE}/${packagePath}`,
+    packageUrl: `${RAW_BASE}/${packageRelative}`,
     packagePath,
     sha256: digest,
     signature: signMessage(signedMessage),
@@ -473,9 +474,10 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 1;
-const bundlePath = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
-const bundleAbsolute = path.join(root, bundlePath);
+const BUNDLE_VERSION = 2;
+const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
+const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
+const bundleAbsolute = path.join(root, bundleRelative);
 fs.mkdirSync(path.dirname(bundleAbsolute), { recursive: true });
 fs.rmSync(bundleAbsolute, { force: true });
 execFileSync('zip', ['-q', '-X', '-j', bundleAbsolute,
@@ -486,7 +488,7 @@ const bundleMessage = ['bundle', String(BUNDLE_VERSION), MIN_APP_VERSION,
 const bundle = {
   version: BUNDLE_VERSION,
   minAppVersion: MIN_APP_VERSION,
-  packageUrl: `${RAW_BASE}/${bundlePath}`,
+  packageUrl: `${RAW_BASE}/${bundleRelative}`,
   packagePath: bundlePath,
   sha256: bundleHash,
   signature: signMessage(bundleMessage),
@@ -519,7 +521,7 @@ const catalogue = {
   enabled: true,
   publishedAtMs,
   bundleVersion: BUNDLE_VERSION,
-  bundleFile: bundlePath,
+  bundleFile: bundleRelative,
   minAppVersion: MIN_APP_VERSION,
   defaultModules,
   metadataProviders: [],
@@ -542,8 +544,8 @@ fs.writeFileSync(path.join(root, 'catalogue.json'), `${JSON.stringify(catalogue,
 fs.writeFileSync(
   path.join(root, 'SHA256SUMS'),
   [
-    `${bundleHash}  ${bundlePath}`,
-    ...modules.map((m) => `${m.sha256}  ${m.packagePath}`),
+    `${bundleHash}  ${bundleRelative}`,
+    ...modules.map((m, i) => `${m.sha256}  modules/${MODULES[i].zip}`),
   ].join('\n') + '\n',
 );
 console.log(`Built signed repository.json with ${modules.length} modules, bundle ${BUNDLE_VERSION}, publishedAtMs=${publishedAtMs}`);
