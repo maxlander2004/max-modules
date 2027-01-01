@@ -63,6 +63,8 @@ const CHANGELOGS = {
   'dramafun-v3': [
     "Catalogue search now sends a full browser User-Agent so the site search endpoint answers; version 4.0.4.",'Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'justanime-v1': ['Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'megakino-v1': [
+    "New live-domain fix: uses megakino34.com with the yg_token session first, labels the VOE master by its real 720p height, and adds exact host-reported sizes; version 1.1.6-beta.7."],
   'meowtv-v1': [
     "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",'Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
   'moviedb-wiki-v1': [
@@ -210,6 +212,17 @@ const MODULES = [
     },
     "changelog": [
       "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
+    ]
+  },
+  {
+    "zip": "MegaKino-1.1.6-beta.7.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "MegaKino Deutsch 720p",
+      "language": "German"
+    },
+    "changelog": [
+      "New module on the current megakino34.com host with token session and VOE/GXPlayer sources."
     ]
   },
   {
@@ -476,7 +489,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 4;
+const BUNDLE_VERSION = 5;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);

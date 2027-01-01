@@ -2,14 +2,14 @@
   "id": "megakino-v1",
   "name": "MegaKino (Deutsch)",
   "contentType": "video",
-  "contractVersion": 3,
-  "moduleVersion": "1.1.6-beta.6",
+  "contractVersion": 4,
+  "moduleVersion": "1.1.6-beta.7",
   "moduleFamilyId": "megakino_v1",
   "moduleIdentity": "SP-VID-062-MEGAKINO",
   "moduleIdentityNumber": 62,
   "releaseTrack": "stable",
   "moduleStatus": "active",
-  "description": "German movie and series catalogue with GXPlayer and VOE sources. Availability depends on each host.",
+  "description": "German movie and series catalogue on the current host with token session, GXPlayer and VOE sources.",
   "config": {
     "capabilities": {
       "discovery_v1": true
@@ -18,7 +18,7 @@
       "entry": "index.js",
       "mode": "local"
     },
-    "baseUrl": "https://megakino30.com",
+    "baseUrl": "https://megakino34.com",
     "caps": {
       "homeMaxResults": 40,
       "maxResponseBytes": 3000000,
@@ -26,5 +26,5 @@
       "maxConcurrentRequests": 3
     }
   },
-  "version": "1.1.6-beta.6"
+  "version": "1.1.6-beta.7"
 }
