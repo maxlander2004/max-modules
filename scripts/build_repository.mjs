@@ -72,6 +72,7 @@ const CHANGELOGS = {
   'moviezz-v1': [
     "Live stream audit fixes; version 1.2.5.",'Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
   'movy-v1': [
+    "Show true exact byte sizes for each quality: sum the host's Content-Range/Content-Length for every HLS segment and init map, with a 6-hour cache; version 0.1.0-beta.13.",
     "Live stream audit fixes; version 0.1.0-beta.12.",'Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11.'],
   'plaviohd-v1': [
     "Live stream audit fixes; version 1.2.4.",'Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3.'],
@@ -233,7 +234,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Movy-0.1.0-beta.12.zip",
+    "zip": "Movy-0.1.0-beta.13.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Movy 1080p",
@@ -474,7 +475,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 2;
+const BUNDLE_VERSION = 3;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);
