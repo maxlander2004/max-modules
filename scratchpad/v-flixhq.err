@@ -1,0 +1,16 @@
+flixhq error  TypeError: Invalid URL
+    at new URL (node:internal/url:895:25)
+    at dispatchHttpRequest (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:5156:20)
+    at /tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:4960:5
+    at new Promise (<anonymous>)
+    at wrapAsync (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:4944:10)
+    at http (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:5044:10)
+    at Axios.dispatchRequest (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:7668:10)
+    at Axios._request (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:7997:35)
+    at Axios.request (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:7830:25)
+    at Axios.<computed> [as get] (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:8021:17)
+    at Axios.request (/tmp/vega-providers/node_modules/axios/dist/node/axios.cjs:7835:43)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'ERR_INVALID_URL',
+  input: '/movies/flixhq/Continuum?page=1'
+}

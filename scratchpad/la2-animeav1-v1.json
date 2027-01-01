@@ -1,0 +1,174 @@
+{
+ "moduleId": "animeav1-v1",
+ "dir": "animeav1",
+ "startedAt": 1798768785146,
+ "tests": [
+  {
+   "query": "Battle Spirits [Re]: Zekkai no Kuu",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Battle Spirits [Re]: Zekkai no Kuu",
+       "year": "",
+       "type": "video",
+       "href": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu"
+      },
+      {
+       "title": "Deatte 5-byou de Battle",
+       "year": "",
+       "type": "video",
+       "href": "https://animeav1.com/media/deatte-5-byou-de-battle"
+      },
+      {
+       "title": "Battle Athletess Daiundoukai ReSTART!",
+       "year": "",
+       "type": "video",
+       "href": "https://animeav1.com/media/battle-athletess-daiundoukai-restart"
+      },
+      {
+       "title": "Battle Girl High School",
+       "year": "",
+       "type": "video",
+       "href": "https://animeav1.com/media/battle-girl-high-school"
+      },
+      {
+       "title": "Battle Athletess Daiundoukai",
+       "year": "",
+       "type": "video",
+       "href": "https://animeav1.com/media/battle-athletess-daiundoukai-tv"
+      }
+     ],
+     "match": {
+      "title": "Battle Spirits [Re]: Zekkai no Kuu",
+      "year": "",
+      "type": "video"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "video"
+    },
+    "meta": {
+     "title": "Battle Spirits [Re]: Zekkai no Kuu"
+    },
+    "episodes": {
+     "count": 12,
+     "first": "Episodio 1",
+     "picked": "Episodio 1"
+    },
+    "playRef": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu/1",
+    "kind": "tv",
+    "stream": {
+     "count": 2,
+     "hosts": [
+      "usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com",
+      "player.zilla-networks.com"
+     ],
+     "entries": [
+      {
+       "url": "https://usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com/engine/hls2-c/01/18457/kpcflamco0lc_,n,.urlset/master.m3u8?t=TQR2oAC6JUD0o",
+       "host": "usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com",
+       "quality": "Auto",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://player.zilla-networks.com/m3u8/3349de053adc942f4fa0edf52a6dec59",
+       "host": "player.zilla-networks.com",
+       "quality": "Auto",
+       "type": "",
+       "server": "AnimeAV1 HLS"
+      }
+     ],
+     "responseMs": 2919
+    },
+    "probes": [
+     {
+      "url": "https://usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com/engine/hls2-c/01/18457/kpcflamco0lc_,n,.urlset/master.m3u8?t=TQR2oAC6JUD0o_17a3no35fSXymsHGARiWikXSqAQOA",
+      "host": "usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com",
+      "quality": "Auto",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "1280x720",
+      "live": false,
+      "durationSec": 1426,
+      "segmentCount": 119,
+      "segment": {
+       "status": 206,
+       "contentType": "video/mp4",
+       "bytes": 1048576,
+       "fullBytes": 1474278,
+       "video": true
+      },
+      "estimatedBytes": 175439082,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 4329
+     },
+     {
+      "url": "https://player.zilla-networks.com/m3u8/3349de053adc942f4fa0edf52a6dec59",
+      "host": "player.zilla-networks.com",
+      "quality": "Auto",
+      "server": "AnimeAV1 HLS",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/x-mpegURL",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 1426,
+      "segmentCount": 142,
+      "segment": {
+       "status": 206,
+       "contentType": "text/html",
+       "bytes": 1048576,
+       "fullBytes": 2544209,
+       "video": false
+      },
+      "estimatedBytes": 361277678,
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "segment html"
+      ],
+      "requestMs": 5345
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: player.zilla-networks.com=segment html)"
+   },
+   "startedAt": 1798768785198,
+   "ok": true,
+   "durationMs": 6721
+  }
+ ],
+ "version": "1.3.0-beta.10",
+ "name": "AnimeAV1 720p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com"
+ ],
+ "hostsReturned": [
+  "usercontent-media-cdn-w6d2sbave59dwcfbycd1.latencywriter-uplink.com",
+  "player.zilla-networks.com"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 6773,
+ "logs": [
+  "[AnimeAV1] cooldown vidhawk.buzz for 600s (HTTP 403)",
+  "[AnimeAV1] vidhawk route unavailable",
+  "[AnimeAV1] cooldown anikage.cc for 600s (HTTP 403)",
+  "[AnimeAV1] rescue browse unavailable (403)",
+  "[AnimeAV1] upnshare: api unavailable"
+ ]
+}

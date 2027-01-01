@@ -1,0 +1,260 @@
+{
+ "moduleId": "moviezz-v1",
+ "dir": "moviezz",
+ "startedAt": 1798774040079,
+ "tests": [
+  {
+   "query": "Harry Potter (2026)",
+   "steps": {
+    "search": {
+     "count": 19,
+     "top": [
+      {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/224377"
+      },
+      {
+       "title": "Harry Potter: The Official Film Podcast (2026)",
+       "year": "2026",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/321658"
+      },
+      {
+       "title": "Harry Potter: The Official Series Podcast (2026)",
+       "year": "2026",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/346530"
+      },
+      {
+       "title": "Harry Potter and the Philosopher's Stone (2001)",
+       "year": "2001",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/671"
+      },
+      {
+       "title": "Harry Potter and the Chamber of Secrets (2002)",
+       "year": "2002",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/672"
+      }
+     ],
+     "match": {
+      "title": "Harry Potter (2026)",
+      "year": "2026",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "Harry Potter (2026)",
+     "year": "2026",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 8,
+     "first": "The Boy Who Lived",
+     "picked": "The Boy Who Lived"
+    },
+    "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+    "kind": "tv",
+    "stream": {
+     "count": 8,
+     "hosts": [
+      "pixeldrain.dev",
+      "gofile.io"
+     ],
+     "entries": [
+      {
+       "url": "https://pixeldrain.dev/api/file/VxXmk7yW",
+       "host": "pixeldrain.dev",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://pixeldrain.dev/api/file/8GqDyjvY",
+       "host": "pixeldrain.dev",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://gofile.io/d/6QFSOoi9",
+       "host": "gofile.io",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://pixeldrain.dev/api/file/wfShgbPc",
+       "host": "pixeldrain.dev",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://pixeldrain.dev/api/file/vJ9G6CzD",
+       "host": "pixeldrain.dev",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://gofile.io/d/x7tO5HFq",
+       "host": "gofile.io",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://pixeldrain.dev/api/file/MCd6xwdf",
+       "host": "pixeldrain.dev",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      },
+      {
+       "url": "https://gofile.io/d/i9Fljiso",
+       "host": "gofile.io",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://moviezz.pxxl.pro/"
+       }
+      }
+     ],
+     "responseMs": 8758
+    },
+    "probes": [
+     {
+      "url": "https://pixeldrain.dev/api/file/VxXmk7yW",
+      "host": "pixeldrain.dev",
+      "quality": "2160p",
+      "server": "",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/matroska",
+      "totalBytes": 7465485812,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 8970
+     },
+     {
+      "url": "https://gofile.io/d/6QFSOoi9",
+      "host": "gofile.io",
+      "quality": "2160p",
+      "server": "",
+      "hls": false,
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "totalBytes": 3407,
+      "rangeSupported": false,
+      "firstBytes": 3407,
+      "video": false,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "html page",
+       "size 0.0MB < 50MB",
+       "range not accepted"
+      ],
+      "requestMs": 9235
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: gofile.io=html page/size 0.0MB < 50MB/range not accepted)"
+   },
+   "startedAt": 1798774040130,
+   "ok": true,
+   "durationMs": 9539
+  }
+ ],
+ "version": "1.2.5",
+ "name": "Moviezz 2160p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "pixeldrain.dev"
+ ],
+ "hostsReturned": [
+  "pixeldrain.dev",
+  "gofile.io"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 9590,
+ "logs": []
+}

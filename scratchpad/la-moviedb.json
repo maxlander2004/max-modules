@@ -1,0 +1,196 @@
+{
+ "moduleId": "moviedb-wiki-v1",
+ "dir": "moviedb",
+ "startedAt": 1798768050241,
+ "tests": [
+  {
+   "query": "Avengers: Doomsday",
+   "steps": {
+    "search": {
+     "count": 5,
+     "top": [
+      {
+       "title": "Avengers: Doomsday",
+       "year": "2026",
+       "type": "movie",
+       "href": "mdb:movie:1003596"
+      },
+      {
+       "title": "Avengers: Doomsday World Premiere",
+       "year": "2026",
+       "type": "movie",
+       "href": "mdb:movie:1870711"
+      },
+      {
+       "title": "Countdown to Avengers: Doomsday Official Podcast",
+       "year": "2026",
+       "type": "tv",
+       "href": "mdb:tv:332379"
+      },
+      {
+       "title": "'Around the Room' with the cast of Avengers: Doomsday",
+       "year": "2026",
+       "type": "movie",
+       "href": "mdb:movie:1882756"
+      },
+      {
+       "title": "Doomsday Avengers",
+       "year": "2026",
+       "type": "movie",
+       "href": "mdb:movie:1884240"
+      }
+     ],
+     "match": {
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Avengers: Doomsday",
+     "year": 2026
+    },
+    "playRef": "mdb:movie:1003596",
+    "kind": "movie",
+    "stream": {
+     "count": 5,
+     "hosts": [
+      "moon.goldenkite.top",
+      "sun2.warmsquare.top"
+     ],
+     "entries": [
+      {
+       "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/master.m3u8?s=s1.1798789664.4.",
+       "host": "moon.goldenkite.top",
+       "quality": "Auto",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/index-s720p-v1-a1.m3u8?s=s1.17",
+       "host": "moon.goldenkite.top",
+       "quality": "720p",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/index-s480p-v1-a1.m3u8?s=s1.17",
+       "host": "moon.goldenkite.top",
+       "quality": "480p",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6TBorStuOMJhlKHiKgz7LSwC4Yjt6lg72QA7G-pcIbABiIsHLrYkaq057o-DPqQpTyKFUI0mx9kY7f",
+       "host": "sun2.warmsquare.top",
+       "quality": "Source 1",
+       "type": "hls",
+       "server": "Boise (original audio)"
+      },
+      {
+       "url": "https://sun2.warmsquare.top/res/ma9yIsUHLd1oEUKmveBRD6xFJDc3Fu3UIEgqjwFqytcg07NWIYhXsY7LHj5YnS2VSc78DuxWlHipSAtp2Xrp6yLr681Q5_WtY3iNfvoVHn9P8bzkodueke",
+       "host": "sun2.warmsquare.top",
+       "quality": "1080p",
+       "type": "hls",
+       "server": "Phoenix (original audio)"
+      }
+     ],
+     "responseMs": 18171
+    },
+    "probes": [
+     {
+      "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/master.m3u8?s=s1.1798789664.4.MuCtWFyzml3a_ZZmsVjtOB",
+      "host": "moon.goldenkite.top",
+      "quality": "Auto",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "1280x536",
+      "live": false,
+      "durationSec": 8500,
+      "segmentCount": 1417,
+      "segment": {
+       "status": 206,
+       "contentType": "video/mp4",
+       "bytes": 1210,
+       "video": true
+      },
+      "estimatedBytes": 1714570,
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "estimated size 1.6MB < 50MB"
+      ],
+      "requestMs": 19485
+     },
+     {
+      "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6TBorStuOMJhlKHiKgz7LSwC4Yjt6lg72QA7G-pcIbABiIsHLrYkaq057o-DPqQpTyKFUI0mx9kY7fhyAb3pdQ5QhhzqgREYiq6C624QzSo6",
+      "host": "sun2.warmsquare.top",
+      "quality": "Source 1",
+      "server": "Boise (original audio)",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "1920x834",
+      "live": false,
+      "durationSec": 8942,
+      "segmentCount": 2236,
+      "segment": {
+       "status": 206,
+       "contentType": "image/png",
+       "bytes": 902,
+       "video": true
+      },
+      "estimatedBytes": 2016872,
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "segment too small 902",
+       "estimated size 1.9MB < 50MB"
+      ],
+      "requestMs": 21860
+     }
+    ],
+    "streamOk": false,
+    "downloadOk": false,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 0,
+    "fallback": "FAILED (only 1 working host: undefined; failed: moon.goldenkite.top=estimated size 1.6MB < 50MB, sun2.warmsquare.top=segment too small 902/estimated size 1.9MB < 50MB)"
+   },
+   "startedAt": 1798768050654,
+   "ok": false,
+   "reason": "no working stream: moon.goldenkite.top [estimated size 1.6MB < 50MB] | sun2.warmsquare.top [segment too small 902; estimated size 1.9MB < 50MB]",
+   "durationMs": 22150
+  }
+ ],
+ "version": "0.1.0-beta.30",
+ "name": "MovieDB 2160p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [
+  "moon.goldenkite.top",
+  "sun2.warmsquare.top"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 22564,
+ "logs": [
+  "[moviedb] details page failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/movie/1003596",
+  "[moviedb] resolve movie:1003596",
+  "[moviedb] api http 0 key=auto",
+  "[moviedb] api http 0 key=vidapi",
+  "[moviedb] api http 0 key=megaknight",
+  "[moviedb] api http 0 key=warden",
+  "[moviedb] api http 0 key=cinefreak",
+  "[moviedb] api http 0 key=moviebox2",
+  "[moviedb] api http 0 key=tcloud",
+  "[moviedb] api http 0 key=ipcloud"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "provider": "netflixMirror",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 576,
+   "count": 0,
+   "first": []
+  }
+ }
+}

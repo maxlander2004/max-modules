@@ -1,0 +1,7 @@
+Fetched provider URL configuration
+{
+ "provider": "zeefliz",
+ "query": "Avatar",
+ "steps": {},
+ "error": "Error: ZeeFliz search posts failed: Zeefliz: Cloudflare verification requires an app with WebView support\n    at throwProviderError (/tmp/vega-providers/dist/zeefliz/posts.js:3:7589)\n    at /tmp/vega-providers/dist/zeefliz/posts.js:3:9801\n    at Generator.throw (<anonymous>)\n    at rejected (/tmp/vega-providers/dist/zeefliz/posts.js:3:1524)\n    at process.processTicksAndRejections (node:internal/p"
+}

@@ -1,0 +1,99 @@
+{
+ "moduleId": "castletv-v1",
+ "dir": "castle",
+ "startedAt": 1798771306236,
+ "tests": [
+  {
+   "query": "The Shawshank Redemption",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "The Shawshank Redemption",
+       "year": "1994",
+       "type": "movie",
+       "href": "castle://media/6969589507793920"
+      },
+      {
+       "title": "The Raid: Redemption",
+       "year": "2012",
+       "type": "movie",
+       "href": "castle://media/6940950098313216"
+      },
+      {
+       "title": "Alpha Redemption",
+       "year": "2026",
+       "type": "movie",
+       "href": "castle://media/9721352783634297"
+      },
+      {
+       "title": "The Redemption of Sin",
+       "year": "2024",
+       "type": "movie",
+       "href": "castle://media/8575659081967616"
+      },
+      {
+       "title": "The Reborn Wife's Redemption",
+       "year": "2024",
+       "type": "movie",
+       "href": "castle://media/7407864341769216"
+      }
+     ],
+     "match": {
+      "title": "The Shawshank Redemption",
+      "year": "1994",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "The Shawshank Redemption",
+     "year": "1994",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "castle://media/6969589507793920",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Castle TV returned no playable stream.",
+     "entries": [],
+     "responseMs": 833
+    }
+   },
+   "startedAt": 1798771306289,
+   "ok": false,
+   "reason": "no stream: Castle TV returned no playable stream.",
+   "durationMs": 1817
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Castle TV 480p-720p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1870,
+ "logs": [
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,languages,resolution,indiaResolutionLabel,serverTime,rating,briefIntroduction,publishTime,tags,countries,isAuthorized,",
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,languages,resolution,indiaResolutionLabel,serverTime,rating,briefIntroduction,publishTime,tags,countries,isAuthorized,",
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,languages,resolution,indiaResolutionLabel,serverTime,rating,briefIntroduction,publishTime,tags,countries,isAuthorized,",
+  "[CastleTV] stream movieId=6969589507793920 title=The Shawshank Redemption eps=1 keys=id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,languages,resolution,indiaResolutionLabel,serverTime,rating,b",
+  "[CastleTV] tryOne 6969589507793920 ep=6969589509006336 lang=OST res=3",
+  "[CastleTV] video data keys inBlacklist,versionTooLow,permissionDenied {\"inBlacklist\":true,\"versionTooLow\":false,\"permissionDenied\":false}",
+  "[CastleTV] tryOne 6969589507793920 ep=6969589509006336 lang=OST res=2",
+  "[CastleTV] video data keys inBlacklist,versionTooLow,permissionDenied {\"inBlacklist\":true,\"versionTooLow\":false,\"permissionDenied\":false}",
+  "[CastleTV] tryOne 6969589507793920 ep=6969589509006336 lang=OST res=1",
+  "[CastleTV] video data keys inBlacklist,versionTooLow,permissionDenied {\"inBlacklist\":true,\"versionTooLow\":false,\"permissionDenied\":false}"
+ ]
+}

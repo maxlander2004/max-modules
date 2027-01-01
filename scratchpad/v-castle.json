@@ -1,0 +1,61 @@
+Fetched provider URL configuration
+{
+ "provider": "castle",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 635,
+   "count": 2,
+   "first": [
+    {
+     "title": "A.D. The Bible Continues",
+     "link": "castle://media/5917129838901248",
+     "image": "https://img1.fodcyy.com/image/fa50346bd73fbe465d91fd0713de7596.jpg"
+    },
+    {
+     "title": "Anchorman 2: The Legend Continues",
+     "link": "castle://media/5878046929552384",
+     "image": "https://img1.fodcyy.com/image/95fbde5710e7713393974b4973cf58a1.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "A.D. The Bible Continues",
+   "type": "series",
+   "imdbId": "",
+   "linkList": [
+    {
+     "seasonNumber": 1,
+     "title": "Season 1",
+     "episodesLink": "castle://season/5917129838901248",
+     "directLinks": []
+    }
+   ]
+  },
+  "episodes": {
+   "count": 11,
+   "first": {
+    "episodeNumber": 1,
+    "title": "1. E1.The Tomb is Open",
+    "link": "castle://play/5917129838901248_5917129995728896"
+   }
+  },
+  "stream": {
+   "count": 2,
+   "list": [
+    {
+     "server": "A.D. The Bible Continues - English - 720p",
+     "type": "m3u8",
+     "quality": "720",
+     "link": "https://img1.fcxmb.com/hls/ad1c0442d89766f83d5cfaa505296a0d/720/index_266.m3u8?Expires=1798687673&KeyName=Signature&Signature=771bBguzl65R8ChNWnyUvlaZifNrOVz5gm"
+    },
+    {
+     "server": "A.D. The Bible Continues - English - 480p",
+     "type": "m3u8",
+     "quality": "480",
+     "link": "https://img1.fcxmb.com/hls/753916663a443a60b7e5c1f1437e373c/480/index_266.m3u8?Expires=1798687674&KeyName=Signature&Signature=niNFDKCKf8iEE8NgGVqmyJiyBpCsz-1Kf2"
+    }
+   ]
+  }
+ }
+}

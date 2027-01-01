@@ -1,0 +1,43 @@
+{
+  "id": "movy-v1",
+  "name": "Movy 1080p",
+  "contentType": "video",
+  "contractVersion": 4,
+  "moduleVersion": "0.1.0-beta.13",
+  "version": "0.1.0-beta.13",
+  "moduleFamilyId": "movy_v1",
+  "moduleIdentity": "SP-VID-076-MOVY",
+  "moduleIdentityNumber": 76,
+  "releaseTrack": "beta",
+  "moduleStatus": "trial",
+  "description": "Movies and TV from movy.sx, with fresh original-audio provider links, exact byte sizes for each quality, source captions, length-checked media probes, a last-resort backup provider and bounded catalogue requests.",
+  "presentation": {
+    "category": "Movies & TV",
+    "purpose": "Movies & TV",
+    "recommended": false,
+    "language": "Original audio; source subtitles"
+  },
+  "config": {
+    "language": "Original audio",
+    "contentLanguage": "und",
+    "baseUrl": "https://www.movy.sx",
+    "runtime": {
+      "entry": "index.js",
+      "mode": "local"
+    },
+    "capabilities": {
+      "discovery_v1": true
+    },
+    "caps": {
+      "homeMaxResults": 40,
+      "maxResponseBytes": 2500000,
+      "timeoutMs": 30000,
+      "maxConcurrentRequests": 4
+    },
+    "streamHeaders": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+      "Referer": "https://www.movy.sx/",
+      "Origin": "https://www.movy.sx"
+    }
+  }
+}

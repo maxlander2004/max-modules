@@ -1,0 +1,105 @@
+Fetched provider URL configuration
+Fetching drive search URL: https://new8.moviesdrive.cyou/search.php?q=Avatar%20Aang&page=1
+drive meta [
+  {
+    title: 'Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 480p [330MB]',
+    quality: '480p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang The Last Airbender (2026) WEB-DL [Hindi (DD5.1) & English] 720p 10Bit HEVC [771.16 MB]',
+    quality: '720p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 720p x264 [970MB]',
+    quality: '720p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang The Last Airbender (2026) WEB-DL [Hindi (DD5.1) & English] 1080p 10Bit HEVC [1.68 GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 1080p x264 [2.1GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang The Last Airbender (2026) WEB-DL [Hindi (DD5.1) & English] 1080p x264 [7.69 GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar Aang The Last Airbender (2026) WEB-DL [Hindi (DD5.1) & English] 2160p SDR 10Bit HEVC [14.08 GB]',
+    quality: '2160p',
+    directLinks: [ [Object] ]
+  }
+] movie
+Hubcloud stream extraction on: https://hubcloud.mov/drive/lrdik8reelpjxky
+hubcloudExtractor https://hubcloud.mov/drive/lrdik8reelpjxky
+vcloudLink https://gamerxyt.com/hubcloud.php?host=hubcloud&id=lrdik8reelpjxky&token=THliRW9JRHZnOFk4L0JSZGF4cXlGY0t2dDczYkpQQTl0WE1UemdtN21VMD0=
+streamLinks [
+  {
+    server: 'CF Storage',
+    link: 'https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/f926c17961e4672712ad7f6e96ed154b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7bb11601221312a1cb0c88b9d11%2F20261231%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261231T003531Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Avatar.Aang.The.Last.Airbender.2026.480p.WEB-DL.Hindi-English.x264-MoviesDrives.CV.mkv%22&X-Amz-Signature=de5c727153d8a072fce3d384e289ab899b6c62836c720ae9d61438366a9af912',
+    type: 'mkv'
+  }
+]
+{
+ "provider": "drive",
+ "query": "Avatar Aang",
+ "steps": {
+  "search": {
+   "ms": 379,
+   "count": 1,
+   "first": [
+    {
+     "title": "Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 480p | 720p | 1080p | 4K 2160p SDR [x264/ESubs] | Full Movie",
+     "link": "/avatar-aang-the-last-airbender-2026-web-dl-hindi-dd5-1-english-dd5-1-480p-720p-1080p-x264-esubs-full-movie/",
+     "image": "https://image.tmdb.org/t/p/w400/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar Aang: The Last Airbender",
+   "type": "movie",
+   "imdbId": "tt18259538",
+   "linkList": [
+    {
+     "title": "Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 480p [330MB]",
+     "quality": "480p",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://mdrive.lol/archive/13750/",
+       "type": "movie"
+      }
+     ]
+    },
+    {
+     "title": "Avatar Aang The Last Airbender (2026) WEB-DL [Hindi (DD5.1) & English] 720p 10Bit HEVC [771.16 MB]",
+     "quality": "720p",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://mdrive.lol/archive/13875/",
+       "type": "movie"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 1,
+   "list": [
+    {
+     "server": "CF Storage",
+     "type": "mkv",
+     "link": "https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/f926c17961e4672712ad7f6e96ed154b?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7b"
+    }
+   ]
+  }
+ }
+}

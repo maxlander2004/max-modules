@@ -1,0 +1,1909 @@
+[
+ {
+  "moduleId": "alpha-movies",
+  "dir": "alphamovies",
+  "rows": [
+   {
+    "title": "Featured",
+    "id": "alpha-featured",
+    "count": 8,
+    "first5": [
+     "Scene (2026)",
+     "The Odyssey (2026 film) (2026)",
+     "xXx (2002)",
+     "Ebenezer (2026)",
+     "Wildwood (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Movies",
+    "id": "alpha-recent",
+    "count": 12,
+    "first5": [
+     "Wicker (2026)",
+     "Resident Evil (2026)",
+     "Hexed (2026)",
+     "Steps (2026)",
+     "Street Fighter (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "TV Series",
+    "id": "alpha-series",
+    "count": 12,
+    "first5": [
+     "The Body (2026)",
+     "From (2022)",
+     "Nocturne (2026)",
+     "The Gilded Age (2022)",
+     "War (2026)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 3,
+  "source": "site",
+  "hosts": [
+   "wikimedia.org",
+   "www.wikidata.org",
+   "en.wikipedia.org",
+   "api.tvmaze.com"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Featured",
+  "firstTitles": [
+   "Scene (2026)",
+   "The Odyssey (2026 film) (2026)",
+   "xXx (2002)",
+   "Ebenezer (2026)",
+   "Wildwood (2026)"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "anikoto-v4",
+  "dir": "anikoto",
+  "rows": [
+   {
+    "title": "Spotlight",
+    "id": "spotlight",
+    "count": 6,
+    "first5": [
+     "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+     "Aoki Denshou: Welsh & Shedar",
+     "Dragon Ball Super: Beerus",
+     "The Fledgling Demon Lord's Starter Shop",
+     "GuAn"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Trending Now",
+    "id": "trending",
+    "count": 10,
+    "first5": [
+     "Ingoku Danchi Deviant's Apartment Complex",
+     "Urban Miracle Doctor",
+     "Little Shark's Day Out Season 2",
+     "Warriors Brisk in Snow",
+     "Three-Body Animated Anthology: Parallel Realms"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Latest Anime",
+    "id": "latest",
+    "count": 10,
+    "first5": [
+     "Tsubasa RESERVoir CHRoNiCLE The Movie: The Princess in the Birdcage Kingdom",
+     "Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess",
+     "Top wo Nerae! & Top wo Nerae 2! Gattai Movie!!",
+     "Top Striker",
+     "The Corgi and the Samurai"
+    ],
+    "url": ""
+   },
+   {
+    "title": "All Anime",
+    "id": "all_anime",
+    "count": 17,
+    "first5": [
+     "Tetsuryou! Meet with Tetsudou Musume",
+     "Urusei Yatsura (2022) 2nd Season",
+     "I'm Dating a Dark Summoner",
+     "Nia Liston: The Merciless Maiden",
+     "Beyond Time's Gaze 2nd Season"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 4,
+  "source": "site",
+  "hosts": [
+   "anikototv.bz"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Spotlight",
+  "firstTitles": [
+   "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+   "Aoki Denshou: Welsh & Shedar",
+   "Dragon Ball Super: Beerus",
+   "The Fledgling Demon Lord's Starter Shop",
+   "GuAn"
+  ],
+  "tmdbHit": false,
+  "logs": [
+   "[AnikotoV300] discovery home -> 4 sections"
+  ]
+ },
+ {
+  "moduleId": "anime-sama-v1",
+  "dir": "animesama",
+  "rows": [
+   {
+    "title": "Tendances Anime (VOSTFR & VF)",
+    "id": "trending",
+    "count": 8,
+    "first5": [
+     "The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Livi",
+     "Sudachi No Maoujou",
+     "Ao Ashi",
+     "Kanata Kara",
+     "Dragon Ball Super"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Animes Populaires en Français",
+    "id": "popular",
+    "count": 22,
+    "first5": [
+     "Nia Liston The Merciless Maiden",
+     "Gensou Suikoden",
+     "Disney Twisted Wonderland",
+     "Tantei Wa Mou Shindeiru",
+     "Magic Knight Rayearth"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Grands Classiques Anime-Sama",
+    "id": "classics",
+    "count": 19,
+    "first5": [
+     "Attack on Titan",
+     "Demon Slayer",
+     "Death Note",
+     "One Piece",
+     "Solo Leveling"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 3,
+  "source": "site",
+  "hosts": [
+   "anime-sama.tv"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Tendances Anime (VOSTFR & VF)",
+  "firstTitles": [
+   "The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Livi",
+   "Sudachi No Maoujou",
+   "Ao Ashi",
+   "Kanata Kara",
+   "Dragon Ball Super"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "animeav1-v1",
+  "dir": "animeav1",
+  "rows": [
+   {
+    "title": "Tendencias Anime (Español)",
+    "id": "trending",
+    "count": 8,
+    "first5": [
+     "Battle Spirits [Re]: Zekkai no Kuu",
+     "Shiotaiou no Satou-san ga Ore ni dake Amai",
+     "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musour",
+     "Chii Fuyo",
+     "Choujun! Choujou-senpai"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Top 10 Populares",
+    "id": "popular",
+    "count": 10,
+    "first5": [
+     "Shingeki no Kyojin",
+     "Death Note",
+     "One Punch Man",
+     "Kimetsu no Yaiba",
+     "Fullmetal Alchemist: Brotherhood"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Mejor Valorados",
+    "id": "score",
+    "count": 20,
+    "first5": [
+     "Sousou no Frieren",
+     "Fullmetal Alchemist: Brotherhood",
+     "Steins;Gate",
+     "Shingeki no Kyojin Season 3 Part 2",
+     "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Últimas Novedades",
+    "id": "latest",
+    "count": 20,
+    "first5": [
+     "Battle Spirits [Re]: Zekkai no Kuu",
+     "Shiotaiou no Satou-san ga Ore ni dake Amai",
+     "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musour",
+     "Chii Fuyo",
+     "Choujun! Choujou-senpai"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 4,
+  "source": "site",
+  "hosts": [
+   "animeav1.com"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Tendencias Anime (Español)",
+  "firstTitles": [
+   "Battle Spirits [Re]: Zekkai no Kuu",
+   "Shiotaiou no Satou-san ga Ore ni dake Amai",
+   "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musour",
+   "Chii Fuyo",
+   "Choujun! Choujou-senpai"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "animeheaven-v2-1",
+  "dir": "animeheaven",
+  "rows": [
+   {
+    "title": "Featured",
+    "id": "featured",
+    "count": 8,
+    "first5": [
+     "Black Clover 2nd Season",
+     "A Wild Last Boss Appeared!",
+     "Dandadan 2nd Season",
+     "Monogatari Series Off & Monster Season: Karen Ogre",
+     "The Fledgling Demon Lord's Starter Shop"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Latest Updates",
+    "id": "latest",
+    "count": 20,
+    "first5": [
+     "Sakamoto Days Banner",
+     "Kaiju No. 8",
+     "Mashle: Magic and Muscles 2nd Season",
+     "Monogatari Series Off & Monster Season: Karen Ogre",
+     "The Fledgling Demon Lord's Starter Shop"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular",
+    "id": "popular",
+    "count": 20,
+    "first5": [
+     "Mashle: Magic and Muscles 2nd Season",
+     "Sakamoto Days Banner",
+     "Kaiju No. 8",
+     "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Livi",
+     "The Fledgling Demon Lord's Starter Shop"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 3,
+  "source": "site",
+  "hosts": [
+   "animeheaven.me"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Featured",
+  "firstTitles": [
+   "Black Clover 2nd Season",
+   "A Wild Last Boss Appeared!",
+   "Dandadan 2nd Season",
+   "Monogatari Series Off & Monster Season: Karen Ogre",
+   "The Fledgling Demon Lord's Starter Shop"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "animeworld-v1",
+  "dir": "animeworld",
+  "rows": [
+   {
+    "title": "Ultimi episodi",
+    "id": "updated",
+    "count": 24,
+    "first5": [
+     "Aoki Denshou Welsh & Shedar",
+     "My Girlfriend's Friend",
+     "The Fledgling Demon Lord's Starter Shop",
+     "Ghost Meets Gal!",
+     "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre"
+    ],
+    "url": ""
+   },
+   {
+    "title": "In corso",
+    "id": "ongoing",
+    "count": 24,
+    "first5": [
+     "Touhai: Ura Rate Mahjong Touhairoku",
+     "Farming Life in Another World 2",
+     "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+     "Yoroi-Shinden Samurai Troopers",
+     "Star Gate"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Nuovi anime",
+    "id": "newest",
+    "count": 24,
+    "first5": [
+     "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+     "Sakamoto Days 2",
+     "Grotesqqque",
+     "Touhai: Ura Rate Mahjong Touhairoku",
+     "Farming Life in Another World 2"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Doppiati in italiano",
+    "id": "dubbed",
+    "count": 24,
+    "first5": [
+     "MaR - Märchen Awakens Romance",
+     "Fullmetal Alchemist",
+     "Toradora!",
+     "Steins;Gate",
+     "L'attacco dei Giganti"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 4,
+  "source": "site",
+  "hosts": [
+   "www.animeworld.ac"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Ultimi episodi",
+  "firstTitles": [
+   "Aoki Denshou Welsh & Shedar",
+   "My Girlfriend's Friend",
+   "The Fledgling Demon Lord's Starter Shop",
+   "Ghost Meets Gal!",
+   "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "castletv-v1",
+  "dir": "castle",
+  "rows": [
+   {
+    "title": "Watch Popular Movies",
+    "id": "5661125979266048",
+    "count": 20,
+    "first5": [
+     "King",
+     "Ramayana: Rise of a Legend",
+     "Aakasam Lo Oka Tara",
+     "Alias Rukmini",
+     "Chor Nikal Ke Bhaga 2"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular WebSeries",
+    "id": "5836681858493440",
+    "count": 20,
+    "first5": [
+     "Harry Potter",
+     "Rangbaaz",
+     "Tantara",
+     "Panchayat",
+     "Dhindora"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Most Watching Trending Now",
+    "id": "8095894681127936",
+    "count": 6,
+    "first5": [
+     "Alias Rukmini",
+     "Aakasam Lo Oka Tara",
+     "King",
+     "Vrushakarma",
+     "Avengers: Doomsday"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Upcoming",
+    "id": "1008",
+    "count": 20,
+    "first5": [
+     "Mysaa",
+     "Pushpak Vimaan",
+     "Golmaal 5",
+     "Baawri",
+     "Sambarla Yeti Gattu"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Marvel Universe",
+    "id": "5896055859841024",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday",
+     "Avengers Endgame: Encore",
+     "Avengers: Endgame",
+     "Avengers: Infinity War",
+     "Avengers: Age of Ultron"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Hottest International Film 🔥",
+    "id": "5806042579633152",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday",
+     "Spider-Man Brand New Day (Extended Cut)",
+     "Jumanji: Open World",
+     "Dune: Part Three",
+     "Street Fighter"
+    ],
+    "url": ""
+   },
+   {
+    "title": "King",
+    "id": "10418966967945854",
+    "count": 1,
+    "first5": [
+     "King"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Recommended for You",
+    "id": "6315704893219840",
+    "count": 20,
+    "first5": [
+     "Irandu Vaanam",
+     "Main Ladega",
+     "Good Bad Ugly",
+     "King",
+     "Meesaya Murukku"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 8,
+  "source": "site",
+  "hosts": [
+   "api.hlowb.com"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Watch Popular Movies",
+  "firstTitles": [
+   "King",
+   "Ramayana: Rise of a Legend",
+   "Aakasam Lo Oka Tara",
+   "Alias Rukmini",
+   "Chor Nikal Ke Bhaga 2"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "dw-live-v1",
+  "dir": "dwlive",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [],
+  "error": "no discoveryHome",
+  "hasFunction": false,
+  "firstRowTitle": "",
+  "firstTitles": []
+ },
+ {
+  "moduleId": "documentaryarea-v1",
+  "dir": "documentaryarea",
+  "rows": [
+   {
+    "title": "Recently Added",
+    "id": "recent",
+    "count": 6,
+    "first5": [
+     "The Model Trap: Exposing Jeffrey Epstein Network",
+     "Magellan Extraordinary Odyssey Ep 3-4",
+     "Disco: Soundtrack of a Revolution",
+     "Magellan Extraordinary Odyssey Ep 1-2",
+     "You Can See Everything"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Most Viewed",
+    "id": "popular",
+    "count": 6,
+    "first5": [
+     "What Is a Woman",
+     "The Social Dilemma",
+     "The Secret",
+     "The Wisdom of Trauma",
+     "My Octopus Teacher"
+    ],
+    "url": ""
+   },
+   {
+    "title": "History",
+    "id": "history",
+    "count": 6,
+    "first5": [
+     "Magellan Extraordinary Odyssey Ep 3-4",
+     "You Can See Everything",
+     "Finding Britain Slave Traders",
+     "Incas: The New Story",
+     "Becoming Warren Buffett"
+    ],
+    "url": ""
+   },
+   {
+    "title": "War",
+    "id": "war",
+    "count": 6,
+    "first5": [
+     "World War II with Tom Hanks Ep 19-20",
+     "Desert War",
+     "Guadalcanal",
+     "Flying Tigers",
+     "The Zero Killer"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Nature",
+    "id": "nature",
+    "count": 6,
+    "first5": [
+     "Blue Planet III Ep 5-6",
+     "Mysteries of the Red Sea",
+     "The Secret World Of Snakes",
+     "Force of Nature Ep 4-6",
+     "The Americas Ep 9-10"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Wildlife",
+    "id": "wildlife",
+    "count": 6,
+    "first5": [
+     "Blue Planet III Ep 5-6",
+     "Mysteries of the Red Sea",
+     "The Secret World Of Snakes",
+     "Force of Nature Ep 4-6",
+     "The Americas Ep 9-10"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Space",
+    "id": "space",
+    "count": 6,
+    "first5": [
+     "Terror on the Space Station",
+     "UFO the Real Deal",
+     "Hubble 3D",
+     "2024: The Year from Space",
+     "Apollo 13: Survival"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Science",
+    "id": "science",
+    "count": 6,
+    "first5": [
+     "La Palma - Gateway to the Universe",
+     "AI: Probably Nothing to Worry About",
+     "The AI Doc: Or How I Became an Apocaloptimist",
+     "Big Black Holes and Little Red Dots",
+     "Evolution Ep 3-5"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Biographies",
+    "id": "biographies",
+    "count": 6,
+    "first5": [
+     "You Can See Everything",
+     "Becoming Warren Buffett",
+     "Musk",
+     "Tyson Ep 3-4",
+     "Saving the Union"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Ancient",
+    "id": "ancient",
+    "count": 6,
+    "first5": [
+     "Barbarians Season 2 Ep 4-6",
+     "The Rise and Fall of the Roman Empire",
+     "Barbarians Season 1 Ep 4-6",
+     "Mysteries of the Pyramids",
+     "Attila Forbidden Tomb"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 10,
+  "source": "site",
+  "hosts": [
+   "www.documentaryarea.com"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Recently Added",
+  "firstTitles": [
+   "The Model Trap: Exposing Jeffrey Epstein Network",
+   "Magellan Extraordinary Odyssey Ep 3-4",
+   "Disco: Soundtrack of a Revolution",
+   "Magellan Extraordinary Odyssey Ep 1-2",
+   "You Can See Everything"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "dramacool-v1",
+  "dir": "dramacool",
+  "rows": [
+   {
+    "title": "Popular & Latest Dramas",
+    "id": "featured",
+    "count": 8,
+    "first5": [
+     "Family Register (2026) Episode 113",
+     "Fight for My Way (2026) Episode 7",
+     "Loveless Heroine (2026) Episode 10",
+     "Liao Zhai (2026) Episode 32",
+     "One’s Way Home (2026) Episode 3"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Recently Updated",
+    "id": "recent-updates",
+    "count": 20,
+    "first5": [
+     "A Trap Called Desire (2026) Episode 89",
+     "Mission: Mompossible (2026) Episode 66",
+     "Gravity of Her (2026) Episode 17",
+     "What the Heart Wants (2026) Episode 16",
+     "The Kingmakers (2026) Episode 14"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Korean Dramas",
+    "id": "korean-dramas",
+    "count": 18,
+    "first5": [
+     "Ready or Not: Texas (2026)",
+     "Made in Korea (2025)",
+     "SEVENTEEN: OUR CHAPTER (2025)",
+     "As You Stood By (2025)",
+     "Lovely Runner (2024)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 3,
+  "source": "site",
+  "hosts": [
+   "dramacool9.com.ro"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Popular & Latest Dramas",
+  "firstTitles": [
+   "Family Register (2026) Episode 113",
+   "Fight for My Way (2026) Episode 7",
+   "Loveless Heroine (2026) Episode 10",
+   "Liao Zhai (2026) Episode 32",
+   "One’s Way Home (2026) Episode 3"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "dramafun-v3",
+  "dir": "dramafun",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [
+   "dah.dramafuntv.com"
+  ],
+  "error": "discoveryHome: Source HTTP 403",
+  "hasFunction": true,
+  "firstRowTitle": "",
+  "firstTitles": []
+ },
+ {
+  "moduleId": "justanime-v1",
+  "dir": "justanime",
+  "rows": [
+   {
+    "title": "Trending Anime",
+    "id": "featured",
+    "count": 8,
+    "first5": [
+     "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+     "ONE PIECE",
+     "Black Clover Season 2",
+     "Black Clover",
+     "The Apothecary Diaries Season 3"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular Anime",
+    "id": "popular",
+    "count": 30,
+    "first5": [
+     "Attack on Titan",
+     "Demon Slayer: Kimetsu no Yaiba",
+     "JUJUTSU KAISEN",
+     "Death Note",
+     "My Hero Academia"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Airing Now",
+    "id": "airing",
+    "count": 25,
+    "first5": [
+     "ONE PIECE",
+     "Detective Conan",
+     "Nia Liston: The Merciless Maiden",
+     "Dragon Ball Super: Beerus",
+     "Shin Chan"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Latest Episodes",
+    "id": "latest",
+    "count": 30,
+    "first5": [
+     "The Detective Is Already Dead Season 2",
+     "PSYREN",
+     "Full Clearing Another World under a Goddess with Zero Believers",
+     "Dragon Ball Super: Beerus",
+     "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 4,
+  "source": "site",
+  "hosts": [
+   "core.justanime.to"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending Anime",
+  "firstTitles": [
+   "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+   "ONE PIECE",
+   "Black Clover Season 2",
+   "Black Clover",
+   "The Apothecary Diaries Season 3"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "meowtv-v1",
+  "dir": "meowtv",
+  "rows": [
+   {
+    "title": "Trending this week",
+    "id": "meow-trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Harry Potter (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular movies",
+    "id": "meow-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Revenge (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Spider-Man: Brand New Day (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular series",
+    "id": "meow-tv",
+    "count": 20,
+    "first5": [
+     "Eshref Tek (2026)",
+     "Sazae-san (1969)",
+     "Harry Potter (2026)",
+     "Doraemon (2005)",
+     "Chibi Maruko-chan (1990)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Top rated movies",
+    "id": "meow-top-movies",
+    "count": 20,
+    "first5": [
+     "Batman: Knightfall Part 1: Knightfall (2026)",
+     "Avatar Aang: The Last Airbender (2026)",
+     "Swapped (2026)",
+     "Accidental Partners (2026)",
+     "Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Top rated series",
+    "id": "meow-top-tv",
+    "count": 20,
+    "first5": [
+     "Dragon Ball Super: Beerus (2026)",
+     "Teach You a Lesson (2026)",
+     "Dutton Ranch (2026)",
+     "Breaking Bad (2008)",
+     "Perfect Crown (2026)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 5,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending this week",
+  "firstTitles": [
+   "Avengers: Doomsday (2026)",
+   "Harry Potter (2026)",
+   "Dune: Part Three (2026)",
+   "The Hunger Games: Sunrise on the Reaping (2026)",
+   "Digger (2026)"
+  ],
+  "tmdbHit": true,
+  "logs": []
+ },
+ {
+  "moduleId": "moviedb-wiki-v1",
+  "dir": "moviedb",
+  "rows": [
+   {
+    "title": "Trending Movies",
+    "id": "trending-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday",
+     "Dune: Part Three",
+     "The Hunger Games: Sunrise on the Reaping",
+     "Digger",
+     "The Odyssey"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/movie/week?api_key=e716f19ab4d25edc5247239a8f3494f8&language=en-US"
+   },
+   {
+    "title": "Trending TV",
+    "id": "trending-tv",
+    "count": 20,
+    "first5": [
+     "Harry Potter",
+     "Dexter: Resurrection",
+     "The Day",
+     "Eshref Tek",
+     "Emily in Paris"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/tv/week?api_key=e716f19ab4d25edc5247239a8f3494f8&language=en-US"
+   }
+  ],
+  "rowCount": 2,
+  "source": "site",
+  "hosts": [
+   "www.moviedb.wiki",
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending Movies",
+  "firstTitles": [
+   "Avengers: Doomsday",
+   "Dune: Part Three",
+   "The Hunger Games: Sunrise on the Reaping",
+   "Digger",
+   "The Odyssey"
+  ],
+  "tmdbHit": true,
+  "logs": [
+   "[moviedb] discoveryHome site failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/"
+  ]
+ },
+ {
+  "moduleId": "moviezz-v1",
+  "dir": "moviezz",
+  "rows": [
+   {
+    "title": "Trending this week",
+    "id": "moviezz-trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Harry Potter (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular movies",
+    "id": "moviezz-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Revenge (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Spider-Man: Brand New Day (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popular series",
+    "id": "moviezz-tv",
+    "count": 20,
+    "first5": [
+     "Eshref Tek (2026)",
+     "Sazae-san (1969)",
+     "Harry Potter (2026)",
+     "Doraemon (2005)",
+     "Chibi Maruko-chan (1990)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Top rated movies",
+    "id": "moviezz-top-movies",
+    "count": 20,
+    "first5": [
+     "Batman: Knightfall Part 1: Knightfall (2026)",
+     "Avatar Aang: The Last Airbender (2026)",
+     "Swapped (2026)",
+     "Accidental Partners (2026)",
+     "Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Top rated series",
+    "id": "moviezz-top-tv",
+    "count": 20,
+    "first5": [
+     "Dragon Ball Super: Beerus (2026)",
+     "Teach You a Lesson (2026)",
+     "Dutton Ranch (2026)",
+     "Breaking Bad (2008)",
+     "Perfect Crown (2026)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 5,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending this week",
+  "firstTitles": [
+   "Avengers: Doomsday (2026)",
+   "Harry Potter (2026)",
+   "Dune: Part Three (2026)",
+   "The Hunger Games: Sunrise on the Reaping (2026)",
+   "Digger (2026)"
+  ],
+  "tmdbHit": true,
+  "logs": []
+ },
+ {
+  "moduleId": "movy-v1",
+  "dir": "movy",
+  "rows": [
+   {
+    "title": "Trending this week",
+    "id": "movy-trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Harry Potter (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Trending movies",
+    "id": "movy-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)",
+     "The Odyssey (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/movie/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Trending series",
+    "id": "movy-tv",
+    "count": 20,
+    "first5": [
+     "Harry Potter (2026)",
+     "Dexter: Resurrection (2025)",
+     "The Day (2026)",
+     "Eshref Tek (2026)",
+     "Emily in Paris (2020)"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/tv/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated movies",
+    "id": "movy-top-movies",
+    "count": 20,
+    "first5": [
+     "Batman: Knightfall Part 1: Knightfall (2026)",
+     "Avatar Aang: The Last Airbender (2026)",
+     "Swapped (2026)",
+     "Accidental Partners (2026)",
+     "Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated series",
+    "id": "movy-top-tv",
+    "count": 20,
+    "first5": [
+     "Dragon Ball Super: Beerus (2026)",
+     "Teach You a Lesson (2026)",
+     "Dutton Ranch (2026)",
+     "Breaking Bad (2008)",
+     "Perfect Crown (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   }
+  ],
+  "rowCount": 5,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending this week",
+  "firstTitles": [
+   "Avengers: Doomsday (2026)",
+   "Harry Potter (2026)",
+   "Dune: Part Three (2026)",
+   "The Hunger Games: Sunrise on the Reaping (2026)",
+   "Digger (2026)"
+  ],
+  "tmdbHit": true,
+  "logs": []
+ },
+ {
+  "moduleId": "plaviohd-v1",
+  "dir": "plaviohd",
+  "rows": [
+   {
+    "title": "Trending this week",
+    "id": "plavio-trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Harry Potter (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular movies",
+    "id": "plavio-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Revenge (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Spider-Man: Brand New Day (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular series",
+    "id": "plavio-tv",
+    "count": 20,
+    "first5": [
+     "Eshref Tek (2026)",
+     "Sazae-san (1969)",
+     "Harry Potter (2026)",
+     "Doraemon (2005)",
+     "Chibi Maruko-chan (1990)"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated movies",
+    "id": "plavio-top-movies",
+    "count": 20,
+    "first5": [
+     "Batman: Knightfall Part 1: Knightfall (2026)",
+     "Avatar Aang: The Last Airbender (2026)",
+     "Swapped (2026)",
+     "Accidental Partners (2026)",
+     "Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated series",
+    "id": "plavio-top-tv",
+    "count": 20,
+    "first5": [
+     "Dragon Ball Super: Beerus (2026)",
+     "Teach You a Lesson (2026)",
+     "Dutton Ranch (2026)",
+     "Breaking Bad (2008)",
+     "Perfect Crown (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   }
+  ],
+  "rowCount": 5,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending this week",
+  "firstTitles": [
+   "Avengers: Doomsday (2026)",
+   "Harry Potter (2026)",
+   "Dune: Part Three (2026)",
+   "The Hunger Games: Sunrise on the Reaping (2026)",
+   "Digger (2026)"
+  ],
+  "tmdbHit": true,
+  "logs": []
+ },
+ {
+  "moduleId": "public-sports-live-v1",
+  "dir": "publicsports",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [],
+  "error": "no discoveryHome",
+  "hasFunction": false,
+  "firstRowTitle": "",
+  "firstTitles": []
+ },
+ {
+  "moduleId": "public-tv-live-v1",
+  "dir": "publictv",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [],
+  "error": "no discoveryHome",
+  "hasFunction": false,
+  "firstRowTitle": "",
+  "firstTitles": []
+ },
+ {
+  "moduleId": "rareanimes-v1",
+  "dir": "rareanimes",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [
+   "www.rareanimes.click"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "",
+  "firstTitles": [],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "raptor-v1",
+  "dir": "raptor",
+  "rows": [
+   {
+    "title": "Trending this week",
+    "id": "bingr-trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Harry Potter (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Digger (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular movies",
+    "id": "bingr-movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday (2026)",
+     "Revenge (2026)",
+     "Dune: Part Three (2026)",
+     "The Hunger Games: Sunrise on the Reaping (2026)",
+     "Spider-Man: Brand New Day (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular series",
+    "id": "bingr-tv",
+    "count": 20,
+    "first5": [
+     "Eshref Tek (2026)",
+     "Sazae-san (1969)",
+     "Harry Potter (2026)",
+     "Doraemon (2005)",
+     "Chibi Maruko-chan (1990)"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated movies",
+    "id": "bingr-top-movies",
+    "count": 20,
+    "first5": [
+     "Batman: Knightfall Part 1: Knightfall (2026)",
+     "Avatar Aang: The Last Airbender (2026)",
+     "Swapped (2026)",
+     "Accidental Partners (2026)",
+     "Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top rated series",
+    "id": "bingr-top-tv",
+    "count": 20,
+    "first5": [
+     "Dragon Ball Super: Beerus (2026)",
+     "Teach You a Lesson (2026)",
+     "Dutton Ranch (2026)",
+     "Breaking Bad (2008)",
+     "Perfect Crown (2026)"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/top_rated?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   }
+  ],
+  "rowCount": 5,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending this week",
+  "firstTitles": [
+   "Avengers: Doomsday (2026)",
+   "Harry Potter (2026)",
+   "Dune: Part Three (2026)",
+   "The Hunger Games: Sunrise on the Reaping (2026)",
+   "Digger (2026)"
+  ],
+  "tmdbHit": true,
+  "logs": []
+ },
+ {
+  "moduleId": "shahiid-v1",
+  "dir": "shahiid",
+  "rows": [
+   {
+    "title": "مميز (Featured)",
+    "id": "featured",
+    "count": 6,
+    "first5": [
+     "أونا Xing Men مترجمة",
+     "Isekai Tensei Soudouki مترجم",
+     "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero مترجم",
+     "Sudachi no Maoujou مترجم",
+     "Matsurika Kanriden مترجم"
+    ],
+    "url": ""
+   },
+   {
+    "title": "أنمي مدبلج",
+    "id": "dubbed",
+    "count": 24,
+    "first5": [
+     "Shinsekai yori مدبلج",
+     "Tsue to Tsurugi no Wistoria مدبلج",
+     "Tenmaku no Jaadugar مدبلج",
+     "Fool Night مدبلج",
+     "Kaijuu 8-gou مدبلج"
+    ],
+    "url": ""
+   },
+   {
+    "title": "أفلام الأنمي",
+    "id": "movies",
+    "count": 24,
+    "first5": [
+     "فيلم Cowboy Bebop: Tengoku no Tobira مترجم",
+     "فيلم Lost in Starlight تائهان في فضاء الحب مدبلج",
+     "فيلم Oomuro-ke: Dear Sisters مترجم بلوراي",
+     "فيلم Oomuro-ke: Dear Friends مترجم بلوراي",
+     "فيلم المحقق كونان 29 Meitantei Conan Movie 29: Highway no Datenshi مترجم بلوراي"
+    ],
+    "url": ""
+   },
+   {
+    "title": "مواسم الأنمي المترجم",
+    "id": "subbed",
+    "count": 24,
+    "first5": [
+     "أونا Xing Men مترجمة",
+     "Isekai Tensei Soudouki مترجم",
+     "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero مترجم",
+     "Sudachi no Maoujou مترجم",
+     "Matsurika Kanriden مترجم"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 4,
+  "source": "site",
+  "hosts": [
+   "shahiid-anime.net"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "مميز (Featured)",
+  "firstTitles": [
+   "أونا Xing Men مترجمة",
+   "Isekai Tensei Soudouki مترجم",
+   "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero مترجم",
+   "Sudachi no Maoujou مترجم",
+   "Matsurika Kanriden مترجم"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "toontales-v1",
+  "dir": "toontales",
+  "rows": [
+   {
+    "title": "Most Watched",
+    "id": "popular",
+    "count": 8,
+    "first5": [
+     "Sheep Ahoy",
+     "Two Little Indians",
+     "Easy Peckin’s",
+     "No Parking Hare",
+     "What’s Opera, Doc?"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Shows",
+    "id": "series",
+    "count": 6,
+    "first5": [
+     "Looney Tunes",
+     "Merrie Melodies",
+     "Tom and Jerry",
+     "The Pink Panther",
+     "Disney"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Characters",
+    "id": "characters",
+    "count": 24,
+    "first5": [
+     "Bugs Bunny",
+     "Jerry",
+     "Tom",
+     "Donald Duck",
+     "Daffy Duck"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Looney Tunes",
+    "id": "series/looney-tunes",
+    "count": 24,
+    "first5": [
+     "Easy Peckin’s",
+     "No Parking Hare",
+     "Daffy Doodles",
+     "The Leghorn Blows at Midnight",
+     "A-Lad-In His Lamp"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Merrie Melodies",
+    "id": "series/merrie-melodies",
+    "count": 24,
+    "first5": [
+     "Sheep Ahoy",
+     "What’s Opera, Doc?",
+     "Bunker Hill Bunny",
+     "Touché and Go",
+     "Snowtime for Comedy"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Tom and Jerry",
+    "id": "series/tom-and-jerry",
+    "count": 24,
+    "first5": [
+     "Two Little Indians",
+     "Triplet Trouble",
+     "Surf-Bored Cat",
+     "Trap Happy",
+     "Tom and Jerry in the Hollywood Bowl"
+    ],
+    "url": ""
+   },
+   {
+    "title": "The Pink Panther",
+    "id": "series/pink-panther",
+    "count": 24,
+    "first5": [
+     "Think Before You Pink",
+     "The Pink Flea",
+     "The Pink Tail Fly",
+     "Therapeutic Pink",
+     "The Pink of Bagdad"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Disney",
+    "id": "series/disney",
+    "count": 24,
+    "first5": [
+     "A Good Time for a Dime",
+     "African Diary",
+     "Bearly Asleep",
+     "Crazy with the Heat",
+     "A Gentleman’s Gentleman"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Popeye the Sailor",
+    "id": "series/popeye-the-sailor",
+    "count": 24,
+    "first5": [
+     "Olive Oyl for President",
+     "We’re On Our Way to Rio",
+     "Wigwam Whoopee",
+     "Wotta Knight",
+     "Spinach vs Hamburgers"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 9,
+  "source": "site",
+  "hosts": [
+   "www.toontales.net"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Most Watched",
+  "firstTitles": [
+   "Sheep Ahoy",
+   "Two Little Indians",
+   "Easy Peckin’s",
+   "No Parking Hare",
+   "What’s Opera, Doc?"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "tubi-v1",
+  "dir": "tubi",
+  "rows": [
+   {
+    "title": "Featured",
+    "id": "featured",
+    "count": 16,
+    "first5": [
+     "Coraline (2009)",
+     "Venom (2018)",
+     "Step Brothers (2008)",
+     "My Little Pony: Friendship Is Magic (2010)",
+     "Dance Moms (2016)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "On Now",
+    "id": "recommended_linear_channels",
+    "count": 20,
+    "first5": [
+     "Family Feud (2025)",
+     "KGW Portland 8 (2022)",
+     "How To (2023)",
+     "Dateline 24/7 (2023)",
+     "ION (2022)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Movie Night",
+    "id": "movie_night",
+    "count": 20,
+    "first5": [
+     "Transformers: Rise of the Beasts (2023)",
+     "Alita: Battle Angel (2019)",
+     "Coraline (2009)",
+     "The Beekeeper (2024)",
+     "Babygirl (2024)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Most Popular",
+    "id": "most_popular",
+    "count": 20,
+    "first5": [
+     "Transformers: Rise of the Beasts (2023)",
+     "Dance Moms (2016)",
+     "Alita: Battle Angel (2019)",
+     "The Maze Runner (2014)",
+     "Coraline (2009)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Music",
+    "id": "music",
+    "count": 20,
+    "first5": [
+     "ATL (2006)",
+     "Empire (2020)",
+     "Like Nastya (2024)",
+     "The Pink Chateau (2019)",
+     "Saturday Night Fever (1977)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Comedy",
+    "id": "comedy",
+    "count": 20,
+    "first5": [
+     "Bigg Homies (2026)",
+     "Norbit (2007)",
+     "Step Brothers (2008)",
+     "Once Upon a Time... In Hollywood (2019)",
+     "She's the Man (2006)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Blast From Awards Past",
+    "id": "award_winners_and_nominees",
+    "count": 20,
+    "first5": [
+     "Babygirl (2024)",
+     "Once Upon a Time... In Hollywood (2019)",
+     "The Martian (2015)",
+     "Goodfellas (1990)",
+     "Heartbreak Ridge (1986)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "Edgy Comedy",
+    "id": "adult_comedy",
+    "count": 20,
+    "first5": [
+     "Step Brothers (2008)",
+     "Jennifer's Body (2009)",
+     "The Night Before (2015)",
+     "Bigg Homies (2026)",
+     "But I'm a Cheerleader (1999)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 8,
+  "source": "site",
+  "hosts": [
+   "account.production-public.tubi.io",
+   "tensor-cdn.production-public.tubi.io"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Featured",
+  "firstTitles": [
+   "Coraline (2009)",
+   "Venom (2018)",
+   "Step Brothers (2008)",
+   "My Little Pony: Friendship Is Magic (2010)",
+   "Dance Moms (2016)"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ },
+ {
+  "moduleId": "world-tv-live-v1",
+  "dir": "worldtv",
+  "rows": [],
+  "rowCount": 0,
+  "source": "empty",
+  "hosts": [],
+  "error": "no discoveryHome",
+  "hasFunction": false,
+  "firstRowTitle": "",
+  "firstTitles": []
+ },
+ {
+  "moduleId": "xstream-v1",
+  "dir": "xstream",
+  "rows": [
+   {
+    "title": "Trending on X-Stream",
+    "id": "trending",
+    "count": 8,
+    "first5": [
+     "Avengers: Doomsday",
+     "Harry Potter",
+     "Dune: Part Three",
+     "The Hunger Games: Sunrise on the Reaping",
+     "Digger"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Top 10 Today",
+    "id": "top10",
+    "count": 10,
+    "first5": [
+     "Avengers: Doomsday",
+     "Harry Potter",
+     "Dune: Part Three",
+     "The Hunger Games: Sunrise on the Reaping",
+     "Digger"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular Movies",
+    "id": "movies",
+    "count": 20,
+    "first5": [
+     "Avengers: Doomsday",
+     "Revenge",
+     "Dune: Part Three",
+     "The Hunger Games: Sunrise on the Reaping",
+     "Spider-Man: Brand New Day"
+    ],
+    "url": "https://api.themoviedb.org/3/movie/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Popular TV Shows",
+    "id": "tv",
+    "count": 20,
+    "first5": [
+     "Eshref Tek",
+     "Sazae-san",
+     "Harry Potter",
+     "Doraemon",
+     "Chibi Maruko-chan"
+    ],
+    "url": "https://api.themoviedb.org/3/tv/popular?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   },
+   {
+    "title": "Anime",
+    "id": "anime",
+    "count": 20,
+    "first5": [
+     "Doraemon",
+     "Chibi Maruko-chan",
+     "Sazae-san",
+     "Ninja Boy Rantaro",
+     "Crayon Shin-chan"
+    ],
+    "url": "https://api.themoviedb.org/3/discover/tv?with_genres=16&with_origin_country=JP&sort_by=popularity.desc&page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language="
+   },
+   {
+    "title": "Browse All",
+    "id": "catalog",
+    "count": 10,
+    "first5": [
+     "Avengers: Doomsday",
+     "Harry Potter",
+     "Dune: Part Three",
+     "The Hunger Games: Sunrise on the Reaping",
+     "Digger"
+    ],
+    "url": "https://api.themoviedb.org/3/trending/all/week?page=1&api_key=e1a8efff4415028c5c266b3fcd50db6e&language=en-US"
+   }
+  ],
+  "rowCount": 6,
+  "source": "TMDB",
+  "hosts": [
+   "api.themoviedb.org"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "Trending on X-Stream",
+  "firstTitles": [
+   "Avengers: Doomsday",
+   "Harry Potter",
+   "Dune: Part Three",
+   "The Hunger Games: Sunrise on the Reaping",
+   "Digger"
+  ],
+  "tmdbHit": true,
+  "logs": [
+   "[XStream] discoveryHome"
+  ]
+ },
+ {
+  "moduleId": "yastream-v1",
+  "dir": "yastream",
+  "rows": [
+   {
+    "title": "KissKH Korean",
+    "id": "kisskh-korean",
+    "count": 12,
+    "first5": [
+     "Park Hanhoo's Manager (2026)",
+     "1 Night 2 Days Season 4",
+     "Signal: Part 2",
+     "Love on the Menu (2026)",
+     "Chef & My Fridge (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "OneTouchTV Korean",
+    "id": "onetouchtv-korean",
+    "count": 12,
+    "first5": [
+     "The Yakuza Boss's Beloved Season 2 (2026)",
+     "Lust (2026)",
+     "Nine to Six (2026)",
+     "River of No Return (2026)",
+     "The Blue Road (2026)"
+    ],
+    "url": ""
+   },
+   {
+    "title": "KissKH Movies",
+    "id": "kisskh-movies",
+    "count": 10,
+    "first5": [
+     "Ticket Coffee Shop (2017)",
+     "The Intern (2026)",
+     "Possible Love (2026)",
+     "We Bloom (2026)",
+     "Reawakened Man (2026)"
+    ],
+    "url": ""
+   }
+  ],
+  "rowCount": 3,
+  "source": "site",
+  "hosts": [
+   "yastream.tamthai.de"
+  ],
+  "error": "",
+  "hasFunction": true,
+  "firstRowTitle": "KissKH Korean",
+  "firstTitles": [
+   "Park Hanhoo's Manager (2026)",
+   "1 Night 2 Days Season 4",
+   "Signal: Part 2",
+   "Love on the Menu (2026)",
+   "Chef & My Fridge (2026)"
+  ],
+  "tmdbHit": false,
+  "logs": []
+ }
+]

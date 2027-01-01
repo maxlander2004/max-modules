@@ -1,0 +1,122 @@
+{
+ "moduleId": "animeworld-v1",
+ "dir": "animeworld",
+ "startedAt": 1798768817653,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "count": 24,
+     "top": [
+      {
+       "title": "One Piece",
+       "year": "",
+       "type": "",
+       "href": "animeworld:one-piece-subita.qzG-LE|one-piece-ita.d5nahE"
+      },
+      {
+       "title": "One Piece: Episode of Skypiea",
+       "year": "",
+       "type": "",
+       "href": "animeworld:one-piece-episode-of-skypiea.lnBAU|"
+      },
+      {
+       "title": "One Piece: \"3D2Y\" Oltre la morte di Ace! Il giuramento di Luffy ai compagni",
+       "year": "",
+       "type": "",
+       "href": "animeworld:one-piece-3d2y-superare-la-morte-di-ace-rufy-e-il-giuramento-fatto-ai-compagni.2lJmq|"
+      },
+      {
+       "title": "One Piece Movie 14: Stampede",
+       "year": "",
+       "type": "",
+       "href": "animeworld:one-piece-movie-14-stampede.mawDj|one-piece-movie-14-stampede-ita.H4351"
+      },
+      {
+       "title": "One Piece: Barto no Himitsu no Heya!",
+       "year": "",
+       "type": "",
+       "href": "animeworld:one-piece-barto-no-himitsu-no-heya.1fQZQ|"
+      }
+     ],
+     "match": {
+      "title": "One Piece",
+      "year": "",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "One Piece"
+    },
+    "episodes": {
+     "count": 1180,
+     "first": "Episodio 1",
+     "picked": "Episodio 1"
+    },
+    "playRef": "animeworld-ep:HPKmX1:yRMlD:1",
+    "kind": "tv",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "srv26-jupiter.sweetpixel.org"
+     ],
+     "entries": [
+      {
+       "url": "https://srv26-jupiter.sweetpixel.org/DDL/ANIME/OnePieceSUBITA/OnePiece_Ep_0001_SUB_ITA.mp4",
+       "host": "srv26-jupiter.sweetpixel.org",
+       "quality": "Auto",
+       "type": "",
+       "server": ""
+      }
+     ],
+     "responseMs": 716
+    },
+    "probes": [
+     {
+      "url": "https://srv26-jupiter.sweetpixel.org/DDL/ANIME/OnePieceSUBITA/OnePiece_Ep_0001_SUB_ITA.mp4",
+      "host": "srv26-jupiter.sweetpixel.org",
+      "quality": "Auto",
+      "server": "",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 228954300,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 2036
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798768817700,
+   "ok": true,
+   "durationMs": 3729
+  }
+ ],
+ "version": "1.0.0-beta.3",
+ "name": "AnimeWorld 480p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "srv26-jupiter.sweetpixel.org"
+ ],
+ "hostsReturned": [
+  "srv26-jupiter.sweetpixel.org"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 3776,
+ "logs": []
+}

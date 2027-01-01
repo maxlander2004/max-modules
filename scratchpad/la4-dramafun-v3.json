@@ -1,0 +1,28 @@
+{
+ "moduleId": "dramafun-v3",
+ "dir": "dramafun",
+ "startedAt": 1798770415493,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "error": "Source HTTP 403"
+    }
+   },
+   "startedAt": 1798770415544,
+   "ok": false,
+   "reason": "search error"
+  }
+ ],
+ "version": "4.0.3",
+ "name": "DramaFun 480p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 552,
+ "logs": []
+}

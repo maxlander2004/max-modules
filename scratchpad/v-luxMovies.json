@@ -1,0 +1,85 @@
+Fetched provider URL configuration
+vegaGetPosts baseUrl: luxMovies https://rogmovies.hair
+vegaGetPosts url: https://rogmovies.hair/search.php?q=Avatar&page=1
+url https://rogmovies.hair/download-rudra-avatar-pon-manickavel-2022-hindi-dubbed-movie-480p-720p-1080p/
+{
+  title: 'Download Rudra Avatar – Pon Manickavel (2022) WEB-DL Hindi Dubbed Full Movie 480p [470MB] | 720p [1.2GB] | 1080p [2.5GB]',
+  synopsis: '? Rudra Avatar {Pon Manickavel} (2021) – An Indian Tamil-Language Action Thriller Drama Film – Follows a police department from Chennai, they are baffled by the brutality of crime and they will get help from someone who has given up as a cop.',
+  image: 'https://i.imgur.com/EAw8YqC.png',
+  imdbId: '',
+  type: 'movie'
+}
+dotlink https://nexdrive.baby/genxfm784776227163/
+filepress error: 
+hubcloudExtractor https://vcloud.my/1v9isevbecbmtdc
+vcloudLink https://vcloud.my/1v9isevbecbmtdc?token=VER5aEY4TGJreGRDQlFVZDRqWnU0eFE1NzhYcjdEV3licVkvTjk4R0h2Zz0=
+Pixeldrain link found: https://pixeldrain.dev/u/negn6f
+Special case for token negn6f https://pixeldrain.dev/u/2Y6M9zG2
+streamLinks [
+  {
+    server: 'Pixeldrain',
+    link: 'https://pixeldrain.dev/api/file/2Y6M9zG2?download',
+    type: 'mkv'
+  }
+]
+{
+ "provider": "luxMovies",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 692,
+   "count": 2,
+   "first": [
+    {
+     "title": "Rudra Avatar - Pon Manickavel (2022) WEB-DL Hindi Dubbed Full Movie 480p [470MB] | 720p [1.2GB] | 1080p [2.5GB]",
+     "link": "/download-rudra-avatar-pon-manickavel-2022-hindi-dubbed-movie-480p-720p-1080p/",
+     "image": "https://rogmovies.hair/wp-content/uploads/2022/08/Rudra-Avatar-Pon-Manickavel-2022.jpg"
+    },
+    {
+     "title": "Ramana Avatara (2024) Hindi Full Movie WEB-DL 480p [400MB] | 720p [1GB] | 1080p [2.8GB]",
+     "link": "/download-ramana-avatara-2024-hindi-full-movie-480p-720p-1080p/",
+     "image": "https://rogmovies.hair/wp-content/uploads/2026/08/Ramana-Avatara-11.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Download Rudra Avatar – Pon Manickavel (2022) WEB-DL Hindi Dubbed Full Movie 480p [470MB] | 720p [1.2GB] | 1080p [2.5GB]",
+   "type": "movie",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Rudra Avatar (2022) {Hindi-Tamil} 480p WEB-DL [470MB]",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://nexdrive.baby/genxfm784776227163/",
+       "type": "movie"
+      }
+     ],
+     "quality": "480p"
+    },
+    {
+     "title": "Rudra Avatar (2022) {Hindi-Tamil} 720p WEB-DL [1.2GB]",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://nexdrive.baby/genxfm784776227164/",
+       "type": "movie"
+      }
+     ],
+     "quality": "720p"
+    }
+   ]
+  },
+  "stream": {
+   "count": 1,
+   "list": [
+    {
+     "server": "Pixeldrain",
+     "type": "mkv",
+     "link": "https://pixeldrain.dev/api/file/2Y6M9zG2?download"
+    }
+   ]
+  }
+ }
+}

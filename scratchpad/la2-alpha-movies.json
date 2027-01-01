@@ -1,0 +1,88 @@
+{
+ "moduleId": "alpha-movies",
+ "dir": "alphamovies",
+ "startedAt": 1798768867834,
+ "tests": [
+  {
+   "query": "Avatar (2009)",
+   "steps": {
+    "search": {
+     "count": 4,
+     "top": [
+      {
+       "title": "Avatar (2004)",
+       "year": "2004",
+       "type": "movie",
+       "href": "alpha:Q4055418"
+      },
+      {
+       "title": "Avatar (2009 film) (2022)",
+       "year": "2022",
+       "type": "movie",
+       "href": "alpha:Q24871"
+      },
+      {
+       "title": "Avatar: The Way of Water (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "alpha:Q3604746"
+      },
+      {
+       "title": "The Last Airbender (film) (2010)",
+       "year": "2010",
+       "type": "movie",
+       "href": "alpha:Q11593"
+      }
+     ],
+     "match": {
+      "title": "Avatar (2004)",
+      "year": "2004",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": false,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Avatar (2004 film) (2004)",
+     "year": 2004,
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "alpha:Q4055418",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Provider is busy, try again.",
+     "entries": [],
+     "responseMs": 6416
+    }
+   },
+   "startedAt": 1798768867891,
+   "ok": false,
+   "reason": "no stream: Provider is busy, try again.",
+   "durationMs": 9672
+  }
+ ],
+ "version": "0.2.0-beta.6",
+ "name": "Alpha Movies 2160p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 9729,
+ "logs": [
+  "[Alpha Movies] search \"Avatar (2009)\": entity search had no playable hit, title search recovered 4",
+  "[Alpha Movies] search \"Avatar (2009)\" -> 4 cards (0 entity hits)",
+  "[Alpha Movies] parked vidrock.net for 60s (http 403)",
+  "[Alpha Movies] parked streamingunity.vip for 60s (http 403)",
+  "[Alpha Movies] candidates: 0 total (0 vidrock, 0 videasy, 0 unity)"
+ ]
+}

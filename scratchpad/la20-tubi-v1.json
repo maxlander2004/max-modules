@@ -1,0 +1,228 @@
+{
+ "moduleId": "tubi-v1",
+ "dir": "tubi",
+ "startedAt": 1798773999502,
+ "tests": [
+  {
+   "query": "A Working Man (2025)",
+   "steps": {
+    "search": {
+     "count": 40,
+     "top": [
+      {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100066937"
+      },
+      {
+       "title": "Agent Zero (Dubbed) (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100060568"
+      },
+      {
+       "title": "Ballerina Assassin (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100051033"
+      },
+      {
+       "title": "Flight Risk (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100066954"
+      },
+      {
+       "title": "Blitz (2011)",
+       "year": "2011",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/527970"
+      }
+     ],
+     "match": {
+      "title": "A Working Man (2025)",
+      "year": "2025",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "A Working Man (2025)",
+     "year": "2025",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "https://tubitv.com/movies/100066937",
+    "kind": "movie",
+    "stream": {
+     "count": 5,
+     "hosts": [
+      "nc-cf.tubi.video"
+     ],
+     "entries": [
+      {
+       "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/3lkvcjeh.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "536p · 1819 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/280scq09.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "428p · 1408 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/6lrn3bwf.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "358p · 1121 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/fp5tvpj0.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "268p · 696 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/es3mnybk.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "178p · 361 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      }
+     ],
+     "responseMs": 147
+    },
+    "probes": [
+     {
+      "url": "https://nc-cf.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/3lkvcjeh.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1jZi50dWJpLnZpZGVvIiwiZXhwI",
+      "host": "nc-cf.tubi.video",
+      "quality": "536p · 1819 kbps · H.264",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/x-mpegURL",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 6972,
+      "segmentCount": 2259,
+      "segment": {
+       "status": 206,
+       "contentType": "application/octet-stream",
+       "bytes": 1048576,
+       "fullBytes": 1471931652,
+       "video": true
+      },
+      "estimatedBytes": 3325093601868,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n## Generated with https://github.com/shaka-project/shaka-packager version v3.4.1-8b52868-release\n#EXT-X-TARGETDURATION:7\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MAP:URI=\"3lkvcjeh.mp4?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uYy1jZi50dWJpLnZpZGVvLzY0NTQ1MDJjLWFhYjQtNGY5Yi1hNmVhLTk4YTU1NTYyZDYzYS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5MzYyN",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin",
+       "Accept"
+      ],
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 263
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798773999561,
+   "ok": true,
+   "durationMs": 1085
+  }
+ ],
+ "version": "1.2.3",
+ "name": "Tubi 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "nc-cf.tubi.video"
+ ],
+ "hostsReturned": [
+  "nc-cf.tubi.video"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1144,
+ "logs": []
+}

@@ -1,0 +1,74 @@
+{
+ "provider": "piratexplay",
+ "query": "Avatar Aang",
+ "steps": {
+  "search": {
+   "ms": 409,
+   "count": 36,
+   "first": [
+    {
+     "title": "Avatar: Aang, The Last Airbender (2026)",
+     "link": "https://piratexplay.cc/movies/avatar-aang-the-last-airbender-2026-980431",
+     "image": "https://image.tmdb.org/t/p/w500/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+    },
+    {
+     "title": "Ninja Boy Rantaro",
+     "link": "https://piratexplay.cc/series/ninja-boy-rantaro-season-23-34860",
+     "image": "https://image.tmdb.org/t/p/w500/raKlXyICQBeTxYavErIRybR6g8d.jpg"
+    },
+    {
+     "title": "Avatar: The Last Airbender",
+     "link": "https://piratexplay.cc/series/avatar-the-last-airbender-season-3-82452",
+     "image": "https://image.tmdb.org/t/p/w500/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar: Aang, The Last Airbender (2026)",
+   "type": "movie",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Movie",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://piratexplay.cc/movies/avatar-aang-the-last-airbender-2026-980431",
+       "type": "movie"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 8,
+   "list": [
+    {
+     "server": "Ravok",
+     "type": "m3u8",
+     "link": "https://ravok.buzz/cdn/hls/ffdde2bf3078fd8bf2662b241f931038/master.m3u8?md5=etrWjnJRwt-Fh0P4sxJhuQ&expires=1798685705"
+    },
+    {
+     "server": "Ravok",
+     "type": "m3u8",
+     "link": "https://ravok.buzz/cdn/hls/94490fa10980136697e24b6f7e5fceda/master.m3u8?md5=ZHwJ8Ikmz-3RVAbyxbdzLA&expires=1798685705"
+    },
+    {
+     "server": "StreamHG",
+     "type": "m3u8",
+     "link": "https://qCsH3mKRD1SG2.premilkyway.com/hls2/01/14709/th4djxh4ewgd_h/master.m3u8?t=lxGh-b_RzcZcl5NRP3emZuy2y0bieX2S77rywltsDdk&s=1798678506&e=129600&f=73549312&sr"
+    },
+    {
+     "server": "Streamtape",
+     "type": "mp4",
+     "link": "https://streamtape.site/get_video?id=oWW6eZ0ypJUJyxv&expires=1798748506&ip=G0SsFxWnDS9X&token=7up3yst53BDQ&stream=1"
+    },
+    {
+     "server": "StreamHG",
+     "type": "m3u8",
+     "link": "https://qCsH3mKRD1SG2.premilkyway.com/hls2/01/14709/j99eia139ofi_h/master.m3u8?t=i0KB9WbzM_EzYyuhG4uipO3QnVGi0NEUSA_YAVjWB9k&s=1798678506&e=129600&f=73549314&sr"
+    }
+   ]
+  }
+ }
+}

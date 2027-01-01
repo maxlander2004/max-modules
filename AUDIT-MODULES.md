@@ -87,3 +87,11 @@ Folders stay in `mods/`. They are removed from `repository.json`.
 ### MeowTV must-pass note
 
 Continuum (2012) S1E1 search, details and episodes work. The site stream API answers with a Peak URL on planetaryodyssey.xyz, but every segment from that host is a 72-byte webp image for this cloud IP, in curl, Node and a real browser. Avatar (2009) and A Working Man (2025) resolve to real video bytes and pass download checks.
+
+## Bundle 11 additions and unsupported notes
+- Added mirror modules: netflix-mirror-v1, prime-mirror-v1, disney-mirror-v1 (require in-app Cloudflare clearance; not verified in cloud audit).
+- Added other modules: alpha-movies, castletv-v1, fibwatch-v1, goojara-v1, internetarchive-v1, justanime-v1, plexfree-v1, raptor-v1, synthetiq-anime-v1.
+- moviezz-v1: unsupported in cloud audit; the Stremio addon returns empty streams.
+- shahiid-v1: unsupported in cloud audit; every server fails validation for the tested series.
+- anikoto-v4: degraded; primary stream host rate-limits cloud IPs and the fallback host is not automatic yet.
+- moviedb-wiki-v1: degraded; size probes are timing-sensitive on slow hosts.

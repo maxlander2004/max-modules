@@ -1,0 +1,32 @@
+Fetched provider URL configuration
+4khdhubGetSearchPosts url https://4khdhub.lol/?s=Continuum
+{
+ "provider": "4khdhub",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 755,
+   "count": 4,
+   "first": [
+    {
+     "title": "Anchorman 2: The Legend Continues",
+     "link": "/anchorman-2-the-legend-continues-movie-6689/",
+     "image": "https://image.tmdb.org/t/p/w500/BAdmxMdCqzjs6hx3KuEtnoWP8d.jpg"
+    },
+    {
+     "title": "Spinal Tap II: The End Continues",
+     "link": "/spinal-tap-ii-the-end-continues-movie-4871/",
+     "image": "https://image.tmdb.org/t/p/w500/h6DGrDHlDm6gVOiy3YeOb737jB4.jpg"
+    },
+    {
+     "title": "Betty la Fea, the Story Continues",
+     "link": "/betty-la-fea-the-story-continues-series-3000/",
+     "image": "https://image.tmdb.org/t/p/w500/sgCcmsJ4aKAK8QwrbG6RLYxxFAj.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "error": "Request failed with status code 403"
+  }
+ }
+}

@@ -1,0 +1,54 @@
+all https://v3-cinemeta.strem.io/meta/movie/tt0499549.json
+tt0499549-
+Parsed ID: { imdbId: 'tt0499549', season: '', episode: undefined }
+imdbId: tt0499549
+url: https://mostraguarda.stream/movie/tt0499549
+url: https://guardahd.stream/set-movie-a/tt0499549
+{
+ "provider": "guardahd",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 129,
+   "count": 20,
+   "first": [
+    {
+     "title": "Avatar",
+     "link": "https://v3-cinemeta.strem.io/meta/movie/tt0499549.json",
+     "image": "https://images.metahub.space/poster/small/tt0499549/img"
+    },
+    {
+     "title": "Avatar: Fire and Ash",
+     "link": "https://v3-cinemeta.strem.io/meta/movie/tt1757678.json",
+     "image": "https://images.metahub.space/poster/small/tt1757678/img"
+    },
+    {
+     "title": "Avatar: The Way of Water",
+     "link": "https://v3-cinemeta.strem.io/meta/movie/tt1630029.json",
+     "image": "https://images.metahub.space/poster/small/tt1630029/img"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar",
+   "type": "movie",
+   "imdbId": "tt0499549",
+   "linkList": [
+    {
+     "title": "Avatar",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "type": "movie",
+       "link": "tt0499549-"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 0,
+   "list": []
+  }
+ }
+}

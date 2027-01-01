@@ -1,0 +1,31 @@
+Fetched provider URL configuration
+{
+ "provider": "aniDream",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 857,
+   "count": 5,
+   "first": [
+    {
+     "title": "The King's Avatar",
+     "link": "https://anidream.to/anime/98861",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx98861-MMwQxW1S8WkF.jpg"
+    },
+    {
+     "title": "The King's Avatar S2",
+     "link": "https://anidream.to/anime/102997",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx102997-M638Ly1gxVmG.png"
+    },
+    {
+     "title": "Quanzhi Gaoshou Specials",
+     "link": "https://anidream.to/anime/101410",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101410-DS14ggjKRPoU.png"
+    }
+   ]
+  },
+  "meta": {
+   "error": "AniDream stream failed: No playback sources found for AniList 98861 episode 1"
+  }
+ }
+}

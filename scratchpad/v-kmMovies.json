@@ -1,0 +1,32 @@
+Fetched provider URL configuration
+KM Movies baseUrl: https://kmmovies.guru
+{
+ "provider": "kmMovies",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 1586,
+   "count": 9,
+   "first": [
+    {
+     "title": "Mahavatar Narsimha",
+     "link": "/mahavatar-narsimha-2025-hindi-download-1080p-web-dl/",
+     "image": "https://images.kmphotos.sbs/tmdb/poster/mahavatar-narsimha.2025.56aeaaaf77ce.webp"
+    },
+    {
+     "title": "Avatar Aang: The Last Airbender",
+     "link": "/avatar-aang-the-last-airbender-2026/",
+     "image": "https://images.kmphotos.sbs/tmdb/poster/avatar-aang-the-last-airbender.2026.7a4b03041d9b.webp"
+    },
+    {
+     "title": "Avatar Aang: The Last Airbender",
+     "link": "/avatar-aang-the-last-airbender-2026-eng/",
+     "image": "https://images.kmphotos.sbs/tmdb/poster/avatar-aang-the-last-airbender.2026.7a4b03041d9b.webp"
+    }
+   ]
+  },
+  "meta": {
+   "error": "KMMovies stream failed: HTTP 403 Forbidden | URL https://w3.magiclinks.lol/766692305174741-2/"
+  }
+ }
+}

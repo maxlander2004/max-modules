@@ -1,0 +1,84 @@
+Fetched provider URL configuration
+{
+ "provider": "topmovies",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 1569,
+   "count": 3,
+   "first": [
+    {
+     "title": "Krishnavataram – Part 1: The Heart (Hridayam) (2026) Hindi Movie V2 HDTC || 480p [500MB] || 720p [1.3GB] || 1080p [3GB]",
+     "link": "/download-krishnavataram-part-1-the-heart-hridayam-2026-hindi-movie-v2-hdtc/",
+     "image": "https://moviesleech.baby/wp-content/uploads/2026/05/Screenshot_6.png"
+    },
+    {
+     "title": "Mahavatar Narsimha (2025) Hindi Movie {4K} WEB-DL || 480p [450MB] || 720p [1.2GB] || 1080p [7.5GB]",
+     "link": "/download-mahavatar-narsimha-2025-hindi-movie-4k-web-dl/",
+     "image": "https://moviesleech.baby/wp-content/uploads/2025/07/Screenshot_43.png"
+    },
+    {
+     "title": "Avatar Purusha 2 (2024) Hindi Movie CAMRiP || 1080p [3.4GB]",
+     "link": "/download-avatar-purusha-2-2024-hindi-movie-camrip/",
+     "image": "https://moviesleech.baby/wp-content/uploads/2024/04/Screenshot_23.png"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Krishnavataram Part 1: The Heart (Hridayam)",
+   "type": "movie",
+   "imdbId": "tt41804839",
+   "linkList": [
+    {
+     "title": "Krishnavataram – Part 1: The Heart (Hridayam) (2026) Hindi Movie 480p [500MB]",
+     "episodesLink": "",
+     "directLinks": [
+      {
+       "link": "https://leechpro.blog/archives/35059",
+       "title": "Movie",
+       "type": "movie"
+      }
+     ],
+     "quality": "480p"
+    },
+    {
+     "title": "Krishnavataram – Part 1: The Heart (Hridayam) (2026) Hindi Movie 720p [1.3GB]",
+     "episodesLink": "",
+     "directLinks": [
+      {
+       "link": "https://leechpro.blog/archives/35060",
+       "title": "Movie",
+       "type": "movie"
+      }
+     ],
+     "quality": "720p"
+    }
+   ]
+  },
+  "stream": {
+   "count": 4,
+   "list": [
+    {
+     "server": "Direct File Stream",
+     "type": "mkv",
+     "link": "https://pub-a765a50597e84f049b403bb2b72307e5.r2.dev/0c72fffb06b65e3c6bc4fb3a73716c6e/%28MoviesLeech%29.Krishnavataram.P1-The.Heart.2026.480p.HDTC.Hindi-Line.HC-"
+    },
+    {
+     "server": "Worker 1.2",
+     "type": "mkv",
+     "link": "https://production.divine-bar-a798.love1434.workers.dev/27ca4c6797c8ddc1dc6475516ed4138c/driveseed.org/(MoviesLeech).Krishnavataram.P1-The.Heart.2026.480p.HDTC."
+    },
+    {
+     "server": "Worker 1.3",
+     "type": "mkv",
+     "link": "https://round-bush-a12b.xavofa9930.workers.dev/7c769d2f7d1cb3ac2fecb0a84649139e/driveseed.org/(MoviesLeech).Krishnavataram.P1-The.Heart.2026.480p.HDTC.Hindi-Lin"
+    },
+    {
+     "server": "Worker 1.4",
+     "type": "mkv",
+     "link": "https://snowy-bonus-8f65.productivity25.workers.dev/f98e7f1aadbc94ebccb8d9167a6102f3/driveseed.org/(MoviesLeech).Krishnavataram.P1-The.Heart.2026.480p.HDTC.Hind"
+    }
+   ]
+  }
+ }
+}

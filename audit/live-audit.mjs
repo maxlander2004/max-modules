@@ -23,6 +23,7 @@ const AUDIT_QUERIES = {
   'anikoto-v4': ['One Piece'],
   'dramacool-v1': ['Family Register (2026) Episode 113'],
   'meowtv-v1': ['Avatar (2009)', 'A Working Man (2025)', 'Continuum (2012)'],
+  'megakino-v1': ['Inception'],
   'moviezz-v1': ['Harry Potter (2026)'],
   'rareanimes-v1': ['Naruto'],
   'tubi-v1': ['A Working Man (2025)'],
@@ -32,7 +33,7 @@ const DIRS = {
   'animeav1-v1': 'animeav1', 'animeheaven-v2-1': 'animeheaven', 'animeworld-v1': 'animeworld',
   'castletv-v1': 'castle', 'dw-live-v1': 'dwlive', 'documentaryarea-v1': 'documentaryarea',
   'dramacool-v1': 'dramacool', 'dramafun-v3': 'dramafun', 'justanime-v1': 'justanime',
-  'meowtv-v1': 'meowtv', 'moviedb-wiki-v1': 'moviedb', 'moviezz-v1': 'moviezz',
+  'meowtv-v1': 'meowtv', 'megakino-v1': 'megakino', 'moviedb-wiki-v1': 'moviedb', 'moviezz-v1': 'moviezz',
   'movy-v1': 'movy', 'plaviohd-v1': 'plaviohd', 'public-sports-live-v1': 'publicsports',
   'public-tv-live-v1': 'publictv', 'rareanimes-v1': 'rareanimes', 'raptor-v1': 'raptor',
   'shahiid-v1': 'shahiid', 'toontales-v1': 'toontales', 'tubi-v1': 'tubi',
@@ -136,6 +137,7 @@ function flattenStreams(result) {
       streamType: s.streamType || s.type || '',
       server: s.server || s.name || serverName || '',
       size: s.size || s.videoSize || '',
+      videoSize: s.videoSize || '',
     });
   };
   if (Array.isArray(result.qualities)) result.qualities.forEach((x) => push(x));
@@ -375,7 +377,8 @@ async function auditTitle(mod, query, opts = {}) {
   const hosts = [...new Set(list.map((x) => hostOf(x.url)).filter(Boolean))];
   test.steps.stream = {
     count: list.length, hosts, error: errMsg ? clip(errMsg, 180) : undefined,
-    entries: list.slice(0, 12).map((x) => ({ url: clip(x.url, 150), host: hostOf(x.url), quality: x.quality, type: x.type || x.streamType, server: clip(x.server, 60), headers: Object.keys(x.headers || {}), sampleHeaders: x.headers })),
+    top: { quality: streamResult && (streamResult.quality || streamResult.defaultQuality) || '', size: streamResult && (streamResult.size || streamResult.videoSize) || 0 },
+    entries: list.slice(0, 16).map((x) => ({ url: clip(x.url, 150), host: hostOf(x.url), quality: x.quality, type: x.type || x.streamType, streamType: x.streamType, server: clip(x.server, 60), size: x.size, headers: Object.keys(x.headers || {}), sampleHeaders: x.headers })),
     responseMs: streamMs,
   };
   if (!list.length) {

@@ -1,0 +1,55 @@
+Fetched provider URL configuration
+Fetching drive search URL: https://new8.moviesdrive.cyou/search.php?q=Avatar%202009&page=1
+search 1 Avatar (2009) BluRay [EXTENDED IMAX] Dual Audio {Hindi-English} 480p [550MB] | 720p [1.5GB] | 1080p [4.5GB] | 2160p [25.8GB] 4K UHD
+drive meta [
+  {
+    title: 'MoviesDrives.mov !',
+    quality: '',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} 480p EXTENDED IMAX BluRay x264 [550MB]',
+    quality: '480p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} 720p EXTENDED IMAX 10Bit BluRay x265 [1.5GB]',
+    quality: '720p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} 720p EXTENDED IMAX BluRay x264 [1.8GB]',
+    quality: '720p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} 1080p EXTENDED IMAX 10Bit BluRay x265 [3.2GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} 1080p EXTENDED IMAX BluRay x264 [4.5GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: '[60FPS] Avatar (2009) {Hindi-English} 1080p 10bit BluRay x265 HEVC [5.7GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} Extended Cut 1440p 2K 10Bit HQ HEVC x265 [6.5GB]',
+    quality: '',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Avatar (2009) {Hindi-English} Extended.Cut UHD Re-Grade 2160p 4K 10bit HDR x265 [25.8GB]',
+    quality: '2160p',
+    directLinks: [ [Object] ]
+  }
+] movie
+meta Avatar movie
+hubcloudExtractor https://MoviesDrives.mov/
+vcloudLink https://MoviesDrives.mov/
+streamLinks []
+streams 0

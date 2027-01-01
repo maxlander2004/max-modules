@@ -1,0 +1,209 @@
+{
+ "moduleId": "tubi-v1",
+ "dir": "tubi",
+ "startedAt": 1798774900441,
+ "tests": [
+  {
+   "query": "Continuum (2012)",
+   "steps": {
+    "search": {
+     "count": 40,
+     "top": [
+      {
+       "title": "Continuum (2013)",
+       "year": "2013",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100003266"
+      },
+      {
+       "title": "Continuum (2015)",
+       "year": "2015",
+       "type": "tv",
+       "href": "https://tubitv.com/series/300013025"
+      },
+      {
+       "title": "Continuum (Doblado) (2015)",
+       "year": "2015",
+       "type": "tv",
+       "href": "https://tubitv.com/series/300014864"
+      },
+      {
+       "title": "Stargate: Continuum (2008)",
+       "year": "2008",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/581682"
+      },
+      {
+       "title": "Continental Split (2024)",
+       "year": "2024",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100024068"
+      }
+     ],
+     "match": {
+      "title": "Continuum (2013)",
+      "year": "2013",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": false,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Continuum (2013)",
+     "year": "2013",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "https://tubitv.com/movies/100003266",
+    "kind": "movie",
+    "stream": {
+     "count": 4,
+     "hosts": [
+      "nc-aka2.tubi.video"
+     ],
+     "entries": [
+      {
+       "url": "https://nc-aka2.tubi.video/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/ir9bxfxp.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6L",
+       "host": "nc-aka2.tubi.video",
+       "quality": "720p · 2488 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-aka2.tubi.video/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/8afwc308.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6L",
+       "host": "nc-aka2.tubi.video",
+       "quality": "576p · 1919 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-aka2.tubi.video/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/tbimud7a.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6L",
+       "host": "nc-aka2.tubi.video",
+       "quality": "480p · 1316 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://nc-aka2.tubi.video/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/xarcp16q.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6L",
+       "host": "nc-aka2.tubi.video",
+       "quality": "360p · 520 kbps · H.264",
+       "type": "hls",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://tubitv.com/",
+        "Origin": "https://tubitv.com",
+        "Accept": "*/*"
+       }
+      }
+     ],
+     "responseMs": 403
+    },
+    "probes": [
+     {
+      "url": "https://nc-aka2.tubi.video/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/ir9bxfxp.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1ha2EyLnR1YmkudmlkZW8iLCJ",
+      "host": "nc-aka2.tubi.video",
+      "quality": "720p · 2488 kbps · H.264",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/x-mpegURL",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 4972,
+      "segmentCount": 829,
+      "segment": {
+       "status": 206,
+       "contentType": "application/octet-stream",
+       "bytes": 1048576,
+       "fullBytes": 1466355541,
+       "video": true
+      },
+      "estimatedBytes": 1215608743489,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n## Generated with https://github.com/google/shaka-packager version v2.2.1-3541166-release\n#EXT-X-TARGETDURATION:10\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MAP:URI=\"ir9bxfxp.mp4?hdntl=exp=1799376121~acl=/aab5746d-ee81-4fcc-9951-6b8e7e0a052c/*~hmac=a4b4da233fb550d25a3652472fb4955f17f337d0602e5d319a1defb48c19eb27\",BYTERANGE=\"866@0\"\n#EXTINF:8.008,\n#EXT-X-BYTERANGE:907958@10846\nir9bxfx",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin",
+       "Accept"
+      ],
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 943
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798774900489,
+   "ok": true,
+   "durationMs": 1737
+  }
+ ],
+ "version": "1.2.3",
+ "name": "Tubi 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "nc-aka2.tubi.video"
+ ],
+ "hostsReturned": [
+  "nc-aka2.tubi.video"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1785,
+ "logs": []
+}

@@ -1,0 +1,144 @@
+{
+ "moduleId": "anime-sama-v1",
+ "dir": "animesama",
+ "startedAt": 1798768797516,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "count": 16,
+     "top": [
+      {
+       "title": "One Piece",
+       "year": "",
+       "type": "",
+       "href": "https://anime-sama.tv/catalogue/one-piece/"
+      },
+      {
+       "title": "One Piece · Films",
+       "year": "",
+       "type": "",
+       "href": "https://anime-sama.tv/catalogue/one-piece/film/vostfr/"
+      },
+      {
+       "title": "One Piece · Fan Letter",
+       "year": "",
+       "type": "",
+       "href": "https://anime-sama.tv/catalogue/one-piece/oav/vostfr/"
+      },
+      {
+       "title": "One Piece · One Piece Log: Fish-Man Island Saga",
+       "year": "",
+       "type": "",
+       "href": "https://anime-sama.tv/catalogue/one-piece/saison1hs/vostfr/"
+      },
+      {
+       "title": "One Piece · One Piece Heroines",
+       "year": "",
+       "type": "",
+       "href": "https://anime-sama.tv/catalogue/one-piece/saison2hs/vostfr/"
+      }
+     ],
+     "match": {
+      "title": "One Piece",
+      "year": "",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "One Piece"
+    },
+    "episodes": {
+     "count": 1198,
+     "first": "Saga 1 East Blue [Episode 1 à 61] · Épisode 1",
+     "picked": "Saga 1 East Blue [Episode 1 à 61] · Épisode 1"
+    },
+    "playRef": "as:one-piece:saison1/vostfr:1",
+    "kind": "tv",
+    "stream": {
+     "count": 2,
+     "hosts": [
+      "prx-fr-t-2.vmptp.online"
+     ],
+     "entries": [
+      {
+       "url": "https://prx-fr-t-2.vmptp.online/hls2/01/03080/i18njeqxljc8_n/index-v1-a1.m3u8?t=WVl4d8HYuSOSENs3Mx78mHcvNMyaWmldajtV2e8Z5pk=&s=1798768814&e=43200&v=&s",
+       "host": "prx-fr-t-2.vmptp.online",
+       "quality": "1080p",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://prx-fr-t-2.vmptp.online/hls2/01/03080/i18njeqxljc8_l/index-v1-a1.m3u8?t=WVl4d8HYuSOSENs3Mx78mHcvNMyaWmldajtV2e8Z5pk=&s=1798768814&e=43200&v=&s",
+       "host": "prx-fr-t-2.vmptp.online",
+       "quality": "480p",
+       "type": "",
+       "server": ""
+      }
+     ],
+     "responseMs": 2202
+    },
+    "probes": [
+     {
+      "url": "https://prx-fr-t-2.vmptp.online/hls2/01/03080/i18njeqxljc8_n/index-v1-a1.m3u8?t=WVl4d8HYuSOSENs3Mx78mHcvNMyaWmldajtV2e8Z5pk=&s=1798768814&e=43200&v=&srv=s-box-c-13&i=0.4&sp=0&asn=1",
+      "host": "prx-fr-t-2.vmptp.online",
+      "quality": "1080p",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 1500,
+      "segmentCount": 151,
+      "segment": {
+       "status": 206,
+       "contentType": "video/MP2T",
+       "bytes": 1048576,
+       "fullBytes": 6663096,
+       "video": true
+      },
+      "estimatedBytes": 1006127496,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 3452
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798768797576,
+   "ok": true,
+   "durationMs": 19904
+  }
+ ],
+ "version": "1.1.5",
+ "name": "Anime-Sama 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "prx-fr-t-2.vmptp.online"
+ ],
+ "hostsReturned": [
+  "prx-fr-t-2.vmptp.online"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 19964,
+ "logs": [
+  "[media-check] prx-fr-t-2.vmptp.online status=200 type=application/vnd.apple.mpegurl chars=1231",
+  "[media-check] prx-fr-t-2.vmptp.online status=200 type=application/vnd.apple.mpegurl chars=30379",
+  "[media-check] prx-fr-t-2.vmptp.online status=206 type=video/MP2T chars=1021",
+  "[media-check] prx-fr-t-2.vmptp.online status=200 type=application/vnd.apple.mpegurl chars=30379",
+  "[media-check] prx-fr-t-2.vmptp.online status=206 type=video/MP2T chars=1021"
+ ]
+}

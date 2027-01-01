@@ -1,0 +1,108 @@
+{
+ "moduleId": "yastream-v1",
+ "dir": "yastream",
+ "startedAt": 1798768041104,
+ "tests": [
+  {
+   "query": "Park Hanhoo's Manager (2026)",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "Park Hanhoo's Manager (2026)",
+       "year": 0,
+       "type": "series",
+       "href": "https://yastream.tamthai.de/meta/series/kisskh%3A14246.json"
+      }
+     ],
+     "match": {
+      "title": "Park Hanhoo's Manager (2026)",
+      "year": 0,
+      "type": "series"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "series"
+    },
+    "meta": {
+     "title": "Park Hanhoo's Manager (2026)",
+     "year": 2026,
+     "type": "series"
+    },
+    "episodes": {
+     "count": 3,
+     "first": "S1E1 - Park Hanhoo's Manager (2026)",
+     "picked": "S1E1 - Park Hanhoo's Manager (2026)"
+    },
+    "playRef": "https://yastream.tamthai.de/stream/series/kisskh%3A14246%3A1%3A1.json",
+    "kind": "tv",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "hls08.cdnvideo11.shop"
+     ],
+     "entries": [
+      {
+       "url": "https://hls08.cdnvideo11.shop/hls08/14246/Ep1.v143_index.m3u8",
+       "host": "hls08.cdnvideo11.shop",
+       "quality": "Auto",
+       "type": "hls",
+       "server": ""
+      }
+     ],
+     "responseMs": 1533
+    },
+    "probes": [
+     {
+      "url": "https://hls08.cdnvideo11.shop/hls08/14246/Ep1.v143_index.m3u8",
+      "host": "hls08.cdnvideo11.shop",
+      "quality": "Auto",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 1265,
+      "segmentCount": 211,
+      "segment": {
+       "status": 206,
+       "contentType": "text/vnd.trolltech.linguist; charset=utf-8",
+       "bytes": 262144,
+       "video": true
+      },
+      "estimatedBytes": 55312384,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 1636
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798768045305,
+   "ok": true,
+   "durationMs": 3959
+  }
+ ],
+ "version": "1.0.1",
+ "name": "Yastream (Asian Drama)",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "hls08.cdnvideo11.shop"
+ ],
+ "hostsReturned": [
+  "hls08.cdnvideo11.shop"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 8160,
+ "logs": []
+}

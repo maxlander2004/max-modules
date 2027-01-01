@@ -1,0 +1,209 @@
+{
+ "moduleId": "meowtv-v1",
+ "dir": "meowtv",
+ "startedAt": 1798775061430,
+ "tests": [
+  {
+   "query": "A Working Man (2025)",
+   "steps": {
+    "search": {
+     "count": 7,
+     "top": [
+      {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1197306"
+      },
+      {
+       "title": "Conversations With a Working Man (1971)",
+       "year": "1971",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1225098"
+      },
+      {
+       "title": "Elegy for a Working Man (2017)",
+       "year": "2017",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1241230"
+      },
+      {
+       "title": "The death of a working man's newspaper (2006)",
+       "year": "2006",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/179122"
+      },
+      {
+       "title": "Gung Ho (1986)",
+       "year": "1986",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/13698"
+      }
+     ],
+     "match": {
+      "title": "A Working Man (2025)",
+      "year": "2025",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "A Working Man (2025)",
+     "year": "2025",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/1197306",
+    "kind": "movie",
+    "stream": {
+     "count": 2,
+     "hosts": [
+      "cdn2.ngcloud.app",
+      "cdn.ngcloud.app"
+     ],
+     "entries": [
+      {
+       "url": "https://cdn2.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2KIR1T3Y89gHdaTqmUyIq90.qpjR6KWx/bigtits.m3u8",
+       "host": "cdn2.ngcloud.app",
+       "quality": "Dcloud",
+       "type": "hls",
+       "server": "Dcloud",
+       "headers": [
+        "User-Agent",
+        "Origin",
+        "Referer",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Origin": "https://meowtv.ru",
+        "Referer": "https://meowtv.ru/",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://cdn.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2IVUxlUEmnJB7yy87ZfXNTg.KJQIKseL/bigtits.m3u8",
+       "host": "cdn.ngcloud.app",
+       "quality": "TCloud",
+       "type": "hls",
+       "server": "TCloud",
+       "headers": [
+        "User-Agent",
+        "Origin",
+        "Referer",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Origin": "https://meowtv.ru",
+        "Referer": "https://meowtv.ru/",
+        "Accept": "*/*"
+       }
+      }
+     ],
+     "responseMs": 17001
+    },
+    "probes": [
+     {
+      "url": "https://cdn2.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2KIR1T3Y89gHdaTqmUyIq90.qpjR6KWx/bigtits.m3u8",
+      "host": "cdn2.ngcloud.app",
+      "quality": "Dcloud",
+      "server": "Dcloud",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 6973,
+      "segmentCount": 618,
+      "segment": {
+       "status": 206,
+       "contentType": "application/json",
+       "bytes": 1048576,
+       "fullBytes": 4356900,
+       "video": true
+      },
+      "estimatedBytes": 2692564200,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:22\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:20.854,\nhttps://doomsday.mom/EafpiINCGC_QdREzvWp1n2c6rQO9nxAX9u4vyikfxw-JHttbkOMmox_HEk4CIQHl2NGHQ7iq_q8R6dgOLcw-eNFwfsw4vSJlUh8osJqnZi8KD6HL_g4Ya3JVar1gFc28BSgOEUO4Cqyw1obAbWK29yZEXSZsFiJ3Ea7AtBW3JxMHutA7evfsjJSLk7R3rPyw1EKwhd6iy1B7igKqUjogaMHI5IDdZpvfzt0hImmFzxgSDicMcmTD-vR8\n#EXTINF:10.427,",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin",
+       "Accept"
+      ],
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 17793
+     },
+     {
+      "url": "https://cdn.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2IVUxlUEmnJB7yy87ZfXNTg.KJQIKseL/bigtits.m3u8",
+      "host": "cdn.ngcloud.app",
+      "quality": "TCloud",
+      "server": "TCloud",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 6973,
+      "segmentCount": 1690,
+      "segment": {
+       "status": 206,
+       "contentType": "image/webp",
+       "bytes": 72,
+       "fullBytes": 72,
+       "video": false
+      },
+      "estimatedBytes": 121680,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-TARGETDURATION:12\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:4.004000,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/b2a79ae05754ab3903b23011c4930326\n#EXTINF:10.427089,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/c64507dd9b54b403c2204764875082a7\n#EXTINF:2.043700,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin",
+       "Accept"
+      ],
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "segment too small 72",
+       "estimated size 0.1MB < 50MB"
+      ],
+      "requestMs": 19019
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: cdn.ngcloud.app=segment too small 72/estimated size 0.1MB < 50MB)"
+   },
+   "startedAt": 1798775061484,
+   "ok": true,
+   "durationMs": 19161
+  }
+ ],
+ "version": "1.1.5",
+ "name": "MeowTV 720p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "cdn2.ngcloud.app"
+ ],
+ "hostsReturned": [
+  "cdn2.ngcloud.app",
+  "cdn.ngcloud.app"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 19215,
+ "logs": []
+}

@@ -3,9 +3,9 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798812301166,
-  "bundleVersion": 3,
-  "bundleFile": "bundles/Max-Modules-Bundle-3.zip",
+  "publishedAtMs": 1798818876784,
+  "bundleVersion": 11,
+  "bundleFile": "bundles/Max-Modules-Bundle-11.zip",
   "minAppVersion": "9.0.112",
   "defaultModules": {
     "video": "anikoto-v4"
@@ -13,7 +13,7 @@
   "metadataProviders": [],
   "modules": [
     {
-      "file": "modules/AniKoto-5.0.6-beta.6.zip",
+      "file": "modules/AniKoto-5.0.6-beta.10.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Anikoto 1080p",
@@ -22,15 +22,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 5.0.6-beta.10.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 5.0.6-beta.9.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 5.0.6-beta.8.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 5.0.6-beta.7.",
         "Live stream audit fixes; version 5.0.6-beta.6.",
         "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
-      "notes": "No known issues reported."
+      "lastChecked": 1798818876784,
+      "notes": "Primary stream host rate-limits cloud IPs; fallback host not yet automatic."
     },
     {
-      "file": "modules/Anime-Sama-1.1.6.zip",
+      "file": "modules/Anime-Sama-1.1.10.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Anime-Sama 1080p",
@@ -39,15 +43,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.1.10.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.1.9.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.1.8.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.1.7.",
         "Live stream audit fixes; version 1.1.6.",
         "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/AnimeAV1-1.3.0-beta.11.zip",
+      "file": "modules/AnimeAV1-1.3.0-beta.15.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeAV1 720p",
@@ -60,15 +68,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.3.0-beta.15.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.3.0-beta.14.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.3.0-beta.13.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.3.0-beta.12.",
         "Live stream audit fixes; version 1.3.0-beta.11.",
         "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/AnimeHeaven-4.1.1-beta.3.zip",
+      "file": "modules/AnimeHeaven-4.1.1-beta.7.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeHeaven 720p",
@@ -76,15 +88,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 4.1.1-beta.7.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 4.1.1-beta.6.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 4.1.1-beta.5.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 4.1.1-beta.4.",
         "Live stream audit fixes; version 4.1.1-beta.3.",
         "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/AnimeWorld-1.0.0-beta.4.zip",
+      "file": "modules/AnimeWorld-1.0.0-beta.8.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "AnimeWorld 480p",
@@ -97,11 +113,15 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.0.0-beta.8.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.0-beta.7.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.0-beta.6.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.0.0-beta.5.",
         "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
@@ -117,11 +137,11 @@
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/DocumentaryArea-1.0.0-beta.4.zip",
+      "file": "modules/DocumentaryArea-1.0.0-beta.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DocumentaryArea 720p",
@@ -133,15 +153,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.0.0-beta.8.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.0-beta.7.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.0-beta.6.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.0.0-beta.5.",
         "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/DramaCool-1.0.5-beta.4.zip",
+      "file": "modules/DramaCool-1.0.5-beta.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DramaCool 1080p",
@@ -153,15 +177,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.0.5-beta.8.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.5-beta.7.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.5-beta.6.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.0.5-beta.5.",
         "Search now strips an episode suffix and year, so \"Family Register (2026) Episode 113\" finds the show; version 1.0.5-beta.4.",
         "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/DramaFun-4.0.4.zip",
+      "file": "modules/DramaFun-4.0.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "DramaFun 480p",
@@ -169,15 +197,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 4.0.8.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 4.0.7.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 4.0.6.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 4.0.5.",
         "Catalogue search now sends a full browser User-Agent so the site search endpoint answers; version 4.0.4.",
         "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/MeowTV-1.1.6.zip",
+      "file": "modules/MeowTV-1.1.10.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "MeowTV 720p",
@@ -186,15 +218,37 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.1.10.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.1.9.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.1.8.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.1.7.",
         "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "Some TMDB titles have no stream on MeowTV."
     },
     {
-      "file": "modules/MovieDB-0.1.0-beta.31.zip",
+      "file": "modules/MegaKino-1.1.6-beta.10.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "MegaKino Deutsch 720p",
+        "language": "German"
+      },
+      "compatibility": {},
+      "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.1.6-beta.10.",
+        "Tune exact-size probe timeouts; version 1.1.6-beta.9.",
+        "Refresh exact sizes and quality labels; version 1.1.6-beta.8.",
+        "New live-domain fix: uses megakino34.com with the yg_token session first, labels the VOE master by its real 720p height, and adds exact host-reported sizes; version 1.1.6-beta.7."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/MovieDB-0.1.0-beta.35.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "MovieDB 2160p",
@@ -206,15 +260,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 0.1.0-beta.35.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 0.1.0-beta.34.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 0.1.0-beta.33.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 0.1.0-beta.32.",
         "Live stream audit fixes; version 0.1.0-beta.31.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback."
     },
     {
-      "file": "modules/Moviezz-1.2.5.zip",
+      "file": "modules/Moviezz-1.2.9.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Moviezz 2160p",
@@ -223,15 +281,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.2.9.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.8.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.2.7.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.2.6.",
         "Live stream audit fixes; version 1.2.5.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
-      "notes": "No known issues reported."
+      "lastChecked": 1798818876784,
+      "notes": "Offline in this cloud audit: the Stremio addon returns empty streams."
     },
     {
-      "file": "modules/Movy-0.1.0-beta.13.zip",
+      "file": "modules/Movy-0.1.0-beta.17.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movy 1080p",
@@ -240,16 +302,20 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 0.1.0-beta.17.",
+        "Tune exact-size probe timeouts; version 0.1.0-beta.16.",
+        "Raise exact-size probe to 40 workers and 24 seconds; version 0.1.0-beta.15.",
+        "Raise the exact-size probe to 40 workers and 24 seconds so every quality gets its host-reported size on first open; version 0.1.0-beta.14.",
         "Show true exact byte sizes for each quality: sum the host's Content-Range/Content-Length for every HLS segment and init map, with a 6-hour cache; version 0.1.0-beta.13.",
         "Live stream audit fixes; version 0.1.0-beta.12.",
         "Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/PlavioHD-1.2.4.zip",
+      "file": "modules/PlavioHD-1.2.8.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "PlavioHD 2160p",
@@ -258,11 +324,15 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.2.8.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.7.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.2.6.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.2.5.",
         "Live stream audit fixes; version 1.2.4.",
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
     },
     {
@@ -278,7 +348,7 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
@@ -294,11 +364,11 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/RareAnimes-1.0.0.zip",
+      "file": "modules/RareAnimes-1.0.4.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "RareAnimes 480p-1080p",
@@ -307,14 +377,18 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.0.4.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.3.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.2.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.0.1.",
         "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/Shahiid-2.1.3-beta.7.zip",
+      "file": "modules/Shahiid-2.1.3-beta.11.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "Shahiid Anime 480p",
@@ -322,15 +396,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 2.1.3-beta.11.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 2.1.3-beta.10.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 2.1.3-beta.9.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 2.1.3-beta.8.",
         "Live stream audit fixes; version 2.1.3-beta.7.",
         "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
-      "notes": "Some home cards are landing pages with no episodes; series pages play."
+      "lastChecked": 1798818876784,
+      "notes": "Offline in this cloud audit: every server fails validation for the tested series."
     },
     {
-      "file": "modules/ToonTales-4.0.0-beta.3.zip",
+      "file": "modules/ToonTales-4.0.0-beta.7.zip",
       "presentation": {
         "category": "Anime",
         "purpose": "ToonTales 480p",
@@ -338,15 +416,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 4.0.0-beta.7.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 4.0.0-beta.6.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 4.0.0-beta.5.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 4.0.0-beta.4.",
         "Live stream audit fixes; short items keep their range/size checks; version 4.0.0-beta.3.",
         "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/Tubi-1.2.3.zip",
+      "file": "modules/Tubi-1.2.7.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Tubi 1080p",
@@ -355,11 +437,15 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.2.7.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.2.6.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.2.5.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.2.4.",
         "Live stream audit fixes; version 1.2.3.",
         "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "Some Tubi titles list no video for the current region."
     },
     {
@@ -375,11 +461,11 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/X-Stream-1.3.5-beta.11.zip",
+      "file": "modules/X-Stream-1.3.5-beta.15.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "X-Stream 1080p",
@@ -387,15 +473,19 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.3.5-beta.15.",
+        "Tune exact-size probe timeouts; version 1.3.5-beta.14.",
+        "Raise exact-size probe to 40 workers and 24 seconds; version 1.3.5-beta.13.",
+        "Show true exact byte sizes for each quality: sum the host's Content-Range/Content-Length for every HLS segment and init map, with a 6-hour cache; version 1.3.5-beta.12.",
         "Live stream audit fixes; version 1.3.5-beta.11.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10."
       ],
       "status": "healthy",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "No known issues reported."
     },
     {
-      "file": "modules/YASTREAM-1.0.2.zip",
+      "file": "modules/YASTREAM-1.0.6.zip",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Yastream 480p",
@@ -407,12 +497,219 @@
       },
       "compatibility": {},
       "changelog": [
+        "Tune exact-size probe to 20s/8s/5s; version 1.0.6.",
+        "Tune exact-size probe timeouts and filter tiny placeholders; version 1.0.5.",
+        "Refresh exact sizes: fallback headers and Auto quality labels; version 1.0.4.",
+        "Add built-in exact byte sizes for each quality from the host's Content-Range/Content-Length, with a 6-hour cache; version 1.0.3.",
         "Live stream audit fixes; version 1.0.2.",
         "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
       ],
       "status": "degraded",
-      "lastChecked": 1798812301166,
+      "lastChecked": 1798818876784,
       "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
+    },
+    {
+      "file": "modules/NetflixMirror-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Netflix Mirror 480p-1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit."
+    },
+    {
+      "file": "modules/PrimeMirror-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Prime Video Mirror 480p-1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit."
+    },
+    {
+      "file": "modules/DisneyMirror-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Disney+ Mirror 480p-1080p",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit."
+    },
+    {
+      "file": "modules/Alpha-Movies-0.2.0-beta.6.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Alpha Movies 2160p",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub"
+        ]
+      },
+      "compatibility": {},
+      "changelog": [
+        "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
+      ],
+      "status": "degraded",
+      "lastChecked": 1798818876784,
+      "notes": "Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message."
+    },
+    {
+      "file": "modules/Castle-TV-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Castle TV 480p-720p",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/FibWatch-1.0.1.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "FibWatch",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/Goojara-1.0.1.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Goojara",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/Internet-Archive-1.0.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Internet Archive",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/JustAnime-1.0.3.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "JustAnime 1080p",
+        "recommended": true,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "compatibility": {},
+      "changelog": [
+        "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/Plex-Free-1.1.0.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Plex Free",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "New module."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
+    },
+    {
+      "file": "modules/Raptor-1.2.4.zip",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Raptor 2160p",
+        "recommended": false,
+        "language": "English"
+      },
+      "compatibility": {},
+      "changelog": [
+        "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4."
+      ],
+      "status": "degraded",
+      "lastChecked": 1798818876784,
+      "notes": "Some titles are blocked by the stream host from cloud IPs; returns a clear busy message."
+    },
+    {
+      "file": "modules/Synthetiq-Anime-1.0.5-beta.12.zip",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Synthetiq Anime",
+        "recommended": false,
+        "language": "English",
+        "languages": [
+          "sub",
+          "dub"
+        ]
+      },
+      "compatibility": {},
+      "changelog": [
+        "Rebased on upstream 1.0.5-beta.12."
+      ],
+      "status": "healthy",
+      "lastChecked": 1798818876784,
+      "notes": "No known issues reported."
     }
   ]
 }

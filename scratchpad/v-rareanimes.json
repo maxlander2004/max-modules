@@ -1,0 +1,116 @@
+Fetched provider URL configuration
+rareAnimes fetchPosts url: https://www.rareanimes.click/?s=Avatar
+[RareAnimes] getStream start: https://animetoonhindi.com/zipper/?url=gWmXtGPm4k5hEB0Ppc6ksB%2FXcZO4MB8tWCoYJeldEe9P8mRL8xr0ntuYtr0mSf%2BqvLcMOvtrKUipN%2BaJ%2F5nlO9eInxmq2Q%3D%3D
+[RareAnimes] Hop 1: fetching…
+[RareAnimes]   URL: https://animetoonhindi.com/zipper/?url=gWmXtGPm4k5hEB0Ppc6ksB%2FXcZO4MB8tWCoYJeldEe9P8mRL8xr0ntuYtr0mSf%2BqvLcMOvtrKUipN%2BaJ%2F5nlO9eInxmq2Q%3D%3D
+[RareAnimes] Hop 1 → next: https://animetoonhindi.com/zipper/?url=HKFSoMm5Ug6te%2FVHN7%2FvRSzsUtxS50Al0LZZytVUiE0PQh4ETnkR5xt1yCYTkklBdRfG9rg9EFeBpzs95ZN%2BdFoEr423JA%3D%3D&ad_step=2
+[RareAnimes] Hop 1: still a zipper URL, waiting 1s before next hop…
+[RareAnimes] Hop 2: fetching…
+[RareAnimes]   URL: https://animetoonhindi.com/zipper/?url=HKFSoMm5Ug6te%2FVHN7%2FvRSzsUtxS50Al0LZZytVUiE0PQh4ETnkR5xt1yCYTkklBdRfG9rg9EFeBpzs95ZN%2BdFoEr423JA%3D%3D&ad_step=2
+[RareAnimes] Hop 2 → next: https://hubcloud.mov/drive/g1f1mkzzccwuvc3
+[RareAnimes] Hop 2 → FINAL HubCloud URL reached: https://hubcloud.mov/drive/g1f1mkzzccwuvc3
+[RareAnimes] Final link for hubcloudExtractor: https://hubcloud.mov/drive/g1f1mkzzccwuvc3
+hubcloudExtractor https://hubcloud.mov/drive/g1f1mkzzccwuvc3
+vcloudLink https://gamerxyt.com/hubcloud.php?host=hubcloud&id=g1f1mkzzccwuvc3&token=UWQrcnowL201c29tTHNmNXNRZWV0aHg3bEJGNm9YZUsvQ0pnUldjMUVzdz0=
+Pixeldrain link found: https://pixeldrain.dev/u/negn6f
+Special case for token negn6f https://pixeldrain.dev/u/tH4esz5J
+hubcloudExtractor: skipping TBOX archive page: https://hubcloud.mov/drive/zd/gAeG8rZmYop5EESDyLB-4KtO4jlMxWvhE40T5Cx7MvFQZb9Uqh37jdOoaEvDT0qawypTaApIakIGJHcnIH2jLGLeXwYKR3lF9LgjJ6MeFH3tIWRgNJUpOgt2UzY385rjAjQiVhyvxXqlp5d16fURarVL
+streamLinks [
+  {
+    server: 'CF Storage',
+    link: 'https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/16b90926103d76b0a6618205ed752f39?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7bb11601221312a1cb0c88b9d11%2F20261231%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261231T002937Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22%20Avatar%20Aang%20The%20Last%20Airbender%20%282026%29%20%5BRareToonsIndia%5D.mkv%22&X-Amz-Signature=35e06d1cba0e235597672066b318a73991a6fe9420757eed554180a90465284c',
+    type: 'mkv'
+  },
+  {
+    server: 'Pixeldrain',
+    link: 'https://pixeldrain.dev/api/file/tH4esz5J?download',
+    type: 'mkv'
+  }
+]
+[RareAnimes] ✅ hubcloudExtractor returned 2 stream(s).
+{
+ "provider": "rareanimes",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 2298,
+   "count": 18,
+   "first": [
+    {
+     "title": "Avatar Aang: The Last Airbender (2026) Movie Hindi Dubbed Download 480p, 720p, 1080p & 2160p 4k",
+     "link": "https://www.rareanimes.click/avatar-aang-the-last-airbender-2026-movie-hindi-dubbed-download-480p-720p-1080p-2160p-4k/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2026/04/Avatar-Aang-The-Last-Airbender-2026-Movie-English-Dubbed-Download-HD-300x200.webp",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "HINDI DUB"
+    },
+    {
+     "title": "Avatar The Legend of Korra Season 4 Hindi Episodes Download HD",
+     "link": "https://www.rareanimes.click/avatar-the-legend-of-korra-season-4-hindi-episodes-download-hd/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2023/02/Avatar-The-Legend-of-Korra-Season-4-Hindi-Episodes-Download-HD-300x200.jpg",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "HINDI DUB",
+     "cornerTag": "S4"
+    },
+    {
+     "title": "Avatar The Legend of Korra Season 3 Hindi Episodes Download HD",
+     "link": "https://www.rareanimes.click/avatar-the-legend-of-korra-season-3-hindi-episodes-download-hd/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2023/02/Avatar-The-Legend-of-Korra-Season-3-Hindi-Episodes-Download-HD-300x200.jpg",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "HINDI DUB",
+     "cornerTag": "S3"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar Aang: The Last Airbender (2026) Movie Hindi Dubbed Download 480p, 720p, 1080p & 2160p 4k",
+   "type": "movie",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Movie",
+     "quality": "auto",
+     "directLinks": [
+      {
+       "title": "HubCloud",
+       "link": "https://animetoonhindi.com/zipper/?url=gWmXtGPm4k5hEB0Ppc6ksB%2FXcZO4MB8tWCoYJeldEe9P8mRL8xr0ntuYtr0mSf%2BqvLcMOvtrKUipN%2BaJ%2F5nlO9eInxmq2Q%3D%3D"
+      },
+      {
+       "title": "Watch Multi Quality",
+       "link": "https://animetoonhindi.com/zipper/?url=AhbvVluOHSOkLJbKnhsKsvdqfKlr4pUUzS2HPy2aJSZp%2FQMqJhpWCbIMUQLQrlSiFqXt5BwUMFi6a3M6FIEwxOZq5FbrGVyRg49M7Pu6f8PF55w%3D"
+      },
+      {
+       "title": "Watch Now",
+       "link": "https://animetoonhindi.com/zipper/?url=59O03tBoUkvuEV6V6s%2BnwodC%2Bc%2FtZSvlK1gczMXms%2FgnpvRN9tIQqgSQK0R4lMDDPBKcJU6TagFQ4lD%2FK8ddhOiljZrYnOk5MO12"
+      },
+      {
+       "title": "DL Beta",
+       "link": "https://animetoonhindi.com/zipper/?url=zkR%2FD8gjMGdn25YNFH5gGbFHmG1zZlZgmvaI2B5oglVecevYiZ7eoNgKZ11A7%2B4UQdhGh4hWpkbAAqxIeA%3D%3D"
+      },
+      {
+       "title": "Mega",
+       "link": "https://animetoonhindi.com/zipper/?url=ztL6ecMXNlq5iKxaCawI%2BsWZ86wE84jx1QawfbyPXQ7ghxiH4A8JYMj7ehX1rEjwXp5RxueI1So7uDlZEJ42wcObm0oaHr%2F8q8VQpqHyZUBbvnEnlsy0gCM3FbH78yeI9PtS0c8%3D"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 2,
+   "list": [
+    {
+     "server": "CF Storage",
+     "type": "mkv",
+     "link": "https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/16b90926103d76b0a6618205ed752f39?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7b"
+    },
+    {
+     "server": "Pixeldrain",
+     "type": "mkv",
+     "link": "https://pixeldrain.dev/api/file/tH4esz5J?download"
+    }
+   ]
+  }
+ }
+}

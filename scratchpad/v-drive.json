@@ -1,0 +1,122 @@
+Fetched provider URL configuration
+Fetching drive search URL: https://new8.moviesdrive.cyou/search.php?q=Continuum&page=1
+drive meta [
+  {
+    title: 'Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 480p [369.49 MB]',
+    quality: '480p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 720p x264 [1.04 GB]',
+    quality: '720p',
+    directLinks: [ [Object] ]
+  },
+  {
+    title: 'Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 1080p x264 [2.16 GB]',
+    quality: '1080p',
+    directLinks: [ [Object] ]
+  }
+] movie
+Hubcloud stream extraction on: https://hubcloud.mov/drive/auypoisiaamrwfi
+hubcloudExtractor https://hubcloud.mov/drive/auypoisiaamrwfi
+vcloudLink https://gamerxyt.com/hubcloud.php?host=hubcloud&id=auypoisiaamrwfi&token=bEFpYU1mVUdGQ2I3dnIzajhKYTJ0SWVDZGVQendvVUFvMzdqMiswaFJ5VT0=
+Pixeldrain link found: https://pixeldrain.dev/u/negn6f
+Special case for token negn6f https://pixeldrain.dev/u/hns36Aqa
+hubcloudExtractor: skipping TBOX archive page: https://hubcloud.mov/drive/zd/o0YkAeKeuCToJukhIFaO3ja_HJ-yMVoLMaysdWOYLh5mtZoL1mBEHTzVkaSi
+streamLinks [
+  {
+    server: 'CF Storage',
+    link: 'https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/b4a2162b5b4f2efff4fc64b899c1e38f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7bb11601221312a1cb0c88b9d11%2F20261231%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261231T002755Z&X-Amz-Expires=28800&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22Mrigaya.1.5.The.Hunt.Continues.2026.480p.WeB-DL.Bengali.AAC2.0.ESub-MoviesDrives.mov.mkv%22&X-Amz-Signature=f315bf39ae8758a54742363ac8da4b53c95e949a9e8bd0975989f327ef133e54',
+    type: 'mkv'
+  },
+  {
+    server: 'Gofile',
+    link: 'https://store9.gofile.io/download/web/57d162a0-ff5a-4c57-9091-6e4992aa19b1/Mrigaya.1.5.The.Hunt.Continues.2026.480p.WeB-DL.Bengali.AAC2.0.ESub-MoviesDrives.mov.mkv',
+    type: 'mkv',
+    headers: {
+      Referer: 'https://gofile.io/',
+      Cookie: 'accountToken=qtLsAVyY6y9wdxsvUfgpTrQVJN8dTfVs'
+    }
+  },
+  {
+    server: 'Pixeldrain',
+    link: 'https://pixeldrain.dev/api/file/hns36Aqa?download',
+    type: 'mkv'
+  }
+]
+{
+ "provider": "drive",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 589,
+   "count": 6,
+   "first": [
+    {
+     "title": "Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 480p | 720p | 1080p [x264/ESubs] | Full Movie",
+     "link": "/mrigaya-1-5-the-hunt-continues-2026-web-dl-bengali-480p-720p-1080p-x264-esubs-full-movie/",
+     "image": "https://image.tmdb.org/t/p/w400/xGATAJvy0pWeJ1Y05s92ljL8Q.jpg"
+    },
+    {
+     "title": "Anchorman 2: The Legend Continues (2013) Blu-Ray [Hindi DD5.1 + English DD5.1] 480p | 720p | 1080p [x264/ESubs] | Full Movie",
+     "link": "/anchorman-2-the-legend-continues-2013-blu-ray-hindi-dd5-1-english-dd5-1-480p-720p-1080p-x264-esubs-full-movie/",
+     "image": "https://image.tmdb.org/t/p/w400/BAdmxMdCqzjs6hx3KuEtnoWP8d.jpg"
+    },
+    {
+     "title": "Betty la Fea: The Story Continues (Season 2) 2025 [S02 Ep02 Added] Dual Audio [Hindi (DD5.1) - English] AMZN Prime Video 480p | 720p | 1080p - WEB-DL",
+     "link": "/betty-la-fea-the-story-continues-season-2-2025/",
+     "image": "https://m.media-amazon.com/images/M/MV5BNTliZTQ3YTMtNGUzNS00ZWVjLTllZGEtZTc2NWQ1NTBmY2RkXkEyXkFqcGc@._V1_.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Mrigaya 1.5: The Hunt Continues",
+   "type": "movie",
+   "imdbId": "tt39973370",
+   "linkList": [
+    {
+     "title": "Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 480p [369.49 MB]",
+     "quality": "480p",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://mdrive.lol/archive/25977/",
+       "type": "movie"
+      }
+     ]
+    },
+    {
+     "title": "Mrigaya 1.5: The Hunt Continues (2026) WEB-DL [Bengali] 720p x264 [1.04 GB]",
+     "quality": "720p",
+     "directLinks": [
+      {
+       "title": "Movie",
+       "link": "https://mdrive.lol/archive/25978",
+       "type": "movie"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 3,
+   "list": [
+    {
+     "server": "CF Storage",
+     "type": "mkv",
+     "link": "https://627377acb8894c8504c5f1d9a0b6008b.r2.cloudflarestorage.com/hub/b4a2162b5b4f2efff4fc64b899c1e38f?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=006df7b"
+    },
+    {
+     "server": "Gofile",
+     "type": "mkv",
+     "link": "https://store9.gofile.io/download/web/57d162a0-ff5a-4c57-9091-6e4992aa19b1/Mrigaya.1.5.The.Hunt.Continues.2026.480p.WeB-DL.Bengali.AAC2.0.ESub-MoviesDrives.mov."
+    },
+    {
+     "server": "Pixeldrain",
+     "type": "mkv",
+     "link": "https://pixeldrain.dev/api/file/hns36Aqa?download"
+    }
+   ]
+  }
+ }
+}

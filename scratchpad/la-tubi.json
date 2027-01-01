@@ -1,0 +1,183 @@
+{
+ "moduleId": "tubi-v1",
+ "dir": "tubi",
+ "startedAt": 1798768037933,
+ "tests": [
+  {
+   "query": "Coraline (2009)",
+   "steps": {
+    "search": {
+     "count": 40,
+     "top": [
+      {
+       "title": "Coraline (2009)",
+       "year": "2009",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/667315"
+      },
+      {
+       "title": "Coco Before Chanel (2009)",
+       "year": "2009",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100007593"
+      },
+      {
+       "title": "Jennifer's Body (2009)",
+       "year": "2009",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/610894"
+      },
+      {
+       "title": "Monster House (2006)",
+       "year": "2006",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/628899"
+      },
+      {
+       "title": "Matilda (1996)",
+       "year": "1996",
+       "type": "movie",
+       "href": "https://tubitv.com/movies/100043390"
+      }
+     ],
+     "match": {
+      "title": "Coraline (2009)",
+      "year": "2009",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Coraline (2009)",
+     "year": "2009",
+     "type": "movie"
+    },
+    "playRef": "https://tubitv.com/movies/667315",
+    "kind": "movie",
+    "stream": {
+     "count": 9,
+     "hosts": [
+      "nc-cf.tubi.video"
+     ],
+     "entries": [
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/s3lpmce3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "694p · 2302 kbps · H.264",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/5o1drzao.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "694p · 1426 kbps · HEVC",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/1pdizgeg.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "554p · 1764 kbps · H.264",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/kki8wql3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "554p · 1183 kbps · HEVC",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/totnuegg.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "462p · 1275 kbps · H.264",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/xe2khmh0.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "462p · 965 kbps · HEVC",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/u87lb0vp.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "346p · 739 kbps · H.264",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/pfuv0mmj.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "346p · 556 kbps · HEVC",
+       "type": "hls",
+       "server": ""
+      },
+      {
+       "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/xnajgpvb.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+       "host": "nc-cf.tubi.video",
+       "quality": "230p · 396 kbps · H.264",
+       "type": "hls",
+       "server": ""
+      }
+     ],
+     "responseMs": 95
+    },
+    "probes": [
+     {
+      "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/s3lpmce3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1jZi50dWJpLnZpZGVvIiwiZXhwI",
+      "host": "nc-cf.tubi.video",
+      "quality": "694p · 2302 kbps · H.264",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/x-mpegURL",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 6029,
+      "segmentCount": 1849,
+      "segment": {
+       "status": 206,
+       "contentType": "application/octet-stream",
+       "bytes": 262144,
+       "video": true
+      },
+      "estimatedBytes": 484704256,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 142
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798768039342,
+   "ok": true,
+   "durationMs": 743
+  }
+ ],
+ "version": "1.2.2",
+ "name": "Tubi 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "nc-cf.tubi.video"
+ ],
+ "hostsReturned": [
+  "nc-cf.tubi.video"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 2152,
+ "logs": []
+}

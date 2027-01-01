@@ -1,0 +1,108 @@
+Fetched provider URL configuration
+rareAnimes fetchPosts url: https://www.rareanimes.click/?s=One%20Piece
+[RareAnimes] getStream start: https://animetoonhindi.com/zipper/?url=AQhHiJZnloKFh5pU4GzFAI27HsFzQgepdtXAUfEbWU%2FJ3N%2BvlAbz5YNZQxSWyyWhVkYTMbQu3PdldHs08gXqhJLXeWBpJQ%3D%3D
+[RareAnimes] Hop 1: fetching…
+[RareAnimes]   URL: https://animetoonhindi.com/zipper/?url=AQhHiJZnloKFh5pU4GzFAI27HsFzQgepdtXAUfEbWU%2FJ3N%2BvlAbz5YNZQxSWyyWhVkYTMbQu3PdldHs08gXqhJLXeWBpJQ%3D%3D
+[RareAnimes] Hop 1 → next: https://animetoonhindi.com/zipper/?url=lfYHpPaAJVfn0EB%2BmOf4x15k0LdxfkHhS92seUdlIYTapC%2Bv9djoodHMsUjR%2BH%2FPbAV5OYXqHdT2DKgYNAfPe1N3A6Qb8g%3D%3D&ad_step=2
+[RareAnimes] Hop 1: still a zipper URL, waiting 1s before next hop…
+[RareAnimes] Hop 2: fetching…
+[RareAnimes]   URL: https://animetoonhindi.com/zipper/?url=lfYHpPaAJVfn0EB%2BmOf4x15k0LdxfkHhS92seUdlIYTapC%2Bv9djoodHMsUjR%2BH%2FPbAV5OYXqHdT2DKgYNAfPe1N3A6Qb8g%3D%3D&ad_step=2
+[RareAnimes] Hop 2 → next: https://hubcloud.mov/drive/i1kmo07112w2177
+[RareAnimes] Hop 2 → FINAL HubCloud URL reached: https://hubcloud.mov/drive/i1kmo07112w2177
+[RareAnimes] Final link for hubcloudExtractor: https://hubcloud.mov/drive/i1kmo07112w2177
+hubcloudExtractor https://hubcloud.mov/drive/i1kmo07112w2177
+vcloudLink https://gamerxyt.com/hubcloud.php?host=hubcloud&id=i1kmo07112w2177&token=VmtvYTVrdklLRnlqVGFKdmkyaDE0b3lxeEtwRjlablFDckFwWGhNWDErVT0=
+streamLinks [
+  {
+    server: 'CF Worker',
+    link: 'https://misty-rice-9825.papot35183.workers.dev/448aadb6b12d5c47bd6b75ba278caaf50aca658316ec9781f93a0b22e3979f4c3bcb293bdfd954344318c0eefc10d00d::0739d66249495fa2b0d23f787e76c135/1398024939/[Tamil] - Lego One Piece S01E01 [RareToonsIndia].mkv',
+    type: 'mkv'
+  }
+]
+[RareAnimes] ✅ hubcloudExtractor returned 1 stream(s).
+{
+ "provider": "rareanimes",
+ "query": "One Piece",
+ "steps": {
+  "search": {
+   "ms": 2146,
+   "count": 36,
+   "first": [
+    {
+     "title": "Lego One Piece (TV Mini Series) Hindi – Tamil – Telugu Dubbed Episodes Download HD",
+     "link": "https://www.rareanimes.click/lego-one-piece-tv-mini-series-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2026/09/Lego-One-Piece-TV-Mini-Series-Hindi-Tamil-Telugu-Dubbed-Episodes-Download-HD-300x200.webp",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "HINDI DUB"
+    },
+    {
+     "title": "One Piece Season 22 – Episodes Hindi Dubbed Download HD",
+     "link": "https://www.rareanimes.click/one-piece-season-22-episodes-hindi-dubbed-download-hd/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2026/03/One-Piece-Season-22-Episodes-Hindi-Dubbed-Download-HD-300x200.png",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "HINDI DUB",
+     "cornerTag": "S22"
+    },
+    {
+     "title": "One Piece Film Red Movie (2022) English Dubbed Download HD",
+     "link": "https://www.rareanimes.click/one-piece-film-red-movie-2022-english-dubbed-download-hd/",
+     "image": "https://www.rareanimes.click/wp-content/uploads/2026/05/One-Piece-Film-Red-Movie-2022-English-Dubbed-Download-HD-300x200.webp",
+     "aspectRatio": 1.7777777777777777,
+     "borderRadius": 8,
+     "tag": "ANIME"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Lego One Piece (TV Mini Series) Hindi – Tamil – Telugu Dubbed Episodes Download HD",
+   "type": "series",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Tamil",
+     "quality": "auto",
+     "directLinks": [
+      {
+       "title": "Episode 1",
+       "link": "https://animetoonhindi.com/zipper/?url=AQhHiJZnloKFh5pU4GzFAI27HsFzQgepdtXAUfEbWU%2FJ3N%2BvlAbz5YNZQxSWyyWhVkYTMbQu3PdldHs08gXqhJLXeWBpJQ%3D%3D",
+       "episodeNumber": 1
+      },
+      {
+       "title": "Episode 1",
+       "link": "https://animetoonhindi.com/zipper/?url=4uIeWOo0B1RHcCFRQyT1FAErKPPuEb2PJsQXBoZWAl4QT2az2VdclHwuxQQLwtAcWQvF%2FrCEHF6xUUw0XXX1SjIVH0Jk%2Fg%3D%3D",
+       "episodeNumber": 1
+      }
+     ]
+    },
+    {
+     "title": "Telugu",
+     "quality": "auto",
+     "directLinks": [
+      {
+       "title": "Episode 1",
+       "link": "https://animetoonhindi.com/zipper/?url=CQ%2BxfGQGiKgKo6Uhtp8tR68fImgBTMjY1KjMDXKeLNPS5vocqiFehWZ2dtqI%2BYzHkkz%2FocXyyG5sp5U%2Fz6pblLf5yDE3JA%3D%3D",
+       "episodeNumber": 1
+      },
+      {
+       "title": "Episode 1",
+       "link": "https://animetoonhindi.com/zipper/?url=bmW7BHhd%2BgUTywMvemn7lJSRWiCWAxPRRvssxvw31El6klN32pPkQ9paio3VfHp%2F5mBFxsSP4qzGv5IARd2uvpMZr5gsgw%3D%3D",
+       "episodeNumber": 1
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 1,
+   "list": [
+    {
+     "server": "CF Worker",
+     "type": "mkv",
+     "link": "https://misty-rice-9825.papot35183.workers.dev/448aadb6b12d5c47bd6b75ba278caaf50aca658316ec9781f93a0b22e3979f4c3bcb293bdfd954344318c0eefc10d00d::0739d66249495fa"
+    }
+   ]
+  }
+ }
+}

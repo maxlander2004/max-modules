@@ -1,0 +1,30 @@
+{
+ "moduleId": "toontales-v1",
+ "dir": "toontales",
+ "startedAt": 1798768848703,
+ "tests": [
+  {
+   "query": "Peppa Pig",
+   "steps": {
+    "search": {
+     "count": 0,
+     "top": []
+    }
+   },
+   "startedAt": 1798768848748,
+   "ok": false,
+   "reason": "no search result",
+   "durationMs": 1505
+  }
+ ],
+ "version": "4.0.0-beta.2",
+ "name": "ToonTales 480p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1550,
+ "logs": []
+}

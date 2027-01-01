@@ -1,0 +1,186 @@
+
+=== alpha-movies (alphamovies) ===
+source=site rows=3 hosts=wikimedia.org,www.wikidata.org,en.wikipedia.org,api.tvmaze.com
+  ROW "Featured" (8): Scene (2026) | The Odyssey (2026 film) (2026) | xXx (2002) | Ebenezer (2026) | Wildwood (2026)
+  ROW "Movies" (12): Wicker (2026) | Resident Evil (2026) | Hexed (2026) | Steps (2026) | Street Fighter (2026)
+  ROW "TV Series" (12): The Body (2026) | From (2022) | Nocturne (2026) | The Gilded Age (2022) | War (2026)
+
+=== anikoto-v4 (anikoto) ===
+source=site rows=4 hosts=anikototv.bz
+  ROW "Spotlight" (6): Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre | Aoki Denshou: Welsh & Shedar | Dragon Ball Super: Beerus | The Fledgling Demon Lord's Starter Shop | GuAn
+  ROW "Trending Now" (10): Ingoku Danchi Deviant's Apartment Complex | Urban Miracle Doctor | Little Shark's Day Out Season 2 | Warriors Brisk in Snow | Three-Body Animated Anthology: Parallel Realms
+  ROW "Latest Anime" (10): Tsubasa RESERVoir CHRoNiCLE The Movie: The Princess in the Birdcage Kingdom | Tottoko Hamtarou Movie 2: Ham-Ham Hamuuja! Maboroshi no Princess | Top wo Nerae! & Top wo Nerae 2! Gattai Movie!! | Top Striker | The Corgi and the Samurai
+  ROW "All Anime" (17): Tetsuryou! Meet with Tetsudou Musume | Urusei Yatsura (2022) 2nd Season | I'm Dating a Dark Summoner | Nia Liston: The Merciless Maiden | Beyond Time's Gaze 2nd Season
+
+=== anime-sama-v1 (animesama) ===
+source=site rows=3 hosts=anime-sama.tv
+  ROW "Tendances Anime (VOSTFR & VF)" (8): The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Livi | Sudachi No Maoujou | Ao Ashi | Kanata Kara | Dragon Ball Super
+  ROW "Animes Populaires en Français" (22): Nia Liston The Merciless Maiden | Gensou Suikoden | Disney Twisted Wonderland | Tantei Wa Mou Shindeiru | Magic Knight Rayearth
+  ROW "Grands Classiques Anime-Sama" (19): Attack on Titan | Demon Slayer | Death Note | One Piece | Solo Leveling
+
+=== animeav1-v1 (animeav1) ===
+source=site rows=4 hosts=animeav1.com
+  ROW "Tendencias Anime (Español)" (8): Battle Spirits [Re]: Zekkai no Kuu | Shiotaiou no Satou-san ga Ore ni dake Amai | Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musour | Chii Fuyo | Choujun! Choujou-senpai
+  ROW "Top 10 Populares" (10): Shingeki no Kyojin | Death Note | One Punch Man | Kimetsu no Yaiba | Fullmetal Alchemist: Brotherhood
+  ROW "Mejor Valorados" (20): Sousou no Frieren | Fullmetal Alchemist: Brotherhood | Steins;Gate | Shingeki no Kyojin Season 3 Part 2 | Re:Zero kara Hajimeru Isekai Seikatsu 4th Season
+  ROW "Últimas Novedades" (20): Battle Spirits [Re]: Zekkai no Kuu | Shiotaiou no Satou-san ga Ore ni dake Amai | Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musour | Chii Fuyo | Choujun! Choujou-senpai
+
+=== animeheaven-v2-1 (animeheaven) ===
+source=site rows=3 hosts=animeheaven.me
+  ROW "Featured" (8): Black Clover 2nd Season | A Wild Last Boss Appeared! | Dandadan 2nd Season | Monogatari Series Off & Monster Season: Karen Ogre | The Fledgling Demon Lord's Starter Shop
+  ROW "Latest Updates" (20): Sakamoto Days Banner | Kaiju No. 8 | Mashle: Magic and Muscles 2nd Season | Monogatari Series Off & Monster Season: Karen Ogre | The Fledgling Demon Lord's Starter Shop
+  ROW "Popular" (20): Mashle: Magic and Muscles 2nd Season | Sakamoto Days Banner | Kaiju No. 8 | The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Livi | The Fledgling Demon Lord's Starter Shop
+
+=== animeworld-v1 (animeworld) ===
+source=site rows=4 hosts=www.animeworld.ac
+  ROW "Ultimi episodi" (24): Aoki Denshou Welsh & Shedar | My Girlfriend's Friend | The Fledgling Demon Lord's Starter Shop | Ghost Meets Gal! | Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre
+  ROW "In corso" (24): Touhai: Ura Rate Mahjong Touhairoku | Farming Life in Another World 2 | Disney Twisted-Wonderland The Animation: Episode of Savanaclaw | Yoroi-Shinden Samurai Troopers | Star Gate
+  ROW "Nuovi anime" (24): Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre | Sakamoto Days 2 | Grotesqqque | Touhai: Ura Rate Mahjong Touhairoku | Farming Life in Another World 2
+  ROW "Doppiati in italiano" (24): MaR - Märchen Awakens Romance | Fullmetal Alchemist | Toradora! | Steins;Gate | L'attacco dei Giganti
+
+=== castletv-v1 (castle) ===
+source=site rows=8 hosts=api.hlowb.com
+  ROW "Watch Popular Movies" (20): King | Ramayana: Rise of a Legend | Aakasam Lo Oka Tara | Alias Rukmini | Chor Nikal Ke Bhaga 2
+  ROW "Popular WebSeries" (20): Harry Potter | Rangbaaz | Tantara | Panchayat | Dhindora
+  ROW "Most Watching Trending Now" (6): Alias Rukmini | Aakasam Lo Oka Tara | King | Vrushakarma | Avengers: Doomsday
+  ROW "Upcoming" (20): Mysaa | Pushpak Vimaan | Golmaal 5 | Baawri | Sambarla Yeti Gattu
+  ROW "Marvel Universe" (20): Avengers: Doomsday | Avengers Endgame: Encore | Avengers: Endgame | Avengers: Infinity War | Avengers: Age of Ultron
+  ROW "Hottest International Film 🔥" (20): Avengers: Doomsday | Spider-Man Brand New Day (Extended Cut) | Jumanji: Open World | Dune: Part Three | Street Fighter
+  ROW "King" (1): King
+  ROW "Recommended for You" (20): Irandu Vaanam | Main Ladega | Good Bad Ugly | King | Meesaya Murukku
+
+=== dw-live-v1 (dwlive) ===
+source=empty rows=0 error=no discoveryHome hosts=
+
+=== documentaryarea-v1 (documentaryarea) ===
+source=site rows=10 hosts=www.documentaryarea.com
+  ROW "Recently Added" (6): The Model Trap: Exposing Jeffrey Epstein Network | Magellan Extraordinary Odyssey Ep 3-4 | Disco: Soundtrack of a Revolution | Magellan Extraordinary Odyssey Ep 1-2 | You Can See Everything
+  ROW "Most Viewed" (6): What Is a Woman | The Social Dilemma | The Secret | The Wisdom of Trauma | My Octopus Teacher
+  ROW "History" (6): Magellan Extraordinary Odyssey Ep 3-4 | You Can See Everything | Finding Britain Slave Traders | Incas: The New Story | Becoming Warren Buffett
+  ROW "War" (6): World War II with Tom Hanks Ep 19-20 | Desert War | Guadalcanal | Flying Tigers | The Zero Killer
+  ROW "Nature" (6): Blue Planet III Ep 5-6 | Mysteries of the Red Sea | The Secret World Of Snakes | Force of Nature Ep 4-6 | The Americas Ep 9-10
+  ROW "Wildlife" (6): Blue Planet III Ep 5-6 | Mysteries of the Red Sea | The Secret World Of Snakes | Force of Nature Ep 4-6 | The Americas Ep 9-10
+  ROW "Space" (6): Terror on the Space Station | UFO the Real Deal | Hubble 3D | 2024: The Year from Space | Apollo 13: Survival
+  ROW "Science" (6): La Palma - Gateway to the Universe | AI: Probably Nothing to Worry About | The AI Doc: Or How I Became an Apocaloptimist | Big Black Holes and Little Red Dots | Evolution Ep 3-5
+  ROW "Biographies" (6): You Can See Everything | Becoming Warren Buffett | Musk | Tyson Ep 3-4 | Saving the Union
+  ROW "Ancient" (6): Barbarians Season 2 Ep 4-6 | The Rise and Fall of the Roman Empire | Barbarians Season 1 Ep 4-6 | Mysteries of the Pyramids | Attila Forbidden Tomb
+
+=== dramacool-v1 (dramacool) ===
+source=site rows=3 hosts=dramacool9.com.ro
+  ROW "Popular & Latest Dramas" (8): Family Register (2026) Episode 113 | Fight for My Way (2026) Episode 7 | Loveless Heroine (2026) Episode 10 | Liao Zhai (2026) Episode 32 | One’s Way Home (2026) Episode 3
+  ROW "Recently Updated" (20): A Trap Called Desire (2026) Episode 89 | Mission: Mompossible (2026) Episode 66 | Gravity of Her (2026) Episode 17 | What the Heart Wants (2026) Episode 16 | The Kingmakers (2026) Episode 14
+  ROW "Korean Dramas" (18): Ready or Not: Texas (2026) | Made in Korea (2025) | SEVENTEEN: OUR CHAPTER (2025) | As You Stood By (2025) | Lovely Runner (2024)
+
+=== dramafun-v3 (dramafun) ===
+source=empty rows=0 error=discoveryHome: Source HTTP 403 hosts=dah.dramafuntv.com
+
+=== justanime-v1 (justanime) ===
+source=site rows=4 hosts=core.justanime.to
+  ROW "Trending Anime" (8): MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre | ONE PIECE | Black Clover Season 2 | Black Clover | The Apothecary Diaries Season 3
+  ROW "Popular Anime" (30): Attack on Titan | Demon Slayer: Kimetsu no Yaiba | JUJUTSU KAISEN | Death Note | My Hero Academia
+  ROW "Airing Now" (25): ONE PIECE | Detective Conan | Nia Liston: The Merciless Maiden | Dragon Ball Super: Beerus | Shin Chan
+  ROW "Latest Episodes" (30): The Detective Is Already Dead Season 2 | PSYREN | Full Clearing Another World under a Goddess with Zero Believers | Dragon Ball Super: Beerus | Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
+
+=== meowtv-v1 (meowtv) ===
+source=TMDB rows=5 hosts=api.themoviedb.org
+  ROW "Trending this week" (8): Avengers: Doomsday (2026) | Harry Potter (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026)
+  ROW "Popular movies" (20): Avengers: Doomsday (2026) | Revenge (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Spider-Man: Brand New Day (2026)
+  ROW "Popular series" (20): Eshref Tek (2026) | Sazae-san (1969) | Harry Potter (2026) | Doraemon (2005) | Chibi Maruko-chan (1990)
+  ROW "Top rated movies" (20): Batman: Knightfall Part 1: Knightfall (2026) | Avatar Aang: The Last Airbender (2026) | Swapped (2026) | Accidental Partners (2026) | Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
+  ROW "Top rated series" (20): Dragon Ball Super: Beerus (2026) | Teach You a Lesson (2026) | Dutton Ranch (2026) | Breaking Bad (2008) | Perfect Crown (2026)
+
+=== moviedb-wiki-v1 (moviedb) ===
+source=site rows=2 hosts=www.moviedb.wiki,api.themoviedb.org
+  ROW "Trending Movies" (20): Avengers: Doomsday | Dune: Part Three | The Hunger Games: Sunrise on the Reaping | Digger | The Odyssey
+  ROW "Trending TV" (20): Harry Potter | Dexter: Resurrection | The Day | Eshref Tek | Emily in Paris
+
+=== moviezz-v1 (moviezz) ===
+source=TMDB rows=5 hosts=api.themoviedb.org
+  ROW "Trending this week" (8): Avengers: Doomsday (2026) | Harry Potter (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026)
+  ROW "Popular movies" (20): Avengers: Doomsday (2026) | Revenge (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Spider-Man: Brand New Day (2026)
+  ROW "Popular series" (20): Eshref Tek (2026) | Sazae-san (1969) | Harry Potter (2026) | Doraemon (2005) | Chibi Maruko-chan (1990)
+  ROW "Top rated movies" (20): Batman: Knightfall Part 1: Knightfall (2026) | Avatar Aang: The Last Airbender (2026) | Swapped (2026) | Accidental Partners (2026) | Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
+  ROW "Top rated series" (20): Dragon Ball Super: Beerus (2026) | Teach You a Lesson (2026) | Dutton Ranch (2026) | Breaking Bad (2008) | Perfect Crown (2026)
+
+=== movy-v1 (movy) ===
+source=TMDB rows=5 hosts=api.themoviedb.org
+  ROW "Trending this week" (8): Avengers: Doomsday (2026) | Harry Potter (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026)
+  ROW "Trending movies" (20): Avengers: Doomsday (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026) | The Odyssey (2026)
+  ROW "Trending series" (20): Harry Potter (2026) | Dexter: Resurrection (2025) | The Day (2026) | Eshref Tek (2026) | Emily in Paris (2020)
+  ROW "Top rated movies" (20): Batman: Knightfall Part 1: Knightfall (2026) | Avatar Aang: The Last Airbender (2026) | Swapped (2026) | Accidental Partners (2026) | Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
+  ROW "Top rated series" (20): Dragon Ball Super: Beerus (2026) | Teach You a Lesson (2026) | Dutton Ranch (2026) | Breaking Bad (2008) | Perfect Crown (2026)
+
+=== plaviohd-v1 (plaviohd) ===
+source=TMDB rows=5 hosts=api.themoviedb.org
+  ROW "Trending this week" (8): Avengers: Doomsday (2026) | Harry Potter (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026)
+  ROW "Popular movies" (20): Avengers: Doomsday (2026) | Revenge (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Spider-Man: Brand New Day (2026)
+  ROW "Popular series" (20): Eshref Tek (2026) | Sazae-san (1969) | Harry Potter (2026) | Doraemon (2005) | Chibi Maruko-chan (1990)
+  ROW "Top rated movies" (20): Batman: Knightfall Part 1: Knightfall (2026) | Avatar Aang: The Last Airbender (2026) | Swapped (2026) | Accidental Partners (2026) | Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
+  ROW "Top rated series" (20): Dragon Ball Super: Beerus (2026) | Teach You a Lesson (2026) | Dutton Ranch (2026) | Breaking Bad (2008) | Perfect Crown (2026)
+
+=== public-sports-live-v1 (publicsports) ===
+source=empty rows=0 error=no discoveryHome hosts=
+
+=== public-tv-live-v1 (publictv) ===
+source=empty rows=0 error=no discoveryHome hosts=
+
+=== rareanimes-v1 (rareanimes) ===
+source=empty rows=0 hosts=www.rareanimes.click
+
+=== raptor-v1 (raptor) ===
+source=TMDB rows=5 hosts=api.themoviedb.org
+  ROW "Trending this week" (8): Avengers: Doomsday (2026) | Harry Potter (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Digger (2026)
+  ROW "Popular movies" (20): Avengers: Doomsday (2026) | Revenge (2026) | Dune: Part Three (2026) | The Hunger Games: Sunrise on the Reaping (2026) | Spider-Man: Brand New Day (2026)
+  ROW "Popular series" (20): Eshref Tek (2026) | Sazae-san (1969) | Harry Potter (2026) | Doraemon (2005) | Chibi Maruko-chan (1990)
+  ROW "Top rated movies" (20): Batman: Knightfall Part 1: Knightfall (2026) | Avatar Aang: The Last Airbender (2026) | Swapped (2026) | Accidental Partners (2026) | Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025)
+  ROW "Top rated series" (20): Dragon Ball Super: Beerus (2026) | Teach You a Lesson (2026) | Dutton Ranch (2026) | Breaking Bad (2008) | Perfect Crown (2026)
+
+=== shahiid-v1 (shahiid) ===
+source=site rows=4 hosts=shahiid-anime.net
+  ROW "مميز (Featured)" (6): أونا Xing Men مترجمة | Isekai Tensei Soudouki مترجم | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero مترجم | Sudachi no Maoujou مترجم | Matsurika Kanriden مترجم
+  ROW "أنمي مدبلج" (24): Shinsekai yori مدبلج | Tsue to Tsurugi no Wistoria مدبلج | Tenmaku no Jaadugar مدبلج | Fool Night مدبلج | Kaijuu 8-gou مدبلج
+  ROW "أفلام الأنمي" (24): فيلم Cowboy Bebop: Tengoku no Tobira مترجم | فيلم Lost in Starlight تائهان في فضاء الحب مدبلج | فيلم Oomuro-ke: Dear Sisters مترجم بلوراي | فيلم Oomuro-ke: Dear Friends مترجم بلوراي | فيلم المحقق كونان 29 Meitantei Conan Movie 29: Highway no Datenshi مترجم بلوراي
+  ROW "مواسم الأنمي المترجم" (24): أونا Xing Men مترجمة | Isekai Tensei Soudouki مترجم | Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero مترجم | Sudachi no Maoujou مترجم | Matsurika Kanriden مترجم
+
+=== toontales-v1 (toontales) ===
+source=site rows=9 hosts=www.toontales.net
+  ROW "Most Watched" (8): Sheep Ahoy | Two Little Indians | Easy Peckin’s | No Parking Hare | What’s Opera, Doc?
+  ROW "Shows" (6): Looney Tunes | Merrie Melodies | Tom and Jerry | The Pink Panther | Disney
+  ROW "Characters" (24): Bugs Bunny | Jerry | Tom | Donald Duck | Daffy Duck
+  ROW "Looney Tunes" (24): Easy Peckin’s | No Parking Hare | Daffy Doodles | The Leghorn Blows at Midnight | A-Lad-In His Lamp
+  ROW "Merrie Melodies" (24): Sheep Ahoy | What’s Opera, Doc? | Bunker Hill Bunny | Touché and Go | Snowtime for Comedy
+  ROW "Tom and Jerry" (24): Two Little Indians | Triplet Trouble | Surf-Bored Cat | Trap Happy | Tom and Jerry in the Hollywood Bowl
+  ROW "The Pink Panther" (24): Think Before You Pink | The Pink Flea | The Pink Tail Fly | Therapeutic Pink | The Pink of Bagdad
+  ROW "Disney" (24): A Good Time for a Dime | African Diary | Bearly Asleep | Crazy with the Heat | A Gentleman’s Gentleman
+  ROW "Popeye the Sailor" (24): Olive Oyl for President | We’re On Our Way to Rio | Wigwam Whoopee | Wotta Knight | Spinach vs Hamburgers
+
+=== tubi-v1 (tubi) ===
+source=site rows=8 hosts=account.production-public.tubi.io,tensor-cdn.production-public.tubi.io
+  ROW "Featured" (16): Coraline (2009) | Venom (2018) | Step Brothers (2008) | My Little Pony: Friendship Is Magic (2010) | Dance Moms (2016)
+  ROW "On Now" (20): Family Feud (2025) | KGW Portland 8 (2022) | How To (2023) | Dateline 24/7 (2023) | ION (2022)
+  ROW "Movie Night" (20): Transformers: Rise of the Beasts (2023) | Alita: Battle Angel (2019) | Coraline (2009) | The Beekeeper (2024) | Babygirl (2024)
+  ROW "Most Popular" (20): Transformers: Rise of the Beasts (2023) | Dance Moms (2016) | Alita: Battle Angel (2019) | The Maze Runner (2014) | Coraline (2009)
+  ROW "Music" (20): ATL (2006) | Empire (2020) | Like Nastya (2024) | The Pink Chateau (2019) | Saturday Night Fever (1977)
+  ROW "Comedy" (20): Bigg Homies (2026) | Norbit (2007) | Step Brothers (2008) | Once Upon a Time... In Hollywood (2019) | She's the Man (2006)
+  ROW "Blast From Awards Past" (20): Babygirl (2024) | Once Upon a Time... In Hollywood (2019) | The Martian (2015) | Goodfellas (1990) | Heartbreak Ridge (1986)
+  ROW "Edgy Comedy" (20): Step Brothers (2008) | Jennifer's Body (2009) | The Night Before (2015) | Bigg Homies (2026) | But I'm a Cheerleader (1999)
+
+=== world-tv-live-v1 (worldtv) ===
+source=empty rows=0 error=no discoveryHome hosts=
+
+=== xstream-v1 (xstream) ===
+source=TMDB rows=6 hosts=api.themoviedb.org
+  ROW "Trending on X-Stream" (8): Avengers: Doomsday | Harry Potter | Dune: Part Three | The Hunger Games: Sunrise on the Reaping | Digger
+  ROW "Top 10 Today" (10): Avengers: Doomsday | Harry Potter | Dune: Part Three | The Hunger Games: Sunrise on the Reaping | Digger
+  ROW "Popular Movies" (20): Avengers: Doomsday | Revenge | Dune: Part Three | The Hunger Games: Sunrise on the Reaping | Spider-Man: Brand New Day
+  ROW "Popular TV Shows" (20): Eshref Tek | Sazae-san | Harry Potter | Doraemon | Chibi Maruko-chan
+  ROW "Anime" (20): Doraemon | Chibi Maruko-chan | Sazae-san | Ninja Boy Rantaro | Crayon Shin-chan
+  ROW "Browse All" (10): Avengers: Doomsday | Harry Potter | Dune: Part Three | The Hunger Games: Sunrise on the Reaping | Digger
+
+=== yastream-v1 (yastream) ===
+source=site rows=3 hosts=yastream.tamthai.de
+  ROW "KissKH Korean" (12): Park Hanhoo's Manager (2026) | 1 Night 2 Days Season 4 | Signal: Part 2 | Love on the Menu (2026) | Chef & My Fridge (2026)
+  ROW "OneTouchTV Korean" (12): The Yakuza Boss's Beloved Season 2 (2026) | Lust (2026) | Nine to Six (2026) | River of No Return (2026) | The Blue Road (2026)
+  ROW "KissKH Movies" (10): Ticket Coffee Shop (2017) | The Intern (2026) | Possible Love (2026) | We Bloom (2026) | Reawakened Man (2026)
+
+wrote scratchpad/home-audit-before.json

@@ -1,0 +1,152 @@
+{
+ "moduleId": "animeheaven-v2-1",
+ "dir": "animeheaven",
+ "startedAt": 1798768792138,
+ "tests": [
+  {
+   "query": "Black Clover 2nd Season",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "Black Clover 2nd Season",
+       "year": "",
+       "type": "",
+       "href": "https://animeheaven.me/anime.php?0pqfl"
+      }
+     ],
+     "match": {
+      "title": "Black Clover 2nd Season",
+      "year": "",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "Black Clover 2nd Season"
+    },
+    "episodes": {
+     "count": 13,
+     "first": "",
+     "picked": "b3a07f96645ac6dddb3053c075a3e82c"
+    },
+    "playRef": "b3a07f96645ac6dddb3053c075a3e82c",
+    "kind": "tv",
+    "stream": {
+     "count": 3,
+     "hosts": [
+      "f1.animeheaven.me",
+      "ct.animeheaven.me",
+      "ck.animeheaven.me"
+     ],
+     "entries": [
+      {
+       "url": "https://f1.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7",
+       "host": "f1.animeheaven.me",
+       "quality": "",
+       "type": "mp4",
+       "server": "Source 1"
+      },
+      {
+       "url": "https://ct.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7&error",
+       "host": "ct.animeheaven.me",
+       "quality": "",
+       "type": "mp4",
+       "server": "Source 2"
+      },
+      {
+       "url": "https://ck.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7&error2",
+       "host": "ck.animeheaven.me",
+       "quality": "",
+       "type": "mp4",
+       "server": "Source 3"
+      }
+     ],
+     "responseMs": 3341
+    },
+    "probes": [
+     {
+      "url": "https://f1.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7",
+      "host": "f1.animeheaven.me",
+      "quality": "",
+      "server": "Source 1",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 345466736,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 4054
+     },
+     {
+      "url": "https://ct.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7&error",
+      "host": "ct.animeheaven.me",
+      "quality": "",
+      "server": "Source 2",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 345466736,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 4362
+     },
+     {
+      "url": "https://ck.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&1c4ef11fdea85be6d314017250e1f2e7&error2",
+      "host": "ck.animeheaven.me",
+      "quality": "",
+      "server": "Source 3",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 345466736,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 4672
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 3,
+    "distinctWorkingHosts": 3,
+    "fallback": "ok (3/3 hosts)"
+   },
+   "startedAt": 1798768792192,
+   "ok": true,
+   "durationMs": 5151
+  }
+ ],
+ "version": "4.1.1-beta.2",
+ "name": "AnimeHeaven 720p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "f1.animeheaven.me",
+  "ct.animeheaven.me",
+  "ck.animeheaven.me"
+ ],
+ "hostsReturned": [
+  "f1.animeheaven.me",
+  "ct.animeheaven.me",
+  "ck.animeheaven.me"
+ ],
+ "fallbacksTested": 2,
+ "fallbacksWorking": 2,
+ "durationMs": 5206,
+ "logs": []
+}

@@ -1,0 +1,300 @@
+{
+ "module": "raptor",
+ "id": "raptor-v1",
+ "name": "Raptor 2160p",
+ "version": "1.2.4",
+ "tests": [
+  {
+   "query": "Continuum (2012)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Continuum (2012)",
+       "year": "2012",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/43020"
+      },
+      {
+       "title": "Continuum (2012)",
+       "year": "2012",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/56045"
+      },
+      {
+       "title": "Continuum",
+       "year": "",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1412955"
+      },
+      {
+       "title": "CONTINUUM",
+       "year": "",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1301748"
+      }
+     ],
+     "match": {
+      "title": "Continuum (2012)",
+      "year": "2012",
+      "type": "tv"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Continuum (2012)",
+     "href": "https://www.themoviedb.org/tv/43020",
+     "type": "tv",
+     "year": "2012"
+    },
+    "meta": {
+     "title": "Continuum (2012)",
+     "year": "2012",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 42,
+     "first": "A Stitch in Time"
+    },
+    "playRef": "https://www.themoviedb.org/tv/43020/season/1/episode/1",
+    "stream": {
+     "count": 0,
+     "quality": "",
+     "error": "Provider is busy, try again.",
+     "urls": [],
+     "logs": []
+    }
+   },
+   "ok": false,
+   "reason": "stream error: Provider is busy, try again."
+  },
+  {
+   "query": "Interstellar (2014)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Interstellar (2014)",
+       "year": "2014",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/157336"
+      },
+      {
+       "title": "Interstellar: Nolan's Odyssey (2014)",
+       "year": "2014",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/301959"
+      },
+      {
+       "title": "Interstellar Ella (2022)",
+       "year": "2022",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/212171"
+      },
+      {
+       "title": "Interstellar Wanderer (2022)",
+       "year": "2022",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/198237"
+      }
+     ],
+     "match": {
+      "title": "Interstellar (2014)",
+      "year": "2014",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Interstellar (2014)",
+     "href": "https://www.themoviedb.org/movie/157336",
+     "type": "movie",
+     "year": "2014"
+    },
+    "meta": {
+     "title": "Interstellar (2014)",
+     "year": "2014",
+     "type": "movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/157336",
+    "stream": {
+     "count": 0,
+     "quality": "",
+     "error": "Provider is busy, try again.",
+     "urls": [],
+     "logs": []
+    }
+   },
+   "ok": false,
+   "reason": "stream error: Provider is busy, try again."
+  },
+  {
+   "query": "A Working Man (2025)",
+   "steps": {
+    "search": {
+     "count": 7,
+     "top": [
+      {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1197306"
+      },
+      {
+       "title": "Conversations With a Working Man (1971)",
+       "year": "1971",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1225098"
+      },
+      {
+       "title": "Elegy for a Working Man (2017)",
+       "year": "2017",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1241230"
+      },
+      {
+       "title": "The death of a working man's newspaper (2006)",
+       "year": "2006",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/179122"
+      }
+     ],
+     "match": {
+      "title": "A Working Man (2025)",
+      "year": "2025",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "A Working Man (2025)",
+     "href": "https://www.themoviedb.org/movie/1197306",
+     "type": "movie",
+     "year": "2025"
+    },
+    "meta": {
+     "title": "A Working Man (2025)",
+     "year": "2025",
+     "type": "movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/1197306",
+    "stream": {
+     "count": 3,
+     "quality": "1080p",
+     "urls": [
+      {
+       "url": "https://lazurs.cfd/x/AXp3dLhaI72jOqoYlDJDJRpKr2nPtQxdg6HuukmmynN1FuY7RHjclfJdaZ_9ZigXZD_00LknXmQL9qahD9F3RA9x2vft_ag-opbm3VcZPrk9Q-2wQ7KEYFarY9zwPUALF",
+       "host": "lazurs.cfd",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin"
+       ]
+      },
+      {
+       "url": "https://wpvsahsvl0yo.dramiyos-cdn.com/hls2/01/05125/t8cjheceyi8l_n/index-v1-a1.m3u8?t=p-MuHCR4p3xyJqe9cTID2dG5_rjU4jf3055AJbO_WMw&s=1798752719&e=12960",
+       "host": "wpvsahsvl0yo.dramiyos-cdn.com",
+       "quality": "720p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://video-downloads.googleusercontent.com/ADGPM2k5Cmz7nVutHtb7TKF3tvqXfhb9uRrfgBy-WecIczRBI9jyNj_4ISzlFai0F-PKOa5dqnxcbVHHF1QwZKTgOVJl5BTeW4BcnZAB",
+       "host": "video-downloads.googleusercontent.com",
+       "quality": "480p",
+       "type": "mp4",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent"
+       ]
+      }
+     ],
+     "logs": []
+    },
+    "probes": [
+     {
+      "url": "https://lazurs.cfd/x/AXp3dLhaI72jOqoYlDJDJRpKr2nPtQxdg6HuukmmynN1FuY7RHjclfJdaZ_9ZigXZD_00LknXmQL9qahD9F3RA9x2vft_ag-opbm3VcZPrk9Q-2wQ7KEYFarY9zwPUALF",
+      "host": "lazurs.cfd",
+      "quality": "1080p",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": false,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "sizeBytes": null,
+      "bytesRead": 6420,
+      "html": false,
+      "video": true,
+      "ok": true,
+      "problems": []
+     },
+     {
+      "url": "https://wpvsahsvl0yo.dramiyos-cdn.com/hls2/01/05125/t8cjheceyi8l_n/index-v1-a1.m3u8?t=p-MuHCR4p3xyJqe9cTID2dG5_rjU4jf3055AJbO_WMw&s=1798752719&e=12960",
+      "host": "wpvsahsvl0yo.dramiyos-cdn.com",
+      "quality": "720p",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": true,
+      "status": 403,
+      "contentType": "text/html; charset=utf-8",
+      "isHls": false,
+      "error": "HTTP 403",
+      "ok": false,
+      "problems": [
+       "HTTP 403"
+      ]
+     },
+     {
+      "url": "https://video-downloads.googleusercontent.com/ADGPM2k5Cmz7nVutHtb7TKF3tvqXfhb9uRrfgBy-WecIczRBI9jyNj_4ISzlFai0F-PKOa5dqnxcbVHHF1QwZKTgOVJl5BTeW4BcnZAB",
+      "host": "video-downloads.googleusercontent.com",
+      "quality": "480p",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": false,
+      "status": 429,
+      "contentType": "text/html; charset=UTF-8",
+      "sizeBytes": null,
+      "bytesRead": 0,
+      "html": true,
+      "video": false,
+      "ok": false,
+      "problems": [
+       "HTTP 429",
+       "html page"
+      ]
+     }
+    ],
+    "hosts": [
+     "lazurs.cfd",
+     "wpvsahsvl0yo.dramiyos-cdn.com",
+     "video-downloads.googleusercontent.com"
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "alternates": 1,
+    "fallback": "FAILED (only 1 working host: lazurs.cfd; failed: wpvsahsvl0yo.dramiyos-cdn.com=HTTP 403, video-downloads.googleusercontent.com=HTTP 429/html page)",
+    "nameCheck": "name says 2160p, best observed 1080p"
+   },
+   "ok": true,
+   "reason": ""
+  }
+ ],
+ "okCount": 1
+}

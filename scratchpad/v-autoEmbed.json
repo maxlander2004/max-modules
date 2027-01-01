@@ -1,0 +1,283 @@
+MultiStream resolved 2 stream(s)
+{
+ "provider": "autoEmbed",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 853,
+   "count": 20,
+   "first": [
+    {
+     "title": "Continuum",
+     "link": "https://v3-cinemeta.strem.io/meta/series/tt1954347.json",
+     "image": "https://images.metahub.space/poster/small/tt1954347/img"
+    },
+    {
+     "title": "Continuum",
+     "link": "https://v3-cinemeta.strem.io/meta/series/tt2309131.json",
+     "image": "https://images.metahub.space/poster/small/tt2309131/img"
+    },
+    {
+     "title": "Beyond: Continuum",
+     "link": "https://v3-cinemeta.strem.io/meta/series/tt5377378.json",
+     "image": "https://images.metahub.space/poster/small/tt5377378/img"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Continuum",
+   "type": "series",
+   "imdbId": "tt1954347",
+   "linkList": [
+    {
+     "seasonNumber": 1,
+     "title": "Season 1",
+     "directLinks": [
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 1,
+       "title": "1. A Stitch in Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"1\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Inspector Kiera Cameron loses everything she has and finds herself on a new mission when she and eight dangerous terrorists are transported from their time in 2077 back to 2012 during the terrorist’s attempt to escape execution. She takes on a new identity and joins the Vancouver Police Department in order to stop the terrorists’ reign of violence. Along the way, she befriends Alec Sadler, the 17 year old who will one day grow up to create the technology her world is built upon.",
+       "image": "https://episodes.metahub.space/tt1954347/1/1/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 2,
+       "title": "2. Fast Times",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"2\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera tries to find the members of Liber8 before they do more damage. Her attempts are hindered when her cover is blown and her partner on the VPD, Carlos Fonnegra, arrests her. But when she discovers Liber8’s plan to attempt to get back to 2077, she has to escape and possibly ally herself with her sworn enemies to get back home.",
+       "image": "https://episodes.metahub.space/tt1954347/1/2/w780.jpg",
+       "skip": [
+        {
+         "title": "Recap",
+         "from": 0,
+         "to": 60
+        }
+       ]
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 3,
+       "title": "3. Wasting Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"3\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera and Carlos investigate a series of mysterious murders in which victims have been drained of endocrine fluid only to discover that the crimes were committed by Liber8 in an effort to save Travis, their leader. Kellog tries to make a truce with Kiera by delivering her a gift, one that could cost her and Carlos their lives and will lead to Kellog’s expulsion from Liber8.",
+       "image": "https://episodes.metahub.space/tt1954347/1/3/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 4,
+       "title": "4. A Matter of Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"4\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "A scientist who is working on developing a source of clean energy is found murdered. The list of suspects leads Kiera on a journey that takes her to a precarious place – deciding between the right thing to do and the preservation of the future.",
+       "image": "https://episodes.metahub.space/tt1954347/1/4/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 5,
+       "title": "5. A Test of Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"5\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kagame's return begins with a reset of Liber8’s agenda, away from violence and towards blending into the community. But there may be a glitch – there is the possibility that if their ancestors living in this time are murdered, they might cease to exist. A test of this theory is devised with Kiera and her grandmother as the guinea pigs.",
+       "image": "https://episodes.metahub.space/tt1954347/1/5/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 6,
+       "title": "6. Time's Up",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"6\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kagame pursues the first step of his new agenda – winning over the intellectuals and the grassroots dissenters. When Liber8 kidnaps the CEO of a major corporation, Kiera and Carlos must race an actual ticking clock to save the CEO from public punishment.",
+       "image": "https://episodes.metahub.space/tt1954347/1/6/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 7,
+       "title": "7. The Politics of Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"7\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "The high-stakes Union Election gives Kiera her first taste of contemporary political intrigue. But issues of trust and loyalty come up for Kiera as evidence points to Carlos in the death of an investigative reporter. Kiera will learn firsthand the lengths a person will go to get elected.",
+       "image": "https://episodes.metahub.space/tt1954347/1/7/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 8,
+       "title": "8. Playtime",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"8\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "When Kiera and Carlos investigate two mysterious murder-suicides, they quickly realize that both may be the result of a lethal computer program turning video game programmers into killers.",
+       "image": "https://episodes.metahub.space/tt1954347/1/8/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 9,
+       "title": "9. Family Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"9\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "While accompanying Carlos on a routine investigation of a farmer who purchased large quantities of ammonium nitrate, a fertilizer used in explosives and agriculture, Kiera discovers that the farm is actually the home of Alec. What seemed like a routine check quickly escalates into a tense standoff.",
+       "image": "https://episodes.metahub.space/tt1954347/1/9/w780.jpg"
+      },
+      {
+       "seasonNumber": 1,
+       "episodeNumber": 10,
+       "title": "10. Endtimes",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"1\",\"episode\":\"10\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera must race against the clock when she realizes that in her timeline, today is the day that terrorists bomb a building killing hundreds of innocent people. As she tries to stop the imminent bombing, Liber8 kidnaps her trusty sidekick Alec after he realizes his stepbrother Julian is under their sway.",
+       "image": "https://episodes.metahub.space/tt1954347/1/10/w780.jpg"
+      }
+     ]
+    },
+    {
+     "seasonNumber": 2,
+     "title": "Season 2",
+     "directLinks": [
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 1,
+       "title": "1. Second Chances",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"1\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera resurfaces after the mayor is killed in a brazen assassination. She reunites with Carlos to solve the murder and also tries to reconnect with Alec, who has changed since reading the message from his future self.",
+       "image": "https://episodes.metahub.space/tt1954347/2/1/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 2,
+       "title": "2. Split Second",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"2\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera and Carlos's reunion is a bumpy one as they attempt to thwart Liber8's brazen hijacking of a prison transfer. Meanwhile, Kellog approaches Alec with an enticing partnership proposition. The young genius is tempted, but will it lead him down a dark path?\r\n\r\n",
+       "image": "https://episodes.metahub.space/tt1954347/2/2/w780.jpg",
+       "skip": [
+        {
+         "title": "Intro",
+         "from": 203,
+         "to": 234
+        }
+       ]
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 3,
+       "title": "3. Second Thoughts",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"3\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Alec is injured in a car accident while joyriding with his friends who are intoxicated on a dangerous new drug sweeping the streets. Kiera recognizes this new poison as a drug from her future and deduces that Liber8 is responsible for putting it on the streets. Julian’s mother visits him in prison, awakening his desire to take the fight in a new direction.",
+       "image": "https://episodes.metahub.space/tt1954347/2/3/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 4,
+       "title": "4. Second Skin",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"4\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "It appears another time traveler has arrived in 2013 when the CMR network “pings” a brief connection with another CPS suit. Kiera's pursuit of the traveler leads her to her old partner, Elena - but also draws unwanted Liber8 attention, and dangerous scrutiny from Gardiner of Kiera's every move.",
+       "image": "https://episodes.metahub.space/tt1954347/2/4/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 5,
+       "title": "5. Second Opinion",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"5\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Sam's Birthday puts Kiera on the path to an emotional meltdown which triggers an internal diagnostic within Kiera's CMR that forces her to deal with her loss or lose her tech abilities. Meanwhile, Kiera becomes the target of a department mole hunt, when Dillon is ousted and Escher installs Nora Masters as his puppet.",
+       "image": "https://episodes.metahub.space/tt1954347/2/5/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 6,
+       "title": "6. Second Truths",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"6\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera must use her knowledge of the future to stop a serial killer while keeping a curious Carlos in the dark about the truth behind her uncanny insights.",
+       "image": "https://episodes.metahub.space/tt1954347/2/6/w780.jpg",
+       "skip": [
+        {
+         "title": "Intro",
+         "from": 173,
+         "to": 204
+        }
+       ]
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 7,
+       "title": "7. Second Degree",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"7\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera and Carlos discover that a Juror on Julian's trial has been compromised and must race to protect his family from a Liber8 plot. Alec is torn between telling the truth at his brother's trial or protecting his mother. Emily reveals another side of herself.",
+       "image": "https://episodes.metahub.space/tt1954347/2/7/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 8,
+       "title": "8. Second Listen",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"8\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera investigates the mysterious disappearance of several deceased time travellers’ bodies. Alec is taken hostage by Garza on orders from his future self.",
+       "image": "https://episodes.metahub.space/tt1954347/2/8/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 9,
+       "title": "9. Seconds",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"9\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Alec’s mother is shot by a bullet meant for Julian. Dillon’s new Liber8 task force is put to the test when Kiera must decide how far she will go to stop Julian's murderous future.",
+       "image": "https://episodes.metahub.space/tt1954347/2/9/w780.jpg",
+       "skip": [
+        {
+         "title": "Intro",
+         "from": 164,
+         "to": 195
+        }
+       ]
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 10,
+       "title": "10. Second Wave",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"10\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "After a surprise attack by the shadowy group posing as Section Six, Kiera is captured by Julian’s followers. Alec reactivates Travis' military chip in order to hunt him, but the hunter soon becomes the hunted.",
+       "image": "https://episodes.metahub.space/tt1954347/2/10/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 11,
+       "title": "11. Second Guessed",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"11\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Chaos breaks out in Vancouver when a series of cyber attacks turn the city upside down. Kiera and Carlos race to find the perpetrator while clues suggest Alec's own technology has something to do with it.",
+       "image": "https://episodes.metahub.space/tt1954347/2/11/w780.jpg",
+       "skip": [
+        {
+         "title": "Intro",
+         "from": 290,
+         "to": 320
+        }
+       ]
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 12,
+       "title": "12. Second Last",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"12\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera and Carlos must stop Travis after he gets his hands on a second CPS suit while Alec and Emily try to escape the mysterious Freelancers and deal with a revelation about his past that could change everything.",
+       "image": "https://episodes.metahub.space/tt1954347/2/12/w780.jpg"
+      },
+      {
+       "seasonNumber": 2,
+       "episodeNumber": 13,
+       "title": "13. Second Time",
+       "link": "{\"title\":\"Continuum\",\"imdbId\":\"tt1954347\",\"season\":\"2\",\"episode\":\"13\",\"type\":\"series\",\"tmdbId\":\"43020\",\"year\":\"2012–2015\"}",
+       "description": "Kiera races to rescue Alec from himself and preserve her own chance of getting home. Alec must make a difficult decision between solving Kiera's dilemma or his own.",
+       "image": "https://episodes.metahub.space/tt1954347/2/13/w780.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 2,
+   "list": [
+    {
+     "server": "Cinejoy - Solara",
+     "type": "m3u8",
+     "quality": "1080",
+     "link": "https://vedge.cursed.st/tv/tt1954347/1/1/master.m3u8"
+    },
+    {
+     "server": "Cinejoy - Polaris",
+     "type": "m3u8",
+     "quality": "1080",
+     "link": "https://lightspeed.st/hls/cfa2b654-c705-40ed-b4ee-f924ca5aff8b/1/master.m3u8"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "provider": "piratexplay",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 645,
+   "count": 36,
+   "first": [
+    {
+     "title": "Avatar: The Last Airbender",
+     "link": "https://piratexplay.cc/series/avatar-the-last-airbender-season-3-82452",
+     "image": "https://image.tmdb.org/t/p/w500/lzZpWEaqzP0qVA5nkCc5ASbNcSy.jpg"
+    },
+    {
+     "title": "Mahavatar Narsimha (2025)",
+     "link": "https://piratexplay.cc/movies/mahavatar-narsimha-2025-1383072",
+     "image": "https://image.tmdb.org/t/p/w500/uGTF87VyfjtwwqRlT2apQg5YnEp.jpg"
+    },
+    {
+     "title": "Avatar: The Last Airbender",
+     "link": "https://piratexplay.cc/series/avatar-the-last-airbender-season-3-246",
+     "image": "https://image.tmdb.org/t/p/w500/roPE4jaHawj1Dm6uIXJHuLDpkNy.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar: The Last Airbender",
+   "type": "series",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Season 1",
+     "episodesLink": "https://piratexplay.cc/series/avatar-the-last-airbender-season-1-82452/"
+    },
+    {
+     "title": "Season 2",
+     "episodesLink": "https://piratexplay.cc/series/avatar-the-last-airbender-season-2-82452/"
+    }
+   ]
+  },
+  "episodes": {
+   "count": 8,
+   "first": {
+    "title": "Avatar: The Last Airbender 1x1",
+    "link": "https://piratexplay.cc/episode/avatar-the-last-airbender-season-1-82452-1x1/"
+   }
+  },
+  "stream": {
+   "count": 2,
+   "list": [
+    {
+     "server": "Ravok",
+     "type": "m3u8",
+     "link": "https://ravok.buzz/cdn/hls/cb3362ab4a04eb2538ccd3b778d11189/master.m3u8?md5=kFb2b8BNnyZY1D4GCO8_KQ&expires=1798684173"
+    },
+    {
+     "server": "Vidmoly",
+     "type": "m3u8",
+     "link": "https://prx-1350-ant-d.vmpx.online/hls2/03/02552/3qexi7swv19c_n/master.m3u8?t=vC_nQjslN8xRW7bndXicKQj6CeIUq0x8J5ahNGbNIIU=&s=1798676973&e=43200&v=&srv=box-1481-"
+    }
+   ]
+  }
+ }
+}

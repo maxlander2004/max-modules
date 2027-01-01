@@ -1,0 +1,97 @@
+{
+ "moduleId": "castletv-v1",
+ "dir": "castle",
+ "startedAt": 1798770976019,
+ "tests": [
+  {
+   "query": "King & Conqueror",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "King & Conqueror",
+       "year": "2025",
+       "type": "tv",
+       "href": "castle://media/9041399861900517"
+      },
+      {
+       "title": "King",
+       "year": "2026",
+       "type": "movie",
+       "href": "castle://media/9925658857694437"
+      },
+      {
+       "title": "King",
+       "year": "2022",
+       "type": "movie",
+       "href": "castle://media/6689782795765760"
+      },
+      {
+       "title": "King",
+       "year": "2008",
+       "type": "movie",
+       "href": "castle://media/5841007591331840"
+      },
+      {
+       "title": "Matka King",
+       "year": "2026",
+       "type": "tv",
+       "href": "castle://media/9681872297889907"
+      }
+     ],
+     "match": {
+      "title": "King & Conqueror",
+      "year": "2025",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "King & Conqueror",
+     "year": "2025",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 8,
+     "first": "1. Episode 1",
+     "picked": "1. Episode 1"
+    },
+    "playRef": "castle://play/9041399861900517_9041407159924220",
+    "kind": "tv",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Castle TV returned no playable stream.",
+     "entries": [],
+     "responseMs": 831
+    }
+   },
+   "startedAt": 1798770976065,
+   "ok": false,
+   "reason": "no stream: Castle TV returned no playable stream.",
+   "durationMs": 2198
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Castle TV 480p-720p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 2244,
+ "logs": [
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,seasonDescription,languages,serverTime",
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,seasonDescription,languages,serverTime",
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,seasonDescription,languages,serverTime",
+  "[CastleTV] pickDetails keys id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback,seasonDescription,languages,serverTime",
+  "[CastleTV] stream movieId=9041399861900517 title=King & Conqueror eps=8 keys=id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlo",
+  "[CastleTV] tryOne 9041399861900517 ep=9041407159924220 lang=English, Hindi res=3",
+  "[CastleTV] tryOne 9041399861900517 ep=9041407159924220 lang=English, Hindi res=2",
+  "[CastleTV] tryOne 9041399861900517 ep=9041407159924220 lang=English, Hindi res=1"
+ ]
+}

@@ -1,0 +1,12 @@
+Fetched provider URL configuration
+{
+ "provider": "moviezwap",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 895,
+   "count": 0,
+   "first": []
+  }
+ }
+}

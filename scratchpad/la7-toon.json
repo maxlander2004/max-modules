@@ -1,0 +1,109 @@
+{
+ "moduleId": "toontales-v1",
+ "dir": "toontales",
+ "startedAt": 1798770868709,
+ "tests": [
+  {
+   "query": "Sheep Ahoy",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "Sheep Ahoy",
+       "year": "",
+       "type": "Short",
+       "href": "https://www.toontales.net/short/sheep-ahoy/"
+      }
+     ],
+     "match": {
+      "title": "Sheep Ahoy",
+      "year": "",
+      "type": "Short"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "Short"
+    },
+    "meta": {
+     "title": "Sheep Ahoy",
+     "type": "Short"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Sheep Ahoy",
+     "picked": "Sheep Ahoy"
+    },
+    "playRef": "https://www.toontales.net/short/sheep-ahoy/",
+    "kind": "movie",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "www.toontales.net"
+     ],
+     "entries": [
+      {
+       "url": "https://www.toontales.net/wb/sheep-ahoy.mp4",
+       "host": "www.toontales.net",
+       "quality": "Original",
+       "type": "mp4",
+       "server": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://www.toontales.net/",
+        "Origin": "https://www.toontales.net"
+       }
+      }
+     ],
+     "responseMs": 0
+    },
+    "probes": [
+     {
+      "url": "https://www.toontales.net/wb/sheep-ahoy.mp4",
+      "host": "www.toontales.net",
+      "quality": "Original",
+      "server": "",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 32263636,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 1231
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798770868770,
+   "ok": true,
+   "durationMs": 2703
+  }
+ ],
+ "version": "4.0.0-beta.2",
+ "name": "ToonTales 480p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "www.toontales.net"
+ ],
+ "hostsReturned": [
+  "www.toontales.net"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 2764,
+ "logs": []
+}

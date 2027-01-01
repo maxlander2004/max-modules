@@ -1,0 +1,89 @@
+{
+ "moduleId": "justanime-v1",
+ "dir": "justanime",
+ "startedAt": 1798768822470,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "count": 24,
+     "top": [
+      {
+       "title": "ONE PIECE",
+       "year": 1999,
+       "type": "",
+       "href": "https://justanime.to/anime/21"
+      },
+      {
+       "title": "One Piece Film: Red",
+       "year": 2022,
+       "type": "",
+       "href": "https://justanime.to/anime/141902"
+      },
+      {
+       "title": "One Piece Film: Z",
+       "year": 2012,
+       "type": "",
+       "href": "https://justanime.to/anime/12859"
+      },
+      {
+       "title": "One Piece: Stampede",
+       "year": 2019,
+       "type": "",
+       "href": "https://justanime.to/anime/105143"
+      },
+      {
+       "title": "ONE PIECE FAN LETTER",
+       "year": 2024,
+       "type": "",
+       "href": "https://justanime.to/anime/182469"
+      }
+     ],
+     "match": {
+      "title": "ONE PIECE",
+      "year": 1999,
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "ONE PIECE",
+     "year": 1999
+    },
+    "episodes": {
+     "count": 1180,
+     "first": "S1E1: I'm Luffy! The Man Who Will Become the Pirate King!",
+     "picked": "S1E1: I'm Luffy! The Man Who Will Become the Pirate King!"
+    },
+    "playRef": "https://justanime.to/watch/21/episode/1",
+    "kind": "tv",
+    "stream": {
+     "error": "JustAnime: no playable streams found for animeId=21, ep=1"
+    }
+   },
+   "startedAt": 1798768822526,
+   "ok": false,
+   "reason": "stream error: JustAnime: no playable streams found for animeId=21, ep=1",
+   "durationMs": 8431
+  }
+ ],
+ "version": "1.0.3",
+ "name": "JustAnime 1080p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 8487,
+ "logs": [
+  "[JustAnime] Extracting stream for animeId=21, ep=1, lang=sub",
+  "[JustAnime] MegaPlay exact-language resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/megaplay",
+  "[JustAnime] AniNeko resolver failed: JustAnime: request failed (HTTP 404) for https://core.justanime.to/api/watch/21/episode/1/anineko/sub",
+  "[JustAnime] AnimeGG resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/animegg",
+  "[JustAnime] MegaPlay resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/megaplay"
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "moduleId": "rareanimes-v1",
+ "dir": "rareanimes",
+ "startedAt": 1798773994785,
+ "tests": [
+  {
+   "query": "Naruto",
+   "steps": {
+    "search": {
+     "count": 36,
+     "top": [
+      {
+       "title": "Naruto Shippuden Season 19 – Episodes Hindi Dubbed Download HD",
+       "type": "tv",
+       "href": "https://www.rareanimes.click/naruto-shippuden-season-19-episodes-hindi-dubbed-download-hd/"
+      },
+      {
+       "title": "Naruto the Movie: Ninja Clash in the Land of Snow (2004) Movie Hindi Dubbed Download HD",
+       "year": 2004,
+       "type": "movie",
+       "href": "https://www.rareanimes.click/naruto-the-movie-ninja-clash-in-the-land-of-snow-2004-movie-hindi-dubbed-download-hd/"
+      },
+      {
+       "title": "Naruto Shippuden Season 18 – Episodes Hindi Dubbed Download HD",
+       "type": "tv",
+       "href": "https://www.rareanimes.click/naruto-shippuden-season-18-episodes-hindi-dubbed-download-hd/"
+      },
+      {
+       "title": "Naruto Shippuden Season 17 – Episodes Hindi Dubbed Download HD",
+       "type": "tv",
+       "href": "https://www.rareanimes.click/naruto-shippuden-season-17-episodes-hindi-dubbed-download-hd/"
+      },
+      {
+       "title": "Naruto Shippuden Season 16 – Episodes Hindi Dubbed Download HD",
+       "type": "tv",
+       "href": "https://www.rareanimes.click/naruto-shippuden-season-16-episodes-hindi-dubbed-download-hd/"
+      }
+     ],
+     "match": {
+      "title": "Naruto Shippuden Season 19 – Episodes Hindi Dubbed Download HD",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "Naruto Shippuden Season 19 – Episodes Hindi Dubbed Download HD",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 20,
+     "first": "Episode 1 - The New Chunin Exams (Filler) [Hindi]",
+     "picked": "Episode 1 - The New Chunin Exams (Filler) [Hindi]"
+    },
+    "playRef": "rare://play/eyJ1IjoiaHR0cHM6Ly9hbmltZXRvb25oaW5kaS5jb20vemlwcGVyLz91cmw9c2Y2Uk1XNE9uZVZpZWdlTXhON0hIbjcwVCUyQnM0QWtWd1ZyeEh1N3UzblMwV3p2VFZQU2VBJTJGSGZLeUR4UFdI",
+    "kind": "tv",
+    "stream": {
+     "count": 3,
+     "hosts": [
+      "pixeldrain.dev",
+      "ddl2.cloudserver-1692956088.workers.dev"
+     ],
+     "entries": [
+      {
+       "url": "https://pixeldrain.dev/api/file/QSruybqM?download",
+       "host": "pixeldrain.dev",
+       "quality": "480p-1080p",
+       "type": "mkv",
+       "server": "Pixeldrain Hindi",
+       "headers": [
+        "Referer",
+        "User-Agent"
+       ],
+       "sampleHeaders": {
+        "Referer": "https://www.rareanimes.click/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+       }
+      },
+      {
+       "url": "https://pixeldrain.dev/api/file/negn6f?download",
+       "host": "pixeldrain.dev",
+       "quality": "480p-1080p",
+       "type": "mkv",
+       "server": "Pixeldrain Hindi",
+       "headers": [
+        "Referer",
+        "User-Agent"
+       ],
+       "sampleHeaders": {
+        "Referer": "https://www.rareanimes.click/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+       }
+      },
+      {
+       "url": "https://ddl2.cloudserver-1692956088.workers.dev/1398636969/976d38f7e837bec79420fbe067ff5dbcf071c6639722f81380be071cdafa4a9973266b2551bf2cfb4bd735a4365",
+       "host": "ddl2.cloudserver-1692956088.workers.dev",
+       "quality": "480p-1080p",
+       "type": "mkv",
+       "server": "CF Worker Hindi",
+       "headers": [
+        "Referer",
+        "User-Agent"
+       ],
+       "sampleHeaders": {
+        "Referer": "https://www.rareanimes.click/",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+       }
+      }
+     ],
+     "responseMs": 1818
+    },
+    "probes": [
+     {
+      "url": "https://pixeldrain.dev/api/file/QSruybqM?download",
+      "host": "pixeldrain.dev",
+      "quality": "480p-1080p",
+      "server": "Pixeldrain Hindi",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/matroska",
+      "totalBytes": 233635459,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 2293
+     },
+     {
+      "url": "https://ddl2.cloudserver-1692956088.workers.dev/1398636969/976d38f7e837bec79420fbe067ff5dbcf071c6639722f81380be071cdafa4a9973266b2551bf2cfb4bd735a4365d4e242aec7b89b25667e86a4b33782",
+      "host": "ddl2.cloudserver-1692956088.workers.dev",
+      "quality": "480p-1080p",
+      "server": "CF Worker Hindi",
+      "hls": false,
+      "status": 206,
+      "contentType": "application/x-zip",
+      "totalBytes": 233671402,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": false,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "first bytes are not video"
+      ],
+      "requestMs": 2615
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: ddl2.cloudserver-1692956088.workers.dev=first bytes are not video)"
+   },
+   "startedAt": 1798773994835,
+   "ok": true,
+   "durationMs": 4473
+  }
+ ],
+ "version": "1.0.0",
+ "name": "RareAnimes 480p-1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "pixeldrain.dev"
+ ],
+ "hostsReturned": [
+  "pixeldrain.dev",
+  "ddl2.cloudserver-1692956088.workers.dev"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 4523,
+ "logs": []
+}

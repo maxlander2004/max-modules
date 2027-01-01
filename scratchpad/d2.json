@@ -1,0 +1,140 @@
+Fetched provider URL configuration
+Fetching drive search URL: https://new8.moviesdrive.cyou/search.php?q=Avatar%3A%20The%20Last%20Airbender&page=1
+drive meta [
+  {
+    title: 'Avatar: The Last Airbender (Season 2) [Hindi (DD5.1) – English] 480p x264 [120MB/E]',
+    quality: '480p',
+    episodesLink: 'https://mdrive.lol/archive/9978/'
+  },
+  {
+    title: 'Avatar: The Last Airbender (Season 2) [Hindi (DD5.1) – English] 720p x264 [500MB/E]',
+    quality: '720p',
+    episodesLink: 'https://mdrive.lol/archive/9981/'
+  },
+  {
+    title: 'Avatar: The Last Airbender (Season 2) [Hindi (DD5.1) – English] 1080p x264 [1.2GB/E]',
+    quality: '1080p',
+    episodesLink: 'https://mdrive.lol/archive/9985/'
+  },
+  {
+    title: 'Avatar: The Last Airbender (Season 2) [Hindi (DD5.1) – English] 1080p WEB-DL [3.2GB/E]',
+    quality: '1080p',
+    episodesLink: 'https://mdrive.lol/archive/9989/'
+  },
+  {
+    title: 'Avatar: The Last Airbender (Season 2) [Hindi (DD5.1) – English – Tamil – Telugu] 4K 2160p SDR WEB-DL x265 [8GB/E]',
+    quality: '4K',
+    episodesLink: 'https://mdrive.lol/archive/9994/'
+  }
+] series
+episodeLinks: [
+  {
+    title: 'EP01 – 480p [156.32 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/1kj1ydnydgjcrkk'
+  },
+  {
+    title: 'EP02 – 480p [146.1 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/e6eqakp9ku9tvve'
+  },
+  {
+    title: 'EP03 – 480p [144.02 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/g71ol9iru6ir6xk'
+  },
+  {
+    title: 'EP04 – 480p [121.49 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/veb4srnkjg1bein'
+  },
+  {
+    title: 'EP05 – 480p [146.03 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/zst1nacdj0ffard'
+  },
+  {
+    title: 'EP06 – 480p [121.96 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/szry1lzczxs6fby'
+  },
+  {
+    title: 'EP07 – 480p [157.63 MB] - HubCloud',
+    link: 'https://hubcloud.mov/drive/lq9mt5rsqffxogm'
+  }
+]
+Hubcloud stream extraction on: https://hubcloud.mov/drive/1kj1ydnydgjcrkk
+hubcloudExtractor https://hubcloud.mov/drive/1kj1ydnydgjcrkk
+vcloudLink https://gamerxyt.com/hubcloud.php?host=hubcloud&id=1kj1ydnydgjcrkk&token=UW5wei9jRWtFbk1rNlUyYXZlZzhiRmJZaXFXZXVrM3AzdkNkWE9MRWdWUT0=
+Pixeldrain link found: https://pixeldrain.dev/u/negn6f
+Special case for token negn6f https://pixeldrain.dev/u/eQBhUGBU
+hubcloudExtractor: skipping TBOX archive page: https://hubcloud.mov/drive/zd/lU09lgPa6DTJUfnRWIT-woMZ5AxYNn3rqH6eASFk2n38dBVxrcM7rbj2q6lC8Q5r4a19GJJxMwuk51F7mR638Ga84soE2ywWjg3H_1s2N_KcW86xr7uEQcgxZzbwzB54w2K_Jpy8TWQ35RElQI7FPJsT
+streamLinks [
+  {
+    server: 'Pixeldrain',
+    link: 'https://pixeldrain.dev/api/file/eQBhUGBU?download',
+    type: 'mkv'
+  }
+]
+{
+ "provider": "drive",
+ "query": "Avatar: The Last Airbender",
+ "steps": {
+  "search": {
+   "ms": 387,
+   "count": 3,
+   "first": [
+    {
+     "title": "Avatar: The Last Airbender (Season 2) 2026 [Hindi (DD5.1) - English] NETFLIX Series 480p 720p 1080p 2160p 4K - WEB-DL",
+     "link": "/avatar-the-last-airbender-season-2-2026/",
+     "image": "https://image.tmdb.org/t/p/w500/6UXlejas8P2hpFTyXNWTSrRvO9p.jpg"
+    },
+    {
+     "title": "Avatar: The Last Airbender Season 1 (2024) Hindi Dubbed (DD 5.1) [Dual Audio] [WEB-DL 2160p 4K 1080p 720p 480p HD] Netflix Series – Season 1 All Episodes",
+     "link": "/avatar-the-last-airbender-season-1/",
+     "image": "https://m.media-amazon.com/images/M/MV5BZjQ1YTZmMjItZmZkMC00MGVmLTk1OTUtNzQzZTJjZGM1NjVlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+    },
+    {
+     "title": "Avatar Aang: The Last Airbender (2026) WEB-DL [Hindi DD5.1 + English DD5.1] 480p | 720p | 1080p | 4K 2160p SDR [x264/ESubs] | Full Movie",
+     "link": "/avatar-aang-the-last-airbender-2026-web-dl-hindi-dd5-1-english-dd5-1-480p-720p-1080p-x264-esubs-full-movie/",
+     "image": "https://image.tmdb.org/t/p/w400/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar: The Last Airbender",
+   "type": "series",
+   "imdbId": "tt9018736",
+   "linkList": [
+    {
+     "title": "Season 2 • 480p • DD5.1 • x264 • 120 MB/episode • Avatar: The Last Airbender Hindi – English",
+     "quality": "480p",
+     "episodesLink": "https://mdrive.lol/archive/9978/#cinemetaMeta=%7B%22imdbId%22%3A%22tt9018736%22%2C%22season%22%3A2%7D",
+     "seasonNumber": 2
+    },
+    {
+     "title": "Season 2 • 720p • DD5.1 • x264 • 500 MB/episode • Avatar: The Last Airbender Hindi – English",
+     "quality": "720p",
+     "episodesLink": "https://mdrive.lol/archive/9981/#cinemetaMeta=%7B%22imdbId%22%3A%22tt9018736%22%2C%22season%22%3A2%7D",
+     "seasonNumber": 2
+    }
+   ]
+  },
+  "episodes": {
+   "count": 7,
+   "first": {
+    "title": "EP01 – 480p [156.32 MB] - HubCloud",
+    "link": "https://hubcloud.mov/drive/1kj1ydnydgjcrkk",
+    "seasonNumber": 2,
+    "episodeNumber": 1,
+    "description": "Determined to learn earthbending, Aang works to free Bumi from prison. Zuko chafes at Iroh's plan to stay hidden. Azula receives a new assignment.",
+    "image": "https://episodes.metahub.space/tt9018736/2/1/w780.jpg",
+    "quickDownload": true
+   }
+  },
+  "stream": {
+   "count": 1,
+   "list": [
+    {
+     "server": "Pixeldrain",
+     "type": "mkv",
+     "link": "https://pixeldrain.dev/api/file/eQBhUGBU?download"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,7 @@
+Fetched provider URL configuration
+{
+ "provider": "movies4u",
+ "query": "Avatar",
+ "steps": {},
+ "error": "Error: Movies4u search posts failed: HTTP 403 Forbidden | URL https://movies4u.fly/?s=Avatar | Request failed with status code 403\n    at throwProviderError (/tmp/vega-providers/dist/movies4u/posts.js:3:3947)\n    at /tmp/vega-providers/dist/movies4u/posts.js:3:8483\n    at Generator.throw (<anonymous>)\n    at rejected (/tmp/vega-providers/dist/movies4u/posts.js:3:1524)\n    at process.processTicksAn"
+}

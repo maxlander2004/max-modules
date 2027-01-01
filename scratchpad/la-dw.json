@@ -1,0 +1,84 @@
+{
+ "moduleId": "dw-live-v1",
+ "dir": "dwlive",
+ "startedAt": 1798768073807,
+ "tests": [
+  {
+   "query": "DW English",
+   "steps": {
+    "home": {
+     "count": 3,
+     "first": [
+      "DW English",
+      "DW Spanish",
+      "DW Arabic"
+     ]
+    },
+    "search": {
+     "count": 1,
+     "top": [
+      "DW English"
+     ]
+    },
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "dwamdstream102.akamaized.net"
+     ],
+     "entries": [
+      {
+       "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+       "host": "dwamdstream102.akamaized.net",
+       "quality": ""
+      }
+     ]
+    },
+    "probes": [
+     {
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+      "host": "dwamdstream102.akamaized.net",
+      "quality": "",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl, application/x-mpegURL",
+      "variantRes": "1920x1080",
+      "live": true,
+      "durationSec": 1800,
+      "segmentCount": 300,
+      "segment": {
+       "status": 206,
+       "contentType": "video/MP2T",
+       "bytes": 262144,
+       "video": true
+      },
+      "estimatedBytes": 78643200,
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": true,
+      "problems": []
+     }
+    ],
+    "streamOk": true
+   },
+   "live": true,
+   "ok": true,
+   "durationMs": 861
+  }
+ ],
+ "version": "0.1.0-beta.5",
+ "name": "DW Live",
+ "live": true,
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "dwamdstream102.akamaized.net"
+ ],
+ "hostsReturned": [
+  "dwamdstream102.akamaized.net"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 910,
+ "logs": []
+}

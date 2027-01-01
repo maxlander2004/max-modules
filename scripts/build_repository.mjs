@@ -36,7 +36,12 @@ const MODULE_NOTES = {
   'moviedb-wiki-v1': 'Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback.',
   'plaviohd-v1': 'Stream hosts return 401/403 from some cloud IPs; returns a clear busy message.',
   'raptor-v1': 'Some titles are blocked by the stream host from cloud IPs; returns a clear busy message.',
-  'shahiid-v1': 'Some home cards are landing pages with no episodes; series pages play.',
+  'shahiid-v1': 'Offline in this cloud audit: every server fails validation for the tested series.',
+  'moviezz-v1': 'Offline in this cloud audit: the Stremio addon returns empty streams.',
+  'netflix-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
+  'prime-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
+  'disney-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
+  'anikoto-v4': 'Primary stream host rate-limits cloud IPs; fallback host not yet automatic.',
   'tubi-v1': 'Some Tubi titles list no video for the current region.',
   'yastream-v1': 'Asian-drama-only catalogue; backend search only covers the first catalogue page.',
   default: 'No known issues reported.',
@@ -445,7 +450,87 @@ const MODULES = [
     "changelog": [
       "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
     ]
-  }
+  },
+
+  {
+    "zip": "NetflixMirror-1.0.0.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Netflix Mirror 480p-1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+    ]
+  },
+  {
+    "zip": "PrimeMirror-1.0.0.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Prime Video Mirror 480p-1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+    ]
+  },
+  {
+    "zip": "DisneyMirror-1.0.0.zip",
+    "presentation": {
+      "category": "Movies & TV",
+      "purpose": "Disney+ Mirror 480p-1080p",
+      "language": "English"
+    },
+    "changelog": [
+      "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
+    ]
+  },
+
+  {
+    "zip": "Alpha-Movies-0.2.0-beta.6.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Alpha Movies 2160p", "language": "English" },
+    "changelog": ["Rebased on upstream 0.2.0-beta.5; removed destructive title filter."]
+  },
+  {
+    "zip": "Castle-TV-1.0.0.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Castle TV 480p-720p", "language": "English" },
+    "changelog": ["New module ported from the Vega Castle TV provider."]
+  },
+  {
+    "zip": "FibWatch-1.0.1.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "FibWatch", "language": "English" },
+    "changelog": ["New module."]
+  },
+  {
+    "zip": "Goojara-1.0.1.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Goojara", "language": "English" },
+    "changelog": ["New module."]
+  },
+  {
+    "zip": "Internet-Archive-1.0.0.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Internet Archive", "language": "English" },
+    "changelog": ["New module."]
+  },
+  {
+    "zip": "JustAnime-1.0.3.zip",
+    "presentation": { "category": "Anime", "purpose": "JustAnime 1080p", "language": "English" },
+    "changelog": ["Rebased on upstream 1.0.2; removed destructive title filter."]
+  },
+  {
+    "zip": "Plex-Free-1.1.0.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Plex Free", "language": "English" },
+    "changelog": ["New module."]
+  },
+  {
+    "zip": "Raptor-1.2.4.zip",
+    "presentation": { "category": "Movies & TV", "purpose": "Raptor 2160p", "language": "English" },
+    "changelog": ["Home loads each row on its own; reports short real reasons."]
+  },
+  {
+    "zip": "Synthetiq-Anime-1.0.5-beta.12.zip",
+    "presentation": { "category": "Anime", "purpose": "Synthetiq Anime", "language": "English" },
+    "changelog": ["Rebased on upstream 1.0.5-beta.12."]
+  },
 ];
 
 function sha256(file) {
@@ -567,7 +652,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 9;
+const BUNDLE_VERSION = 11;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);

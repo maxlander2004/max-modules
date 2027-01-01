@@ -1,0 +1,88 @@
+{
+ "moduleId": "castletv-v1",
+ "dir": "castle",
+ "startedAt": 1798768855965,
+ "tests": [
+  {
+   "query": "A.D. The Bible Continues",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "A.D. The Bible Continues",
+       "year": "2015",
+       "type": "tv",
+       "href": "castle://media/5917129838901248"
+      },
+      {
+       "title": "The Bible",
+       "year": "2013",
+       "type": "tv",
+       "href": "castle://media/5820107411508224"
+      },
+      {
+       "title": "The Black Bible",
+       "year": "2026",
+       "type": "movie",
+       "href": "castle://media/9800353400064347"
+      },
+      {
+       "title": "Anchorman 2: The Legend Continues",
+       "year": "2013",
+       "type": "movie",
+       "href": "castle://media/5878046929552384"
+      },
+      {
+       "title": "The Gangster, the Cop, the Devil",
+       "year": "2019",
+       "type": "movie",
+       "href": "castle://media/5701125400124416"
+      }
+     ],
+     "match": {
+      "title": "A.D. The Bible Continues",
+      "year": "2015",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "A.D. The Bible Continues",
+     "year": "2015",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 11,
+     "first": "1. E1.The Tomb is Open",
+     "picked": "1. E1.The Tomb is Open"
+    },
+    "playRef": "castle://play/5917129838901248_5917129995728896",
+    "kind": "tv",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Castle TV returned no playable stream.",
+     "entries": [],
+     "responseMs": 614
+    }
+   },
+   "startedAt": 1798768856025,
+   "ok": false,
+   "reason": "no stream: Castle TV returned no playable stream.",
+   "durationMs": 1717
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Castle TV 480p-720p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1777,
+ "logs": []
+}

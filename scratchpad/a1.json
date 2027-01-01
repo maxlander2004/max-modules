@@ -1,0 +1,31 @@
+Fetched provider URL configuration
+{
+ "provider": "aniDream",
+ "query": "One Piece",
+ "steps": {
+  "search": {
+   "ms": 844,
+   "count": 20,
+   "first": [
+    {
+     "title": "ONE PIECE",
+     "link": "https://anidream.to/anime/21",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21-ELSYx3yMPcKM.jpg"
+    },
+    {
+     "title": "One Piece Film: Red",
+     "link": "https://anidream.to/anime/141902",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx141902-fTyoTk8F8qOl.jpg"
+    },
+    {
+     "title": "One Piece Film: Z",
+     "link": "https://anidream.to/anime/12859",
+     "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12859-uQFENDPzMWz6.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "error": "AniDream stream failed: No playback sources found for AniList 21 episode 1"
+  }
+ }
+}

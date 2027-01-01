@@ -1,0 +1,7 @@
+Fetched provider URL configuration
+{
+ "provider": "hdhub4u",
+ "query": "Avatar",
+ "steps": {},
+ "error": "Error: HDHub4u search posts failed: HTTP 403 Forbidden | URL https://search.pingora.fyi/collections/post/documents/search?q=Avatar&query_by=post_title%2Ccategory%2Cstars%2Cdirector%2Cimdb_id&query_by_weights=4%2C2%2C2%2C2%2C4&sort_by=sort_by_date%3Adesc&limit=15&highlight_fields=none&use_cache=true&page=1&analytics_tag=2026-12-31\n    at throwProviderError (/tmp/vega-providers/dist/hdhub4u/posts.js"
+}

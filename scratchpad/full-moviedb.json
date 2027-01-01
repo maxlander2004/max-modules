@@ -1,0 +1,459 @@
+{
+ "module": "moviedb",
+ "id": "moviedb-wiki-v1",
+ "name": "MovieDB 2160p",
+ "version": "0.1.0-beta.30",
+ "tests": [
+  {
+   "query": "Continuum (2012)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Continuum",
+       "year": "2012",
+       "type": "tv",
+       "href": "mdb:tv:43020"
+      },
+      {
+       "title": "Continuum",
+       "year": "2012",
+       "type": "tv",
+       "href": "mdb:tv:56045"
+      },
+      {
+       "title": "Continuum",
+       "year": "",
+       "type": "movie",
+       "href": "mdb:movie:1412955"
+      },
+      {
+       "title": "CONTINUUM",
+       "year": "",
+       "type": "movie",
+       "href": "mdb:movie:1301748"
+      }
+     ],
+     "match": {
+      "title": "Continuum",
+      "year": "2012",
+      "type": "tv"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Continuum",
+     "href": "mdb:tv:43020",
+     "type": "tv",
+     "year": "2012"
+    },
+    "meta": {
+     "title": "Continuum",
+     "year": 2012
+    },
+    "episodes": {
+     "count": 42,
+     "first": "S1E1"
+    },
+    "playRef": "mdb:tv:43020:1:1",
+    "stream": {
+     "count": 1,
+     "quality": "Auto",
+     "urls": [
+      {
+       "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6RQotrRbRVGpJx3RLr_5LIUxPAqnEBa1tVeFg8CzGdRn0Dz7cZyMJFFMN3hiZsyuVcFIOghkItjrab",
+       "host": "sun2.warmsquare.top",
+       "quality": "Auto",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      }
+     ],
+     "logs": [
+      "[moviedb] resolve tv:43020:1:1",
+      "[moviedb] api http 0 key=auto",
+      "[moviedb] api http 0 key=vidapi",
+      "[moviedb] api http 0 key=megaknight",
+      "[moviedb] api http 0 key=warden",
+      "[moviedb] api http 0 key=cinefreak",
+      "[moviedb] api http 0 key=moviebox2",
+      "[moviedb] api http 0 key=ipcloud",
+      "[moviedb] api http 0 key=tcloud"
+     ]
+    },
+    "probes": [
+     {
+      "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6RQotrRbRVGpJx3RLr_5LIUxPAqnEBa1tVeFg8CzGdRn0Dz7cZyMJFFMN3hiZsyuVcFIOghkItjrab",
+      "host": "sun2.warmsquare.top",
+      "quality": "Auto",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "isHls": true,
+      "isMaster": true,
+      "variantRes": "1920x1080",
+      "durationSec": 2639,
+      "segmentCount": 254,
+      "live": false,
+      "firstSegment": {
+       "status": 200,
+       "contentType": "image/png",
+       "bytes": 757
+      },
+      "originHost": "sun2.warmsquare.top",
+      "ok": false,
+      "problems": [
+       "bad segment 200/757"
+      ]
+     }
+    ],
+    "hosts": [
+     "sun2.warmsquare.top"
+    ],
+    "streamOk": false,
+    "downloadOk": false,
+    "alternates": 0,
+    "fallback": "single host",
+    "nameCheck": "quality unknown"
+   },
+   "ok": false,
+   "reason": "no working stream: sun2.warmsquare.top [bad segment 200/757]"
+  },
+  {
+   "query": "Interstellar (2014)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Interstellar",
+       "year": "2014",
+       "type": "movie",
+       "href": "mdb:movie:157336"
+      },
+      {
+       "title": "Interstellar: Nolan's Odyssey",
+       "year": "2014",
+       "type": "movie",
+       "href": "mdb:movie:301959"
+      },
+      {
+       "title": "Interstellar Ella",
+       "year": "2022",
+       "type": "tv",
+       "href": "mdb:tv:212171"
+      },
+      {
+       "title": "Interstellar Wanderer",
+       "year": "2022",
+       "type": "tv",
+       "href": "mdb:tv:198237"
+      }
+     ],
+     "match": {
+      "title": "Interstellar",
+      "year": "2014",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Interstellar",
+     "href": "mdb:movie:157336",
+     "type": "movie",
+     "year": "2014"
+    },
+    "meta": {
+     "title": "Interstellar",
+     "year": 2014
+    },
+    "playRef": "mdb:movie:157336",
+    "stream": {
+     "count": 4,
+     "quality": "Auto",
+     "urls": [
+      {
+       "url": "https://moon.goldenkite.top/vd/YjRtUlF5YURIODZhYlk2d3hKbDVwdzpXV0FGTkVJUk5JMTFhS1pzbWlBN1lSWHpfNmJYWWxvWjVWcDBmVjBELVlJ/master.m3u8?s=s1.1798774332.4.",
+       "host": "moon.goldenkite.top",
+       "quality": "Auto",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/YjRtUlF5YURIODZhYlk2d3hKbDVwdzpXV0FGTkVJUk5JMTFhS1pzbWlBN1lSWHpfNmJYWWxvWjVWcDBmVjBELVlJ/index-s2160p-v1-a1.m3u8?s=s1.1",
+       "host": "moon.goldenkite.top",
+       "quality": "2160p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/YjRtUlF5YURIODZhYlk2d3hKbDVwdzpXV0FGTkVJUk5JMTFhS1pzbWlBN1lSWHpfNmJYWWxvWjVWcDBmVjBELVlJ/index-s1080p-v1-a1.m3u8?s=s1.1",
+       "host": "moon.goldenkite.top",
+       "quality": "1080p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/YjRtUlF5YURIODZhYlk2d3hKbDVwdzpXV0FGTkVJUk5JMTFhS1pzbWlBN1lSWHpfNmJYWWxvWjVWcDBmVjBELVlJ/index-s720p-v1-a1.m3u8?s=s1.17",
+       "host": "moon.goldenkite.top",
+       "quality": "720p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      }
+     ],
+     "logs": [
+      "[moviedb] resolve movie:157336",
+      "[moviedb] api http 0 key=auto",
+      "[moviedb] api http 0 key=vidapi",
+      "[moviedb] api http 0 key=warden",
+      "[moviedb] api http 0 key=megaknight",
+      "[moviedb] api http 0 key=cinefreak",
+      "[moviedb] api http 0 key=ipcloud",
+      "[moviedb] api http 0 key=moviebox2",
+      "[moviedb] api http 0 key=tcloud"
+     ]
+    },
+    "probes": [
+     {
+      "url": "https://moon.goldenkite.top/vd/YjRtUlF5YURIODZhYlk2d3hKbDVwdzpXV0FGTkVJUk5JMTFhS1pzbWlBN1lSWHpfNmJYWWxvWjVWcDBmVjBELVlJ/master.m3u8?s=s1.1798774332.4.",
+      "host": "moon.goldenkite.top",
+      "quality": "Auto",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "isHls": true,
+      "isMaster": true,
+      "variantRes": "3832x1600",
+      "durationSec": 10143,
+      "segmentCount": 1691,
+      "live": false,
+      "firstSegment": {
+       "status": 200,
+       "contentType": "video/mp4",
+       "bytes": 1212
+      },
+      "originHost": "moon.goldenkite.top",
+      "ok": true,
+      "problems": []
+     }
+    ],
+    "hosts": [
+     "moon.goldenkite.top"
+    ],
+    "streamOk": true,
+    "downloadOk": false,
+    "alternates": 1,
+    "fallback": "single host",
+    "nameCheck": "ok (3832x1600)"
+   },
+   "ok": true,
+   "reason": ""
+  },
+  {
+   "query": "A Working Man (2025)",
+   "steps": {
+    "search": {
+     "count": 7,
+     "top": [
+      {
+       "title": "A Working Man",
+       "year": "2025",
+       "type": "movie",
+       "href": "mdb:movie:1197306"
+      },
+      {
+       "title": "Conversations With a Working Man",
+       "year": "1971",
+       "type": "movie",
+       "href": "mdb:movie:1225098"
+      },
+      {
+       "title": "Elegy for a Working Man",
+       "year": "2017",
+       "type": "movie",
+       "href": "mdb:movie:1241230"
+      },
+      {
+       "title": "The death of a working man's newspaper",
+       "year": "2006",
+       "type": "movie",
+       "href": "mdb:movie:179122"
+      }
+     ],
+     "match": {
+      "title": "A Working Man",
+      "year": "2025",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "A Working Man",
+     "href": "mdb:movie:1197306",
+     "type": "movie",
+     "year": "2025"
+    },
+    "meta": {
+     "title": "A Working Man",
+     "year": 2025
+    },
+    "playRef": "mdb:movie:1197306",
+    "stream": {
+     "count": 4,
+     "quality": "Auto",
+     "urls": [
+      {
+       "url": "https://moon.goldenkite.top/vd/anRLQ2hoZVkzakxqZEZ5eUdqWV9SUTpRbjlzeEFTUEJ0Q3ZsSFMzZjJzdEF2QWd6Sno0NEhmdWJpNUZRMlhzZkU4/master.m3u8?s=s1.1798774358.4.",
+       "host": "moon.goldenkite.top",
+       "quality": "Auto",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/anRLQ2hoZVkzakxqZEZ5eUdqWV9SUTpRbjlzeEFTUEJ0Q3ZsSFMzZjJzdEF2QWd6Sno0NEhmdWJpNUZRMlhzZkU4/index-s2160p-v1-a1.m3u8?s=s1.1",
+       "host": "moon.goldenkite.top",
+       "quality": "2160p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/anRLQ2hoZVkzakxqZEZ5eUdqWV9SUTpRbjlzeEFTUEJ0Q3ZsSFMzZjJzdEF2QWd6Sno0NEhmdWJpNUZRMlhzZkU4/index-s1080p-v1-a1.m3u8?s=s1.1",
+       "host": "moon.goldenkite.top",
+       "quality": "1080p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://moon.goldenkite.top/vd/anRLQ2hoZVkzakxqZEZ5eUdqWV9SUTpRbjlzeEFTUEJ0Q3ZsSFMzZjJzdEF2QWd6Sno0NEhmdWJpNUZRMlhzZkU4/index-s720p-v1-a1.m3u8?s=s1.17",
+       "host": "moon.goldenkite.top",
+       "quality": "720p",
+       "type": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Accept",
+        "Origin",
+        "Referer"
+       ]
+      }
+     ],
+     "logs": [
+      "[moviedb] resolve movie:1197306",
+      "[moviedb] api http 0 key=auto",
+      "[moviedb] api http 0 key=vidapi",
+      "[moviedb] api http 0 key=warden",
+      "[moviedb] api http 0 key=megaknight",
+      "[moviedb] api http 0 key=cinefreak",
+      "[moviedb] api http 0 key=moviebox2",
+      "[moviedb] api http 0 key=tcloud",
+      "[moviedb] api http 0 key=ipcloud"
+     ]
+    },
+    "probes": [
+     {
+      "url": "https://moon.goldenkite.top/vd/anRLQ2hoZVkzakxqZEZ5eUdqWV9SUTpRbjlzeEFTUEJ0Q3ZsSFMzZjJzdEF2QWd6Sno0NEhmdWJpNUZRMlhzZkU4/master.m3u8?s=s1.1798774358.4.",
+      "host": "moon.goldenkite.top",
+      "quality": "Auto",
+      "server": "",
+      "size": "",
+      "drmUrl": false,
+      "proxy": false,
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "isHls": true,
+      "isMaster": true,
+      "variantRes": "3840x2160",
+      "durationSec": 6990,
+      "segmentCount": 1165,
+      "live": false,
+      "firstSegment": {
+       "status": 200,
+       "contentType": "video/mp4",
+       "bytes": 1210
+      },
+      "originHost": "moon.goldenkite.top",
+      "ok": true,
+      "problems": []
+     }
+    ],
+    "hosts": [
+     "moon.goldenkite.top"
+    ],
+    "streamOk": true,
+    "downloadOk": false,
+    "alternates": 1,
+    "fallback": "single host",
+    "nameCheck": "ok (3840x2160)"
+   },
+   "ok": true,
+   "reason": ""
+  }
+ ],
+ "okCount": 2
+}

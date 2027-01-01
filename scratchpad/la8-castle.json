@@ -1,0 +1,99 @@
+{
+ "moduleId": "castletv-v1",
+ "dir": "castle",
+ "startedAt": 1798770972905,
+ "tests": [
+  {
+   "query": "Avatar (2009)",
+   "steps": {
+    "search": {
+     "count": 12,
+     "top": [
+      {
+       "title": "Avatar",
+       "year": "2009",
+       "type": "movie",
+       "href": "castle://media/6140243374317568"
+      },
+      {
+       "title": "Avatar Purusha 2",
+       "year": "2024",
+       "type": "movie",
+       "href": "castle://media/7696906817395712"
+      },
+      {
+       "title": "Avatar: The Last Airbender",
+       "year": "2026",
+       "type": "tv",
+       "href": "castle://media/9682054946754732"
+      },
+      {
+       "title": "Avatar: Fire and Ash",
+       "year": "2025",
+       "type": "movie",
+       "href": "castle://media/9364092957970511"
+      },
+      {
+       "title": "Avatar: The Way of Water",
+       "year": "2022",
+       "type": "movie",
+       "href": "castle://media/6256950674259968"
+      }
+     ],
+     "match": {
+      "title": "Avatar",
+      "year": "2009",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Avatar",
+     "year": "2009",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "castle://media/6140243374317568",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Castle TV returned no playable stream.",
+     "entries": [],
+     "responseMs": 1935
+    }
+   },
+   "startedAt": 1798770972958,
+   "ok": false,
+   "reason": "no stream: Castle TV returned no playable stream.",
+   "durationMs": 2910
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Castle TV 480p-720p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 2963,
+ "logs": [
+  "[CastleTV] stream movieId=6140243374317568 title=Avatar eps=1 keys=id,title,score,movieType,movieTypeName,coverHorizontalImage,coverVerticalImage,unlockPlayback",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=OST res=3",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=OST res=2",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=OST res=1",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=English res=3",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=English res=2",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=English res=1",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=Hindi res=3",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=Hindi res=2",
+  "[CastleTV] tryOne 6140243374317568 ep=7286648515529728 lang=Hindi res=1"
+ ]
+}

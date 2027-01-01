@@ -1,0 +1,178 @@
+{
+ "moduleId": "anikoto-v4",
+ "dir": "anikoto",
+ "startedAt": 1798768877726,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "count": 60,
+     "top": [
+      {
+       "title": "One Piece",
+       "year": "",
+       "type": "",
+       "href": "one-piece-odmau"
+      },
+      {
+       "title": "One Piece Log: Fish-Man Island Saga",
+       "year": "",
+       "type": "",
+       "href": "one-piece-log-fish-man-island-saga-bs83t"
+      },
+      {
+       "title": "One Piece: Barto's Secret Room",
+       "year": "",
+       "type": "",
+       "href": "one-piece-barto-s-secret-room-xgpkr"
+      },
+      {
+       "title": "One Piece: Django's Dance Carnival",
+       "year": "",
+       "type": "",
+       "href": "one-piece-django-s-dance-carnival-aiknl"
+      },
+      {
+       "title": "One Piece: Dead End",
+       "year": "",
+       "type": "",
+       "href": "one-piece-dead-end-n6fbv"
+      }
+     ],
+     "match": {
+      "title": "One Piece",
+      "year": "",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "One Piece"
+    },
+    "episodes": {
+     "count": 1180,
+     "first": "Episode 1",
+     "picked": "Episode 1"
+    },
+    "playRef": "1642|one-piece-odmau|1",
+    "kind": "tv",
+    "stream": {
+     "count": 4,
+     "hosts": [
+      "0arx3.crystaldrift.world",
+      "fetch1.nexabloom.top"
+     ],
+     "entries": [
+      {
+       "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+       "host": "0arx3.crystaldrift.world",
+       "quality": "sub 1080p",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-new-f1.m3u8",
+       "host": "0arx3.crystaldrift.world",
+       "quality": "sub 720p",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-new-f2.m3u8",
+       "host": "0arx3.crystaldrift.world",
+       "quality": "sub 480p",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://fetch1.nexabloom.top/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+       "host": "fetch1.nexabloom.top",
+       "quality": "sub Backup (HD-2)",
+       "type": "",
+       "server": ""
+      }
+     ],
+     "responseMs": 1615
+    },
+    "probes": [
+     {
+      "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+      "host": "0arx3.crystaldrift.world",
+      "quality": "sub 1080p",
+      "server": "",
+      "hls": true,
+      "status": 403,
+      "ok": false,
+      "problems": [
+       "playlist HTTP 403"
+      ],
+      "requestMs": 1630
+     },
+     {
+      "url": "https://fetch1.nexabloom.top/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+      "host": "fetch1.nexabloom.top",
+      "quality": "sub Backup (HD-2)",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 1478,
+      "segmentCount": 321,
+      "segment": {
+       "status": 206,
+       "contentType": "text/vnd.trolltech.linguist; charset=utf-8",
+       "bytes": 508728,
+       "fullBytes": 508728,
+       "video": true
+      },
+      "estimatedBytes": 163301688,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 1859
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: 0arx3.crystaldrift.world=playlist HTTP 403)"
+   },
+   "startedAt": 1798768877786,
+   "ok": true,
+   "durationMs": 2338
+  }
+ ],
+ "version": "5.0.6-beta.5",
+ "name": "Anikoto 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "fetch1.nexabloom.top"
+ ],
+ "hostsReturned": [
+  "0arx3.crystaldrift.world",
+  "fetch1.nexabloom.top"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 2398,
+ "logs": [
+  "[AnikotoV300] details One Piece (1642)",
+  "[AnikotoV300] episodes one-piece-odmau -> 1180",
+  "[AnikotoV300] server VidPlay [sub] -> [URL]",
+  "[AnikotoV300] server HD-2 [sub] -> [URL]",
+  "[AnikotoV300] playback fallback [sub] via HD-2 ([URL]",
+  "[AnikotoV300] server Vidstream-2 [sub] -> [URL]",
+  "[AnikotoV300] playback fallback [sub] via Vidstream-2 ([URL]",
+  "[AnikotoV300] server Vidstream-1 [sub] -> [URL]",
+  "[AnikotoV300] playback fallback [sub] via Vidstream-1 ([URL]",
+  "[AnikotoV300] playback ready [sub] via VidPlay with 1 fallback route(s)"
+ ]
+}

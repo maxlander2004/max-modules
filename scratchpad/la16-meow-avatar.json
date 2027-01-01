@@ -1,0 +1,186 @@
+{
+ "moduleId": "meowtv-v1",
+ "dir": "meowtv",
+ "startedAt": 1798772887739,
+ "tests": [
+  {
+   "query": "Avatar (2009)",
+   "steps": {
+    "search": {
+     "count": 19,
+     "top": [
+      {
+       "title": "Avatar (2009)",
+       "year": "2009",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/19995"
+      },
+      {
+       "title": "Avatar (1964)",
+       "year": "1964",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1544429"
+      },
+      {
+       "title": "Avatar (2011)",
+       "year": "2011",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/282908"
+      },
+      {
+       "title": "Avatar (2006)",
+       "year": "2006",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1096978"
+      },
+      {
+       "title": "Avatar (1916)",
+       "year": "1916",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1295181"
+      }
+     ],
+     "match": {
+      "title": "Avatar (2009)",
+      "year": "2009",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Avatar (2009)",
+     "year": "2009",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/19995",
+    "kind": "movie",
+    "stream": {
+     "count": 2,
+     "hosts": [
+      "cdn2.ngcloud.app",
+      "i-arch-400.luixa456deb.com"
+     ],
+     "entries": [
+      {
+       "url": "https://cdn2.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEk4TnoQtEAfTF10nY1g-JvY.IpNTrvZ0/bigtits.m3u8",
+       "host": "cdn2.ngcloud.app",
+       "quality": "Dcloud",
+       "type": "hls",
+       "server": "Dcloud",
+       "headers": [
+        "User-Agent",
+        "Origin",
+        "Referer",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Origin": "https://meowtv.ru",
+        "Referer": "https://meowtv.ru/",
+        "Accept": "*/*"
+       }
+      },
+      {
+       "url": "https://i-arch-400.luixa456deb.com/stream2/i-arch-400/78adc898f87944eae2427c29afeae05f/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDlj",
+       "host": "i-arch-400.luixa456deb.com",
+       "quality": "Acme - English",
+       "type": "hls",
+       "server": "Acme - English",
+       "headers": [
+        "User-Agent",
+        "Origin",
+        "Referer",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Origin": "https://meowtv.ru",
+        "Referer": "https://quske451vub.com/",
+        "Accept": "*/*"
+       }
+      }
+     ],
+     "responseMs": 17001
+    },
+    "probes": [
+     {
+      "url": "https://cdn2.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEk4TnoQtEAfTF10nY1g-JvY.IpNTrvZ0/bigtits.m3u8",
+      "host": "cdn2.ngcloud.app",
+      "quality": "Dcloud",
+      "server": "Dcloud",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 10689,
+      "segmentCount": 1440,
+      "segment": {
+       "status": 206,
+       "contentType": "text/plain; charset=utf-8",
+       "bytes": 1048576,
+       "fullBytes": 7415096,
+       "video": true
+      },
+      "estimatedBytes": 10677738240,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:18\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:15.307,\nhttps://doomsday.mom/bqdyD_rcM0g-q6Bl_yPVxLzIhZoLlJpNuJ99GvsWyWuQSKNQmudtv5O7nci6RYezf2H4X8DpVGme5722gH082PlgUHqWGPClT-2GE8cDMOIWJO78Ug3KqWQh-4PEm9kex6Vwpgp6TQSJMAC89Na4u2FrpSxXhumXx3WzxkHi5R8Jlaxy4jzQ11rFZRPMfAFR0aLa_t7VhtpZ3xpnL0OPgVHGRZh-G-xzPIHIU0qOPY8h3n2b00b987M3GOf9ZP0AjvNQnsm2",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin",
+       "Accept"
+      ],
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 18293
+     },
+     {
+      "url": "https://i-arch-400.luixa456deb.com/stream2/i-arch-400/78adc898f87944eae2427c29afeae05f/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT25kajFTW6",
+      "host": "i-arch-400.luixa456deb.com",
+      "quality": "Acme - English",
+      "server": "Acme - English",
+      "hls": true,
+      "status": 404,
+      "ok": false,
+      "problems": [
+       "playlist HTTP 404"
+      ],
+      "requestMs": 19301
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 1,
+    "fallback": "FAILED (only 1 working host; failed: i-arch-400.luixa456deb.com=playlist HTTP 404)"
+   },
+   "startedAt": 1798772887787,
+   "ok": true,
+   "durationMs": 19409
+  }
+ ],
+ "version": "1.1.4",
+ "name": "MeowTV 720p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "cdn2.ngcloud.app"
+ ],
+ "hostsReturned": [
+  "cdn2.ngcloud.app",
+  "i-arch-400.luixa456deb.com"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 19458,
+ "logs": []
+}

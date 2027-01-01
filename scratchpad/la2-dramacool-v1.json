@@ -1,0 +1,111 @@
+{
+ "moduleId": "dramacool-v1",
+ "dir": "dramacool",
+ "startedAt": 1798768857927,
+ "tests": [
+  {
+   "query": "Family Register",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "Family Register (2026)",
+       "year": "2026",
+       "type": "",
+       "href": "https://dramacool9.com.ro/family-register-2026"
+      }
+     ],
+     "match": {
+      "title": "Family Register (2026)",
+      "year": "2026",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "Family Register (2026)"
+    },
+    "episodes": {
+     "count": 113,
+     "first": "Family Register (2026) Episode 1",
+     "picked": "Family Register (2026) Episode 1"
+    },
+    "playRef": "https://dramacool9.com.ro/family-register-2026-episode-1.html",
+    "kind": "tv",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "kisskh.megaplay.su"
+     ],
+     "entries": [
+      {
+       "url": "https://kisskh.megaplay.su/vid/IzFfmWPfIWxy_MNQVu5PFJAIho7gPgyr9B_BSowTFA9Bg0c5ygIAhVVJ_Kkka_8ahoik_B5VF48NveLyuDsUvJWa3fDjbpRFOzTO9d6JccU/X_EBM6WzMkW",
+       "host": "kisskh.megaplay.su",
+       "quality": "720p",
+       "type": "",
+       "server": ""
+      }
+     ],
+     "responseMs": 4777
+    },
+    "probes": [
+     {
+      "url": "https://kisskh.megaplay.su/vid/IzFfmWPfIWxy_MNQVu5PFJAIho7gPgyr9B_BSowTFA9Bg0c5ygIAhVVJ_Kkka_8ahoik_B5VF48NveLyuDsUvJWa3fDjbpRFOzTO9d6JccU/X_EBM6WzMkWfgSQdkfyvOmOpTEMStRsl2jjLBdknb",
+      "host": "kisskh.megaplay.su",
+      "quality": "720p",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 1737,
+      "segmentCount": 174,
+      "segment": {
+       "status": 206,
+       "contentType": "video/mp2t",
+       "bytes": 531664,
+       "fullBytes": 531664,
+       "video": true
+      },
+      "estimatedBytes": 92509536,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 6912
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798768857987,
+   "ok": true,
+   "durationMs": 8022
+  }
+ ],
+ "version": "1.0.5-beta.2",
+ "name": "DramaCool 1080p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "kisskh.megaplay.su"
+ ],
+ "hostsReturned": [
+  "kisskh.megaplay.su"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 8082,
+ "logs": [
+  "[DramaCool] Found 2 server candidate(s)",
+  "[DramaCool] Attempting resolver for embed: https://dramacool9.com.ro/wp-content/plugins/kisskh-player-wp-plugin/kisskh-fast.php?r=player&#038;id=218265",
+  "[DramaCool] Attempting resolver for embed: https://kisskh.megaplay.su/kisskh/218265"
+ ]
+}

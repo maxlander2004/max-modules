@@ -1,0 +1,22 @@
+{
+ "module": "alphamovies",
+ "id": "alpha-movies",
+ "name": "Alpha Movies 2160p",
+ "version": "0.2.0-beta.6",
+ "tests": [
+  {
+   "query": "Scenes from a Mall (1991)",
+   "steps": {
+    "search": {
+     "count": 0,
+     "top": [],
+     "match": null,
+     "titleOk": false
+    }
+   },
+   "ok": false,
+   "reason": "no search result"
+  }
+ ],
+ "okCount": 0
+}

@@ -1,0 +1,1790 @@
+{
+ "generatedAt": "2027-01-01T14:42:53.794Z",
+ "modules": 6,
+ "ok": 6,
+ "failed": [],
+ "results": [
+  {
+   "moduleId": "anikoto-v4",
+   "dir": "anikoto",
+   "startedAt": 1798814481019,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "count": 60,
+       "top": [
+        {
+         "title": "One Piece",
+         "year": "",
+         "type": "",
+         "href": "one-piece-odmau"
+        },
+        {
+         "title": "One Piece Log: Fish-Man Island Saga",
+         "year": "",
+         "type": "",
+         "href": "one-piece-log-fish-man-island-saga-bs83t"
+        },
+        {
+         "title": "One Piece: Barto's Secret Room",
+         "year": "",
+         "type": "",
+         "href": "one-piece-barto-s-secret-room-xgpkr"
+        },
+        {
+         "title": "One Piece: Django's Dance Carnival",
+         "year": "",
+         "type": "",
+         "href": "one-piece-django-s-dance-carnival-aiknl"
+        },
+        {
+         "title": "One Piece: Dead End",
+         "year": "",
+         "type": "",
+         "href": "one-piece-dead-end-n6fbv"
+        }
+       ],
+       "match": {
+        "title": "One Piece",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "One Piece"
+      },
+      "episodes": {
+       "count": 1180,
+       "first": "Episode 1",
+       "picked": "Episode 1"
+      },
+      "playRef": "1642|one-piece-odmau|1",
+      "kind": "tv",
+      "stream": {
+       "count": 4,
+       "hosts": [
+        "0arx3.crystaldrift.world",
+        "fetch1.nexabloom.top"
+       ],
+       "entries": [
+        {
+         "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+         "host": "0arx3.crystaldrift.world",
+         "quality": "sub 1080p",
+         "type": "",
+         "server": "",
+         "headers": [],
+         "sampleHeaders": {}
+        },
+        {
+         "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-new-f1.m3u8",
+         "host": "0arx3.crystaldrift.world",
+         "quality": "sub 720p",
+         "type": "",
+         "server": "",
+         "headers": [],
+         "sampleHeaders": {}
+        },
+        {
+         "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-new-f2.m3u8",
+         "host": "0arx3.crystaldrift.world",
+         "quality": "sub 480p",
+         "type": "",
+         "server": "",
+         "headers": [],
+         "sampleHeaders": {}
+        },
+        {
+         "url": "https://fetch1.nexabloom.top/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+         "host": "fetch1.nexabloom.top",
+         "quality": "sub Backup (HD-2)",
+         "type": "",
+         "server": "",
+         "headers": [
+          "Referer",
+          "Origin",
+          "User-Agent",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "Referer": "https://megaplay.buzz/",
+          "Origin": "https://megaplay.buzz",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "*/*"
+         }
+        }
+       ],
+       "responseMs": 2898
+      },
+      "probes": [
+       {
+        "url": "https://0arx3.crystaldrift.world/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+        "host": "0arx3.crystaldrift.world",
+        "quality": "sub 1080p",
+        "server": "",
+        "hls": true,
+        "status": 403,
+        "ok": false,
+        "problems": [
+         "playlist HTTP 403"
+        ],
+        "requestMs": 2921
+       },
+       {
+        "url": "https://fetch1.nexabloom.top/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/index-f1-v1-a1.m3u8",
+        "host": "fetch1.nexabloom.top",
+        "quality": "sub Backup (HD-2)",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 1478,
+        "segmentCount": 321,
+        "segment": {
+         "status": 206,
+         "contentType": "text/vnd.trolltech.linguist; charset=utf-8",
+         "bytes": 508728,
+         "fullBytes": 508728,
+         "video": true
+        },
+        "estimatedBytes": 163301688,
+        "playlistPreview": "#EXTM3U\n#EXT-X-MEDIA-SEQUENCE:1\n#EXT-X-ALLOW-CACHE:YES\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:13\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:11.386,\nhttps://nekotube.cc/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/seg-1-f1-v1-a1.txt?mod=1\n#EXTINF:8.842,\nhttps://nekotube.cc/anime/f899139df5e1059396431415e770c6dd/61b87186ab260d05003427e16ccf5657/seg-4-f1-v1-a1.ico?mod=1\n#EXTINF:1.627",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 3407
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: 0arx3.crystaldrift.world=playlist HTTP 403)"
+     },
+     "startedAt": 1798814481071,
+     "ok": true,
+     "durationMs": 4113
+    }
+   ],
+   "version": "5.0.6-beta.7",
+   "name": "Anikoto 1080p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "fetch1.nexabloom.top"
+   ],
+   "hostsReturned": [
+    "0arx3.crystaldrift.world",
+    "fetch1.nexabloom.top"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 0,
+   "durationMs": 4166,
+   "logs": [
+    "[AnikotoV300] search filter \"One Piece\" page 0 -> 60 results",
+    "[AnikotoV300] details One Piece (1642)",
+    "[AnikotoV300] episodes one-piece-odmau -> 1180",
+    "[AnikotoV300] server VidPlay [sub] -> [URL]",
+    "[AnikotoV300] server HD-2 [sub] -> [URL]",
+    "[AnikotoV300] playback fallback [sub] via HD-2 ([URL]",
+    "[AnikotoV300] server Vidstream-2 [sub] -> [URL]",
+    "[AnikotoV300] playback fallback [sub] via Vidstream-2 ([URL]",
+    "[AnikotoV300] server Vidstream-1 [sub] -> [URL]",
+    "[AnikotoV300] playback fallback [sub] via Vidstream-1 ([URL]",
+    "[AnikotoV300] playback ready [sub] via VidPlay with 1 fallback route(s)"
+   ]
+  },
+  {
+   "moduleId": "animeheaven-v2-1",
+   "dir": "animeheaven",
+   "startedAt": 1798814481099,
+   "tests": [
+    {
+     "query": "Black Clover 2nd Season",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Black Clover 2nd Season",
+         "year": "",
+         "type": "",
+         "href": "https://animeheaven.me/anime.php?0pqfl"
+        }
+       ],
+       "match": {
+        "title": "Black Clover 2nd Season",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "Black Clover 2nd Season"
+      },
+      "episodes": {
+       "count": 13,
+       "first": "",
+       "picked": "b3a07f96645ac6dddb3053c075a3e82c"
+      },
+      "playRef": "b3a07f96645ac6dddb3053c075a3e82c",
+      "kind": "tv",
+      "stream": {
+       "count": 3,
+       "hosts": [
+        "cc.animeheaven.me",
+        "ct.animeheaven.me",
+        "ck.animeheaven.me"
+       ],
+       "entries": [
+        {
+         "url": "https://cc.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f",
+         "host": "cc.animeheaven.me",
+         "quality": "",
+         "type": "mp4",
+         "server": "Source 1",
+         "headers": [
+          "Referer",
+          "Origin",
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "Referer": "https://animeheaven.me/",
+          "Origin": "https://animeheaven.me",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://ct.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f&error",
+         "host": "ct.animeheaven.me",
+         "quality": "",
+         "type": "mp4",
+         "server": "Source 2",
+         "headers": [
+          "Referer",
+          "Origin",
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "Referer": "https://animeheaven.me/",
+          "Origin": "https://animeheaven.me",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://ck.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f&error2",
+         "host": "ck.animeheaven.me",
+         "quality": "",
+         "type": "mp4",
+         "server": "Source 3",
+         "headers": [
+          "Referer",
+          "Origin",
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "Referer": "https://animeheaven.me/",
+          "Origin": "https://animeheaven.me",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        }
+       ],
+       "responseMs": 8986
+      },
+      "probes": [
+       {
+        "url": "https://cc.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f",
+        "host": "cc.animeheaven.me",
+        "quality": "",
+        "server": "Source 1",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 345466736,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 15958
+       },
+       {
+        "url": "https://ct.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f&error",
+        "host": "ct.animeheaven.me",
+        "quality": "",
+        "server": "Source 2",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 345466736,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 16688
+       },
+       {
+        "url": "https://ck.animeheaven.me/video.mp4?b3a07f96645ac6dddb3053c075a3e82c&a18c5698eb8513bb1e2d8214fd30c62f&error2",
+        "host": "ck.animeheaven.me",
+        "quality": "",
+        "server": "Source 3",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 345466736,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 17353
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 3,
+      "distinctWorkingHosts": 3,
+      "fallback": "ok (3/3 hosts)"
+     },
+     "startedAt": 1798814481549,
+     "ok": true,
+     "durationMs": 17634
+    }
+   ],
+   "version": "4.1.1-beta.4",
+   "name": "AnimeHeaven 720p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "cc.animeheaven.me",
+    "ct.animeheaven.me",
+    "ck.animeheaven.me"
+   ],
+   "hostsReturned": [
+    "cc.animeheaven.me",
+    "ct.animeheaven.me",
+    "ck.animeheaven.me"
+   ],
+   "fallbacksTested": 2,
+   "fallbacksWorking": 2,
+   "durationMs": 18084,
+   "logs": []
+  },
+  {
+   "moduleId": "meowtv-v1",
+   "dir": "meowtv",
+   "startedAt": 1798814481107,
+   "tests": [
+    {
+     "query": "Avatar (2009)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Avatar (2009)",
+         "year": "2009",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/19995"
+        },
+        {
+         "title": "Avatar (1964)",
+         "year": "1964",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1544429"
+        },
+        {
+         "title": "Avatar (2011)",
+         "year": "2011",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/282908"
+        },
+        {
+         "title": "Avatar (2006)",
+         "year": "2006",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1096978"
+        },
+        {
+         "title": "Avatar (1916)",
+         "year": "1916",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1295181"
+        }
+       ],
+       "match": {
+        "title": "Avatar (2009)",
+        "year": "2009",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Avatar (2009)",
+       "year": "2009",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://www.themoviedb.org/movie/19995",
+      "kind": "movie",
+      "stream": {
+       "count": 3,
+       "hosts": [
+        "cdn2.ngcloud.app",
+        "i-arch-400.luixa456deb.com",
+        "cdn.ngcloud.app"
+       ],
+       "entries": [
+        {
+         "url": "https://cdn2.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEl9vRg7rSsAtmcx_NzQGlwU.PrpnqoRc/bigtits.m3u8",
+         "host": "cdn2.ngcloud.app",
+         "quality": "Dcloud",
+         "type": "hls",
+         "server": "Dcloud",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://meowtv.ru/",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://i-arch-400.luixa456deb.com/stream2/i-arch-400/7948c30bb63305f92605a8d97d0dd603/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDlj",
+         "host": "i-arch-400.luixa456deb.com",
+         "quality": "Acme - English",
+         "type": "hls",
+         "server": "Acme - English",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://quske451vub.com/",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://cdn.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEjav_YvzPi7EbOkqb1ccA_w.euLN7Zec/bigtits.m3u8",
+         "host": "cdn.ngcloud.app",
+         "quality": "TCloud",
+         "type": "hls",
+         "server": "TCloud",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://meowtv.ru/",
+          "Accept": "*/*"
+         }
+        }
+       ],
+       "responseMs": 20592
+      },
+      "probes": [
+       {
+        "url": "https://cdn2.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEl9vRg7rSsAtmcx_NzQGlwU.PrpnqoRc/bigtits.m3u8",
+        "host": "cdn2.ngcloud.app",
+        "quality": "Dcloud",
+        "server": "Dcloud",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 10689,
+        "segmentCount": 1440,
+        "segment": {
+         "status": 206,
+         "contentType": "text/plain; charset=utf-8",
+         "bytes": 1048576,
+         "fullBytes": 7415096,
+         "video": true
+        },
+        "estimatedBytes": 10677738240,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:18\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:15.307,\nhttps://doomsday.mom/Kyxpna3G3zkUIaNiyEIu1Z2GeJ099PAbUqHoDuX2_3wsw2ecCvGKRUvwZW14XXT4oonsKUb4ZhsAOzsoOnr09zLLJIRex-6D_qt4JSalDlRykayWKmJwQsjeQnfp3Hwz7500nvzS4D3VQrH5THVC_GlUQkVeW1LSGOt8qQCQxWVRpxJJHSUA5Kmb0jQU_NovvKw_wEJsygCSQuBBZY-ldNYsxqJiz7tC9ZXp_YmDfNosdU31RliB1CclqVmu843LkkO493dQ",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 21611
+       },
+       {
+        "url": "https://i-arch-400.luixa456deb.com/stream2/i-arch-400/7948c30bb63305f92605a8d97d0dd603/MJTMsp1RshGTygnMNRUR2N2MSlnWXZEdMNDZzQWe5MDZzMmdZJTO1R2RWVHZDljekhkSsl1VwYnWtx2cihVT25kajFTW6",
+        "host": "i-arch-400.luixa456deb.com",
+        "quality": "Acme - English",
+        "server": "Acme - English",
+        "hls": true,
+        "status": 0,
+        "ok": false,
+        "problems": [
+         "playlist HTTP 0 fetch failed"
+        ],
+        "requestMs": 31979
+       },
+       {
+        "url": "https://cdn.ngcloud.app/movie/FcTB_IlV7TtKtbLrabVjEjav_YvzPi7EbOkqb1ccA_w.euLN7Zec/bigtits.m3u8",
+        "host": "cdn.ngcloud.app",
+        "quality": "TCloud",
+        "server": "TCloud",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 10689,
+        "segmentCount": 1069,
+        "segment": {
+         "status": 206,
+         "contentType": "image/webp",
+         "bytes": 72,
+         "fullBytes": 72,
+         "video": false
+        },
+        "estimatedBytes": 76968,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-TARGETDURATION:10\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:10.000000,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/c9840310c9c53281fd741a7112e6cc05\n#EXTINF:10.000000,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/c22fc162399099427f253bddd9bcf3fc\n#EXTINF:10.000000,\nhttps://p16-sg.tiktokcdn.com/obj/tos-ali",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "segment too small 72",
+         "estimated size 0.1MB < 50MB"
+        ],
+        "requestMs": 32832
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 3,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: i-arch-400.luixa456deb.com=playlist HTTP 0 fetch failed, cdn.ngcloud.app=segment too small 72/estimated size 0.1MB < 50MB)"
+     },
+     "startedAt": 1798814481111,
+     "ok": true,
+     "durationMs": 32990
+    },
+    {
+     "query": "A Working Man (2025)",
+     "steps": {
+      "search": {
+       "count": 7,
+       "top": [
+        {
+         "title": "A Working Man (2025)",
+         "year": "2025",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1197306"
+        },
+        {
+         "title": "Conversations With a Working Man (1971)",
+         "year": "1971",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1225098"
+        },
+        {
+         "title": "Elegy for a Working Man (2017)",
+         "year": "2017",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1241230"
+        },
+        {
+         "title": "The death of a working man's newspaper (2006)",
+         "year": "2006",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/179122"
+        },
+        {
+         "title": "Gung Ho (1986)",
+         "year": "1986",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/13698"
+        }
+       ],
+       "match": {
+        "title": "A Working Man (2025)",
+        "year": "2025",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://www.themoviedb.org/movie/1197306",
+      "kind": "movie",
+      "stream": {
+       "count": 2,
+       "hosts": [
+        "cdn2.ngcloud.app",
+        "cdn.ngcloud.app"
+       ],
+       "entries": [
+        {
+         "url": "https://cdn2.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2EbrBEXDp0HlEMXh1AQsGMQ.7Rf1Z0cX/bigtits.m3u8",
+         "host": "cdn2.ngcloud.app",
+         "quality": "Dcloud",
+         "type": "hls",
+         "server": "Dcloud",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://meowtv.ru/",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://cdn.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2KE5HrZjg5L-cr4fSD4Ldgc.I4oMtY6J/bigtits.m3u8",
+         "host": "cdn.ngcloud.app",
+         "quality": "TCloud",
+         "type": "hls",
+         "server": "TCloud",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://meowtv.ru/",
+          "Accept": "*/*"
+         }
+        }
+       ],
+       "responseMs": 34891
+      },
+      "probes": [
+       {
+        "url": "https://cdn2.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2EbrBEXDp0HlEMXh1AQsGMQ.7Rf1Z0cX/bigtits.m3u8",
+        "host": "cdn2.ngcloud.app",
+        "quality": "Dcloud",
+        "server": "Dcloud",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 6973,
+        "segmentCount": 618,
+        "segment": {
+         "status": 206,
+         "contentType": "application/json",
+         "bytes": 1048576,
+         "fullBytes": 4356900,
+         "video": true
+        },
+        "estimatedBytes": 2692564200,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:22\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:20.854,\nhttps://doomsday.mom/_0CPwt3no7R6Sl1ZeZMVqcmSQkPl3_LpktYH97HaEAf-mO5c8Knks2s1CSEbQc29xjc2PWj5vHeTKPg2M9EQ2x78p9tS3qyBEmzZP8lP8n0qJkA5-jwTqhpbx56JzH1DqYdkK5D2Ciu8WT78mK6XuxboGQcYUGPpbG1HXkIJf2T1-NBlcgci91wShRche-fngg-5WdjT7mQUNpvZZOCFQSQlXeQJb_LgfcS76NHI0PlaL2GY6lD57YdD\n#EXTINF:10.427,",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 35718
+       },
+       {
+        "url": "https://cdn.ngcloud.app/movie/PnkQ4oX2am1fmILitAXs2KE5HrZjg5L-cr4fSD4Ldgc.I4oMtY6J/bigtits.m3u8",
+        "host": "cdn.ngcloud.app",
+        "quality": "TCloud",
+        "server": "TCloud",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 6973,
+        "segmentCount": 1690,
+        "segment": {
+         "status": 206,
+         "contentType": "image/webp",
+         "bytes": 72,
+         "fullBytes": 72,
+         "video": false
+        },
+        "estimatedBytes": 121680,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-TARGETDURATION:12\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-INDEPENDENT-SEGMENTS\n#EXTINF:4.004000,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/b2a79ae05754ab3903b23011c4930326\n#EXTINF:10.427089,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg-v-af8c41-sg/c64507dd9b54b403c2204764875082a7\n#EXTINF:2.043700,\nhttps://p16-sg.tiktokcdn.com/obj/tos-alisg",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "segment too small 72",
+         "estimated size 0.1MB < 50MB"
+        ],
+        "requestMs": 36573
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: cdn.ngcloud.app=segment too small 72/estimated size 0.1MB < 50MB)"
+     },
+     "startedAt": 1798814514101,
+     "ok": true,
+     "durationMs": 36618
+    },
+    {
+     "query": "Continuum (2012)",
+     "steps": {
+      "search": {
+       "count": 20,
+       "top": [
+        {
+         "title": "Continuum (2012)",
+         "year": "2012",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/43020"
+        },
+        {
+         "title": "Continuum (2012)",
+         "year": "2012",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/56045"
+        },
+        {
+         "title": "Continuum",
+         "year": "",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1412955"
+        },
+        {
+         "title": "CONTINUUM",
+         "year": "",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1301748"
+        },
+        {
+         "title": "Continuum (1987)",
+         "year": "1987",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/387571"
+        }
+       ],
+       "match": {
+        "title": "Continuum (2012)",
+        "year": "2012",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Continuum (2012)",
+       "year": "2012",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 42,
+       "first": "A Stitch in Time",
+       "picked": "A Stitch in Time"
+      },
+      "playRef": "https://www.themoviedb.org/tv/43020/season/1/episode/1",
+      "kind": "tv",
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "planetaryodyssey.xyz"
+       ],
+       "entries": [
+        {
+         "url": "https://planetaryodyssey.xyz/tv/S4U1A3NXswLiT765nqRcxPTIBg2xUW_X54JeOG8a23A.MEp7Y1_e/bigtits.m3u8",
+         "host": "planetaryodyssey.xyz",
+         "quality": "Peak",
+         "type": "hls",
+         "server": "Peak",
+         "headers": [
+          "User-Agent",
+          "Origin",
+          "Referer",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Origin": "https://meowtv.ru",
+          "Referer": "https://meowtv.ru/",
+          "Accept": "*/*"
+         }
+        }
+       ],
+       "responseMs": 22650
+      },
+      "probes": [
+       {
+        "url": "https://planetaryodyssey.xyz/tv/S4U1A3NXswLiT765nqRcxPTIBg2xUW_X54JeOG8a23A.MEp7Y1_e/bigtits.m3u8",
+        "host": "planetaryodyssey.xyz",
+        "quality": "Peak",
+        "server": "Peak",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "854x480",
+        "live": false,
+        "durationSec": 2639,
+        "segmentCount": 330,
+        "segment": {
+         "status": 206,
+         "contentType": "image/webp",
+         "bytes": 72,
+         "fullBytes": 72,
+         "video": false
+        },
+        "estimatedBytes": 23760,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=854x480\nhttps://planetaryodyssey.xyz/seg/oAFvfhsih60UafTPuhX5vUtNk3wykhZH1B7CosaCN2rHdVawdBr4vhmOFYwwh29kQb3Ado-cT-opAsaY9YytsT45r4S5XWxYYU71k4TZyE4bqjgN37CyH0Q2iIkKuCxWbLQdKi9JIeS4zBN5Y8kX2NS1WkQ5FH0Pm2lu7LKNiA\n",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "segment too small 72",
+         "estimated size 0.0MB < 50MB"
+        ],
+        "requestMs": 22965
+       }
+      ],
+      "streamOk": false,
+      "downloadOk": false,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 0,
+      "fallback": "single host"
+     },
+     "startedAt": 1798814550719,
+     "ok": false,
+     "reason": "no working stream: planetaryodyssey.xyz [segment too small 72; estimated size 0.0MB < 50MB]",
+     "durationMs": 23074
+    }
+   ],
+   "version": "1.1.7",
+   "name": "MeowTV 720p",
+   "ok": true,
+   "okCount": 2,
+   "hostsWithWorkingStreams": [
+    "cdn2.ngcloud.app"
+   ],
+   "hostsReturned": [
+    "cdn2.ngcloud.app",
+    "i-arch-400.luixa456deb.com",
+    "cdn.ngcloud.app",
+    "planetaryodyssey.xyz"
+   ],
+   "fallbacksTested": 3,
+   "fallbacksWorking": 0,
+   "durationMs": 92687,
+   "logs": []
+  },
+  {
+   "moduleId": "moviedb-wiki-v1",
+   "dir": "moviedb",
+   "startedAt": 1798814481114,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday",
+     "steps": {
+      "search": {
+       "count": 5,
+       "top": [
+        {
+         "title": "Avengers: Doomsday",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1003596"
+        },
+        {
+         "title": "Avengers: Doomsday World Premiere",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1870711"
+        },
+        {
+         "title": "Countdown to Avengers: Doomsday Official Podcast",
+         "year": "2026",
+         "type": "tv",
+         "href": "mdb:tv:332379"
+        },
+        {
+         "title": "'Around the Room' with the cast of Avengers: Doomsday",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1882756"
+        },
+        {
+         "title": "Doomsday Avengers",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1884240"
+        }
+       ],
+       "match": {
+        "title": "Avengers: Doomsday",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Avengers: Doomsday",
+       "year": 2026
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Avengers: Doomsday",
+       "picked": "Avengers: Doomsday"
+      },
+      "playRef": "mdb:movie:1003596",
+      "kind": "movie",
+      "stream": {
+       "count": 5,
+       "hosts": [
+        "moon.goldenkite.top"
+       ],
+       "entries": [
+        {
+         "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/master.m3u8?s=s1.1798836098.4.",
+         "host": "moon.goldenkite.top",
+         "quality": "Auto",
+         "type": "",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Accept",
+          "Origin",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+          "Origin": "https://www.movy.sx",
+          "Referer": "https://www.movy.sx/"
+         }
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/index-s2160p-v1-a1.m3u8?s=s1.1",
+         "host": "moon.goldenkite.top",
+         "quality": "2160p",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Accept",
+          "Origin",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+          "Origin": "https://www.movy.sx",
+          "Referer": "https://www.movy.sx/"
+         }
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/index-s1080p-v1-a1.m3u8?s=s1.1",
+         "host": "moon.goldenkite.top",
+         "quality": "1080p",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Accept",
+          "Origin",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+          "Origin": "https://www.movy.sx",
+          "Referer": "https://www.movy.sx/"
+         }
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/index-s720p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "720p",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Accept",
+          "Origin",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+          "Origin": "https://www.movy.sx",
+          "Referer": "https://www.movy.sx/"
+         }
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/index-s480p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "480p",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Accept",
+          "Origin",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Accept": "application/vnd.apple.mpegurl,application/x-mpegURL,video/*,*/*",
+          "Origin": "https://www.movy.sx",
+          "Referer": "https://www.movy.sx/"
+         }
+        }
+       ],
+       "responseMs": 42952
+      },
+      "probes": [
+       {
+        "url": "https://moon.goldenkite.top/vd/ck1SRnVJWTR0RkVUTUFUal96YjdUQTpGQU1BTnVoTlpVM2ZJTWFqeXhZMVRHNFRUbjdZcFJSOG8wY0FNLXM5emMw/master.m3u8?s=s1.1798836098.4.Rw903k6NerPki7zNrtQN6i",
+        "host": "moon.goldenkite.top",
+        "quality": "Auto",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "3840x1608",
+        "live": false,
+        "durationSec": 8977,
+        "segmentCount": 1497,
+        "segment": {
+         "status": 206,
+         "contentType": "video/mp4",
+         "bytes": 1048576,
+         "fullBytes": 15197169,
+         "video": true
+        },
+        "estimatedBytes": 22750161993,
+        "playlistPreview": "#EXTM3U\n#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=16202928,RESOLUTION=3840x1608,FRAME-RATE=24.000,CODECS=\"avc1.640033,mp4a.40.2\",VIDEO-RANGE=SDR\nsd/92/index-s2160p-v1-a1.m3u8?s=s1.1798836098.4.Rw903k6NerPki7zNrtQN6i&x=0\n#EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=6108470,RESOLUTION=1920x804,FRAME-RATE=24.000,CODECS=\"avc1.640028,mp4a.40.2\",VIDEO-RANGE=SDR\nsd/92/index-s1080p-v1-a1.m3u8?s=s1.1798836098.4",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Accept",
+         "Origin"
+        ],
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 44556
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798814481415,
+     "ok": true,
+     "durationMs": 44774
+    }
+   ],
+   "version": "0.1.0-beta.32",
+   "name": "MovieDB 2160p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "moon.goldenkite.top"
+   ],
+   "hostsReturned": [
+    "moon.goldenkite.top"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 45075,
+   "logs": [
+    "[moviedb] discoveryHome site failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/",
+    "[moviedb] searchResults failed: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/search?q=Avengers%3A%20Doomsday",
+    "[moviedb] search via TMDB: 5",
+    "[moviedb] details page failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/movie/1003596",
+    "[moviedb] details page failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/movie/1003596",
+    "[moviedb] resolve movie:1003596",
+    "[moviedb] api http 0 key=auto",
+    "[moviedb] api http 0 key=vidapi",
+    "[moviedb] api http 0 key=megaknight",
+    "[moviedb] api http 0 key=warden",
+    "[moviedb] api http 0 key=cinefreak"
+   ]
+  },
+  {
+   "moduleId": "plaviohd-v1",
+   "dir": "plaviohd",
+   "startedAt": 1798814485185,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday (2026)",
+     "steps": {
+      "search": {
+       "count": 5,
+       "top": [
+        {
+         "title": "Avengers: Doomsday (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1003596"
+        },
+        {
+         "title": "Avengers: Doomsday World Premiere (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1870711"
+        },
+        {
+         "title": "Countdown to Avengers: Doomsday Official Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/332379"
+        },
+        {
+         "title": "'Around the Room' with the cast of Avengers: Doomsday (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1882756"
+        },
+        {
+         "title": "Doomsday Avengers (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1884240"
+        }
+       ],
+       "match": {
+        "title": "Avengers: Doomsday (2026)",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Avengers: Doomsday (2026)",
+       "year": "2026",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://www.themoviedb.org/movie/1003596",
+      "kind": "movie",
+      "stream": {
+       "count": 26,
+       "hosts": [
+        "pixeldrain.dev",
+        "ddl2.cloudserver-1692955654.workers.dev",
+        "pixeldrain.com",
+        "ddl2.cloudserver-1692957106.workers.dev",
+        "hd.plavio.site",
+        "ddl2.cloudserver-1692960069.workers.dev",
+        "planetaryodyssey.xyz",
+        "v.vpn84.xyz",
+        "vedge.cursed.st",
+        "ddl2.cloudserver-1692954823.workers.dev",
+        "ddl2.cloudserver-1692959971.workers.dev"
+       ],
+       "entries": [
+        {
+         "url": "https://pixeldrain.dev/api/file/z7RSV5zC?download",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/"
+         }
+        },
+        {
+         "url": "https://ddl2.cloudserver-1692955654.workers.dev/1398636969/c6b44107b18f69fa37269215f5edca8123f0e908d2eba1c8a477a31977b70c0fd633f7c9ce0fabde742a2911342",
+         "host": "ddl2.cloudserver-1692955654.workers.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/cYnSzoM3",
+         "host": "pixeldrain.com",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/hubcloud.php?host=hubcloud&id=mg1567we3rqerfq&token=L1VTdTZCenFQZnJaaHROSVlFWklZMTdXTlBCUW1WT3FyOFVSNnZFa1lORT0="
+         }
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/7jQfdYEq?download",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/"
+         }
+        },
+        {
+         "url": "https://ddl2.cloudserver-1692957106.workers.dev/1398636969/c0d2301c3298a3468d7a5bb268c7d9ceeff79e195da3178466e6c6a38303f130e0282b989e39637ad013c28cabf",
+         "host": "ddl2.cloudserver-1692957106.workers.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://hd.plavio.site/%7B%22multi%22%3A%22on%22%2C%22en%22%3A%22on%22%7D/extract/?index=0&url=https%3A%2F%2Fpixeldrain.dev%2Fapi%2Ffile%2F7jQfdYEq",
+         "host": "hd.plavio.site",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/TXqiTwyn?download",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/"
+         }
+        },
+        {
+         "url": "https://ddl2.cloudserver-1692960069.workers.dev/1398636969/902d36af0377d06226a1684c7bca312c5035bbdb5f228f2871dec29127159f2d511ac7f549b906400eb4451a08d",
+         "host": "ddl2.cloudserver-1692960069.workers.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/9LZ42U6T?download",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/"
+         }
+        },
+        {
+         "url": "https://hd.plavio.site/%7B%22multi%22%3A%22on%22%2C%22en%22%3A%22on%22%7D/extract/?index=0&url=https%3A%2F%2Fddl2.cloudserver-1692954198.workers.dev%2",
+         "host": "hd.plavio.site",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://hd.plavio.site/%7B%22multi%22%3A%22on%22%2C%22en%22%3A%22on%22%7D/extract/?index=0&url=https%3A%2F%2Fpixeldrain.dev%2Fapi%2Ffile%2F9LZ42U6T",
+         "host": "hd.plavio.site",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+         }
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/5yRBM3k8",
+         "host": "pixeldrain.com",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+          "Referer": "https://gamerxyt.com/hubcloud.php?host=hubcloud&id=l8lkwlkmxkk8oko&token=bkd3VlRLaVdQTVJESVg1L2k1blU3N2gweWR3eWpkY05oU1V3MXNaa1o4RT0="
+         }
+        }
+       ],
+       "responseMs": 17950
+      },
+      "probes": [
+       {
+        "url": "https://pixeldrain.dev/api/file/z7RSV5zC?download",
+        "host": "pixeldrain.dev",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 451,
+        "contentType": "application/json",
+        "totalBytes": 172,
+        "rangeSupported": false,
+        "firstBytes": 172,
+        "video": false,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "HTTP 451",
+         "range not accepted"
+        ],
+        "requestMs": 18293
+       },
+       {
+        "url": "https://ddl2.cloudserver-1692955654.workers.dev/1398636969/c6b44107b18f69fa37269215f5edca8123f0e908d2eba1c8a477a31977b70c0fd633f7c9ce0fabde742a2911342769c8adb1426fdda653fda6045c79f",
+        "host": "ddl2.cloudserver-1692955654.workers.dev",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "application/x-zip",
+        "totalBytes": 6453359326,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": false,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "first bytes are not video"
+        ],
+        "requestMs": 18516
+       },
+       {
+        "url": "https://pixeldrain.com/api/file/cYnSzoM3",
+        "host": "pixeldrain.com",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/matroska",
+        "totalBytes": 4532526185,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 19139
+       },
+       {
+        "url": "https://ddl2.cloudserver-1692957106.workers.dev/1398636969/c0d2301c3298a3468d7a5bb268c7d9ceeff79e195da3178466e6c6a38303f130e0282b989e39637ad013c28cabf7ddfb05575dd8b344fd7683a9f52fc",
+        "host": "ddl2.cloudserver-1692957106.workers.dev",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "application/x-zip",
+        "totalBytes": 4533249338,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": false,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "first bytes are not video"
+        ],
+        "requestMs": 19552
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 11,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: pixeldrain.dev=HTTP 451/range not accepted, ddl2.cloudserver-1692955654.workers.dev=first bytes are not video, ddl2.cloudserver-1692957106.workers.dev=first bytes are not video)"
+     },
+     "startedAt": 1798814485271,
+     "ok": true,
+     "durationMs": 19575
+    }
+   ],
+   "version": "1.2.5",
+   "name": "PlavioHD 2160p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "pixeldrain.com"
+   ],
+   "hostsReturned": [
+    "pixeldrain.dev",
+    "ddl2.cloudserver-1692955654.workers.dev",
+    "pixeldrain.com",
+    "ddl2.cloudserver-1692957106.workers.dev",
+    "hd.plavio.site",
+    "ddl2.cloudserver-1692960069.workers.dev",
+    "planetaryodyssey.xyz",
+    "v.vpn84.xyz",
+    "vedge.cursed.st",
+    "ddl2.cloudserver-1692954823.workers.dev",
+    "ddl2.cloudserver-1692959971.workers.dev"
+   ],
+   "fallbacksTested": 3,
+   "fallbacksWorking": 0,
+   "durationMs": 19661,
+   "logs": []
+  },
+  {
+   "moduleId": "tubi-v1",
+   "dir": "tubi",
+   "startedAt": 1798814499184,
+   "tests": [
+    {
+     "query": "A Working Man (2025)",
+     "steps": {
+      "search": {
+       "count": 40,
+       "top": [
+        {
+         "title": "A Working Man (2025)",
+         "year": "2025",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100066937"
+        },
+        {
+         "title": "Agent Zero (Dubbed) (2025)",
+         "year": "2025",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100060568"
+        },
+        {
+         "title": "Ballerina Assassin (2025)",
+         "year": "2025",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100051033"
+        },
+        {
+         "title": "Easy (2003)",
+         "year": "2003",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100066652"
+        },
+        {
+         "title": "Blitz (2011)",
+         "year": "2011",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/527970"
+        }
+       ],
+       "match": {
+        "title": "A Working Man (2025)",
+        "year": "2025",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://tubitv.com/movies/100066937",
+      "kind": "movie",
+      "stream": {
+       "count": 5,
+       "hosts": [
+        "nc-aka.tubi.video"
+       ],
+       "entries": [
+        {
+         "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/3lkvcjeh.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly",
+         "host": "nc-aka.tubi.video",
+         "quality": "536p · 1819 kbps · H.264",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer",
+          "Origin",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Referer": "https://tubitv.com/",
+          "Origin": "https://tubitv.com",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/280scq09.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly",
+         "host": "nc-aka.tubi.video",
+         "quality": "428p · 1408 kbps · H.264",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer",
+          "Origin",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Referer": "https://tubitv.com/",
+          "Origin": "https://tubitv.com",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/6lrn3bwf.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly",
+         "host": "nc-aka.tubi.video",
+         "quality": "358p · 1121 kbps · H.264",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer",
+          "Origin",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Referer": "https://tubitv.com/",
+          "Origin": "https://tubitv.com",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/fp5tvpj0.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly",
+         "host": "nc-aka.tubi.video",
+         "quality": "268p · 696 kbps · H.264",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer",
+          "Origin",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Referer": "https://tubitv.com/",
+          "Origin": "https://tubitv.com",
+          "Accept": "*/*"
+         }
+        },
+        {
+         "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/es3mnybk.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly",
+         "host": "nc-aka.tubi.video",
+         "quality": "178p · 361 kbps · H.264",
+         "type": "hls",
+         "server": "",
+         "headers": [
+          "User-Agent",
+          "Referer",
+          "Origin",
+          "Accept"
+         ],
+         "sampleHeaders": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+          "Referer": "https://tubitv.com/",
+          "Origin": "https://tubitv.com",
+          "Accept": "*/*"
+         }
+        }
+       ],
+       "responseMs": 7588
+      },
+      "probes": [
+       {
+        "url": "https://nc-aka.tubi.video/6454502c-aab4-4f9b-a6ea-98a55562d63a/3lkvcjeh.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1ha2EudHViaS52aWRlbyIsImV4",
+        "host": "nc-aka.tubi.video",
+        "quality": "536p · 1819 kbps · H.264",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/x-mpegURL",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 6972,
+        "segmentCount": 2259,
+        "segment": {
+         "status": 206,
+         "contentType": "application/octet-stream",
+         "bytes": 1048576,
+         "fullBytes": 1471931652,
+         "video": true
+        },
+        "estimatedBytes": 3325093601868,
+        "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:6\n## Generated with https://github.com/shaka-project/shaka-packager version v3.4.1-8b52868-release\n#EXT-X-TARGETDURATION:7\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXT-X-MAP:URI=\"3lkvcjeh.mp4?hdntl=exp=1799412344~acl=/6454502c-aab4-4f9b-a6ea-98a55562d63a/*~hmac=4ad484c92f0e32013e0449d9a48bf8c50492cdcc6a82298f272ed21410d3f291\",BYTERANGE=\"899@0\"\n#EXTINF:2.127,\n#EXT-X-BYTERANGE:221545@28039\n3",
+        "headers": [
+         "User-Agent",
+         "Referer",
+         "Origin",
+         "Accept"
+        ],
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 7673
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798814499188,
+     "ok": true,
+     "durationMs": 8507
+    }
+   ],
+   "version": "1.2.4",
+   "name": "Tubi 1080p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "nc-aka.tubi.video"
+   ],
+   "hostsReturned": [
+    "nc-aka.tubi.video"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 8511,
+   "logs": []
+  }
+ ]
+}

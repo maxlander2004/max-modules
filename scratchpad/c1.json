@@ -1,0 +1,80 @@
+Fetched provider URL configuration
+{
+ "provider": "castle",
+ "query": "Avatar",
+ "steps": {
+  "search": {
+   "ms": 459,
+   "count": 9,
+   "first": [
+    {
+     "title": "Avatar",
+     "link": "castle://media/6140243374317568",
+     "image": "https://img1.fhxod.com/image/e9cef3ef528a3d2158af866f88b571122c8adf6b.jpg"
+    },
+    {
+     "title": "Dasham Avatar",
+     "link": "castle://media/7139116384395264",
+     "image": "https://img1.fodcyy.com/image/98b80ac8cceba1873a0fdb0e4fbdb4f7.jpg"
+    },
+    {
+     "title": "Avatar Purusha 2",
+     "link": "castle://media/7696906817395712",
+     "image": "https://img1.bhcxy.com/image/f66fa97c9e67d37901dbc4e038bdc7fc.jpg"
+    }
+   ]
+  },
+  "meta": {
+   "title": "Avatar",
+   "type": "movie",
+   "imdbId": "",
+   "linkList": [
+    {
+     "title": "Movie",
+     "directLinks": [
+      {
+       "title": "Play",
+       "link": "castle://play/6140243374317568_7286648515529728",
+       "type": "movie"
+      }
+     ]
+    }
+   ]
+  },
+  "stream": {
+   "count": 6,
+   "list": [
+    {
+     "server": "Avatar - OST - 720p",
+     "type": "m3u8",
+     "quality": "720",
+     "link": "https://img1.hscow.com/hls_mps/112a7b8f77ea0bfe5df6012324e2e94f/720/index_287.m3u8?Expires=1798688130&KeyName=Signature&Signature=PS4xDC_BTEek7eYqdPRms8U2vYxo7P"
+    },
+    {
+     "server": "Avatar - OST - 480p",
+     "type": "m3u8",
+     "quality": "480",
+     "link": "https://img1.hscow.com/hls_mps/1a9ea5f10c3cb3bd5c9ddd09c0718118/480/index_287.m3u8?Expires=1798688131&KeyName=Signature&Signature=w9EXZA1R-XZI4W1QzovTHWG7BaQqag"
+    },
+    {
+     "server": "Avatar - English - 720p",
+     "type": "m3u8",
+     "quality": "720",
+     "link": "https://img1.hscow.com/hls_mps/e0943443f90ecf3eb98c9be4117a78e913846b1a/720/index_287.m3u8?Expires=1798688131&KeyName=Signature&Signature=w3jlukd-15u3UXTw7aa_tI"
+    },
+    {
+     "server": "Avatar - English - 480p",
+     "type": "m3u8",
+     "quality": "480",
+     "link": "https://img1.hscow.com/hls_mps/e0943443f90ecf3eb98c9be4117a78e913846b1a/480/index_287.m3u8?Expires=1798688131&KeyName=Signature&Signature=1uWImCEDDSQutsVnQXujUQ"
+    },
+    {
+     "server": "Avatar - Hindi - 720p",
+     "type": "m3u8",
+     "quality": "720",
+     "link": "https://img1.hscow.com/hls_mps/e0943443f90ecf3eb98c9be4117a78e913846b1a/720/index_287.m3u8?Expires=1798688132&KeyName=Signature&Signature=KaOmAWLWDm0QdU_QWvHgaI"
+    }
+   ]
+  }
+ }
+}

@@ -1,49 +1,51 @@
-[done] anikoto-v4 ok=true tests=1 2119ms
-[done] animeheaven-v2-1 ok=true tests=1 4585ms
-[done] dw-live-v1 ok=true tests=1 993ms
-[done] animeworld-v1 ok=true tests=1 3568ms
-[done] animeav1-v1 ok=true tests=1 7903ms
-[done] documentaryarea-v1 ok=true tests=1 3321ms
-[done] dramacool-v1 ok=true tests=1 5085ms
-[done] dramafun-v3 ok=true tests=1 6073ms
-[done] anime-sama-v1 ok=true tests=1 16298ms
-[done] moviezz-v1 ok=true tests=1 9433ms
-[done] plaviohd-v1 ok=true tests=1 3187ms
-[done] public-sports-live-v1 ok=true tests=1 1306ms
-[done] movy-v1 ok=true tests=1 13593ms
-[done] moviedb-wiki-v1 ok=true tests=1 19447ms
-[done] public-tv-live-v1 ok=true tests=1 3880ms
-[done] toontales-v1 ok=true tests=1 2682ms
-[done] rareanimes-v1 ok=true tests=1 4871ms
-[done] tubi-v1 ok=true tests=1 777ms
-[done] world-tv-live-v1 ok=true tests=1 2716ms
-[done] yastream-v1 ok=true tests=1 615ms
-[done] xstream-v1 ok=true tests=1 9132ms
-[done] shahiid-v1 ok=true tests=1 14346ms
-[done] meowtv-v1 ok=true tests=3 54906ms
+[done] anikoto-v4 ok=false tests=1 3988ms
+[done] animeworld-v1 ok=true tests=1 4571ms
+[done] dw-live-v1 ok=true tests=1 1208ms
+[done] animeav1-v1 ok=true tests=1 11547ms
+[done] documentaryarea-v1 ok=true tests=1 4648ms
+[done] animeheaven-v2-1 ok=true tests=1 17644ms
+[done] anime-sama-v1 ok=true tests=1 19434ms
+[done] dramacool-v1 ok=true tests=1 11871ms
+[done] dramafun-v3 ok=true tests=1 13598ms
+[done] moviezz-v1 ok=false tests=1 299ms
+[done] megakino-v1 ok=true tests=1 11316ms
+[done] plaviohd-v1 ok=true tests=1 22859ms
+[done] public-sports-live-v1 ok=true tests=1 1211ms
+[done] movy-v1 ok=true tests=1 27984ms
+[done] public-tv-live-v1 ok=true tests=1 3971ms
+[done] rareanimes-v1 ok=true tests=1 5793ms
+[done] toontales-v1 ok=true tests=1 3481ms
+[done] shahiid-v1 ok=false tests=1 8045ms
+[done] moviedb-wiki-v1 ok=false tests=1 45864ms
+[done] world-tv-live-v1 ok=true tests=1 4616ms
+[done] tubi-v1 ok=true tests=1 6827ms
+[done] meowtv-v1 ok=true tests=3 56230ms
+[done] yastream-v1 ok=true tests=1 3465ms
+[done] xstream-v1 ok=true tests=1 27100ms
 
 === SUMMARY ===
-anikoto-v4	OK	1	1	1	0	0arx3.crystaldrift.world,fetch1.nexabloom.top	fetch1.nexabloom.top	
-anime-sama-v1	OK	1	1	0	0	prx-fr-t-2.vmptp.online	prx-fr-t-2.vmptp.online	
-animeav1-v1	OK	1	1	1	0	usercontent-media-cdn-w6d2n3po448hkirkezcl.latencywriter-uplink.com,player.zilla-networks.com	usercontent-media-cdn-w6d2n3po448hkirkezcl.latencywriter-uplink.com	
+anikoto-v4	FAIL	1	0	0	0	0arx3.crystaldrift.world		no working stream: 0arx3.crystaldrift.world [segment HTTP 429; estimated size 2.2MB < 50MB]
+anime-sama-v1	OK	1	1	0	0	prx-de-w-3.vmptp.online	prx-de-w-3.vmptp.online	
+animeav1-v1	OK	1	1	1	0	usercontent-media-cdn-w6d2hvemwuvoly1uwncz.latencywriter-uplink.com,player.zilla-networks.com	usercontent-media-cdn-w6d2hvemwuvoly1uwncz.latencywriter-uplink.com	
 animeheaven-v2-1	OK	1	1	2	2	cv.animeheaven.me,ct.animeheaven.me,ck.animeheaven.me	cv.animeheaven.me,ct.animeheaven.me,ck.animeheaven.me	
-animeworld-v1	OK	1	1	0	0	srv16-suisen.sweetpixel.org	srv16-suisen.sweetpixel.org	
+animeworld-v1	OK	1	1	0	0	srv18-tsurukusa.sweetpixel.org	srv18-tsurukusa.sweetpixel.org	
 dw-live-v1	OK	1	1	0	0	dwamdstream102.akamaized.net	dwamdstream102.akamaized.net	
 documentaryarea-v1	OK	1	1	0	0	www.documentaryarea.com	www.documentaryarea.com	
 dramacool-v1	OK	1	1	0	0	kisskh.megaplay.su	kisskh.megaplay.su	
 dramafun-v3	OK	1	1	1	1	strm5.uqload.vc,vsped-store9-vnz.cdnz.quest	strm5.uqload.vc,vsped-store9-vnz.cdnz.quest	
-meowtv-v1	OK	3	2	1	0	cdn2.ngcloud.app,cdn.ngcloud.app,planetaryodyssey.xyz	cdn2.ngcloud.app	
-moviedb-wiki-v1	OK	1	1	1	0	moon.goldenkite.top,sun2.warmsquare.top	moon.goldenkite.top	
-moviezz-v1	OK	1	1	1	0	pixeldrain.dev,gofile.io	pixeldrain.dev	
-movy-v1	OK	1	1	2	1	moon.goldenkite.top,sun2.warmsquare.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
-plaviohd-v1	OK	1	1	2	0	pixeldrain.dev,pixeldrain.com,hd.plavio.site	hd.plavio.site	
+meowtv-v1	OK	3	2	3	0	cdn2.ngcloud.app,i-arch-400.luixa456deb.com,cdn.ngcloud.app,planetaryodyssey.xyz	cdn2.ngcloud.app	
+megakino-v1	OK	1	1	0	0	usercontent-media-cdn-w6d2msp51k9ry1fctdka.latencywriter-uplink.com	usercontent-media-cdn-w6d2msp51k9ry1fctdka.latencywriter-uplink.com	
+moviedb-wiki-v1	FAIL	1	0	0	0			stream error: timeout 45000ms in stream
+moviezz-v1	FAIL	1	0	0	0			no stream: Moviezz returned no playable streams.
+movy-v1	OK	1	1	1	1	moon.goldenkite.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+plaviohd-v1	OK	1	1	2	1	pixeldrain.com,2e236c4e872d-plaviohd-clean,pixeldrain.dev	pixeldrain.com,pixeldrain.dev	
 public-sports-live-v1	OK	1	1	0	0	cffda8ff.wurl.com	cffda8ff.wurl.com	
 public-tv-live-v1	OK	1	1	0	0	cdn.rabta.stream	cdn.rabta.stream	
-rareanimes-v1	OK	1	1	1	0	pixeldrain.dev,ddl2.cloudserver-1692956088.workers.dev	pixeldrain.dev	
-shahiid-v1	OK	1	1	1	1	usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com,strm17.uqload.vc	usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com,strm17.uqload.vc	
+rareanimes-v1	OK	1	1	1	0	pixeldrain.dev,ddl2.cloudserver-1692957850.workers.dev	pixeldrain.dev	
+shahiid-v1	FAIL	1	0	0	0			stream error: Shahiid: no playable stream could be extracted for /series/shin-oishinbo/ — every server on this episode failed validation
 toontales-v1	OK	1	1	0	0	www.toontales.net	www.toontales.net	
-tubi-v1	OK	1	1	0	0	nc-fa.tubi.video	nc-fa.tubi.video	
+tubi-v1	OK	1	1	0	0	nc-cf.tubi.video	nc-cf.tubi.video	
 world-tv-live-v1	OK	1	1	0	0	n-5-1.eu.cdn-redge.media	n-5-1.eu.cdn-redge.media	
-xstream-v1	OK	1	1	2	1	moon.goldenkite.top,sun2.warmsquare.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+xstream-v1	OK	1	1	1	1	moon.goldenkite.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
 yastream-v1	OK	1	1	0	0	hls08.cdnvideo11.shop	hls08.cdnvideo11.shop	
 wrote audit/live-audit-results.json

@@ -1,0 +1,12 @@
+Fetched provider URL configuration
+{
+ "provider": "flixhq",
+ "query": "Continuum",
+ "steps": {
+  "search": {
+   "ms": 186,
+   "count": 0,
+   "first": []
+  }
+ }
+}

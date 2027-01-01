@@ -1,0 +1,391 @@
+{
+ "module": "moviezz",
+ "id": "moviezz-v1",
+ "name": "Moviezz 2160p",
+ "version": "1.2.4",
+ "tests": [
+  {
+   "query": "Continuum (2012)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Continuum (2012)",
+       "year": "2012",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/43020"
+      },
+      {
+       "title": "Continuum (2012)",
+       "year": "2012",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/56045"
+      },
+      {
+       "title": "Continuum",
+       "year": "",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1412955"
+      },
+      {
+       "title": "CONTINUUM",
+       "year": "",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1301748"
+      }
+     ],
+     "match": {
+      "title": "Continuum (2012)",
+      "year": "2012",
+      "type": "tv"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Continuum (2012)",
+     "href": "https://www.themoviedb.org/tv/43020",
+     "type": "tv",
+     "year": "2012"
+    },
+    "meta": {
+     "title": "Continuum (2012)",
+     "year": "2012",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 42,
+     "first": "A Stitch in Time"
+    },
+    "playRef": "https://www.themoviedb.org/tv/43020/season/1/episode/1",
+    "stream": {
+     "count": 0,
+     "quality": "",
+     "error": "Moviezz returned no playable streams.",
+     "urls": [],
+     "logs": []
+    }
+   },
+   "ok": false,
+   "reason": "stream error: Moviezz returned no playable streams."
+  },
+  {
+   "query": "Interstellar (2014)",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "Interstellar (2014)",
+       "year": "2014",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/157336"
+      },
+      {
+       "title": "Interstellar: Nolan's Odyssey (2014)",
+       "year": "2014",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/301959"
+      },
+      {
+       "title": "Interstellar Ella (2022)",
+       "year": "2022",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/212171"
+      },
+      {
+       "title": "Interstellar Wanderer (2022)",
+       "year": "2022",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/198237"
+      }
+     ],
+     "match": {
+      "title": "Interstellar (2014)",
+      "year": "2014",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "Interstellar (2014)",
+     "href": "https://www.themoviedb.org/movie/157336",
+     "type": "movie",
+     "year": "2014"
+    },
+    "meta": {
+     "title": "Interstellar (2014)",
+     "year": "2014",
+     "type": "movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/157336",
+    "stream": {
+     "count": 5,
+     "quality": "1080p",
+     "urls": [
+      {
+       "url": "https://hubcloud.mov/drive/zd/RwDq1jD8-SQidSzYjnD78haj6IkyhP5R4koXIUsH-dv_2IIdPV5xJZcEmYlv",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 34070000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/w8YEFFiRtB7RlSEv1mpGRZWKmMr7pvE_a3Xc-rL-isPfd4NwT-pY1Avc1iQD",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 24750000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/bJQ2NVPFQt7o5bDDsHYt6R_vK1pua5BiiNU4w1ofnNYY4eAXD0rokurWLB-O",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 21500000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/pg9P2fge1t5ea0lO1jBDAYH_L_NtCREIbYCJH56DdMbnHdxBAJttdTD85VcB",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 9470000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/EiuKXxS3wkJ4VVOJpcXi26nppttFuWgOdGz6taG2HjJm97mOwkJp_Xq5zHWX",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 4280000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      }
+     ],
+     "logs": []
+    },
+    "probes": [
+     {
+      "url": "https://hubcloud.mov/drive/zd/RwDq1jD8-SQidSzYjnD78haj6IkyhP5R4koXIUsH-dv_2IIdPV5xJZcEmYlv",
+      "host": "hubcloud.mov",
+      "quality": "1080p",
+      "server": "",
+      "size": 34070000000,
+      "drmUrl": false,
+      "proxy": false,
+      "hls": false,
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "sizeBytes": 9070,
+      "bytesRead": 9059,
+      "html": true,
+      "video": false,
+      "ok": false,
+      "problems": [
+       "html page",
+       "content-type text/html; charset=UTF-8",
+       "tiny file 9070"
+      ]
+     }
+    ],
+    "hosts": [
+     "hubcloud.mov"
+    ],
+    "streamOk": false,
+    "downloadOk": false,
+    "alternates": 0,
+    "fallback": "single host",
+    "nameCheck": "quality unknown"
+   },
+   "ok": false,
+   "reason": "no working stream: hubcloud.mov [html page; content-type text/html; charset=UTF-8; tiny file 9070]"
+  },
+  {
+   "query": "A Working Man (2025)",
+   "steps": {
+    "search": {
+     "count": 7,
+     "top": [
+      {
+       "title": "A Working Man (2025)",
+       "year": "2025",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1197306"
+      },
+      {
+       "title": "Conversations With a Working Man (1971)",
+       "year": "1971",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1225098"
+      },
+      {
+       "title": "Elegy for a Working Man (2017)",
+       "year": "2017",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/1241230"
+      },
+      {
+       "title": "The death of a working man's newspaper (2006)",
+       "year": "2006",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/179122"
+      }
+     ],
+     "match": {
+      "title": "A Working Man (2025)",
+      "year": "2025",
+      "type": "movie"
+     },
+     "titleOk": true
+    },
+    "target": {
+     "title": "A Working Man (2025)",
+     "href": "https://www.themoviedb.org/movie/1197306",
+     "type": "movie",
+     "year": "2025"
+    },
+    "meta": {
+     "title": "A Working Man (2025)",
+     "year": "2025",
+     "type": "movie"
+    },
+    "playRef": "https://www.themoviedb.org/movie/1197306",
+    "stream": {
+     "count": 6,
+     "quality": "2160p",
+     "urls": [
+      {
+       "url": "https://hubcloud.mov/drive/zd/sKSvhh0YKVQ8XSowWtWyw6VcriB6X6W8I26VtjFrBi2XROaseDpAIkcBrmaJ",
+       "host": "hubcloud.mov",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "size": 54810000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/n9_QXRcsMG-3f1rw605_ZlpmNZSJ7kqHHGAf2JFzflJJSOUMSlsOe_wpJ-Se",
+       "host": "hubcloud.mov",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "size": 21120000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/veGYVeYB2bWMPHlN8LUa9A7-Hy9MSi5vHVQR8ls04qURZZZj27LpntBskl0x",
+       "host": "hubcloud.mov",
+       "quality": "2160p",
+       "type": "mp4",
+       "server": "",
+       "size": 17820000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/knTT_YQ_PQeylwRzjdfgpUczSMpPQRRWYmG4UFgp5gtHBjRX5TQHUfdS2kNz",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 32190000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/MGYfmBFErJEwy7sMoPXZwB1hL4pjGTJIxPjdVsh2mcnz1d-bBJVB3Qmn6iv4",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 9710000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      },
+      {
+       "url": "https://hubcloud.mov/drive/zd/Oe3SKE30C9RRmcnsOVx2jkD-Xq0zM4D_QHwLQPmpJA1J91Zi3WLOxjUWFW8Z",
+       "host": "hubcloud.mov",
+       "quality": "1080p",
+       "type": "mp4",
+       "server": "",
+       "size": 7420000000,
+       "headers": [
+        "User-Agent",
+        "Referer"
+       ]
+      }
+     ],
+     "logs": []
+    },
+    "probes": [
+     {
+      "url": "https://hubcloud.mov/drive/zd/sKSvhh0YKVQ8XSowWtWyw6VcriB6X6W8I26VtjFrBi2XROaseDpAIkcBrmaJ",
+      "host": "hubcloud.mov",
+      "quality": "2160p",
+      "server": "",
+      "size": 54810000000,
+      "drmUrl": false,
+      "proxy": false,
+      "hls": false,
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "sizeBytes": null,
+      "bytesRead": 9099,
+      "html": true,
+      "video": false,
+      "ok": false,
+      "problems": [
+       "html page",
+       "content-type text/html; charset=UTF-8"
+      ]
+     }
+    ],
+    "hosts": [
+     "hubcloud.mov"
+    ],
+    "streamOk": false,
+    "downloadOk": false,
+    "alternates": 0,
+    "fallback": "single host",
+    "nameCheck": "quality unknown"
+   },
+   "ok": false,
+   "reason": "no working stream: hubcloud.mov [html page; content-type text/html; charset=UTF-8]"
+  }
+ ],
+ "okCount": 0
+}

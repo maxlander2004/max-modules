@@ -1,0 +1,159 @@
+{
+ "moduleId": "shahiid-v1",
+ "dir": "shahiid",
+ "startedAt": 1798768836606,
+ "tests": [
+  {
+   "query": "Xing Men",
+   "steps": {
+    "search": {
+     "count": 2,
+     "top": [
+      {
+       "title": "أونا Xing Men مترجمة",
+       "year": "",
+       "type": "",
+       "href": "/seasons/xing-men/"
+      },
+      {
+       "title": "أونا Xing Men مترجمة",
+       "year": "",
+       "type": "",
+       "href": "/series/xing-men/"
+      }
+     ],
+     "match": {
+      "title": "أونا Xing Men مترجمة",
+      "year": "",
+      "type": ""
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": ""
+    },
+    "meta": {
+     "title": "أونا Xing Men مترجمة - Shahiid Anime"
+    },
+    "episodes": {
+     "count": 2,
+     "first": "الحلقة 1",
+     "picked": "الحلقة 1"
+    },
+    "playRef": "/episodes/xing-men-ep-1/",
+    "kind": "tv",
+    "stream": {
+     "count": 2,
+     "hosts": [
+      "usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com",
+      "strm17.uqload.vc"
+     ],
+     "entries": [
+      {
+       "url": "https://usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com/engine/hls2/01/19309/1grmtavirsaa_,n,.urlset/master.m3u8?t=ueMbIiY4o4ioT5v",
+       "host": "usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com",
+       "quality": "HLS",
+       "type": "",
+       "server": ""
+      },
+      {
+       "url": "https://strm17.uqload.vc/hls2/01/06705/l1zcg0i6re8e_h/master.m3u8?t=kPYGLk2aL_2VQADJypq7nyT56jH_8cQWSSlhTwiKrrI&s=1798768843&e=14400&v=797549&i=51.81&",
+       "host": "strm17.uqload.vc",
+       "quality": "HLS",
+       "type": "",
+       "server": ""
+      }
+     ],
+     "responseMs": 6431
+    },
+    "probes": [
+     {
+      "url": "https://usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com/engine/hls2/01/19309/1grmtavirsaa_,n,.urlset/master.m3u8?t=ueMbIiY4o4ioT5vjOwQ46p_blMDv4qd0zEhMGIdXsYk&s",
+      "host": "usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com",
+      "quality": "HLS",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "1732x720",
+      "live": false,
+      "durationSec": 1147,
+      "segmentCount": 96,
+      "segment": {
+       "status": 206,
+       "contentType": "video/mp4",
+       "bytes": 1048576,
+       "fullBytes": 1566605,
+       "video": true
+      },
+      "estimatedBytes": 150394080,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 7721
+     },
+     {
+      "url": "https://strm17.uqload.vc/hls2/01/06705/l1zcg0i6re8e_h/master.m3u8?t=kPYGLk2aL_2VQADJypq7nyT56jH_8cQWSSlhTwiKrrI&s=1798768843&e=14400&v=797549&i=51.81&sp=0",
+      "host": "strm17.uqload.vc",
+      "quality": "HLS",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "1920x800",
+      "live": false,
+      "durationSec": 1147,
+      "segmentCount": 229,
+      "segment": {
+       "status": 206,
+       "contentType": "video/MP2T",
+       "bytes": 1048576,
+       "fullBytes": 1053176,
+       "video": true
+      },
+      "estimatedBytes": 241177304,
+      "rangeSupported": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 9346
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 2,
+    "fallback": "ok (2/2 hosts)"
+   },
+   "startedAt": 1798768836662,
+   "ok": true,
+   "durationMs": 11878
+  }
+ ],
+ "version": "2.1.3-beta.6",
+ "name": "Shahiid Anime 480p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com",
+  "strm17.uqload.vc"
+ ],
+ "hostsReturned": [
+  "usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com",
+  "strm17.uqload.vc"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 1,
+ "durationMs": 11934,
+ "logs": [
+  "[Shahiid] extractStreamUrl path=/episodes/xing-men-ep-1/ lang=undefined",
+  "[Shahiid] extractStreamUrl iframes: https://share4max.com/iframe/RFKEwXvMdk0kR",
+  "[Shahiid] extractStreamUrl resolving share4max RFKEwXvMdk0kR",
+  "[Shahiid] resolveShare4max page status=200 ok=true",
+  "[Shahiid] resolveShare4max version=c99ad0795d9e94500d233719eaba3064 component=files/mirror/video",
+  "[Shahiid] resolveShare4max partial status=200 hasJson=true textLen=1196",
+  "[Shahiid] resolveShare4max found mirrors=7",
+  "[Shahiid] resolveShare4max resolved stream: HLS url=https://usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywr",
+  "[Shahiid] resolveShare4max resolved stream: HLS url=https://strm17.uqload.vc/hls2/01/06705/l1zcg0i6re8e_h/master"
+ ]
+}

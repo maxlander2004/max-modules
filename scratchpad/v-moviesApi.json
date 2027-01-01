@@ -1,0 +1,6 @@
+{
+ "provider": "moviesApi",
+ "query": "Avatar",
+ "steps": {},
+ "error": "Error: Cannot find module '/tmp/vega-providers/dist/moviesApi/posts.js'\nRequire stack:\n- /tmp/vega-providers/package.json\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)\n    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)\n    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)\n    at resolveForCJSWithHooks (node:internal/modules"
+}
