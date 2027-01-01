@@ -3,7 +3,7 @@
   "name": "Anime-Sama 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "1.1.6",
+  "moduleVersion": "1.1.10",
   "description": "French anime catalogue with VOSTFR (sub) and VF (dub) separation, official vertical portrait title covers & horizontal background banners, pre-resolved Sibnet direct MP4 streams, and Vidmoly HLS multi-host fallback for complete series coverage.",
   "moduleFamilyId": "anime_sama_v1",
   "moduleIdentity": "SP-VID-047-ANIME-SAMA",
@@ -44,5 +44,5 @@
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
     }
   },
-  "version": "1.1.6"
+  "version": "1.1.10"
 }

@@ -655,7 +655,7 @@
   globalThis.__maxModulesSizeWrapper = true;
   var cache = {};
   var TTL = 6 * 3600 * 1000;
-  var WORKERS = 40;
+  var WORKERS = 60;
 
   function keyOf(url) {
     var m = String(url || '').match(/^(https:\/\/[^/]+)(\/[^?#]*)/);
@@ -710,10 +710,6 @@
     if (!res) return 0;
     var status = Number(res.status) || 0;
     if (status !== 206 && status !== 200) return 0;
-    try {
-      if (typeof res.text === 'function') await res.text();
-      else if (typeof res.arrayBuffer === 'function') await res.arrayBuffer();
-    } catch (_) {}
     var cr = String(header(res, 'content-range') || '');
     var total = Number((cr.match(/\/(\d+)\s*$/) || [])[1] || 0);
     if (!total && status === 206) total = Number(header(res, 'content-length') || 0) || 0;
@@ -776,6 +772,7 @@
       if (seenObj.indexOf(e) >= 0) return;
       var url = e.url || e.file || e.link || e.src || '';
       if (!/^https?:\/\//i.test(String(url))) return;
+      if (!e.headers || (typeof e.headers === 'object' && !Object.keys(e.headers).length)) e.headers = (result && result.headers) || {};
       seenObj.push(e);
       out.push(e);
     }
@@ -799,7 +796,7 @@
     if (!result || typeof result !== 'object') return result;
     var entries = collect(result);
     if (!entries.length) return result;
-    var deadline = Date.now() + 18000;
+    var deadline = Date.now() + 20000;
     var groups = {}; // key -> { objs, urls, expected, done, sum, bad, direct, hint }
     var keys = [];
     entries.forEach(function (e) {
@@ -823,24 +820,30 @@
         g.sum = hit.bytes; g.expected = 1; g.done = 1;
         return;
       }
-      var hdrs = cleanHeaders(g.hint.headers || {});
+      var hdrs = cleanHeaders(g.hint.headers || (result && result.headers) || {});
       if (!isHls(g.url, g.hint)) {
         g.direct = true;
-        var one = await rangeTotal(g.url, hdrs, Math.min(6000, deadline - Date.now()));
+        var headRes = await timed(fetchCall(g.url, hdrs, 'HEAD', null, { maxBytesHint: 2048, responseClass: 'binary' }), Math.min(8000, deadline - Date.now()), null);
+        var headSize = 0;
+        if (headRes && Number(headRes.status) >= 200 && Number(headRes.status) < 300) {
+          headSize = Number(header(headRes, 'content-length') || 0) || 0;
+        }
+        if (headSize > 0) { g.sum = headSize; g.expected = 1; g.done = 1; return; }
+        var one = await rangeTotal(g.url, hdrs, Math.min(5000, deadline - Date.now()));
         if (one > 0) { g.sum = one; g.expected = 1; g.done = 1; }
         else g.bad = true;
         return;
       }
-      var text = await getText(g.url, hdrs, Math.min(9000, deadline - Date.now()));
+      var text = await getText(g.url, hdrs, Math.min(8000, deadline - Date.now()));
       if (text.indexOf('#EXTM3U') < 0) { g.bad = true; return; }
       if (text.indexOf('#EXT-X-STREAM-INF') >= 0) {
         var info = masterInfo(text, g.url);
         if (info.variants.length !== 1) { g.bad = true; return; }
-        var vText = await getText(info.variants[0].url, hdrs, Math.min(9000, deadline - Date.now()));
+        var vText = await getText(info.variants[0].url, hdrs, Math.min(8000, deadline - Date.now()));
         if (vText.indexOf('#EXTM3U') < 0 || vText.indexOf('#EXT-X-STREAM-INF') >= 0) { g.bad = true; return; }
         var urls = mediaUrls(vText, info.variants[0].url);
         for (var ai = 0; ai < info.audio.length; ai += 1) {
-          var aText = await getText(info.audio[ai], hdrs, Math.min(9000, deadline - Date.now()));
+          var aText = await getText(info.audio[ai], hdrs, Math.min(8000, deadline - Date.now()));
           if (aText.indexOf('#EXTM3U') < 0) { g.bad = true; return; }
           urls = urls.concat(mediaUrls(aText, info.audio[ai]));
         }
@@ -860,7 +863,7 @@
       async function worker() {
         while (next < tasks.length && Date.now() < deadline) {
           var task = tasks[next++];
-          var bytes = await rangeTotal(task.url, task.hdrs, Math.min(6000, deadline - Date.now()));
+          var bytes = await rangeTotal(task.url, task.hdrs, Math.min(5000, deadline - Date.now()));
           var tg = groups[task.key];
           if (bytes > 0) { tg.sum += bytes; tg.done += 1; }
           else tg.bad = true;
@@ -872,10 +875,12 @@
     }
     keys.forEach(function (key) {
       var g = groups[key];
-      if (g.bad || !g.expected || g.done !== g.expected || !(g.sum > 0)) return;
+      if (g.bad || !g.expected || g.done !== g.expected || !(g.sum >= 10 * 1024 * 1024)) return;
       cache[key] = { bytes: g.sum, expires: Date.now() + TTL };
       g.objs.forEach(function (e) { e.size = g.sum; e.videoSize = g.sum; });
     });
+    if (!result.quality) result.quality = (entries[0] && (entries[0].quality || entries[0].label)) || 'Auto';
+    if (!result.defaultQuality) result.defaultQuality = result.quality;
     // Copy the primary URL size to the top-level result fields.
     var topKey = keyOf(result.url || '');
     var topHit = cache[topKey];

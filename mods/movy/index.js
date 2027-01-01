@@ -772,7 +772,7 @@
       if (!cached[qi] && !(hasLower && q.height > 1080)) pending.push(qi);
     });
     if (pending.length) {
-      var hardDeadline = Math.min(Date.now() + 15000, ctx.deadline - 4000);
+      var hardDeadline = Math.min(Date.now() + 20000, ctx.deadline - 3000);
       if (hardDeadline <= Date.now()) return;
       // Direct files: one range request each. HLS: one playlist per quality,
       // then shared workers sum every segment's stated length.
@@ -785,7 +785,7 @@
         var qi = pending[pi], q = row.qualities[qi];
         expected[qi] = 0; sums[qi] = 0; bad[qi] = false; done[qi] = 0;
         if (q.streamType === 'mp4') {
-          var direct = await rangeTotal(q.url, hdrs, Math.min(6000, hardDeadline - Date.now()));
+          var direct = await rangeTotal(q.url, hdrs, Math.min(5000, hardDeadline - Date.now()));
           if (direct) { sums[qi] = direct; expected[qi] = 1; done[qi] = 1; }
           else bad[qi] = true;
           continue;
@@ -808,13 +808,13 @@
         async function worker() {
           while (next < tasks.length && Date.now() < hardDeadline && !ctx.closed) {
             var task = tasks[next++];
-            var bytes = await rangeTotal(task.url, hdrs, Math.min(6000, hardDeadline - Date.now()));
+            var bytes = await rangeTotal(task.url, hdrs, Math.min(5000, hardDeadline - Date.now()));
             if (bytes > 0) { sums[task.qi] += bytes; done[task.qi] += 1; }
             else bad[task.qi] = true;
           }
         }
         var workers = [];
-        for (var wi = 0; wi < 20; wi += 1) workers.push(worker());
+        for (var wi = 0; wi < 40; wi += 1) workers.push(worker());
         await Promise.all(workers);
       }
       for (var pj = 0; pj < pending.length; pj += 1) {

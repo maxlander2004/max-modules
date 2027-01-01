@@ -3,7 +3,7 @@
   "name": "ToonTales 480p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "4.0.0-beta.3",
+  "moduleVersion": "4.0.0-beta.7",
   "moduleFamilyId": "toontales-v1",
   "moduleIdentity": "SP-VID-026-TOONTALES",
   "moduleIdentityNumber": 26,
@@ -26,6 +26,6 @@
       "discovery_v1": true
     }
   },
-  "version": "4.0.0-beta.3",
+  "version": "4.0.0-beta.7",
   "moduleStatus": "active"
 }
