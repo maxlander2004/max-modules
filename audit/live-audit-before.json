@@ -1,0 +1,2797 @@
+{
+ "generatedAt": "2027-01-01T01:52:43.059Z",
+ "modules": 27,
+ "ok": 12,
+ "failed": [
+  "alpha-movies",
+  "anikoto-v4",
+  "anime-sama-v1",
+  "animeav1-v1",
+  "animeheaven-v2-1",
+  "animeworld-v1",
+  "castletv-v1",
+  "dramacool-v1",
+  "dramafun-v3",
+  "justanime-v1",
+  "meowtv-v1",
+  "rareanimes-v1",
+  "raptor-v1",
+  "shahiid-v1",
+  "toontales-v1"
+ ],
+ "results": [
+  {
+   "moduleId": "alpha-movies",
+   "dir": "alphamovies",
+   "startedAt": 1798768325697,
+   "tests": [
+    {
+     "query": "4 Kids Walk Into a Bank (2027)",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798768327759,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 305
+    }
+   ],
+   "version": "0.2.0-beta.6",
+   "name": "Alpha Movies 2160p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2367,
+   "logs": [
+    "[Alpha Movies] parked www.themoviedb.org for 60s (http 403)",
+    "[Alpha Movies] parked www.themoviedb.org for 60s (http 403)",
+    "[Alpha Movies] parked www.themoviedb.org for 60s (http 403)",
+    "[Alpha Movies] search \"4 Kids Walk Into a Bank (2027)\" -> 0 cards (0 entity hits)"
+   ]
+  },
+  {
+   "moduleId": "anikoto-v4",
+   "dir": "anikoto",
+   "startedAt": 1798768325770,
+   "tests": [
+    {
+     "query": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+     "steps": {
+      "search": {
+       "count": 60,
+       "top": [
+        {
+         "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+         "year": "",
+         "type": "",
+         "href": "monogatari-series-off-monster-season-wazamonogatari-karen-ogre-3e77b"
+        },
+        {
+         "title": "Pokémon: Black & White: Adventures in Unova",
+         "year": "",
+         "type": "",
+         "href": "pokemon-black-white-adventures-in-unova-ekjtj"
+        },
+        {
+         "title": "The Mischevious Twins",
+         "year": "",
+         "type": "",
+         "href": "the-mischevious-twins-i9luk"
+        },
+        {
+         "title": "Pokémon the Series: XYZ",
+         "year": "",
+         "type": "",
+         "href": "pokemon-the-series-xyz-xfz84"
+        },
+        {
+         "title": "Monogatari Series: Second Season",
+         "year": "",
+         "type": "",
+         "href": "monogatari-series-second-season-dre6p"
+        }
+       ],
+       "match": {
+        "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre"
+      },
+      "playRef": "monogatari-series-off-monster-season-wazamonogatari-karen-ogre-3e77b",
+      "kind": "movie",
+      "stream": {
+       "count": 3,
+       "hosts": [
+        "fetch1.nexabloom.top"
+       ],
+       "entries": [
+        {
+         "url": "https://fetch1.nexabloom.top/anime/b8c3de5525a54100dadf66eaa5f5ff60/5dc205c6df139f15ca8987445b00d0b2/index-f1.m3u8",
+         "host": "fetch1.nexabloom.top",
+         "quality": "sub 1080p",
+         "type": "",
+         "server": ""
+        },
+        {
+         "url": "https://fetch1.nexabloom.top/anime/b8c3de5525a54100dadf66eaa5f5ff60/5dc205c6df139f15ca8987445b00d0b2/index-f2.m3u8",
+         "host": "fetch1.nexabloom.top",
+         "quality": "sub 720p",
+         "type": "",
+         "server": ""
+        },
+        {
+         "url": "https://fetch1.nexabloom.top/anime/b8c3de5525a54100dadf66eaa5f5ff60/5dc205c6df139f15ca8987445b00d0b2/index-f3.m3u8",
+         "host": "fetch1.nexabloom.top",
+         "quality": "sub 360p",
+         "type": "",
+         "server": ""
+        }
+       ],
+       "responseMs": 1669
+      },
+      "probes": [
+       {
+        "url": "https://fetch1.nexabloom.top/anime/b8c3de5525a54100dadf66eaa5f5ff60/5dc205c6df139f15ca8987445b00d0b2/index-f1.m3u8",
+        "host": "fetch1.nexabloom.top",
+        "quality": "sub 1080p",
+        "server": "",
+        "hls": true,
+        "status": 403,
+        "ok": false,
+        "problems": [
+         "playlist HTTP 403"
+        ],
+        "requestMs": 1680
+       }
+      ],
+      "streamOk": false,
+      "downloadOk": false,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 0,
+      "fallback": "single host"
+     },
+     "startedAt": 1798768325930,
+     "ok": false,
+     "reason": "no working stream: fetch1.nexabloom.top [playlist HTTP 403]",
+     "durationMs": 2332
+    }
+   ],
+   "version": "5.0.6-beta.5",
+   "name": "Anikoto 1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [
+    "fetch1.nexabloom.top"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2493,
+   "logs": [
+    "[AnikotoV300] discovery home -> 4 sections",
+    "[AnikotoV300] search filter \"Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre\" page 0 -> 60 results",
+    "[AnikotoV300] details Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre (11389)",
+    "[AnikotoV300] server HD-2 [sub] -> [URL]",
+    "[AnikotoV300] server Vidstream-2 [sub] -> [URL]",
+    "[AnikotoV300] playback fallback [sub] via Vidstream-2 ([URL]",
+    "[AnikotoV300] server Vidstream-1 [sub] -> [URL]",
+    "[AnikotoV300] playback fallback [sub] via Vidstream-1 ([URL]",
+    "[AnikotoV300] playback ready [sub] via HD-2 with 0 fallback route(s)"
+   ]
+  },
+  {
+   "moduleId": "anime-sama-v1",
+   "dir": "animesama",
+   "startedAt": 1798768325778,
+   "tests": [
+    {
+     "query": "The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Living Legend",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Livi",
+         "year": "",
+         "type": "",
+         "href": "https://anime-sama.tv/catalogue/the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legen"
+        }
+       ],
+       "match": {
+        "title": "The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Livi",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Livi"
+      },
+      "playRef": "https://anime-sama.tv/catalogue/the-reincarnated-elf-left-on-a-journey-to-master-his-magic-and-with-his-extra-lifespan-became-a-living-legend/",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "entries": [],
+       "responseMs": 0
+      }
+     },
+     "startedAt": 1798768335610,
+     "ok": false,
+     "reason": "no stream entries",
+     "durationMs": 2445
+    }
+   ],
+   "version": "1.1.5",
+   "name": "Anime-Sama 1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 12277,
+   "logs": []
+  },
+  {
+   "moduleId": "animeav1-v1",
+   "dir": "animeav1",
+   "startedAt": 1798768325784,
+   "tests": [
+    {
+     "query": "Battle Spirits [Re]: Zekkai no Kuu",
+     "steps": {
+      "search": {
+       "count": 20,
+       "top": [
+        {
+         "title": "Battle Spirits [Re]: Zekkai no Kuu",
+         "year": "",
+         "type": "video",
+         "href": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu"
+        },
+        {
+         "title": "Deatte 5-byou de Battle",
+         "year": "",
+         "type": "video",
+         "href": "https://animeav1.com/media/deatte-5-byou-de-battle"
+        },
+        {
+         "title": "Battle Athletess Daiundoukai ReSTART!",
+         "year": "",
+         "type": "video",
+         "href": "https://animeav1.com/media/battle-athletess-daiundoukai-restart"
+        },
+        {
+         "title": "Battle Girl High School",
+         "year": "",
+         "type": "video",
+         "href": "https://animeav1.com/media/battle-girl-high-school"
+        },
+        {
+         "title": "Battle Athletess Daiundoukai",
+         "year": "",
+         "type": "video",
+         "href": "https://animeav1.com/media/battle-athletess-daiundoukai-tv"
+        }
+       ],
+       "match": {
+        "title": "Battle Spirits [Re]: Zekkai no Kuu",
+        "year": "",
+        "type": "video"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "video"
+      },
+      "meta": {
+       "title": "Battle Spirits [Re]: Zekkai no Kuu"
+      },
+      "playRef": "https://animeav1.com/media/battle-spirits-re-zekkai-no-kuu",
+      "kind": "movie",
+      "stream": {
+       "error": "AnimeAV1 episode href is invalid"
+      }
+     },
+     "startedAt": 1798768327676,
+     "ok": false,
+     "reason": "stream error: AnimeAV1 episode href is invalid",
+     "durationMs": 847
+    }
+   ],
+   "version": "1.3.0-beta.10",
+   "name": "AnimeAV1 720p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2739,
+   "logs": []
+  },
+  {
+   "moduleId": "animeheaven-v2-1",
+   "dir": "animeheaven",
+   "startedAt": 1798768328064,
+   "tests": [
+    {
+     "query": "Black Clover 2nd Season",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Black Clover 2nd Season",
+         "year": "",
+         "type": "",
+         "href": "https://animeheaven.me/anime.php?0pqfl"
+        }
+       ],
+       "match": {
+        "title": "Black Clover 2nd Season",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "Black Clover 2nd Season"
+      },
+      "playRef": "https://animeheaven.me/anime.php?0pqfl",
+      "kind": "movie",
+      "stream": {
+       "error": "AnimeHeaven: episode link does not contain a valid episode token (https://animeheaven.me/anime.php?0pqfl)"
+      }
+     },
+     "startedAt": 1798768328447,
+     "ok": false,
+     "reason": "stream error: AnimeHeaven: episode link does not contain a valid episode token (https://animeheaven.me/anime.php?0pqfl)",
+     "durationMs": 158
+    }
+   ],
+   "version": "4.1.1-beta.2",
+   "name": "AnimeHeaven 720p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 541,
+   "logs": []
+  },
+  {
+   "moduleId": "animeworld-v1",
+   "dir": "animeworld",
+   "startedAt": 1798768328263,
+   "tests": [
+    {
+     "query": "Aoki Denshou Welsh & Shedar",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Aoki Denshou Welsh & Shedar",
+         "year": "",
+         "type": "",
+         "href": "animeworld:aoki-denshou-welsh-and-shedar.3Fv7D|"
+        }
+       ],
+       "match": {
+        "title": "Aoki Denshou Welsh & Shedar",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "Aoki Denshou Welsh & Shedar"
+      },
+      "playRef": "animeworld:aoki-denshou-welsh-and-shedar.3Fv7D|",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "entries": [],
+       "responseMs": 1
+      }
+     },
+     "startedAt": 1798768328972,
+     "ok": false,
+     "reason": "no stream entries",
+     "durationMs": 765
+    }
+   ],
+   "version": "1.0.0-beta.3",
+   "name": "AnimeWorld 480p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1474,
+   "logs": []
+  },
+  {
+   "moduleId": "castletv-v1",
+   "dir": "castle",
+   "startedAt": 1798768328524,
+   "tests": [
+    {
+     "query": "King",
+     "steps": {
+      "search": {
+       "count": 20,
+       "top": [
+        {
+         "title": "King",
+         "year": "2026",
+         "type": "movie",
+         "href": "castle://media/9925658857694437"
+        },
+        {
+         "title": "King",
+         "year": "2022",
+         "type": "movie",
+         "href": "castle://media/6689782795765760"
+        },
+        {
+         "title": "King",
+         "year": "2008",
+         "type": "movie",
+         "href": "castle://media/5841007591331840"
+        },
+        {
+         "title": "King & Conqueror",
+         "year": "2025",
+         "type": "tv",
+         "href": "castle://media/9041399861900517"
+        },
+        {
+         "title": "King Tweety",
+         "year": "2022",
+         "type": "movie",
+         "href": "castle://media/5741660012264448"
+        }
+       ],
+       "match": {
+        "title": "King",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "King",
+       "year": "2026",
+       "type": "movie"
+      },
+      "playRef": "castle://media/9925658857694437",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "Castle TV has no video for this title.",
+       "entries": [],
+       "responseMs": 238
+      }
+     },
+     "startedAt": 1798768328948,
+     "ok": false,
+     "reason": "no stream: Castle TV has no video for this title.",
+     "durationMs": 656
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Castle TV 480p-720p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1080,
+   "logs": []
+  },
+  {
+   "moduleId": "dw-live-v1",
+   "dir": "dwlive",
+   "startedAt": 1798768328605,
+   "tests": [
+    {
+     "query": "DW English",
+     "steps": {
+      "home": {
+       "count": 3,
+       "first": [
+        "DW English",
+        "DW Spanish",
+        "DW Arabic"
+       ]
+      },
+      "search": {
+       "count": 1,
+       "top": [
+        "DW English"
+       ]
+      },
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "dwamdstream102.akamaized.net"
+       ],
+       "entries": [
+        {
+         "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+         "host": "dwamdstream102.akamaized.net",
+         "quality": ""
+        }
+       ]
+      },
+      "probes": [
+       {
+        "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
+        "host": "dwamdstream102.akamaized.net",
+        "quality": "",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl, application/x-mpegURL",
+        "variantRes": "1920x1080",
+        "live": true,
+        "durationSec": 1800,
+        "segmentCount": 300,
+        "segment": {
+         "status": 206,
+         "contentType": "video/MP2T",
+         "bytes": 1048576,
+         "fullBytes": 4065312,
+         "video": true
+        },
+        "estimatedBytes": 1219593600,
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": true,
+        "problems": []
+       }
+      ],
+      "streamOk": true
+     },
+     "live": true,
+     "ok": true,
+     "durationMs": 1291
+    }
+   ],
+   "version": "0.1.0-beta.5",
+   "name": "DW Live",
+   "live": true,
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "dwamdstream102.akamaized.net"
+   ],
+   "hostsReturned": [
+    "dwamdstream102.akamaized.net"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1295,
+   "logs": []
+  },
+  {
+   "moduleId": "documentaryarea-v1",
+   "dir": "documentaryarea",
+   "startedAt": 1798768329604,
+   "tests": [
+    {
+     "query": "The Model Trap: Exposing Jeffrey Epstein Network",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "The Model Trap: Exposing Jeffrey Epstein Network",
+         "year": 2026,
+         "type": "movie",
+         "href": "https://www.documentaryarea.com/player.php?title=Feathered+Dragons"
+        }
+       ],
+       "match": {
+        "title": "The Model Trap: Exposing Jeffrey Epstein Network",
+        "year": 2026,
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Feathered Dragons",
+       "type": "movie"
+      },
+      "playRef": "https://www.documentaryarea.com/player.php?title=Feathered+Dragons",
+      "kind": "movie",
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "www.documentaryarea.com"
+       ],
+       "entries": [
+        {
+         "url": "https://www.documentaryarea.com/video.php?playback=8fe80fa1a4be8279401792baddbf3f9c",
+         "host": "www.documentaryarea.com",
+         "quality": "SD",
+         "type": "",
+         "server": ""
+        }
+       ],
+       "responseMs": 553
+      },
+      "probes": [
+       {
+        "url": "https://www.documentaryarea.com/video.php?playback=8fe80fa1a4be8279401792baddbf3f9c",
+        "host": "www.documentaryarea.com",
+        "quality": "SD",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 190267253,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 1375
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798768331522,
+     "ok": true,
+     "durationMs": 1975
+    }
+   ],
+   "version": "1.0.0-beta.3",
+   "name": "DocumentaryArea 720p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "www.documentaryarea.com"
+   ],
+   "hostsReturned": [
+    "www.documentaryarea.com"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 3893,
+   "logs": []
+  },
+  {
+   "moduleId": "dramacool-v1",
+   "dir": "dramacool",
+   "startedAt": 1798768329737,
+   "tests": [
+    {
+     "query": "Family Register (2026) Episode 113",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798768332483,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 960
+    }
+   ],
+   "version": "1.0.5-beta.2",
+   "name": "DramaCool 1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 3706,
+   "logs": []
+  },
+  {
+   "moduleId": "dramafun-v3",
+   "dir": "dramafun",
+   "startedAt": 1798768329901,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "error": "Source HTTP 403"
+      }
+     },
+     "startedAt": 1798768331263,
+     "ok": false,
+     "reason": "search error"
+    }
+   ],
+   "version": "4.0.3",
+   "name": "DramaFun 480p",
+   "homeError": "Source HTTP 403",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1605,
+   "logs": []
+  },
+  {
+   "moduleId": "justanime-v1",
+   "dir": "justanime",
+   "startedAt": 1798768331506,
+   "tests": [
+    {
+     "query": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
+         "year": 2026,
+         "type": "",
+         "href": "https://justanime.to/anime/195448"
+        }
+       ],
+       "match": {
+        "title": "MONOGATARI Series: OFF & MONSTER Season - WAZAMONOGATARI Karen Ogre",
+        "year": 2026,
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "MONOGATARI Series: OFF & MONSTER Season - Wazamonogatari: Karen Ogre",
+       "year": 2026
+      },
+      "playRef": "https://justanime.to/anime/195448",
+      "kind": "movie",
+      "stream": {
+       "error": "JustAnime: no playable streams found for animeId=195448, ep=1"
+      }
+     },
+     "startedAt": 1798768332340,
+     "ok": false,
+     "reason": "stream error: JustAnime: no playable streams found for animeId=195448, ep=1",
+     "durationMs": 2154
+    }
+   ],
+   "version": "1.0.3",
+   "name": "JustAnime 1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2988,
+   "logs": [
+    "[JustAnime] Extracting stream for animeId=195448, ep=1, lang=sub",
+    "[JustAnime] MegaPlay exact-language resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/195448/episode/1/megaplay",
+    "[JustAnime] AniNeko resolver failed: JustAnime: request failed (HTTP 404) for https://core.justanime.to/api/watch/195448/episode/1/anineko/sub",
+    "[JustAnime] AnimeGG resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/195448/episode/1/animegg",
+    "[JustAnime] MegaPlay resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/195448/episode/1/megaplay"
+   ]
+  },
+  {
+   "moduleId": "meowtv-v1",
+   "dir": "meowtv",
+   "startedAt": 1798768333443,
+   "tests": [
+    {
+     "query": "Harry Potter (2026)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Harry Potter (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/224377"
+        },
+        {
+         "title": "Harry Potter: The Official Film Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/321658"
+        },
+        {
+         "title": "Harry Potter: The Official Series Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/346530"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone (2001)",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets (2002)",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/672"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter (2026)",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 8,
+       "first": "The Boy Who Lived",
+       "picked": "The Boy Who Lived"
+      },
+      "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+      "kind": "tv",
+      "stream": {
+       "error": "MeowTV: MeowTV ticket answered HTTP 520"
+      }
+     },
+     "startedAt": 1798768333582,
+     "ok": false,
+     "reason": "stream error: MeowTV: MeowTV ticket answered HTTP 520",
+     "durationMs": 457
+    }
+   ],
+   "version": "1.1.4",
+   "name": "MeowTV 720p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 596,
+   "logs": []
+  },
+  {
+   "moduleId": "moviedb-wiki-v1",
+   "dir": "moviedb",
+   "startedAt": 1798768333497,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday",
+     "steps": {
+      "search": {
+       "count": 5,
+       "top": [
+        {
+         "title": "Avengers: Doomsday",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1003596"
+        },
+        {
+         "title": "Avengers: Doomsday World Premiere",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1870711"
+        },
+        {
+         "title": "Countdown to Avengers: Doomsday Official Podcast",
+         "year": "2026",
+         "type": "tv",
+         "href": "mdb:tv:332379"
+        },
+        {
+         "title": "'Around the Room' with the cast of Avengers: Doomsday",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1882756"
+        },
+        {
+         "title": "Doomsday Avengers",
+         "year": "2026",
+         "type": "movie",
+         "href": "mdb:movie:1884240"
+        }
+       ],
+       "match": {
+        "title": "Avengers: Doomsday",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Avengers: Doomsday",
+       "year": 2026
+      },
+      "playRef": "mdb:movie:1003596",
+      "kind": "movie",
+      "stream": {
+       "count": 5,
+       "hosts": [
+        "moon.goldenkite.top",
+        "sun2.warmsquare.top"
+       ],
+       "entries": [
+        {
+         "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/master.m3u8?s=s1.1798789947.4.",
+         "host": "moon.goldenkite.top",
+         "quality": "Auto",
+         "type": "",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/index-s720p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "720p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/index-s480p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "480p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6TBorStuOMJhlKHiKgz7LSwC4Yjt6lg72QA7G-pcIbABiIsHLrYkaq057o-DPqQpTyKFUI0mx9kY7f",
+         "host": "sun2.warmsquare.top",
+         "quality": "Source 1",
+         "type": "hls",
+         "server": "Boise (original audio)"
+        },
+        {
+         "url": "https://sun2.warmsquare.top/res/ma9yIsUHLd1oEUKmveBRD6xFJDc3Fu3UIEgqjwFqytcg07NWIYhXsY7LHj5YnS2VSc78DuxWlHipSAtp2Xrp6yLr681Q5_WtY3iNfvoVHn9P8bzkodueke",
+         "host": "sun2.warmsquare.top",
+         "quality": "1080p",
+         "type": "hls",
+         "server": "Phoenix (original audio)"
+        }
+       ],
+       "responseMs": 20478
+      },
+      "probes": [
+       {
+        "url": "https://moon.goldenkite.top/vd/UTlaZHFPcWxnS1p2cExhYUdzT0hDUTp0TXdUVHcxN2RSRmlIUHJpNFk1Y2hlRnFMT01TRmEzQW9TUzBXQjNsX19n/master.m3u8?s=s1.1798789947.4.Guh7ssVuhfoGBykNFhPxl9",
+        "host": "moon.goldenkite.top",
+        "quality": "Auto",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1280x536",
+        "live": false,
+        "durationSec": 8500,
+        "segmentCount": 1417,
+        "segment": {
+         "status": 206,
+         "contentType": "video/mp4",
+         "bytes": 1048576,
+         "fullBytes": 2224357,
+         "video": true
+        },
+        "estimatedBytes": 3151913869,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 21590
+       },
+       {
+        "url": "https://sun2.warmsquare.top/r6/ma9yIsUHLd1oEUKmveBRD38CnBVzHLpOWumuAYRkU6TBorStuOMJhlKHiKgz7LSwC4Yjt6lg72QA7G-pcIbABiIsHLrYkaq057o-DPqQpTyKFUI0mx9kY7fhyAb3pdQ5QhhzqgREYiq6C624QzSo6",
+        "host": "sun2.warmsquare.top",
+        "quality": "Source 1",
+        "server": "Boise (original audio)",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1920x834",
+        "live": false,
+        "durationSec": 8942,
+        "segmentCount": 2236,
+        "segment": {
+         "status": 206,
+         "contentType": "image/png",
+         "bytes": 1048576,
+         "fullBytes": 1302764,
+         "video": false
+        },
+        "estimatedBytes": 2912980304,
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "segment not video (image/png)"
+        ],
+        "requestMs": 26869
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: sun2.warmsquare.top=segment not video (image/png))"
+     },
+     "startedAt": 1798768333671,
+     "ok": true,
+     "durationMs": 27001
+    }
+   ],
+   "version": "0.1.0-beta.30",
+   "name": "MovieDB 2160p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "moon.goldenkite.top"
+   ],
+   "hostsReturned": [
+    "moon.goldenkite.top",
+    "sun2.warmsquare.top"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 0,
+   "durationMs": 27175,
+   "logs": [
+    "[moviedb] details page failed, TMDB fallback: MovieDB page HTTP 403 for https://www.moviedb.wiki/home/movie/1003596",
+    "[moviedb] resolve movie:1003596",
+    "[moviedb] api http 0 key=auto",
+    "[moviedb] api http 0 key=vidapi",
+    "[moviedb] api http 0 key=warden",
+    "[moviedb] api http 0 key=megaknight",
+    "[moviedb] api http 0 key=cinefreak",
+    "[moviedb] api http 0 key=ipcloud",
+    "[moviedb] api http 0 key=moviebox2",
+    "[moviedb] api http 0 key=tcloud"
+   ]
+  },
+  {
+   "moduleId": "moviezz-v1",
+   "dir": "moviezz",
+   "startedAt": 1798768334039,
+   "tests": [
+    {
+     "query": "Harry Potter (2026)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Harry Potter (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/224377"
+        },
+        {
+         "title": "Harry Potter: The Official Film Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/321658"
+        },
+        {
+         "title": "Harry Potter: The Official Series Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/346530"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone (2001)",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets (2002)",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/672"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter (2026)",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 8,
+       "first": "The Boy Who Lived",
+       "picked": "The Boy Who Lived"
+      },
+      "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+      "kind": "tv",
+      "stream": {
+       "count": 8,
+       "hosts": [
+        "pixeldrain.dev",
+        "gofile.io"
+       ],
+       "entries": [
+        {
+         "url": "https://pixeldrain.dev/api/file/VxXmk7yW",
+         "host": "pixeldrain.dev",
+         "quality": "2160p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/8GqDyjvY",
+         "host": "pixeldrain.dev",
+         "quality": "2160p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://gofile.io/d/6QFSOoi9",
+         "host": "gofile.io",
+         "quality": "2160p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/wfShgbPc",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/vJ9G6CzD",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://gofile.io/d/x7tO5HFq",
+         "host": "gofile.io",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.dev/api/file/MCd6xwdf",
+         "host": "pixeldrain.dev",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://gofile.io/d/i9Fljiso",
+         "host": "gofile.io",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        }
+       ],
+       "responseMs": 8868
+      },
+      "probes": [
+       {
+        "url": "https://pixeldrain.dev/api/file/VxXmk7yW",
+        "host": "pixeldrain.dev",
+        "quality": "2160p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/matroska",
+        "totalBytes": 7465485812,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 12083
+       },
+       {
+        "url": "https://gofile.io/d/6QFSOoi9",
+        "host": "gofile.io",
+        "quality": "2160p",
+        "server": "",
+        "hls": false,
+        "status": 200,
+        "contentType": "text/html; charset=utf-8",
+        "totalBytes": 3407,
+        "rangeSupported": false,
+        "firstBytes": 3407,
+        "video": false,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "html page",
+         "size 0.0MB < 50MB",
+         "range not accepted"
+        ],
+        "requestMs": 12510
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 1,
+      "fallback": "FAILED (only 1 working host; failed: gofile.io=html page/size 0.0MB < 50MB/range not accepted)"
+     },
+     "startedAt": 1798768334090,
+     "ok": true,
+     "durationMs": 12553
+    }
+   ],
+   "version": "1.2.4",
+   "name": "Moviezz 2160p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "pixeldrain.dev"
+   ],
+   "hostsReturned": [
+    "pixeldrain.dev",
+    "gofile.io"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 0,
+   "durationMs": 12604,
+   "logs": []
+  },
+  {
+   "moduleId": "movy-v1",
+   "dir": "movy",
+   "startedAt": 1798768334494,
+   "tests": [
+    {
+     "query": "Harry Potter (2026)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Harry Potter (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.movy.sx/tv/224377"
+        },
+        {
+         "title": "Harry Potter: The Official Film Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.movy.sx/tv/321658"
+        },
+        {
+         "title": "Harry Potter: The Official Series Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.movy.sx/tv/346530"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone (2001)",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://www.movy.sx/movie/671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets (2002)",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://www.movy.sx/movie/672"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter (2026)",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 2,
+       "first": "The Boy Who Lived",
+       "picked": "The Boy Who Lived"
+      },
+      "playRef": "https://www.movy.sx/tv/224377/1/1",
+      "kind": "tv",
+      "stream": {
+       "count": 4,
+       "hosts": [
+        "moon.goldenkite.top",
+        "sun1.warmsquare.top"
+       ],
+       "entries": [
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s1080p-v1-a1.m3u8?s=s1.1",
+         "host": "moon.goldenkite.top",
+         "quality": "1080p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s720p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "720p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s480p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "480p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://sun1.warmsquare.top/b3f8c21a/ma9yIsUHLd1oEUKmveBRD2p-PHAsXmDbGrJx6zbGQYe7UZWOeZ3H1GqLLt2h5XCGHkNQruRSK1a2MbIZI7vjkt4-mgCci2yiRZoi2ShdlIYT7qwQq",
+         "host": "sun1.warmsquare.top",
+         "quality": "Auto",
+         "type": "hls",
+         "server": "Reno (original audio)"
+        }
+       ],
+       "responseMs": 3411
+      },
+      "probes": [
+       {
+        "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s1080p-v1-a1.m3u8?s=s1.1798789935.4.cRd5EdnMnMg6il_mRh",
+        "host": "moon.goldenkite.top",
+        "quality": "1080p",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 3690,
+        "segmentCount": 615,
+        "segment": {
+         "status": 206,
+         "contentType": "video/mp4",
+         "bytes": 1048576,
+         "fullBytes": 5675395,
+         "video": true
+        },
+        "estimatedBytes": 3490367925,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 4134
+       },
+       {
+        "url": "https://sun1.warmsquare.top/b3f8c21a/ma9yIsUHLd1oEUKmveBRD2p-PHAsXmDbGrJx6zbGQYe7UZWOeZ3H1GqLLt2h5XCGHkNQruRSK1a2MbIZI7vjkt4-mgCci2yiRZoi2ShdlIYT7qwQqW7cnueTyi0UIIVOMh9SyEx6P4OUPsh",
+        "host": "sun1.warmsquare.top",
+        "quality": "Auto",
+        "server": "Reno (original audio)",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1920x872",
+        "live": false,
+        "durationSec": 3690,
+        "segmentCount": 185,
+        "segment": {
+         "status": 206,
+         "contentType": "video/MP2T",
+         "bytes": 1048576,
+         "fullBytes": 10032056,
+         "video": true
+        },
+        "estimatedBytes": 1855930360,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 5478
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 2,
+      "fallback": "ok (2/2 hosts)"
+     },
+     "startedAt": 1798768334610,
+     "ok": true,
+     "durationMs": 5508
+    }
+   ],
+   "version": "0.1.0-beta.11",
+   "name": "Movy 1080p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "moon.goldenkite.top",
+    "sun1.warmsquare.top"
+   ],
+   "hostsReturned": [
+    "moon.goldenkite.top",
+    "sun1.warmsquare.top"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 1,
+   "durationMs": 5624,
+   "logs": []
+  },
+  {
+   "moduleId": "plaviohd-v1",
+   "dir": "plaviohd",
+   "startedAt": 1798768338055,
+   "tests": [
+    {
+     "query": "Harry Potter (2026)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Harry Potter (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/224377"
+        },
+        {
+         "title": "Harry Potter: The Official Film Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/321658"
+        },
+        {
+         "title": "Harry Potter: The Official Series Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/346530"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone (2001)",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets (2002)",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/672"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter (2026)",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 8,
+       "first": "The Boy Who Lived",
+       "picked": "The Boy Who Lived"
+      },
+      "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+      "kind": "tv",
+      "stream": {
+       "count": 6,
+       "hosts": [
+        "pixeldrain.com",
+        "hd.plavio.site"
+       ],
+       "entries": [
+        {
+         "url": "https://pixeldrain.com/api/file/VxXmk7yW",
+         "host": "pixeldrain.com",
+         "quality": "2160p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/8GqDyjvY",
+         "host": "pixeldrain.com",
+         "quality": "2160p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://hd.plavio.site/%7B%22multi%22%3A%22on%22%2C%22en%22%3A%22on%22%7D/extract/?index=0&url=https%3A%2F%2Fpixeldrain.dev%2Fapi%2Ffile%2FEEa7X5M1",
+         "host": "hd.plavio.site",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/wfShgbPc",
+         "host": "pixeldrain.com",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/vJ9G6CzD",
+         "host": "pixeldrain.com",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://pixeldrain.com/api/file/MCd6xwdf",
+         "host": "pixeldrain.com",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        }
+       ],
+       "responseMs": 15948
+      },
+      "probes": [
+       {
+        "url": "https://pixeldrain.com/api/file/VxXmk7yW",
+        "host": "pixeldrain.com",
+        "quality": "2160p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/matroska",
+        "totalBytes": 7465485812,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 16295
+       },
+       {
+        "url": "https://hd.plavio.site/%7B%22multi%22%3A%22on%22%2C%22en%22%3A%22on%22%7D/extract/?index=0&url=https%3A%2F%2Fpixeldrain.dev%2Fapi%2Ffile%2FEEa7X5M1",
+        "host": "hd.plavio.site",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/matroska",
+        "totalBytes": 4547815349,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 17913
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 2,
+      "fallback": "ok (2/2 hosts)"
+     },
+     "startedAt": 1798768338095,
+     "ok": true,
+     "durationMs": 17951
+    }
+   ],
+   "version": "1.2.3",
+   "name": "PlavioHD 2160p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "pixeldrain.com",
+    "hd.plavio.site"
+   ],
+   "hostsReturned": [
+    "pixeldrain.com",
+    "hd.plavio.site"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 1,
+   "durationMs": 17992,
+   "logs": []
+  },
+  {
+   "moduleId": "public-sports-live-v1",
+   "dir": "publicsports",
+   "startedAt": 1798768340118,
+   "tests": [
+    {
+     "query": "FIFA+ Women",
+     "steps": {
+      "home": {
+       "count": 5,
+       "first": [
+        "FIFA+ Women",
+        "FUEL TV",
+        "Red Bull TV UK"
+       ]
+      },
+      "search": {
+       "count": 1,
+       "top": [
+        "FIFA+ Women"
+       ]
+      },
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "cffda8ff.wurl.com"
+       ],
+       "entries": [
+        {
+         "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
+         "host": "cffda8ff.wurl.com",
+         "quality": ""
+        }
+       ]
+      },
+      "probes": [
+       {
+        "url": "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8",
+        "host": "cffda8ff.wurl.com",
+        "quality": "",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1280x720",
+        "live": true,
+        "durationSec": 54,
+        "segmentCount": 9,
+        "segment": {
+         "status": 206,
+         "contentType": "video/MP2T",
+         "bytes": 1048576,
+         "fullBytes": 2122708,
+         "video": true
+        },
+        "estimatedBytes": 19104372,
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": true,
+        "problems": []
+       }
+      ],
+      "streamOk": true
+     },
+     "live": true,
+     "ok": true,
+     "durationMs": 2984
+    }
+   ],
+   "version": "0.1.0-beta.6",
+   "name": "Public Sports Live",
+   "live": true,
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "cffda8ff.wurl.com"
+   ],
+   "hostsReturned": [
+    "cffda8ff.wurl.com"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2988,
+   "logs": []
+  },
+  {
+   "moduleId": "public-tv-live-v1",
+   "dir": "publictv",
+   "startedAt": 1798768343106,
+   "tests": [
+    {
+     "query": "M Sports",
+     "steps": {
+      "home": {
+       "count": 4,
+       "first": [
+        "M Sports",
+        "ACI Sport TV SD",
+        "France 24 English"
+       ]
+      },
+      "search": {
+       "count": 1,
+       "top": [
+        "M Sports"
+       ]
+      },
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "cdn.rabta.stream"
+       ],
+       "entries": [
+        {
+         "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+         "host": "cdn.rabta.stream",
+         "quality": ""
+        }
+       ]
+      },
+      "probes": [
+       {
+        "url": "https://cdn.rabta.stream/M-Sports/index.m3u8",
+        "host": "cdn.rabta.stream",
+        "quality": "",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1920x1080",
+        "live": true,
+        "durationSec": 24,
+        "segmentCount": 4,
+        "segment": {
+         "status": 206,
+         "contentType": "video/MP2T",
+         "bytes": 1048576,
+         "fullBytes": 1846912,
+         "video": true
+        },
+        "estimatedBytes": 7387648,
+        "rangeSupported": true,
+        "downloadOk": false,
+        "ok": true,
+        "problems": []
+       }
+      ],
+      "streamOk": true
+     },
+     "live": true,
+     "ok": true,
+     "durationMs": 6929
+    }
+   ],
+   "version": "0.1.0-beta.6",
+   "name": "Public TV Live",
+   "live": true,
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "cdn.rabta.stream"
+   ],
+   "hostsReturned": [
+    "cdn.rabta.stream"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 6932,
+   "logs": []
+  },
+  {
+   "moduleId": "rareanimes-v1",
+   "dir": "rareanimes",
+   "startedAt": 1798768346644,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "count": 36,
+       "top": [
+        {
+         "title": "Lego One Piece (TV Mini Series) Hindi - Tamil - Telugu Dubbed Episodes Download HD",
+         "type": "movie",
+         "href": "https://www.rareanimes.click/lego-one-piece-tv-mini-series-hindi-tamil-telugu-dubbed-episodes-download-hd/"
+        },
+        {
+         "title": "One Piece Season 22 - Episodes Hindi Dubbed Download HD",
+         "type": "tv",
+         "href": "https://www.rareanimes.click/one-piece-season-22-episodes-hindi-dubbed-download-hd/"
+        },
+        {
+         "title": "One Piece Film Red Movie (2022) English Dubbed Download HD",
+         "year": 2022,
+         "type": "movie",
+         "href": "https://www.rareanimes.click/one-piece-film-red-movie-2022-english-dubbed-download-hd/"
+        },
+        {
+         "title": "One Piece Season 20 - Episodes Hindi Dubbed Download HD",
+         "type": "tv",
+         "href": "https://www.rareanimes.click/one-piece-season-20-episodes-hindi-dubbed-download-hd/"
+        },
+        {
+         "title": "One Piece Season 02 - Episodes English Dubbed Download HD",
+         "type": "tv",
+         "href": "https://www.rareanimes.click/one-piece-season-02-episodes-english-dubbed-download-hd/"
+        }
+       ],
+       "match": {
+        "title": "Lego One Piece (TV Mini Series) Hindi - Tamil - Telugu Dubbed Episodes Download HD",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Lego One Piece (TV Mini Series) Hindi - Tamil - Telugu Dubbed Episodes Download HD",
+       "type": "tv"
+      },
+      "playRef": "https://www.rareanimes.click/lego-one-piece-tv-mini-series-hindi-tamil-telugu-dubbed-episodes-download-hd/",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "RareAnimes: no playable file found for this episode.",
+       "entries": [],
+       "responseMs": 1142
+      }
+     },
+     "startedAt": 1798768346647,
+     "ok": false,
+     "reason": "no stream: RareAnimes: no playable file found for this episode.",
+     "durationMs": 4119
+    }
+   ],
+   "version": "1.0.0",
+   "name": "RareAnimes 480p-1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 4122,
+   "logs": []
+  },
+  {
+   "moduleId": "raptor-v1",
+   "dir": "raptor",
+   "startedAt": 1798768350038,
+   "tests": [
+    {
+     "query": "Harry Potter (2026)",
+     "steps": {
+      "search": {
+       "count": 19,
+       "top": [
+        {
+         "title": "Harry Potter (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/224377"
+        },
+        {
+         "title": "Harry Potter: The Official Film Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/321658"
+        },
+        {
+         "title": "Harry Potter: The Official Series Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/346530"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone (2001)",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets (2002)",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/672"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter (2026)",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 8,
+       "first": "The Boy Who Lived",
+       "picked": "The Boy Who Lived"
+      },
+      "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+      "kind": "tv",
+      "stream": {
+       "count": 5,
+       "hosts": [
+        "lazurs.cfd",
+        "s1.vimeos.net"
+       ],
+       "entries": [
+        {
+         "url": "https://lazurs.cfd/x/Ab-n1dgoh89zw7qjh3_UaJjR8-1_SmaZq-pXiQJ2Di-qFE6UJsvEADGfgUSZsAO47_g_ax7ShryRupP_-l77lGddEVD_gIQ_HbDatx6slKEEvo2Q_iIflC0nANiDw3gid",
+         "host": "lazurs.cfd",
+         "quality": "1080p",
+         "type": "mp4",
+         "server": ""
+        },
+        {
+         "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_x/index-v1-a1.m3u8?pg=26e7870975c09067d27474e31587060d&s=1798767941&e=10800&v=508510300&sp=0&fr=sz",
+         "host": "s1.vimeos.net",
+         "quality": "872p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_h/index-v1-a1.m3u8?pg=26e7870975c09067d27474e31587060d&s=1798767941&e=10800&v=508510300&sp=0&fr=sz",
+         "host": "s1.vimeos.net",
+         "quality": "582p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_n/index-v1-a1.m3u8?pg=26e7870975c09067d27474e31587060d&s=1798767941&e=10800&v=508510300&sp=0&fr=sz",
+         "host": "s1.vimeos.net",
+         "quality": "388p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_l/index-v1-a1.m3u8?pg=26e7870975c09067d27474e31587060d&s=1798767941&e=10800&v=508510300&sp=0&fr=sz",
+         "host": "s1.vimeos.net",
+         "quality": "290p",
+         "type": "hls",
+         "server": ""
+        }
+       ],
+       "responseMs": 3622
+      },
+      "probes": [
+       {
+        "url": "https://lazurs.cfd/x/Ab-n1dgoh89zw7qjh3_UaJjR8-1_SmaZq-pXiQJ2Di-qFE6UJsvEADGfgUSZsAO47_g_ax7ShryRupP_-l77lGddEVD_gIQ_HbDatx6slKEEvo2Q_iIflC0nANiDw3gid7uamJHXKVQmIF_dkiVwUgGmV9azsKq",
+        "host": "lazurs.cfd",
+        "quality": "1080p",
+        "server": "",
+        "hls": false,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "totalBytes": null,
+        "rangeSupported": false,
+        "firstBytes": 6420,
+        "video": false,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "first bytes are not video",
+         "range not accepted"
+        ],
+        "requestMs": 3828
+       },
+       {
+        "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_x/index-v1-a1.m3u8?pg=26e7870975c09067d27474e31587060d&s=1798767941&e=10800&v=508510300&sp=0&fr=szlsd7pt4o0x&srv=direct&po=vimeo",
+        "host": "s1.vimeos.net",
+        "quality": "872p",
+        "server": "",
+        "hls": true,
+        "status": 403,
+        "ok": false,
+        "problems": [
+         "playlist HTTP 403"
+        ],
+        "requestMs": 4032
+       }
+      ],
+      "streamOk": false,
+      "downloadOk": false,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 0,
+      "fallback": "FAILED (only 0 working host; failed: lazurs.cfd=first bytes are not video/range not accepted, s1.vimeos.net=playlist HTTP 403)"
+     },
+     "startedAt": 1798768350180,
+     "ok": false,
+     "reason": "no working stream: lazurs.cfd [first bytes are not video; range not accepted] | s1.vimeos.net [playlist HTTP 403]",
+     "durationMs": 4223
+    }
+   ],
+   "version": "1.2.4",
+   "name": "Raptor 2160p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [
+    "lazurs.cfd",
+    "s1.vimeos.net"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 0,
+   "durationMs": 4365,
+   "logs": []
+  },
+  {
+   "moduleId": "shahiid-v1",
+   "dir": "shahiid",
+   "startedAt": 1798768350767,
+   "tests": [
+    {
+     "query": "أونا Xing Men مترجمة",
+     "steps": {
+      "search": {
+       "count": 2,
+       "top": [
+        {
+         "title": "أونا Xing Men مترجمة",
+         "year": "",
+         "type": "",
+         "href": "/seasons/xing-men/"
+        },
+        {
+         "title": "أونا Xing Men مترجمة",
+         "year": "",
+         "type": "",
+         "href": "/series/xing-men/"
+        }
+       ],
+       "match": {
+        "title": "أونا Xing Men مترجمة",
+        "year": "",
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "أونا Xing Men مترجمة - Shahiid Anime"
+      },
+      "playRef": "https://shahiid-anime.net/seasons/xing-men/",
+      "kind": "movie",
+      "stream": {
+       "error": "Shahiid: no playable stream could be extracted for /seasons/xing-men/ — every server on this episode failed validation"
+      }
+     },
+     "startedAt": 1798768353908,
+     "ok": false,
+     "reason": "stream error: Shahiid: no playable stream could be extracted for /seasons/xing-men/ — every server on this episode failed validation",
+     "durationMs": 2181
+    }
+   ],
+   "version": "2.1.3-beta.6",
+   "name": "Shahiid Anime 480p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 5323,
+   "logs": [
+    "[Shahiid] extractStreamUrl path=/seasons/xing-men/ lang=undefined",
+    "[Shahiid] extractStreamUrl iframes: ",
+    "[Shahiid] extractStreamUrl ERROR: Error: Shahiid: no playable stream could be extracted for /seasons/xing-men/ — every server on this episode failed validation\n"
+   ]
+  },
+  {
+   "moduleId": "toontales-v1",
+   "dir": "toontales",
+   "startedAt": 1798768354404,
+   "tests": [
+    {
+     "query": "Sheep Ahoy",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Sheep Ahoy",
+         "year": "",
+         "type": "Short",
+         "href": "https://www.toontales.net/short/sheep-ahoy/"
+        }
+       ],
+       "match": {
+        "title": "Sheep Ahoy",
+        "year": "",
+        "type": "Short"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "Short"
+      },
+      "meta": {
+       "title": "Sheep Ahoy",
+       "type": "Short"
+      },
+      "playRef": "https://www.toontales.net/short/sheep-ahoy/",
+      "kind": "movie",
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "www.toontales.net"
+       ],
+       "entries": [
+        {
+         "url": "https://www.toontales.net/wb/sheep-ahoy.mp4",
+         "host": "www.toontales.net",
+         "quality": "Original",
+         "type": "mp4",
+         "server": ""
+        }
+       ],
+       "responseMs": 0
+      },
+      "probes": [
+       {
+        "url": "https://www.toontales.net/wb/sheep-ahoy.mp4",
+        "host": "www.toontales.net",
+        "quality": "Original",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 32263636,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": false,
+        "ok": false,
+        "problems": [
+         "size 30.8MB < 50MB"
+        ],
+        "requestMs": 1237
+       }
+      ],
+      "streamOk": false,
+      "downloadOk": false,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 0,
+      "fallback": "single host"
+     },
+     "startedAt": 1798768355837,
+     "ok": false,
+     "reason": "no working stream: www.toontales.net [size 30.8MB < 50MB]",
+     "durationMs": 1245
+    }
+   ],
+   "version": "4.0.0-beta.2",
+   "name": "ToonTales 480p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [
+    "www.toontales.net"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2678,
+   "logs": []
+  },
+  {
+   "moduleId": "tubi-v1",
+   "dir": "tubi",
+   "startedAt": 1798768356047,
+   "tests": [
+    {
+     "query": "Coraline (2009)",
+     "steps": {
+      "search": {
+       "count": 40,
+       "top": [
+        {
+         "title": "Coraline (2009)",
+         "year": "2009",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/667315"
+        },
+        {
+         "title": "Jennifer's Body (2009)",
+         "year": "2009",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/610894"
+        },
+        {
+         "title": "Monster House (2006)",
+         "year": "2006",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/628899"
+        },
+        {
+         "title": "Matilda (1996)",
+         "year": "1996",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100043390"
+        },
+        {
+         "title": "Corniche Kennedy (2016)",
+         "year": "2016",
+         "type": "movie",
+         "href": "https://tubitv.com/movies/100061469"
+        }
+       ],
+       "match": {
+        "title": "Coraline (2009)",
+        "year": "2009",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Coraline (2009)",
+       "year": "2009",
+       "type": "movie"
+      },
+      "playRef": "https://tubitv.com/movies/667315",
+      "kind": "movie",
+      "stream": {
+       "count": 9,
+       "hosts": [
+        "nc-cf.tubi.video"
+       ],
+       "entries": [
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/s3lpmce3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "694p · 2302 kbps · H.264",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/5o1drzao.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "694p · 1426 kbps · HEVC",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/1pdizgeg.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "554p · 1764 kbps · H.264",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/kki8wql3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "554p · 1183 kbps · HEVC",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/totnuegg.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "462p · 1275 kbps · H.264",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/xe2khmh0.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "462p · 965 kbps · HEVC",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/u87lb0vp.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "346p · 739 kbps · H.264",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/pfuv0mmj.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "346p · 556 kbps · HEVC",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/xnajgpvb.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9",
+         "host": "nc-cf.tubi.video",
+         "quality": "230p · 396 kbps · H.264",
+         "type": "hls",
+         "server": ""
+        }
+       ],
+       "responseMs": 266
+      },
+      "probes": [
+       {
+        "url": "https://nc-cf.tubi.video/8c118d67-0379-41d5-afa7-308c9f0d7e00/s3lpmce3.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjZG5fcHJlZml4IjoiaHR0cHM6Ly9uYy1jZi50dWJpLnZpZGVvIiwiZXhwI",
+        "host": "nc-cf.tubi.video",
+        "quality": "694p · 2302 kbps · H.264",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/x-mpegURL",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 6029,
+        "segmentCount": 1849,
+        "segment": {
+         "status": 206,
+         "contentType": "application/octet-stream",
+         "bytes": 1048576,
+         "fullBytes": 1637379373,
+         "video": true
+        },
+        "estimatedBytes": 3027514460677,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 342
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798768357677,
+     "ok": true,
+     "durationMs": 939
+    }
+   ],
+   "version": "1.2.2",
+   "name": "Tubi 1080p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "nc-cf.tubi.video"
+   ],
+   "hostsReturned": [
+    "nc-cf.tubi.video"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2569,
+   "logs": []
+  },
+  {
+   "moduleId": "world-tv-live-v1",
+   "dir": "worldtv",
+   "startedAt": 1798768356090,
+   "tests": [
+    {
+     "query": "BBC News UK HD",
+     "steps": {
+      "home": {
+       "count": 968,
+       "first": [
+        "BBC News UK HD",
+        "CNBC Europe",
+        "Top Gear"
+       ]
+      },
+      "search": {
+       "count": 1,
+       "top": [
+        "BBC News UK HD"
+       ]
+      },
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "n-5-1.eu.cdn-redge.media"
+       ],
+       "entries": [
+        {
+         "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
+         "host": "n-5-1.eu.cdn-redge.media",
+         "quality": ""
+        }
+       ]
+      },
+      "probes": [
+       {
+        "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
+        "host": "n-5-1.eu.cdn-redge.media",
+        "quality": "",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/x-mpegURL",
+        "variantRes": "1280x720",
+        "live": true,
+        "durationSec": 32,
+        "segmentCount": 16,
+        "segment": {
+         "status": 200,
+         "contentType": "video/MP2T",
+         "bytes": 1350968,
+         "fullBytes": 1350968,
+         "video": true
+        },
+        "estimatedBytes": 21615488,
+        "rangeSupported": false,
+        "downloadOk": false,
+        "ok": true,
+        "problems": []
+       }
+      ],
+      "streamOk": true
+     },
+     "live": true,
+     "ok": true,
+     "durationMs": 2976
+    }
+   ],
+   "version": "0.1.0-beta.6",
+   "name": "World TV Live",
+   "live": true,
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "n-5-1.eu.cdn-redge.media"
+   ],
+   "hostsReturned": [
+    "n-5-1.eu.cdn-redge.media"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 2992,
+   "logs": []
+  },
+  {
+   "moduleId": "xstream-v1",
+   "dir": "xstream",
+   "startedAt": 1798768357082,
+   "tests": [
+    {
+     "query": "Harry Potter",
+     "steps": {
+      "search": {
+       "count": 20,
+       "top": [
+        {
+         "title": "Harry Potter",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://xstream.free.nf/tv.php?id=224377"
+        },
+        {
+         "title": "Harry Potter",
+         "year": "",
+         "type": "tv",
+         "href": "https://xstream.free.nf/tv.php?id=5192651"
+        },
+        {
+         "title": "Harry Potter and the Philosopher's Stone",
+         "year": "2001",
+         "type": "movie",
+         "href": "https://xstream.free.nf/movie.php?id=671"
+        },
+        {
+         "title": "Harry Potter and the Chamber of Secrets",
+         "year": "2002",
+         "type": "movie",
+         "href": "https://xstream.free.nf/movie.php?id=672"
+        },
+        {
+         "title": "Harry Potter and the Prisoner of Azkaban",
+         "year": "2004",
+         "type": "movie",
+         "href": "https://xstream.free.nf/movie.php?id=673"
+        }
+       ],
+       "match": {
+        "title": "Harry Potter",
+        "year": "2026",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "Harry Potter",
+       "year": "2026",
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 8,
+       "first": "S1E1 - The Boy Who Lived",
+       "picked": "S1E1 - The Boy Who Lived"
+      },
+      "playRef": "https://xstream.free.nf/watch.php?type=tv&id=224377&season=1&episode=1",
+      "kind": "tv",
+      "stream": {
+       "count": 4,
+       "hosts": [
+        "moon.goldenkite.top",
+        "sun1.warmsquare.top"
+       ],
+       "entries": [
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s1080p-v1-a1.m3u8?s=s1.1",
+         "host": "moon.goldenkite.top",
+         "quality": "1080p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s720p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "720p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s480p-v1-a1.m3u8?s=s1.17",
+         "host": "moon.goldenkite.top",
+         "quality": "480p",
+         "type": "hls",
+         "server": ""
+        },
+        {
+         "url": "https://sun1.warmsquare.top/b3f8c21a/ma9yIsUHLd1oEUKmveBRD2p-PHAsXmDbGrJx6zbGQYe7UZWOeZ3H1GqLLt2h5XCGHkNQruRSK1a2MbIZI7vjkt4-mgCci2yiRZoi2ShdlIYT7qwQq",
+         "host": "sun1.warmsquare.top",
+         "quality": "Auto",
+         "type": "hls",
+         "server": "Reno (original audio)"
+        }
+       ],
+       "responseMs": 3067
+      },
+      "probes": [
+       {
+        "url": "https://moon.goldenkite.top/vd/OXdhLTVQcW5xazRVZFJaOFpFSzhkdzpVaERTRDFMQ05IUFl6RDQ1cTNwT0xvS1E4cmNvUzUyNUhuRlpSSHU3Vml3/index-s1080p-v1-a1.m3u8?s=s1.1798789957.4.BvO5DI7Gc0H1OStiEU",
+        "host": "moon.goldenkite.top",
+        "quality": "1080p",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 3690,
+        "segmentCount": 615,
+        "segment": {
+         "status": 206,
+         "contentType": "video/mp4",
+         "bytes": 1048576,
+         "fullBytes": 5675395,
+         "video": true
+        },
+        "estimatedBytes": 3490367925,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 3862
+       },
+       {
+        "url": "https://sun1.warmsquare.top/b3f8c21a/ma9yIsUHLd1oEUKmveBRD2p-PHAsXmDbGrJx6zbGQYe7UZWOeZ3H1GqLLt2h5XCGHkNQruRSK1a2MbIZI7vjkt4-mgCci2yiRZoi2ShdlIYT7qwQqW7cnueTyi0UIIVOMh9SyEx6P4OUPsh",
+        "host": "sun1.warmsquare.top",
+        "quality": "Auto",
+        "server": "Reno (original audio)",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "1920x872",
+        "live": false,
+        "durationSec": 3690,
+        "segmentCount": 185,
+        "segment": {
+         "status": 206,
+         "contentType": "video/MP2T",
+         "bytes": 1048576,
+         "fullBytes": 10032056,
+         "video": true
+        },
+        "estimatedBytes": 1855930360,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 5831
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 2,
+      "distinctWorkingHosts": 2,
+      "fallback": "ok (2/2 hosts)"
+     },
+     "startedAt": 1798768357198,
+     "ok": true,
+     "durationMs": 5861
+    }
+   ],
+   "version": "1.3.5-beta.10",
+   "name": "X-Stream 1080p",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "moon.goldenkite.top",
+    "sun1.warmsquare.top"
+   ],
+   "hostsReturned": [
+    "moon.goldenkite.top",
+    "sun1.warmsquare.top"
+   ],
+   "fallbacksTested": 1,
+   "fallbacksWorking": 1,
+   "durationMs": 5977,
+   "logs": [
+    "[XStream] discoveryHome",
+    "[XStream] searchResults q=Harry Potter page=0",
+    "[XStream] extractDetails tv:224377",
+    "[XStream] extractStreamUrl tv/224377 S1E1",
+    "[XStream] extractStreamUrl no streams"
+   ]
+  },
+  {
+   "moduleId": "yastream-v1",
+   "dir": "yastream",
+   "startedAt": 1798768358616,
+   "tests": [
+    {
+     "query": "Park Hanhoo's Manager (2026)",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Park Hanhoo's Manager (2026)",
+         "year": 0,
+         "type": "series",
+         "href": "https://yastream.tamthai.de/meta/series/kisskh%3A14246.json"
+        }
+       ],
+       "match": {
+        "title": "Park Hanhoo's Manager (2026)",
+        "year": 0,
+        "type": "series"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "series"
+      },
+      "meta": {
+       "title": "Park Hanhoo's Manager (2026)",
+       "year": 2026,
+       "type": "series"
+      },
+      "episodes": {
+       "count": 3,
+       "first": "S1E1 - Park Hanhoo's Manager (2026)",
+       "picked": "S1E1 - Park Hanhoo's Manager (2026)"
+      },
+      "playRef": "https://yastream.tamthai.de/stream/series/kisskh%3A14246%3A1%3A1.json",
+      "kind": "tv",
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "hls08.cdnvideo11.shop"
+       ],
+       "entries": [
+        {
+         "url": "https://hls08.cdnvideo11.shop/hls08/14246/Ep1.v143_index.m3u8",
+         "host": "hls08.cdnvideo11.shop",
+         "quality": "Auto",
+         "type": "hls",
+         "server": ""
+        }
+       ],
+       "responseMs": 1393
+      },
+      "probes": [
+       {
+        "url": "https://hls08.cdnvideo11.shop/hls08/14246/Ep1.v143_index.m3u8",
+        "host": "hls08.cdnvideo11.shop",
+        "quality": "Auto",
+        "server": "",
+        "hls": true,
+        "status": 200,
+        "contentType": "application/vnd.apple.mpegurl",
+        "variantRes": "",
+        "live": false,
+        "durationSec": 1265,
+        "segmentCount": 211,
+        "segment": {
+         "status": 206,
+         "contentType": "text/vnd.trolltech.linguist; charset=utf-8",
+         "bytes": 1048576,
+         "fullBytes": 132011720,
+         "video": true
+        },
+        "estimatedBytes": 27854472920,
+        "rangeSupported": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 1500
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798768358728,
+     "ok": true,
+     "durationMs": 1639
+    }
+   ],
+   "version": "1.0.1",
+   "name": "Yastream (Asian Drama)",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "hls08.cdnvideo11.shop"
+   ],
+   "hostsReturned": [
+    "hls08.cdnvideo11.shop"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1751,
+   "logs": []
+  }
+ ]
+}

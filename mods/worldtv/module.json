@@ -3,7 +3,7 @@
   "name": "World TV Live",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "0.1.0-beta.6",
+  "moduleVersion": "0.1.0-beta.7",
   "moduleFamilyId": "world-tv-live-v1",
   "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
   "moduleIdentityNumber": 116,
@@ -37,5 +37,6 @@
       "timeoutMs": 25000,
       "maxConcurrentRequests": 6
     }
-  }
+  },
+  "version": "0.1.0-beta.7"
 }

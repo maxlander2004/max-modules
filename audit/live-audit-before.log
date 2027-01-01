@@ -1,0 +1,57 @@
+[done] alpha-movies ok=false tests=1 2367ms
+[done] anikoto-v4 ok=false tests=1 2493ms
+[done] animeav1-v1 ok=false tests=1 2739ms
+[done] animeheaven-v2-1 ok=false tests=1 541ms
+[done] castletv-v1 ok=false tests=1 1080ms
+[done] animeworld-v1 ok=false tests=1 1474ms
+[done] dw-live-v1 ok=true tests=1 1295ms
+[done] dramafun-v3 ok=false tests=1 1605ms
+[done] dramacool-v1 ok=false tests=1 3706ms
+[done] documentaryarea-v1 ok=true tests=1 3893ms
+[done] meowtv-v1 ok=false tests=1 596ms
+[done] justanime-v1 ok=false tests=1 2988ms
+[done] anime-sama-v1 ok=false tests=1 12277ms
+[done] movy-v1 ok=true tests=1 5624ms
+[done] public-sports-live-v1 ok=true tests=1 2988ms
+[done] moviezz-v1 ok=true tests=1 12604ms
+[done] public-tv-live-v1 ok=true tests=1 6932ms
+[done] rareanimes-v1 ok=false tests=1 4122ms
+[done] raptor-v1 ok=false tests=1 4365ms
+[done] plaviohd-v1 ok=true tests=1 17992ms
+[done] shahiid-v1 ok=false tests=1 5323ms
+[done] toontales-v1 ok=false tests=1 2678ms
+[done] tubi-v1 ok=true tests=1 2569ms
+[done] world-tv-live-v1 ok=true tests=1 2992ms
+[done] yastream-v1 ok=true tests=1 1751ms
+[done] moviedb-wiki-v1 ok=true tests=1 27175ms
+[done] xstream-v1 ok=true tests=1 5977ms
+
+=== SUMMARY ===
+alpha-movies	FAIL	1	0	0	0			no search result
+anikoto-v4	FAIL	1	0	0	0	fetch1.nexabloom.top		no working stream: fetch1.nexabloom.top [playlist HTTP 403]
+anime-sama-v1	FAIL	1	0	0	0			no stream entries
+animeav1-v1	FAIL	1	0	0	0			stream error: AnimeAV1 episode href is invalid
+animeheaven-v2-1	FAIL	1	0	0	0			stream error: AnimeHeaven: episode link does not contain a valid episode token (https://animeheaven.me/anime.php?0pqfl)
+animeworld-v1	FAIL	1	0	0	0			no stream entries
+castletv-v1	FAIL	1	0	0	0			no stream: Castle TV has no video for this title.
+dw-live-v1	OK	1	1	0	0	dwamdstream102.akamaized.net	dwamdstream102.akamaized.net	
+documentaryarea-v1	OK	1	1	0	0	www.documentaryarea.com	www.documentaryarea.com	
+dramacool-v1	FAIL	1	0	0	0			no search result
+dramafun-v3	FAIL	1	0	0	0			search error
+justanime-v1	FAIL	1	0	0	0			stream error: JustAnime: no playable streams found for animeId=195448, ep=1
+meowtv-v1	FAIL	1	0	0	0			stream error: MeowTV: MeowTV ticket answered HTTP 520
+moviedb-wiki-v1	OK	1	1	1	0	moon.goldenkite.top,sun2.warmsquare.top	moon.goldenkite.top	
+moviezz-v1	OK	1	1	1	0	pixeldrain.dev,gofile.io	pixeldrain.dev	
+movy-v1	OK	1	1	1	1	moon.goldenkite.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+plaviohd-v1	OK	1	1	1	1	pixeldrain.com,hd.plavio.site	pixeldrain.com,hd.plavio.site	
+public-sports-live-v1	OK	1	1	0	0	cffda8ff.wurl.com	cffda8ff.wurl.com	
+public-tv-live-v1	OK	1	1	0	0	cdn.rabta.stream	cdn.rabta.stream	
+rareanimes-v1	FAIL	1	0	0	0			no stream: RareAnimes: no playable file found for this episode.
+raptor-v1	FAIL	1	0	1	0	lazurs.cfd,s1.vimeos.net		no working stream: lazurs.cfd [first bytes are not video; range not accepted] | s1.vimeos.net [playlist HTTP 403]
+shahiid-v1	FAIL	1	0	0	0			stream error: Shahiid: no playable stream could be extracted for /seasons/xing-men/ — every server on this episode failed validation
+toontales-v1	FAIL	1	0	0	0	www.toontales.net		no working stream: www.toontales.net [size 30.8MB < 50MB]
+tubi-v1	OK	1	1	0	0	nc-cf.tubi.video	nc-cf.tubi.video	
+world-tv-live-v1	OK	1	1	0	0	n-5-1.eu.cdn-redge.media	n-5-1.eu.cdn-redge.media	
+xstream-v1	OK	1	1	1	1	moon.goldenkite.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+yastream-v1	OK	1	1	0	0	hls08.cdnvideo11.shop	hls08.cdnvideo11.shop	
+wrote audit/live-audit-before.json

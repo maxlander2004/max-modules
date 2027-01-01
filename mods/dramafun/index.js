@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const BASE = 'https://dah.dramafuntv.com';
-  const UA = 'Mozilla/5.0';
+  const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36';
   const SITE_HOST = /^(?:dah|ama|ww5|ww6)\.dramafuntv\.com$/;
   const HOSTS = {
     'vidmoly.org': 'Vidmoly', 'voe.sx': 'Voe', 'bysezejataos.com': 'Bysezejataos',
@@ -560,8 +560,11 @@
     if (year) {
       var iy = itemYear(item);
       if (iy && String(iy) === String(year)) yearRank = 0;
+      else if (iy) yearRank = 2;
     }
-    return { rank: rank, yearRank: yearRank };
+    var pop = Number((item && (item.popularity || item.popularity_score || item.popularityScore)) || 0);
+    if (!isFinite(pop)) pop = 0;
+    return { rank: rank, yearRank: yearRank, pop: pop };
   }
 
   function fillFields(item) {
@@ -592,11 +595,12 @@
     var list = results.map(function (item, index) {
       fillFields(item);
       var r = rankValue(item || {}, query, opts);
-      return { item: item, index: index, rank: r.rank, yearRank: r.yearRank };
+      return { item: item, index: index, rank: r.rank, yearRank: r.yearRank, pop: r.pop };
     });
     list.sort(function (a, b) {
       if (a.rank !== b.rank) return a.rank - b.rank;
       if (a.yearRank !== b.yearRank) return a.yearRank - b.yearRank;
+      if (a.pop !== b.pop) return b.pop - a.pop;
       return a.index - b.index;
     });
     return list.map(function (x) { return x.item; });

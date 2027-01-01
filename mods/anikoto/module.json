@@ -3,7 +3,7 @@
   "name": "Anikoto 1080p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "5.0.6-beta.5",
+  "moduleVersion": "5.0.6-beta.6",
   "moduleFamilyId": "anikoto-v3",
   "moduleIdentity": "SP-VID-036-ANIKOTO",
   "moduleIdentityNumber": 36,
@@ -40,5 +40,6 @@
     "streamHeaders": {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
     }
-  }
+  },
+  "version": "5.0.6-beta.6"
 }

@@ -46,32 +46,54 @@ const MODULE_NOTES = {
 
 const CHANGELOGS = {
   'alpha-movies': ['Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message.'],
-  'anikoto-v4': ['Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'anime-sama-v1': ['Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'animeav1-v1': ['Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'animeheaven-v2-1': ['Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'animeworld-v1': ['Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'dw-live-v1': ['Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'documentaryarea-v1': ['Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'dramacool-v1': ['Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'dramafun-v3': ['Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'anikoto-v4': [
+    "Live stream audit fixes; version 5.0.6-beta.6.",'Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'anime-sama-v1': [
+    "Live stream audit fixes; version 1.1.6.",'Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeav1-v1': [
+    "Live stream audit fixes; version 1.3.0-beta.11.",'Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeheaven-v2-1': [
+    "Live stream audit fixes; version 4.1.1-beta.3.",'Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'animeworld-v1': [
+    "Live stream audit fixes; version 1.0.0-beta.4.",'Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dw-live-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.6.",'Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'documentaryarea-v1': [
+    "Live stream audit fixes; version 1.0.0-beta.4.",'Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dramacool-v1': [
+    "Search now strips an episode suffix and year, so \"Family Register (2026) Episode 113\" finds the show; version 1.0.5-beta.4.",'Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'dramafun-v3': [
+    "Catalogue search now sends a full browser User-Agent so the site search endpoint answers; version 4.0.4.",'Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'justanime-v1': ['Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'meowtv-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'moviedb-wiki-v1': ['Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30.'],
+  'meowtv-v1': [
+    "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",'Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'moviedb-wiki-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.31.",'Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30.'],
   'castletv-v1': ['New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name.'],
   'rareanimes-v1': ['New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain.'],
-  'moviezz-v1': ['Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
-  'movy-v1': ['Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11.'],
-  'plaviohd-v1': ['Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3.'],
-  'public-sports-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'public-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'moviezz-v1': [
+    "Live stream audit fixes; version 1.2.5.",'Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker.'],
+  'movy-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.12.",'Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11.'],
+  'plaviohd-v1': [
+    "Live stream audit fixes; version 1.2.4.",'Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3.'],
+  'public-sports-live-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.7.",'Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'public-tv-live-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.7.",'Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
   'raptor-v1': ['Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4.'],
-  'shahiid-v1': ['Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'toontales-v1': ['Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'tubi-v1': ['Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization.'],
-  'world-tv-live-v1': ['Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
-  'xstream-v1': ['Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10.'],
-  'yastream-v1': ['Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
+  'shahiid-v1': [
+    "Live stream audit fixes; version 2.1.3-beta.7.",'Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'toontales-v1': [
+    "Live stream audit fixes; short items keep their range/size checks; version 4.0.0-beta.3.",'Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'tubi-v1': [
+    "Live stream audit fixes; version 1.2.3.",'Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization.'],
+  'world-tv-live-v1': [
+    "Live stream audit fixes; version 0.1.0-beta.7.",'Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking.'],
+  'xstream-v1': [
+    "Live stream audit fixes; version 1.3.5-beta.11.",'Search ranking fix: a year mismatch now adds a stronger penalty, so "Continuum (2012)" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10.'],
+  'yastream-v1': [
+    "Live stream audit fixes; version 1.0.2.",'Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only.'],
 };
 
 // Modules included in the repository. Zips are unmodified files from the
@@ -81,18 +103,7 @@ const CHANGELOGS = {
 // `icon` is a file under assets/module-icons.
 const MODULES = [
   {
-    "zip": "Alpha-Movies-0.2.0-beta.6.zip",
-    "presentation": {
-      "category": "Movies & TV",
-      "purpose": "Alpha Movies 2160p",
-      "language": "English"
-    },
-    "changelog": [
-      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
-    ]
-  },
-  {
-    "zip": "AniKoto-5.0.6-beta.5.zip",
+    "zip": "AniKoto-5.0.6-beta.6.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Anikoto 1080p",
@@ -103,7 +114,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Anime-Sama-1.1.5.zip",
+    "zip": "Anime-Sama-1.1.6.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "Anime-Sama 1080p",
@@ -114,7 +125,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeAV1-1.3.0-beta.10.zip",
+    "zip": "AnimeAV1-1.3.0-beta.11.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeAV1 720p",
@@ -125,7 +136,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeHeaven-4.1.1-beta.2.zip",
+    "zip": "AnimeHeaven-4.1.1-beta.3.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeHeaven 720p",
@@ -136,7 +147,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "AnimeWorld-1.0.0-beta.3.zip",
+    "zip": "AnimeWorld-1.0.0-beta.4.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "AnimeWorld 480p",
@@ -147,18 +158,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Castle-TV-1.0.0.zip",
-    "presentation": {
-      "category": "Movies & TV",
-      "purpose": "Castle TV 480p-720p",
-      "language": "English"
-    },
-    "changelog": [
-      "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p."
-    ]
-  },
-  {
-    "zip": "DW-Live-0.1.0-beta.5.zip",
+    "zip": "DW-Live-0.1.0-beta.6.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "DW Live",
@@ -169,7 +169,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DocumentaryArea-1.0.0-beta.3.zip",
+    "zip": "DocumentaryArea-1.0.0-beta.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DocumentaryArea 720p",
@@ -180,7 +180,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DramaCool-1.0.5-beta.2.zip",
+    "zip": "DramaCool-1.0.5-beta.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DramaCool 1080p",
@@ -191,7 +191,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DramaFun-4.0.3.zip",
+    "zip": "DramaFun-4.0.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "DramaFun 480p",
@@ -202,18 +202,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "JustAnime-1.0.3.zip",
-    "presentation": {
-      "category": "Anime",
-      "purpose": "JustAnime 1080p",
-      "language": "English"
-    },
-    "changelog": [
-      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
-    ]
-  },
-  {
-    "zip": "MeowTV-1.1.4.zip",
+    "zip": "MeowTV-1.1.6.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MeowTV 720p",
@@ -224,7 +213,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "MovieDB-0.1.0-beta.30.zip",
+    "zip": "MovieDB-0.1.0-beta.31.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "MovieDB 2160p",
@@ -235,7 +224,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Moviezz-1.2.4.zip",
+    "zip": "Moviezz-1.2.5.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Moviezz 2160p",
@@ -246,7 +235,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Movy-0.1.0-beta.11.zip",
+    "zip": "Movy-0.1.0-beta.12.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Movy 1080p",
@@ -257,7 +246,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "PlavioHD-1.2.3.zip",
+    "zip": "PlavioHD-1.2.4.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "PlavioHD 2160p",
@@ -268,7 +257,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Public-Sports-Live-0.1.0-beta.6.zip",
+    "zip": "Public-Sports-Live-0.1.0-beta.7.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "Public Sports Live",
@@ -279,7 +268,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Public-TV-Live-0.1.0-beta.6.zip",
+    "zip": "Public-TV-Live-0.1.0-beta.7.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "Public TV Live",
@@ -301,18 +290,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Raptor-1.2.4.zip",
-    "presentation": {
-      "category": "Movies & TV",
-      "purpose": "Raptor 2160p",
-      "language": "English"
-    },
-    "changelog": [
-      "Rewritten to follow the Synthetiq working system; strict title matching and stream guards."
-    ]
-  },
-  {
-    "zip": "Shahiid-2.1.3-beta.6.zip",
+    "zip": "Shahiid-2.1.3-beta.7.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "Shahiid Anime 480p",
@@ -323,7 +301,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "ToonTales-4.0.0-beta.2.zip",
+    "zip": "ToonTales-4.0.0-beta.3.zip",
     "presentation": {
       "category": "Anime",
       "purpose": "ToonTales 480p",
@@ -334,7 +312,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "Tubi-1.2.2.zip",
+    "zip": "Tubi-1.2.3.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Tubi 1080p",
@@ -345,7 +323,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "World-TV-Live-0.1.0-beta.6.zip",
+    "zip": "World-TV-Live-0.1.0-beta.7.zip",
     "presentation": {
       "category": "Live TV",
       "purpose": "World TV Live",
@@ -356,7 +334,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "X-Stream-1.3.5-beta.10.zip",
+    "zip": "X-Stream-1.3.5-beta.11.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "X-Stream 1080p",
@@ -367,7 +345,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "YASTREAM-1.0.1.zip",
+    "zip": "YASTREAM-1.0.2.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Yastream 480p",

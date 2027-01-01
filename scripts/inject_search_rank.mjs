@@ -15,6 +15,7 @@ const SHIPPED = [
   'dwlive', 'documentaryarea', 'dramacool', 'dramafun', 'justanime', 'meowtv',
   'moviedb', 'moviezz', 'movy', 'plaviohd', 'publicsports', 'publictv', 'raptor',
   'shahiid', 'toontales', 'castle', 'tubi', 'worldtv', 'xstream', 'yastream',
+  'netflixmirror', 'primemirror', 'disneymirror',
 ];
 const modsDir = path.join(root, 'mods');
 let count = 0;

@@ -226,46 +226,338 @@
     return out;
   }
 
-  var ticketCache = { ticket: '', expires: 0 };
-  var decryptCache = {};
-  async function getTicket() {
-    if (ticketCache.ticket && ticketCache.expires > Date.now()) return ticketCache.ticket;
-    var h = { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json' };
-    var res = await request(STREAM_API + '/streams/ticket', h, 'POST', '{}', 10000);
-    var json = parseJson(res, 'MeowTV ticket');
-    if (!json || !json.ticket) throw new Error(MODULE + ': no stream ticket was issued.');
-    ticketCache.ticket = String(json.ticket);
-    ticketCache.expires = Date.now() + 45000;
-    return ticketCache.ticket;
+  // ---- Streams ------------------------------------------------------------
+
+  // MeowTV moved to per-source stream routes (peak, dcloud, acme, tik, hindi, english)
+  // and encrypts every stream answer with a per-device wasm blob.  The site's own
+  // loader decrypts the blob with a key derived from the browser environment; we
+  // reproduce that loader in pure JS so the module stays self-contained.
+
+  function b64Bytes(text) {
+    var s = String(text || '');
+    var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+    var out = [];
+    var buf = 0, bits = 0;
+    for (var i = 0; i < s.length; i += 1) {
+      var c = s.charAt(i);
+      if (c === '=') break;
+      var v = chars.indexOf(c);
+      if (v < 0) continue;
+      buf = (buf << 6) | v; bits += 6;
+      if (bits >= 8) { bits -= 8; out.push((buf >> bits) & 255); }
+    }
+    return new Uint8Array(out);
+  }
+  function utf8Bytes(text) {
+    var s = unescape(encodeURIComponent(String(text == null ? '' : text)));
+    var out = new Uint8Array(s.length);
+    for (var i = 0; i < s.length; i += 1) out[i] = s.charCodeAt(i) & 255;
+    return out;
+  }
+  function sha256Bytes(msg) {
+    var m = typeof msg === 'string' ? utf8Bytes(msg) : msg;
+    var K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+    var H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    var l = m.length;
+    var pad = new Uint8Array((((l + 9 + 63) >> 6) << 6));
+    pad.set(m); pad[l] = 0x80;
+    var dv = new DataView(pad.buffer);
+    dv.setUint32(pad.length - 4, (l * 8) >>> 0, false);
+    dv.setUint32(pad.length - 8, Math.floor(l / 0x20000000), false);
+    var w = new Uint32Array(64);
+    for (var off = 0; off < pad.length; off += 64) {
+      for (var i = 0; i < 16; i += 1) w[i] = dv.getUint32(off + i * 4, false);
+      for (var i2 = 16; i2 < 64; i2 += 1) {
+        var s0 = ((w[i2 - 15] >>> 7) | (w[i2 - 15] << 25)) ^ ((w[i2 - 15] >>> 18) | (w[i2 - 15] << 14)) ^ (w[i2 - 15] >>> 3);
+        var s1 = ((w[i2 - 2] >>> 17) | (w[i2 - 2] << 15)) ^ ((w[i2 - 2] >>> 19) | (w[i2 - 2] << 13)) ^ (w[i2 - 2] >>> 10);
+        w[i2] = (w[i2 - 16] + s0 + w[i2 - 7] + s1) >>> 0;
+      }
+      var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+      for (var j = 0; j < 64; j += 1) {
+        var S1 = ((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7));
+        var ch = (e & f) ^ (~e & g);
+        var t1 = (h + S1 + ch + K[j] + w[j]) >>> 0;
+        var S0 = ((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10));
+        var maj = (a & b) ^ (a & c) ^ (b & c);
+        var t2 = (S0 + maj) >>> 0;
+        h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+      }
+      H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+      H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+    }
+    var out = new Uint8Array(32); var od = new DataView(out.buffer);
+    for (var k = 0; k < 8; k += 1) od.setUint32(k * 4, H[k], false);
+    return out;
+  }
+  var AES_SBOX = null;
+  function aesSbox() {
+    if (AES_SBOX) return AES_SBOX;
+    var box = new Uint8Array(256);
+    var p = 1, q = 1;
+    do {
+      p = p ^ (p << 1) ^ (p & 0x80 ? 0x1b : 0); p &= 255;
+      q ^= q << 1; q ^= q << 2; q ^= q << 4; q &= 255;
+      if (q & 0x80) q ^= 0x09;
+      var x = q ^ ((q << 1) | (q >> 7)) ^ ((q << 2) | (q >> 6)) ^ ((q << 3) | (q >> 5)) ^ ((q << 4) | (q >> 4));
+      box[p] = (x ^ 0x63) & 255;
+    } while (p !== 1);
+    box[0] = 0x63;
+    AES_SBOX = box;
+    return box;
+  }
+  function aesXtime(a) { return ((a << 1) ^ (a & 0x80 ? 0x1b : 0)) & 255; }
+  function aesMul(a, b) { var r = 0; while (b) { if (b & 1) r ^= a; a = aesXtime(a); b >>= 1; } return r; }
+  function aesExpand(key) {
+    var S = aesSbox();
+    var w = new Uint8Array(16 * 15);
+    w.set(key);
+    var rcon = [0,1,2,4,8,16,32,64,128,27,54,108,216,171];
+    for (var i = 8; i < 60; i += 1) {
+      var t = [w[(i - 1) * 4], w[(i - 1) * 4 + 1], w[(i - 1) * 4 + 2], w[(i - 1) * 4 + 3]];
+      if (i % 8 === 0) t = [S[t[1]] ^ rcon[i / 8], S[t[2]], S[t[3]], S[t[0]]];
+      else if (i % 8 === 4) t = [S[t[0]], S[t[1]], S[t[2]], S[t[3]]];
+      for (var j = 0; j < 4; j += 1) w[i * 4 + j] = w[(i - 8) * 4 + j] ^ t[j];
+    }
+    return w;
+  }
+  function aesBlock(w, inp) {
+    var S = aesSbox();
+    var s = new Uint8Array(inp);
+    for (var i = 0; i < 16; i += 1) s[i] ^= w[i];
+    for (var r = 1; r <= 14; r += 1) {
+      for (var i2 = 0; i2 < 16; i2 += 1) s[i2] = S[s[i2]];
+      var t = s.slice();
+      for (var col = 0; col < 4; col += 1) for (var row = 1; row < 4; row += 1) s[row + 4 * col] = t[row + 4 * ((col + row) % 4)];
+      if (r < 14) {
+        for (var c2 = 0; c2 < 4; c2 += 1) {
+          var a = [s[4 * c2], s[4 * c2 + 1], s[4 * c2 + 2], s[4 * c2 + 3]];
+          s[4 * c2] = aesMul(a[0], 2) ^ aesMul(a[1], 3) ^ a[2] ^ a[3];
+          s[4 * c2 + 1] = a[0] ^ aesMul(a[1], 2) ^ aesMul(a[2], 3) ^ a[3];
+          s[4 * c2 + 2] = a[0] ^ a[1] ^ aesMul(a[2], 2) ^ aesMul(a[3], 3);
+          s[4 * c2 + 3] = aesMul(a[0], 3) ^ a[1] ^ a[2] ^ aesMul(a[3], 2);
+        }
+      }
+      for (var i3 = 0; i3 < 16; i3 += 1) s[i3] ^= w[r * 16 + i3];
+    }
+    return s;
+  }
+  function aesCtrDecrypt(key, counter, data) {
+    var w = aesExpand(key);
+    var out = new Uint8Array(data.length);
+    var ctr = new Uint8Array(counter);
+    for (var off = 0; off < data.length; off += 16) {
+      var ks = aesBlock(w, ctr);
+      var n = Math.min(16, data.length - off);
+      for (var i = 0; i < n; i += 1) out[off + i] = data[off + i] ^ ks[i];
+      for (var i2 = 15; i2 >= 8; i2 -= 1) { ctr[i2] = (ctr[i2] + 1) & 255; if (ctr[i2] !== 0) break; }
+    }
+    return out;
+  }
+  function restoreGlobals(saved) {
+    for (var k in saved) {
+      if (!saved.hasOwnProperty(k)) continue;
+      try { if (saved[k] === null) delete globalThis[k]; else globalThis[k] = saved[k]; } catch (_) {}
+    }
+  }
+  function withBrowserGlobals(fn) {
+    var keys = ['window', 'document', 'navigator', 'location', 'localStorage', 'screen'];
+    var saved = {};
+    var missing = false;
+    for (var i = 0; i < keys.length; i += 1) {
+      saved[keys[i]] = typeof globalThis[keys[i]] === 'undefined' ? null : globalThis[keys[i]];
+      if (saved[keys[i]] === null) missing = true;
+    }
+    if (missing) {
+      try {
+        if (saved.window === null) globalThis.window = globalThis;
+        if (saved.document === null) globalThis.document = { createElement: function () { return { getContext: function () { return {}; }, setAttribute: function () {}, remove: function () {}, style: {} }; }, head: { appendChild: function () {} }, body: { appendChild: function () {} }, querySelector: function () { return null; }, querySelectorAll: function () { return []; }, getElementsByTagName: function () { return []; }, addEventListener: function () {} };
+        if (saved.navigator === null) globalThis.navigator = { userAgent: UA, languages: ['en-US'], plugins: [1] };
+        if (saved.location === null) globalThis.location = { href: SITE + '/', hostname: 'meowtv.ru', protocol: 'https:' };
+        if (saved.localStorage === null) globalThis.localStorage = { getItem: function () { return null; }, setItem: function () {}, removeItem: function () {} };
+        if (saved.screen === null) globalThis.screen = { width: 1280, height: 720 };
+      } catch (_) {}
+    }
+    try { return fn(); } finally { restoreGlobals(saved); }
+  }
+  function evalChunk(source) {
+    var match = String(source || '').match(/export\{([^}]+)\}/);
+    if (!match) throw new Error('asset chunk has no export');
+    var pairs = match[1].split(',').map(function (part) {
+      var bits = part.trim().split(/\s+as\s+/);
+      return [bits[1] || bits[0], bits[0]];
+    });
+    var body = String(source).replace(/export\{[^}]+\}/, 'return {' + pairs.map(function (p) { return JSON.stringify(p[0]) + ':' + p[1]; }).join(',') + '};');
+    return new Function(body)();
   }
 
-  async function decrypt(payload) {
-    var key = String(payload && (payload.ticket || payload.id || '')).slice(0, 64) + ':' + String((payload && payload.url) || '').slice(0, 64);
-    if (decryptCache[key] && decryptCache[key].expires > Date.now()) return decryptCache[key].data;
-    var body = JSON.stringify({ data: payload });
-    var headers = { 'Content-Type': 'application/json', Accept: 'application/json', 'User-Agent': UA };
-    var last = '';
-    for (var attempt = 0; attempt < 2; attempt += 1) {
-      if (attempt > 0) await sleep(500);
-      try {
-        var res = await request(DEC_API, headers, 'POST', body, 10000);
-        if (res.status !== 200) { last = 'HTTP ' + res.status; continue; }
-        var json = null;
-        try { json = JSON.parse(res.text); } catch (_) { last = 'invalid JSON'; continue; }
-        if (json && json.status === 200 && json.result && json.result.url) {
-          decryptCache[key] = { data: json.result, expires: Date.now() + 30000 };
-          return json.result;
+  var decryptorPromise = null;
+  async function loadDecryptor() {
+    if (decryptorPromise) return decryptorPromise;
+    decryptorPromise = (async function () {
+      var parts = ['hdXjwjFgMmg=', '/TpC3v+X8Cg=', '9xqVvntnhwU=', 'AAb0/wCy0B0='];
+      var pm = { C: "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", V: "rOBv3j1fnve6bOu47gxyKQ==" };
+      var keyMat = new Uint8Array(32);
+      var off = 0;
+      for (var i = 0; i < parts.length; i += 1) {
+        var bytes = b64Bytes(parts[i]);
+        for (var j = 0; j < bytes.length && off < 32; j += 1) keyMat[off++] = bytes[j];
+      }
+      var digest = sha256Bytes('objectobjectstringfunction');
+      var key = new Uint8Array(32);
+      for (var q = 0; q < 32; q += 1) key[q] = keyMat[q] ^ digest[q];
+      var wasmBytes = aesCtrDecrypt(key, b64Bytes(pm.V), b64Bytes(pm.C));
+      if (typeof WebAssembly === 'undefined') throw new Error('WebAssembly is not available for MeowTV decrypt');
+      var compiled = await WebAssembly.compile(wasmBytes);
+      var inst = await WebAssembly.instantiate(compiled, { env: { abort: function () { throw new Error('MeowTV decrypt aborted'); } }, builtins: {} });
+      var ex = inst.exports;
+      function writeUtf16(str) {
+        if (str == null) return 0;
+        var len = str.length;
+        var ptr = ex.__new(len << 1, 2) >>> 0;
+        var view = new Uint16Array(ex.memory.buffer);
+        for (var a = 0; a < len; a += 1) view[(ptr >>> 1) + a] = str.charCodeAt(a);
+        return ptr;
+      }
+      function readUtf16(ptr) {
+        if (!ptr) return null;
+        var end = ptr + (new Uint32Array(ex.memory.buffer)[(ptr - 4) >>> 2] >>> 1);
+        var view2 = new Uint16Array(ex.memory.buffer);
+        var start = ptr >>> 1;
+        var out = '';
+        while (end - start > 1024) { out += String.fromCharCode.apply(null, view2.subarray(start, start + 1024)); start += 1024; }
+        return out + String.fromCharCode.apply(null, view2.subarray(start, end));
+      }
+      return function decryptPayload(obj) {
+        var n = writeUtf16(String(obj.n));
+        var d = writeUtf16(String(obj.d));
+        var ptr = ex.deobfuscate(n, d) >>> 0;
+        var raw = String(readUtf16(ptr) || '');
+        var start = raw.indexOf('{');
+        if (start < 0) throw new Error('MeowTV decrypt returned no JSON');
+        for (var pos = start; pos < raw.length; pos += 1) {
+          if (raw[pos] !== '{') continue;
+          var depth = 0, inStr = false, esc = false, end = -1;
+          for (var q = pos; q < raw.length; q += 1) {
+            var ch = raw[q];
+            if (inStr) {
+              if (esc) esc = false;
+              else if (ch === '\\') esc = true;
+              else if (ch === '"') inStr = false;
+              continue;
+            }
+            if (ch === '"') inStr = true;
+            else if (ch === '{') depth += 1;
+            else if (ch === '}') { depth -= 1; if (depth === 0) { end = q; break; } }
+          }
+          if (end < 0) break;
+          try { return JSON.parse(raw.slice(pos, end + 1)); } catch (_) {}
         }
-        last = (json && (json.error || json.message)) || 'empty result';
-      } catch (e) { last = e && e.message; }
+        throw new Error('MeowTV decrypt returned invalid JSON');
+      };
+    })();
+    decryptorPromise = decryptorPromise.catch(function (e) { decryptorPromise = null; throw e; });
+    return decryptorPromise;
+  }
+
+  async function getTicket() {
+    var h = { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'Content-Type': 'application/json' };
+    for (var attempt = 0; attempt < 4; attempt += 1) {
+      if (attempt > 0) await sleep(300);
+      try {
+        var res = await request(STREAM_API + '/streams/ticket', h, 'POST', '{}', 8000);
+        if (res.status !== 200) continue;
+        var json = JSON.parse(res.text || 'null');
+        if (json && json.ticket) return String(json.ticket);
+      } catch (_) {}
     }
-    throw new Error(MODULE + ': decrypt service did not answer (' + last + '). Try again in a moment.');
+    throw new Error(MODULE + ': ticket service did not answer. Try again in a moment.');
+  }
+
+  var SOURCE_LABELS = {
+    peak: 'Peak', dcloud: 'Dcloud', acme: 'Acme', tik: 'TCloud', hindi: 'Hindi', english: 'English'
+  };
+  var SOURCES = ['peak', 'dcloud', 'acme', 'tik', 'hindi', 'english'];
+
+  async function askSource(path, source, deadline) {
+    for (var attempt = 0; attempt < 6; attempt += 1) {
+      if (Date.now() > deadline - 400) throw new Error('deadline');
+      if (attempt > 0) await sleep(300);
+      var ticket;
+      try { ticket = await getTicket(); } catch (e) { continue; }
+      if (Date.now() > deadline - 300) throw new Error('deadline');
+      var h = { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket };
+      var res;
+      try {
+        res = await request(STREAM_API + '/streams/' + path + '?s=' + source, h, 'GET', null, Math.min(7000, Math.max(1500, deadline - Date.now())));
+      } catch (_) { continue; }
+      if (res.status === 404) return null;
+      if (res.status !== 200) continue;
+      var payload;
+      try { payload = JSON.parse(res.text); } catch (_) { return null; }
+      if (!payload) return null;
+      var result = payload;
+      if (!payload.url) {
+        if (!payload.n || !payload.d) return null;
+        var decryptPayload = await loadDecryptor();
+        result = decryptPayload(payload);
+      }
+      var url = String((result && result.url) || '');
+      if (!/^https?:\/\//i.test(url)) return null;
+      var extra = (result && result.headers && typeof result.headers === 'object') ? result.headers : {};
+      var hdrs = { 'User-Agent': UA, Origin: SITE, Referer: extra.Referer || extra.referer || SITE + '/', Accept: '*/*' };
+      for (var k in extra) if (extra.hasOwnProperty(k) && extra[k] != null) hdrs[k] = String(extra[k]);
+      return {
+        url: url,
+        headers: hdrs,
+        language: (result && result.language) || 'English',
+        source: source,
+        label: SOURCE_LABELS[source] || source
+      };
+    }
+    return null;
+  }
+
+  async function askAcmeList(path, deadline) {
+    for (var attempt = 0; attempt < 4; attempt += 1) {
+      if (Date.now() > deadline - 400) return [];
+      if (attempt > 0) await sleep(300);
+      var ticket;
+      try { ticket = await getTicket(); } catch (e) { continue; }
+      if (Date.now() > deadline - 300) return [];
+      var h = { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket };
+      var res;
+      try {
+        res = await request(STREAM_API + '/streams/' + path + '?s=acme&list=1', h, 'GET', null, Math.min(7000, Math.max(1500, deadline - Date.now())));
+      } catch (_) { continue; }
+      if (res.status === 404) return [];
+      if (res.status !== 200) continue;
+      var payload;
+      try { payload = JSON.parse(res.text); } catch (_) { return []; }
+      if (!payload) return [];
+      var data = payload;
+      if (!payload.streams && !payload.url) {
+        if (!payload.n || !payload.d) return [];
+        try { data = (await loadDecryptor())(payload); } catch (_) { return []; }
+      }
+      var list = Array.isArray(data && data.streams) ? data.streams : (data && data.url ? [data] : []);
+      var out = [];
+      for (var i = 0; i < list.length && out.length < 6; i += 1) {
+        var item = list[i] || {};
+        var url = String(item.url || '');
+        if (!/^https?:\/\//i.test(url)) continue;
+        var extra = (item.headers && typeof item.headers === 'object') ? item.headers : {};
+        var hdrs = { 'User-Agent': UA, Origin: SITE, Referer: extra.Referer || extra.referer || SITE + '/', Accept: '*/*' };
+        for (var k in extra) if (extra.hasOwnProperty(k) && extra[k] != null) hdrs[k] = String(extra[k]);
+        out.push({ url: url, headers: hdrs, language: item.language || 'Auto', source: 'acme', label: 'Acme' + (item.language && item.language !== 'Auto' ? ' - ' + item.language : '') });
+      }
+      return out;
+    }
+    return [];
   }
 
   function heightFromUrl(url) {
-    var m = String(url || '').match(/\/(\d{3,4})p?\//) || String(url || '').match(/[_-](\d{3,4})p?\./);
-    var h = m ? Number(m[1]) : 0;
-    return h >= 144 && h <= 4320 ? h : 0;
+    var m = String(url || '').match(/(\d{3,4})p\b/i);
+    return m ? Number(m[1]) : 0;
   }
 
   async function extractStreamUrl(episodeHref) {
@@ -278,47 +570,56 @@
     var season = Number(ref.season) || 1;
     var episode = Number(ref.episode) || 1;
     var path = ref.type === 'tv' ? 'tv/' + ref.id + '/' + season + '/' + episode : 'movie/' + ref.id;
-    var ticket = await getTicket();
-    var res = await request(STREAM_API + '/streams/' + path + '?s=english',
-      { 'User-Agent': UA, Origin: SITE, Referer: SITE + '/', Accept: 'application/json', 'X-Stream-Ticket': ticket }, 'GET', null, 10000);
-    if (res.status !== 200) {
-      return { streams: [], subtitles: [], error: { message: 'MeowTV has no stream for this title.' } };
-    }
-    var payload;
-    try { payload = JSON.parse(res.text); } catch (_) { payload = res.text; }
-    var result = await decrypt(payload);
-    var url = String(result.url || '');
-    if (!/^https?:\/\//i.test(url)) return { streams: [], subtitles: [], error: { message: 'MeowTV returned no playable URL.' } };
-    var hdrs = { 'User-Agent': UA, Referer: SITE + '/', Origin: SITE, Accept: '*/*' };
+    var deadline = Date.now() + 17000;
     var entries = [];
-    var pl = await request(url, hdrs, 'GET', null, 15000).catch(function () { return { ok: false, status: 0, text: '' }; });
-    if (pl.ok && pl.text.indexOf('#EXTM3U') >= 0) {
-      var variants = parseMaster(pl.text, url);
-      variants.forEach(function (v, i) {
-        if (!v.url || !v.height) return;
-        var label = v.height + 'p';
-        entries.push({ url: v.url, type: 'hls', streamType: 'hls', quality: label, label: label, height: v.height, bandwidth: v.bandwidth || undefined, headers: hdrs, requiresHeaders: true, lang: 'en' });
-      });
+    var seen = {};
+    var lastErr = '';
+    // Fetch the decrypt assets in the background while asking the first source.
+    loadDecryptor().catch(function (e) { lastErr = e && e.message; });
+    for (var i = 0; i < SOURCES.length; i += 1) {
+      if (Date.now() > deadline - 500) break;
+      var source = SOURCES[i];
+      try {
+        var gotList;
+        if (source === 'acme') {
+          gotList = await askAcmeList(path, deadline);
+        } else {
+          var single = await askSource(path, source, deadline);
+          gotList = single ? [single] : [];
+        }
+        for (var gi = 0; gi < gotList.length; gi += 1) {
+          var got = gotList[gi];
+          if (!got || seen[got.url]) continue;
+          seen[got.url] = true;
+          var h = heightFromUrl(got.url);
+          var label = h ? h + 'p' : (got.label || 'Auto');
+          entries.push({
+            url: got.url, type: 'hls', streamType: 'hls', quality: label, label: label,
+            height: h || undefined, headers: got.headers, requiresHeaders: true,
+            server: got.label, lang: 'en'
+          });
+        }
+        if (entries.length >= 3) break;
+      } catch (e) {
+        if (e && /deadline/.test(String(e.message))) break;
+        lastErr = (e && e.message) || lastErr;
+      }
     }
     if (!entries.length) {
-      // Single-rendition media playlist (the usual MeowTV answer): the height is in the path (/720/).
-      var h = heightFromUrl(url);
-      var label = h ? h + 'p' : 'Auto';
-      entries.push({ url: url, type: 'hls', streamType: 'hls', quality: label, label: label, height: h || undefined, headers: hdrs, requiresHeaders: true, lang: 'en', singleQuality: true });
+      return { streams: [], subtitles: [], error: { message: MODULE + ': MeowTV has no stream for this title.' + (lastErr ? ' (' + String(lastErr).slice(0, 80) + ')' : '') } };
     }
     entries.sort(function (a, b) { return (b.height || 0) - (a.height || 0); });
     var primary = entries[0];
     return {
       url: primary.url,
       streams: entries,
-      headers: hdrs,
+      headers: primary.headers,
       streamType: 'hls',
-      quality: primary.label,
-      defaultQuality: primary.label,
+      quality: primary.quality,
+      defaultQuality: primary.quality,
       qualities: entries,
       subtitles: [],
       lang: 'en',
-      audioLanguage: String(result.language || 'English').toLowerCase() === 'english' ? 'en' : undefined,
       provider: 'meowtv'
     };
   }
@@ -512,8 +813,11 @@
     if (year) {
       var iy = itemYear(item);
       if (iy && String(iy) === String(year)) yearRank = 0;
+      else if (iy) yearRank = 2;
     }
-    return { rank: rank, yearRank: yearRank };
+    var pop = Number((item && (item.popularity || item.popularity_score || item.popularityScore)) || 0);
+    if (!isFinite(pop)) pop = 0;
+    return { rank: rank, yearRank: yearRank, pop: pop };
   }
 
   function fillFields(item) {
@@ -544,11 +848,12 @@
     var list = results.map(function (item, index) {
       fillFields(item);
       var r = rankValue(item || {}, query, opts);
-      return { item: item, index: index, rank: r.rank, yearRank: r.yearRank };
+      return { item: item, index: index, rank: r.rank, yearRank: r.yearRank, pop: r.pop };
     });
     list.sort(function (a, b) {
       if (a.rank !== b.rank) return a.rank - b.rank;
       if (a.yearRank !== b.yearRank) return a.yearRank - b.yearRank;
+      if (a.pop !== b.pop) return b.pop - a.pop;
       return a.index - b.index;
     });
     return list.map(function (x) { return x.item; });

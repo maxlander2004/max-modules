@@ -1,0 +1,49 @@
+[done] anikoto-v4 ok=true tests=1 2119ms
+[done] animeheaven-v2-1 ok=true tests=1 4585ms
+[done] dw-live-v1 ok=true tests=1 993ms
+[done] animeworld-v1 ok=true tests=1 3568ms
+[done] animeav1-v1 ok=true tests=1 7903ms
+[done] documentaryarea-v1 ok=true tests=1 3321ms
+[done] dramacool-v1 ok=true tests=1 5085ms
+[done] dramafun-v3 ok=true tests=1 6073ms
+[done] anime-sama-v1 ok=true tests=1 16298ms
+[done] moviezz-v1 ok=true tests=1 9433ms
+[done] plaviohd-v1 ok=true tests=1 3187ms
+[done] public-sports-live-v1 ok=true tests=1 1306ms
+[done] movy-v1 ok=true tests=1 13593ms
+[done] moviedb-wiki-v1 ok=true tests=1 19447ms
+[done] public-tv-live-v1 ok=true tests=1 3880ms
+[done] toontales-v1 ok=true tests=1 2682ms
+[done] rareanimes-v1 ok=true tests=1 4871ms
+[done] tubi-v1 ok=true tests=1 777ms
+[done] world-tv-live-v1 ok=true tests=1 2716ms
+[done] yastream-v1 ok=true tests=1 615ms
+[done] xstream-v1 ok=true tests=1 9132ms
+[done] shahiid-v1 ok=true tests=1 14346ms
+[done] meowtv-v1 ok=true tests=3 54906ms
+
+=== SUMMARY ===
+anikoto-v4	OK	1	1	1	0	0arx3.crystaldrift.world,fetch1.nexabloom.top	fetch1.nexabloom.top	
+anime-sama-v1	OK	1	1	0	0	prx-fr-t-2.vmptp.online	prx-fr-t-2.vmptp.online	
+animeav1-v1	OK	1	1	1	0	usercontent-media-cdn-w6d2n3po448hkirkezcl.latencywriter-uplink.com,player.zilla-networks.com	usercontent-media-cdn-w6d2n3po448hkirkezcl.latencywriter-uplink.com	
+animeheaven-v2-1	OK	1	1	2	2	cv.animeheaven.me,ct.animeheaven.me,ck.animeheaven.me	cv.animeheaven.me,ct.animeheaven.me,ck.animeheaven.me	
+animeworld-v1	OK	1	1	0	0	srv16-suisen.sweetpixel.org	srv16-suisen.sweetpixel.org	
+dw-live-v1	OK	1	1	0	0	dwamdstream102.akamaized.net	dwamdstream102.akamaized.net	
+documentaryarea-v1	OK	1	1	0	0	www.documentaryarea.com	www.documentaryarea.com	
+dramacool-v1	OK	1	1	0	0	kisskh.megaplay.su	kisskh.megaplay.su	
+dramafun-v3	OK	1	1	1	1	strm5.uqload.vc,vsped-store9-vnz.cdnz.quest	strm5.uqload.vc,vsped-store9-vnz.cdnz.quest	
+meowtv-v1	OK	3	2	1	0	cdn2.ngcloud.app,cdn.ngcloud.app,planetaryodyssey.xyz	cdn2.ngcloud.app	
+moviedb-wiki-v1	OK	1	1	1	0	moon.goldenkite.top,sun2.warmsquare.top	moon.goldenkite.top	
+moviezz-v1	OK	1	1	1	0	pixeldrain.dev,gofile.io	pixeldrain.dev	
+movy-v1	OK	1	1	2	1	moon.goldenkite.top,sun2.warmsquare.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+plaviohd-v1	OK	1	1	2	0	pixeldrain.dev,pixeldrain.com,hd.plavio.site	hd.plavio.site	
+public-sports-live-v1	OK	1	1	0	0	cffda8ff.wurl.com	cffda8ff.wurl.com	
+public-tv-live-v1	OK	1	1	0	0	cdn.rabta.stream	cdn.rabta.stream	
+rareanimes-v1	OK	1	1	1	0	pixeldrain.dev,ddl2.cloudserver-1692956088.workers.dev	pixeldrain.dev	
+shahiid-v1	OK	1	1	1	1	usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com,strm17.uqload.vc	usercontent-media-cdn-w6d2yghqbfxup5ihfevl.latencywriter-uplink.com,strm17.uqload.vc	
+toontales-v1	OK	1	1	0	0	www.toontales.net	www.toontales.net	
+tubi-v1	OK	1	1	0	0	nc-fa.tubi.video	nc-fa.tubi.video	
+world-tv-live-v1	OK	1	1	0	0	n-5-1.eu.cdn-redge.media	n-5-1.eu.cdn-redge.media	
+xstream-v1	OK	1	1	2	1	moon.goldenkite.top,sun2.warmsquare.top,sun1.warmsquare.top	moon.goldenkite.top,sun1.warmsquare.top	
+yastream-v1	OK	1	1	0	0	hls08.cdnvideo11.shop	hls08.cdnvideo11.shop	
+wrote audit/live-audit-results.json

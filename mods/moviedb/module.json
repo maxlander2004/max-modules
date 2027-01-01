@@ -3,7 +3,7 @@
   "name": "MovieDB 2160p",
   "contentType": "video",
   "contractVersion": 4,
-  "moduleVersion": "0.1.0-beta.30",
+  "moduleVersion": "0.1.0-beta.31",
   "moduleFamilyId": "moviedb_wiki_v1",
   "moduleIdentity": "SP-VID-083-MOVIEDB",
   "moduleIdentityNumber": 83,
@@ -12,7 +12,7 @@
   "description": "Movie and TV catalogue with the site's current player, matching caption tracks and legacy provider fallbacks.",
   "presentation": {
     "category": "Movies & TV",
-    "purpose": "Movies & TV Shows \u2014 fast multi-source streams",
+    "purpose": "Movies & TV Shows — fast multi-source streams",
     "recommended": false,
     "language": "Original audio",
     "languages": [
@@ -26,7 +26,7 @@
     "contentType": "video",
     "presentation": {
       "category": "Movies & TV",
-      "purpose": "Movies & TV Shows \u2014 fast multi-source streams",
+      "purpose": "Movies & TV Shows — fast multi-source streams",
       "recommended": false,
       "language": "Original audio",
       "languages": [
@@ -52,5 +52,5 @@
       "Referer": "https://player.vidlove.cc/"
     }
   },
-  "version": "0.1.0-beta.30"
+  "version": "0.1.0-beta.31"
 }

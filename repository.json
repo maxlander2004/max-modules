@@ -4,37 +4,8 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798681806352,
+  "publishedAtMs": 1798775122000,
   "modules": [
-    {
-      "moduleId": "alpha-movies",
-      "name": "Alpha Movies 2160p",
-      "moduleFamilyId": "alpha_movies_v1",
-      "moduleIdentity": "SP-VID-079-ALPHA-MOVIES",
-      "moduleIdentityNumber": 79,
-      "contentType": "video",
-      "version": "0.2.0-beta.6",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Alpha-Movies-0.2.0-beta.6.zip",
-      "packagePath": "modules/Alpha-Movies-0.2.0-beta.6.zip",
-      "sha256": "af079601d6fedef7b48cea07e7f3664149c4197301aeea75a3b4594370ed83db",
-      "publishedAtMs": 1798681806352,
-      "changelog": [
-        "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Alpha Movies 2160p",
-        "recommended": false,
-        "language": "English",
-        "languages": [
-          "sub"
-        ]
-      },
-      "status": "degraded",
-      "lastChecked": 1798681806352,
-      "notes": "Primary provider blocks or rate-limits some cloud IPs; returns a clear busy message."
-    },
     {
       "moduleId": "anikoto-v4",
       "name": "Anikoto 1080p",
@@ -42,13 +13,14 @@
       "moduleIdentity": "SP-VID-036-ANIKOTO",
       "moduleIdentityNumber": 36,
       "contentType": "video",
-      "version": "5.0.6-beta.5",
+      "version": "5.0.6-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.5.zip",
-      "packagePath": "modules/AniKoto-5.0.6-beta.5.zip",
-      "sha256": "9ca0b25fa285fa5daf1ce8129ca837ae05b4d0500045245666eaa0783399673b",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AniKoto-5.0.6-beta.6.zip",
+      "packagePath": "modules/AniKoto-5.0.6-beta.6.zip",
+      "sha256": "5ac0e4bd06e50cd7c6aa10319f8b898ae71037cf4b60ca9837649387c21daac9",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 5.0.6-beta.6.",
         "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -58,7 +30,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -68,13 +40,14 @@
       "moduleIdentity": "SP-VID-047-ANIME-SAMA",
       "moduleIdentityNumber": 47,
       "contentType": "video",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.5.zip",
-      "packagePath": "modules/Anime-Sama-1.1.5.zip",
-      "sha256": "05eeee7811145ebbb0b88295fe3d70fb86f53964f7428ebd0dadb5306e234ecf",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Anime-Sama-1.1.6.zip",
+      "packagePath": "modules/Anime-Sama-1.1.6.zip",
+      "sha256": "95628449f740de8f8fbcfb909bc01c3d549e3497147483ec01fd3c26da9238c5",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.1.6.",
         "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -84,7 +57,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -94,13 +67,14 @@
       "moduleIdentity": "SP-VID-060-ANIMEAV1",
       "moduleIdentityNumber": 60,
       "contentType": "video",
-      "version": "1.3.0-beta.10",
+      "version": "1.3.0-beta.11",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.10.zip",
-      "packagePath": "modules/AnimeAV1-1.3.0-beta.10.zip",
-      "sha256": "87c7f742956b40665ab1a7545ddf9f461122d1959ffb2e3fa3b02f46790e5c52",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeAV1-1.3.0-beta.11.zip",
+      "packagePath": "modules/AnimeAV1-1.3.0-beta.11.zip",
+      "sha256": "b18d498befc17dad6740f470928ec7f9377be8d59772fe1dc1abc1b95d716163",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.3.0-beta.11.",
         "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -114,7 +88,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -124,13 +98,14 @@
       "moduleIdentity": "SP-VID-003-ANIMEHEAVEN",
       "moduleIdentityNumber": 3,
       "contentType": "video",
-      "version": "4.1.1-beta.2",
+      "version": "4.1.1-beta.3",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.2.zip",
-      "packagePath": "modules/AnimeHeaven-4.1.1-beta.2.zip",
-      "sha256": "0fd5535cf5ae5ae4f6bd8e4092b761d20184119384adb2f6722931b46d131a39",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeHeaven-4.1.1-beta.3.zip",
+      "packagePath": "modules/AnimeHeaven-4.1.1-beta.3.zip",
+      "sha256": "11cbd87bb13812f6b3195bb950c92613bafcaf1537394e3612fa31bb128243b1",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 4.1.1-beta.3.",
         "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -139,7 +114,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -149,13 +124,14 @@
       "moduleIdentity": "SP-VID-289-ANIMEWORLD",
       "moduleIdentityNumber": 289,
       "contentType": "video",
-      "version": "1.0.0-beta.3",
+      "version": "1.0.0-beta.4",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.3.zip",
-      "packagePath": "modules/AnimeWorld-1.0.0-beta.3.zip",
-      "sha256": "e56c19bd3a666cfb8bfc092e2e22a35ee5ec7b06f7be88b477cafb4ef0f74c17",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/AnimeWorld-1.0.0-beta.4.zip",
+      "packagePath": "modules/AnimeWorld-1.0.0-beta.4.zip",
+      "sha256": "6434cf61600d14eaa8f0787da3b57ef1e39febb2fe393a86984db9f3cb8a3729",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -169,33 +145,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
-      "notes": "No known issues reported."
-    },
-    {
-      "moduleId": "castletv-v1",
-      "name": "Castle TV 480p-720p",
-      "moduleFamilyId": "castletv_v1",
-      "moduleIdentity": "SP-VID-301-CASTLETV",
-      "moduleIdentityNumber": 301,
-      "contentType": "video",
-      "version": "1.0.0",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Castle-TV-1.0.0.zip",
-      "packagePath": "modules/Castle-TV-1.0.0.zip",
-      "sha256": "a4dc8fd7149ad84f56ab1f1a6b066719ba496a5c1b8a4a18342ab0ed77724086",
-      "publishedAtMs": 1798681806352,
-      "changelog": [
-        "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Castle TV 480p-720p",
-        "recommended": false,
-        "language": "English"
-      },
-      "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -205,13 +155,14 @@
       "moduleIdentity": "SP-VID-110-DW-LIVE",
       "moduleIdentityNumber": 110,
       "contentType": "video",
-      "version": "0.1.0-beta.5",
+      "version": "0.1.0-beta.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.5.zip",
-      "packagePath": "modules/DW-Live-0.1.0-beta.5.zip",
-      "sha256": "dd4f026f020a02378f5e3e564dcfda8d54c56baea2536d0a0f3e2c6e3298356f",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DW-Live-0.1.0-beta.6.zip",
+      "packagePath": "modules/DW-Live-0.1.0-beta.6.zip",
+      "sha256": "6ba787d88d78ef86bea6fe971a22cd7faba4c9f6890c4379e4ffbdc69d86bc86",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.6.",
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -220,7 +171,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -230,13 +181,14 @@
       "moduleIdentity": "SP-VID-288-DOCUMENTARYAREA",
       "moduleIdentityNumber": 288,
       "contentType": "video",
-      "version": "1.0.0-beta.3",
+      "version": "1.0.0-beta.4",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.3.zip",
-      "packagePath": "modules/DocumentaryArea-1.0.0-beta.3.zip",
-      "sha256": "ac87476d50b3a56e8dfd3020d1a7fb0cdffdc72e50805b49aa12267dd493a00f",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DocumentaryArea-1.0.0-beta.4.zip",
+      "packagePath": "modules/DocumentaryArea-1.0.0-beta.4.zip",
+      "sha256": "4df11df0c008a68bf2ec98469a28b2268e3d575b85814e167ce8b11810cea3e7",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.0.0-beta.4.",
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -249,7 +201,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -259,13 +211,14 @@
       "moduleIdentity": "SP-VID-066-DRAMACOOL",
       "moduleIdentityNumber": 66,
       "contentType": "video",
-      "version": "1.0.5-beta.2",
+      "version": "1.0.5-beta.4",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.2.zip",
-      "packagePath": "modules/DramaCool-1.0.5-beta.2.zip",
-      "sha256": "bfdc01b60fd2aa7d536ad0b5b023bd0847e8d6c750a71230936b703819b104d9",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaCool-1.0.5-beta.4.zip",
+      "packagePath": "modules/DramaCool-1.0.5-beta.4.zip",
+      "sha256": "71ff79d2d839825988db4dfc27282ceb6f3232e858ed274624bcb7f90095f297",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Search now strips an episode suffix and year, so \"Family Register (2026) Episode 113\" finds the show; version 1.0.5-beta.4.",
         "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -278,7 +231,7 @@
         ]
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -288,13 +241,14 @@
       "moduleIdentity": "SP-VID-035-DRAMAFUN",
       "moduleIdentityNumber": 35,
       "contentType": "video",
-      "version": "4.0.3",
+      "version": "4.0.4",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.3.zip",
-      "packagePath": "modules/DramaFun-4.0.3.zip",
-      "sha256": "f6ae065f34839de9d210730fcf95ffbd77cab888861120242a6176f749eaa9af",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/DramaFun-4.0.4.zip",
+      "packagePath": "modules/DramaFun-4.0.4.zip",
+      "sha256": "cd0b9749f21ae1c1c23241d93458b0aabe750ed1e06011563e992f271ff47717",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Catalogue search now sends a full browser User-Agent so the site search endpoint answers; version 4.0.4.",
         "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -303,37 +257,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
-      "notes": "No known issues reported."
-    },
-    {
-      "moduleId": "justanime-v1",
-      "name": "JustAnime 1080p",
-      "moduleFamilyId": "justanime_v1",
-      "moduleIdentity": "SP-VID-064-JUSTANIME",
-      "moduleIdentityNumber": 64,
-      "contentType": "video",
-      "version": "1.0.3",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/JustAnime-1.0.3.zip",
-      "packagePath": "modules/JustAnime-1.0.3.zip",
-      "sha256": "d5bdc6bfb68d05b56a50da20cacb83ce05d6a1cfa71e4ad542a9820c46a68a38",
-      "publishedAtMs": 1798681806352,
-      "changelog": [
-        "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
-      ],
-      "presentation": {
-        "category": "Anime",
-        "purpose": "JustAnime 1080p",
-        "recommended": true,
-        "language": "English",
-        "languages": [
-          "sub",
-          "dub"
-        ]
-      },
-      "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -343,13 +267,14 @@
       "moduleIdentity": "SP-VID-078-MEOWTV",
       "moduleIdentityNumber": 78,
       "contentType": "video",
-      "version": "1.1.4",
+      "version": "1.1.6",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.4.zip",
-      "packagePath": "modules/MeowTV-1.1.4.zip",
-      "sha256": "625d12aa8eb2b16a9573804a3d70f4d2c30687b63f914beda8c742e44e18d008",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MeowTV-1.1.6.zip",
+      "packagePath": "modules/MeowTV-1.1.6.zip",
+      "sha256": "9cb452181075f182afb835ebf0f4a0a63b49692c5b7a625223e21fcde008cc03",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "New MeowTV per-source stream API, fresh single-use ticket, pure-JS asset decryptor, Acme multi-stream list and multi-source retries; robust JSON extraction from the decryptor; version 1.1.6.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "presentation": {
@@ -359,7 +284,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Some TMDB titles have no stream on MeowTV."
     },
     {
@@ -369,13 +294,14 @@
       "moduleIdentity": "SP-VID-083-MOVIEDB",
       "moduleIdentityNumber": 83,
       "contentType": "video",
-      "version": "0.1.0-beta.30",
+      "version": "0.1.0-beta.31",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.30.zip",
-      "packagePath": "modules/MovieDB-0.1.0-beta.30.zip",
-      "sha256": "43b609d4d8b7717947e3658fa4a63fa3caf73d4c9af28ee4e2f0f9cd79165cbe",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/MovieDB-0.1.0-beta.31.zip",
+      "packagePath": "modules/MovieDB-0.1.0-beta.31.zip",
+      "sha256": "684b53e414275d757c48c75cbe41038fc58e95e8983ca2e71b1394903b05ff26",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.31.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30."
       ],
       "presentation": {
@@ -388,7 +314,7 @@
         ]
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Site pages are Cloudflare-blocked from some IPs; search/details use the TMDB fallback."
     },
     {
@@ -398,13 +324,14 @@
       "moduleIdentity": "SP-VID-087-MOVIEZZ",
       "moduleIdentityNumber": 87,
       "contentType": "video",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.4.zip",
-      "packagePath": "modules/Moviezz-1.2.4.zip",
-      "sha256": "1b16b365fb91e03f83d8509c4a36f6684e56b2446db4e4af4211a81806dd9280",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Moviezz-1.2.5.zip",
+      "packagePath": "modules/Moviezz-1.2.5.zip",
+      "sha256": "399dcae82d1921494d46e0626b500df6f7fddca8fc38c47fd5624398dbeb99f7",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.2.5.",
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "presentation": {
@@ -414,7 +341,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -424,13 +351,14 @@
       "moduleIdentity": "SP-VID-076-MOVY",
       "moduleIdentityNumber": 76,
       "contentType": "video",
-      "version": "0.1.0-beta.11",
+      "version": "0.1.0-beta.12",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.11.zip",
-      "packagePath": "modules/Movy-0.1.0-beta.11.zip",
-      "sha256": "c03a56e790d86409040d6bef54652f613688c0a9f244468e81c47ad086b50c06",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Movy-0.1.0-beta.12.zip",
+      "packagePath": "modules/Movy-0.1.0-beta.12.zip",
+      "sha256": "d679cb39606536ff1487160152665e1d934093f71081f874683070efa4add535",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.12.",
         "Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11."
       ],
       "presentation": {
@@ -440,7 +368,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -450,13 +378,14 @@
       "moduleIdentity": "SP-VID-086-PLAVIOHD",
       "moduleIdentityNumber": 86,
       "contentType": "video",
-      "version": "1.2.3",
+      "version": "1.2.4",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.3.zip",
-      "packagePath": "modules/PlavioHD-1.2.3.zip",
-      "sha256": "084767f901de7308320d647735841a4054bd167a8960bf4ca6a7639e587eb3a1",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/PlavioHD-1.2.4.zip",
+      "packagePath": "modules/PlavioHD-1.2.4.zip",
+      "sha256": "9086adf06f3b407fe4958b5dfdfa7efdf99eed41713cdba68177793cb0edb94c",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.2.4.",
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3."
       ],
       "presentation": {
@@ -466,7 +395,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
     },
     {
@@ -476,13 +405,14 @@
       "moduleIdentity": "SP-VID-111-PUBLIC-SPORTS-LIVE",
       "moduleIdentityNumber": 111,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
+      "version": "0.1.0-beta.7",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.6.zip",
-      "packagePath": "modules/Public-Sports-Live-0.1.0-beta.6.zip",
-      "sha256": "15e13fa1db96bc04b2a494830a82f81b517abb105535442f3845722a9b9b8909",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-Sports-Live-0.1.0-beta.7.zip",
+      "packagePath": "modules/Public-Sports-Live-0.1.0-beta.7.zip",
+      "sha256": "6cb5fb8150608b3d5d056a2599a15fe031a23034dad387ec1b445d8ffc107e85",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -491,7 +421,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -501,13 +431,14 @@
       "moduleIdentity": "SP-VID-113-PUBLIC-TV-LIVE",
       "moduleIdentityNumber": 113,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
+      "version": "0.1.0-beta.7",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.6.zip",
-      "packagePath": "modules/Public-TV-Live-0.1.0-beta.6.zip",
-      "sha256": "f53bd4c75f79a9795b0c669f61c248cf13934952668847844ec28c1c93814cb7",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Public-TV-Live-0.1.0-beta.7.zip",
+      "packagePath": "modules/Public-TV-Live-0.1.0-beta.7.zip",
+      "sha256": "a25fce96e8b4065fae27d13cc53ae171897b26a975140e3151dacebf18eb971d",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -516,7 +447,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -531,7 +462,7 @@
       "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/RareAnimes-1.0.0.zip",
       "packagePath": "modules/RareAnimes-1.0.0.zip",
       "sha256": "73dca2fe1872a57781934a1b926df35f244522269e252470c621e72890417f13",
-      "publishedAtMs": 1798681806352,
+      "publishedAtMs": 1798775122000,
       "changelog": [
         "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
       ],
@@ -542,34 +473,8 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
-    },
-    {
-      "moduleId": "raptor-v1",
-      "name": "Raptor 2160p",
-      "moduleFamilyId": "raptor_v1",
-      "moduleIdentity": "SP-VID-084-RAPTOR",
-      "moduleIdentityNumber": 84,
-      "contentType": "video",
-      "version": "1.2.4",
-      "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Raptor-1.2.4.zip",
-      "packagePath": "modules/Raptor-1.2.4.zip",
-      "sha256": "984a6a17538e7781a97a813a3e913950f1c690f410ad2b6199b311fa25765005",
-      "publishedAtMs": 1798681806352,
-      "changelog": [
-        "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4."
-      ],
-      "presentation": {
-        "category": "Movies & TV",
-        "purpose": "Raptor 2160p",
-        "recommended": false,
-        "language": "English"
-      },
-      "status": "degraded",
-      "lastChecked": 1798681806352,
-      "notes": "Some titles are blocked by the stream host from cloud IPs; returns a clear busy message."
     },
     {
       "moduleId": "shahiid-v1",
@@ -578,13 +483,14 @@
       "moduleIdentity": "SP-VID-055-SHAHIID",
       "moduleIdentityNumber": 55,
       "contentType": "video",
-      "version": "2.1.3-beta.6",
+      "version": "2.1.3-beta.7",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.6.zip",
-      "packagePath": "modules/Shahiid-2.1.3-beta.6.zip",
-      "sha256": "6cd1b27c15ebcd5f109f82f0b1fcad18e75c8cbb0084c97f823e3d09b7926d01",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Shahiid-2.1.3-beta.7.zip",
+      "packagePath": "modules/Shahiid-2.1.3-beta.7.zip",
+      "sha256": "b99d2419e413fd1f0bd6aa9fe8ce9a83b9dcbd885226d6056d1478e93ef24286",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 2.1.3-beta.7.",
         "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -593,7 +499,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Some home cards are landing pages with no episodes; series pages play."
     },
     {
@@ -603,13 +509,14 @@
       "moduleIdentity": "SP-VID-026-TOONTALES",
       "moduleIdentityNumber": 26,
       "contentType": "video",
-      "version": "4.0.0-beta.2",
+      "version": "4.0.0-beta.3",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.2.zip",
-      "packagePath": "modules/ToonTales-4.0.0-beta.2.zip",
-      "sha256": "0ace4a2a2f6cf5b696c49b60a563760fb552df652e8ad1320ec4592a1b4a9985",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/ToonTales-4.0.0-beta.3.zip",
+      "packagePath": "modules/ToonTales-4.0.0-beta.3.zip",
+      "sha256": "02d0405b3d07ae147cb52cf60b3b6c2190854938ee49887fbd086b6a69aa0cd9",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; short items keep their range/size checks; version 4.0.0-beta.3.",
         "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -618,7 +525,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -628,13 +535,14 @@
       "moduleIdentity": "SP-VID-091-TUBI",
       "moduleIdentityNumber": 91,
       "contentType": "video",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.2.zip",
-      "packagePath": "modules/Tubi-1.2.2.zip",
-      "sha256": "3cd9cc8109649f1effc40e42b1b4bb22ed41bd08a5467d27ea01b84bc3d307d9",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/Tubi-1.2.3.zip",
+      "packagePath": "modules/Tubi-1.2.3.zip",
+      "sha256": "fd53e9dbc39c77160371e47b9e3fd195844e1b37591158320ab1ed5d80e6a151",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.2.3.",
         "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
       ],
       "presentation": {
@@ -644,7 +552,7 @@
         "language": "English"
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Some Tubi titles list no video for the current region."
     },
     {
@@ -654,13 +562,14 @@
       "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
       "moduleIdentityNumber": 116,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
+      "version": "0.1.0-beta.7",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.6.zip",
-      "packagePath": "modules/World-TV-Live-0.1.0-beta.6.zip",
-      "sha256": "3915378ba6d8e13a6c013125c30c6a5cd4357ff7f550819dd34536722c0fe1f2",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/World-TV-Live-0.1.0-beta.7.zip",
+      "packagePath": "modules/World-TV-Live-0.1.0-beta.7.zip",
+      "sha256": "1edb48c835912b215650539ace1b31fa49e73cdf550fa7d9ef43e69204d31437",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 0.1.0-beta.7.",
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "presentation": {
@@ -669,7 +578,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -679,13 +588,14 @@
       "moduleIdentity": "SP-VID-048-XSTREAM",
       "moduleIdentityNumber": 48,
       "contentType": "video",
-      "version": "1.3.5-beta.10",
+      "version": "1.3.5-beta.11",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.10.zip",
-      "packagePath": "modules/X-Stream-1.3.5-beta.10.zip",
-      "sha256": "dfd55f97c03a507e5492a1909aee0cf7e7af396817838e6dab0d23d33fc005ed",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/X-Stream-1.3.5-beta.11.zip",
+      "packagePath": "modules/X-Stream-1.3.5-beta.11.zip",
+      "sha256": "4d59e250ad131d45f7bcd4e1ded112e6fb87e4d4ad221623b89e27d106fa2a17",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.3.5-beta.11.",
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10."
       ],
       "presentation": {
@@ -694,7 +604,7 @@
         "language": "English"
       },
       "status": "healthy",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "No known issues reported."
     },
     {
@@ -704,13 +614,14 @@
       "moduleIdentity": "SP-VID-200-YASTREAM",
       "moduleIdentityNumber": 200,
       "contentType": "video",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minAppVersion": "9.0.112",
-      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.1.zip",
-      "packagePath": "modules/YASTREAM-1.0.1.zip",
-      "sha256": "0fea12350f1f2e722873dd9ce12c4fac7f948bbd16c1a278ef07a33f5759e9ba",
-      "publishedAtMs": 1798681806352,
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/max-modules/main/modules/YASTREAM-1.0.2.zip",
+      "packagePath": "modules/YASTREAM-1.0.2.zip",
+      "sha256": "7151813b2969eca27d4054243fa9f3b2289645c0d7a0af51a62921664375054d",
+      "publishedAtMs": 1798775122000,
       "changelog": [
+        "Live stream audit fixes; version 1.0.2.",
         "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
       ],
       "presentation": {
@@ -723,7 +634,7 @@
         ]
       },
       "status": "degraded",
-      "lastChecked": 1798681806352,
+      "lastChecked": 1798775122000,
       "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
     }
   ]

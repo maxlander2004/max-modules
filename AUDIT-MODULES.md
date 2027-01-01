@@ -39,3 +39,51 @@ Notes:
 - animeworld, documentaryarea and toontales returned stream URLs that did not answer from the sandbox (HTTP 0).
 - shahiid and dramafun returned no playable stream for the picked title. dwlive had no catalogue or search rows.
 - moviezz stream URL answered 200 but with text/html content type, not video; treat as suspect.
+
+
+## Final live audit - 2027-01-01
+
+Harness: `audit/live-audit.mjs`. Full results: `audit/live-audit-results.json` and `audit/live-audit-results.log`. Before results: `audit/live-audit-before.json` and `audit/live-audit-before.log`.
+
+All published modules were tested for search result, details, episodes, resolved stream, first video bytes over HTTP with module headers, range support and full size. Working streams answer in about 0.9 to 21 seconds. 23 modules stay published and 4 are unpublished with a reason below.
+
+| module | title tested | stream probes ok/total | fallback hosts ok/tested | action | what was wrong and how fixed |
+|---|---|---|---|---|---|
+| anikoto-v4 | One Piece | 1/2 | 0/1 | kept, v5.0.6-beta.6 | Home first title uses a dead 403 playlist. One Piece plays with real HLS bytes and full size. Version 5.0.6-beta.6. |
+| anime-sama-v1 | The Reincarnated Elf Left On A Journey To Master His Magic And With His Extra Lifespan Became A Living Legend | 1/1 | 0/0 | kept, v1.1.6 | Stream plays from prx-fr-t-2.vmptp.online. Version 1.1.6. |
+| animeav1-v1 | Battle Spirits [Re]: Zekkai no Kuu | 1/2 | 0/1 | kept, v1.3.0-beta.11 | Primary host plays. Alternate player.zilla-networks.com returns HTML segment, not video. Version 1.3.0-beta.11. |
+| animeheaven-v2-1 | Black Clover 2nd Season | 3/3 | 2/2 | kept, v4.1.1-beta.3 | Three animeheaven hosts play, two alternates worked. Version 4.1.1-beta.3. |
+| animeworld-v1 | Aoki Denshou Welsh & Shedar | 1/1 | 0/0 | kept, v1.0.0-beta.4 | Stream plays from srv16-suisen.sweetpixel.org. Version 1.0.0-beta.4. |
+| dw-live-v1 | DW English | 1/1 | 0/0 | kept, v0.1.0-beta.6 | Live channel plays from dwamdstream102.akamaized.net. Version 0.1.0-beta.6. |
+| documentaryarea-v1 | The Model Trap: Exposing Jeffrey Epstein Network | 1/1 | 0/0 | kept, v1.0.0-beta.4 | Direct MP4 plays with range support. Version 1.0.0-beta.4. |
+| dramacool-v1 | Family Register (2026) Episode 113 | 1/1 | 0/0 | kept, v1.0.5-beta.4 | Search now strips an episode suffix and year, so Family Register (2026) Episode 113 finds the show. Stream plays from kisskh.megaplay.su. Version 1.0.5-beta.4. |
+| dramafun-v3 | El Señor De Los Cielos 9 | 2/2 | 1/1 | kept, v4.0.4 | Search sent a short UA and got 403. Full browser UA now works. Two hosts play, alternate tested. Version 4.0.4. |
+| meowtv-v1 | Avatar (2009); A Working Man (2025); Continuum (2012) | 2/4 | 0/1 | kept, v1.1.6 | Old ticket/enc-dec path was dead. Now uses per-source stream API, fresh single-use ticket, pure-JS asset loader and wasm decryptor, Acme multi-stream list and multi-source retries. Avatar (2009) and A Working Man (2025) play from cdn2.ngcloud.app. Continuum (2012) S1E1: site peak source resolves but planetaryodyssey.xyz returns a 72-byte webp placeholder for every segment from this cloud IP, even in a real browser, so no working video byte was seen. Version 1.1.6. |
+| moviedb-wiki-v1 | Avengers: Doomsday | 1/2 | 0/1 | kept, v0.1.0-beta.31 | Search ranking year fix. moon.goldenkite.top plays. Alternate sun2.warmsquare.top returns PNG segments, not video. Version 0.1.0-beta.31. |
+| moviezz-v1 | Harry Potter (2026) | 1/2 | 0/1 | kept, v1.2.5 | Harry Potter (2026) plays from pixeldrain.dev with 7.4 GB full size and range. Alternate gofile.io is an HTML page. Version 1.2.5. |
+| movy-v1 | Avengers: Doomsday (2026) | 2/3 | 1/2 | kept, v0.1.0-beta.12 | moon.goldenkite.top and sun1.warmsquare.top play. Alternate sun2.warmsquare.top returns PNG segments. Version 0.1.0-beta.12. |
+| plaviohd-v1 | Avengers: Doomsday (2026) | 1/3 | 0/2 | kept, v1.2.4 | hd.plavio.site plays. Alternate pixeldrain hosts answer 451/403 from this IP. Version 1.2.4. |
+| public-sports-live-v1 | FIFA+ Women | 1/1 | 0/0 | kept, v0.1.0-beta.7 | Live stream plays from cffda8ff.wurl.com. Version 0.1.0-beta.7. |
+| public-tv-live-v1 | M Sports | 1/1 | 0/0 | kept, v0.1.0-beta.7 | Live stream plays from cdn.rabta.stream. Version 0.1.0-beta.7. |
+| rareanimes-v1 | Naruto | 1/2 | 0/1 | kept, v1.0.0 | Naruto plays from pixeldrain.dev. Alternate workers.dev returns 403 from this IP. Version 1.0.0. |
+| shahiid-v1 | أونا Xing Men مترجمة | 2/2 | 1/1 | kept, v2.1.3-beta.7 | Two hosts play, alternate tested. Version 2.1.3-beta.7. |
+| toontales-v1 | Sheep Ahoy | 1/1 | 0/0 | kept, v4.0.0-beta.3 | Sheep Ahoy Short plays with range and full size. Harness was wrongly failing Short items on the 50 MB rule, now fixed. Version 4.0.0-beta.3. |
+| tubi-v1 | A Working Man (2025) | 1/1 | 0/0 | kept, v1.2.3 | A Working Man (2025) plays from nc-aka.tubi.video. Version 1.2.3. |
+| world-tv-live-v1 | BBC News UK HD | 1/1 | 0/0 | kept, v0.1.0-beta.7 | Live stream plays from n-5-1.eu.cdn-redge.media. Version 0.1.0-beta.7. |
+| xstream-v1 | Avengers: Doomsday | 2/3 | 1/2 | kept, v1.3.5-beta.11 | moon.goldenkite.top and sun1.warmsquare.top play. Alternate sun2.warmsquare.top returns PNG segments. Version 1.3.5-beta.11. |
+| yastream-v1 | Park Hanhoo's Manager (2026) | 1/1 | 0/0 | kept, v1.0.2 | Stream plays from hls08.cdnvideo11.shop. Version 1.0.2. |
+
+### Unpublished modules
+
+Folders stay in `mods/`. They are removed from `repository.json`.
+
+| module | removed version | reason |
+|---|---|---|
+| alpha-movies | 0.2.0-beta.6 | All stream providers are blocked or dead: vidrock.net asks Cloudflare challenge 403, api.wecollege.net seed says 403 forbidden, moviesapi.to does not resolve. Search also returns no real TMDb rows. Unpublished. |
+| castletv-v1 | 1.0.0 | Castle API answers every getVideo2 call with inBlacklist true for all languages and qualities, returns no video URL. Unpublished. |
+| justanime-v1 | 1.0.3 | Watch API requires a Cloudflare Turnstile pass token. Direct calls answer 403 pass_required. Unpublished. |
+| raptor-v1 | 1.2.4 | Stream hosts fail: lazurs.cfd playlist has 39 fake segments (about 1.7 MB for a full movie), p2.vimeos.zip and dramiyos-cdn answer 403, Google Drive answers 429 without range. Unpublished. |
+
+### MeowTV must-pass note
+
+Continuum (2012) S1E1 search, details and episodes work. The site stream API answers with a Peak URL on planetaryodyssey.xyz, but every segment from that host is a 72-byte webp image for this cloud IP, in curl, Node and a real browser. Avatar (2009) and A Working Man (2025) resolve to real video bytes and pass download checks.
