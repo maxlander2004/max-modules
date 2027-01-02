@@ -42,9 +42,9 @@ const MODULE_NOTES = {
   'raptor-v1': 'Some titles are blocked by the stream host from cloud IPs; returns a clear busy message.',
   'shahiid-v1': 'Offline in this cloud audit: every server fails validation for the tested series.',
   'moviezz-v1': 'Offline in this cloud audit: the Stremio addon returns empty streams.',
-  'netflix-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
-  'prime-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
-  'disney-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit.',
+  'netflix-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group.',
+  'prime-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group.',
+  'disney-mirror-v1': 'Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group.',
   'anikoto-v4': 'Primary stream host rate-limits cloud IPs; slower pace and one retry with backoff added; second fallback host not yet wired; degraded if both hosts 429.',
   'tubi-v1': 'Some Tubi titles list no video for the current region.',
   'yastream-v1': 'Asian-drama-only catalogue; backend search only covers the first catalogue page.',
@@ -463,7 +463,7 @@ const MODULES = [
   },
 
   {
-    "zip": "NetflixMirror-1.0.0.zip",
+    "zip": "NetflixMirror-1.0.1.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Netflix Mirror 480p-1080p",
@@ -474,7 +474,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "PrimeMirror-1.0.0.zip",
+    "zip": "PrimeMirror-1.0.1.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Prime Video Mirror 480p-1080p",
@@ -485,7 +485,7 @@ const MODULES = [
     ]
   },
   {
-    "zip": "DisneyMirror-1.0.0.zip",
+    "zip": "DisneyMirror-1.0.1.zip",
     "presentation": {
       "category": "Movies & TV",
       "purpose": "Disney+ Mirror 480p-1080p",
@@ -662,7 +662,7 @@ const defaultModulesMessage = [repositoryId, String(publishedAtMs),
   defaultModules.video ?? '', '', ''].join('\n');
 
 // Bundle: a zip of all module zips, as in the official catalogue.
-const BUNDLE_VERSION = 12;
+const BUNDLE_VERSION = 13;
 const bundleRelative = `bundles/Max-Modules-Bundle-${BUNDLE_VERSION}.zip`;
 const bundlePath = `/maxlander2004/max-modules/main/${bundleRelative}`;
 const bundleAbsolute = path.join(root, bundleRelative);

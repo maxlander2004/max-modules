@@ -958,19 +958,19 @@
             var probe = await rawReq(fileUrl, hdrs, 'GET', null, 10000);
             var txt = String(probe.text || '');
             if (txt.indexOf('220884') >= 0 || /only valid users allowed/i.test(txt)) return { abuse: true };
+            var h = labelQ;
             if (/#EXT-X-STREAM-INF/.test(txt)) {
               var variants = parseMaster(txt, fileUrl);
               if (variants.length) {
-                variants.forEach(function (v) {
-                  var h = v.height || labelQ;
-                  var q = h ? h + 'p' : 'Quality unknown';
-                  entries.push(makeEntry(v.url, 'hls', q, h, label, hdrs, 0, subtitles));
-                });
-                continue;
+                var best = variants[0];
+                for (var vi = 1; vi < variants.length; vi += 1) {
+                  if ((variants[vi].height || 0) > (best.height || 0)) best = variants[vi];
+                }
+                if (!h && best.height) h = best.height;
               }
             }
-            var q2 = labelQ ? labelQ + 'p' : 'Quality unknown';
-            entries.push(makeEntry(fileUrl, 'hls', q2, labelQ, label, hdrs, 0, subtitles));
+            var q2 = h ? h + 'p' : (labelQ ? labelQ + 'p' : 'Quality unknown');
+            entries.push(makeEntry(fileUrl, 'hls', q2, h || labelQ, label, hdrs, 0, subtitles));
           } else {
             if (!size) size = await probeSize(fileUrl, hdrs);
             var q3 = labelQ ? labelQ + 'p' : 'Quality unknown';
