@@ -1,0 +1,73 @@
+{
+ "moduleId": "alpha-movies",
+ "dir": "alphamovies",
+ "startedAt": 1798846878743,
+ "tests": [
+  {
+   "query": "Harry Potter",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "Harry Potter and the Philosopher's Stone (2001)",
+       "year": "2001",
+       "type": "movie",
+       "href": "alpha:Q102438"
+      }
+     ],
+     "match": {
+      "title": "Harry Potter and the Philosopher's Stone (2001)",
+      "year": "2001",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "alpha:Q102438 (2001)",
+     "year": 2001,
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "alpha:Q102438",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Provider is busy, try again.",
+     "top": {
+      "quality": "",
+      "size": 0
+     },
+     "entries": [],
+     "responseMs": 901
+    }
+   },
+   "startedAt": 1798846878785,
+   "ok": false,
+   "reason": "no stream: Provider is busy, try again.",
+   "durationMs": 3753
+  }
+ ],
+ "version": "0.2.0-beta.6",
+ "name": "Alpha Movies 2160p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 3795,
+ "logs": [
+  "[Alpha Movies] parked www.themoviedb.org for 60s (http 403)",
+  "[Alpha Movies] search \"Harry Potter\" -> 1 cards (25 entity hits)",
+  "[Alpha Movies] parked vidrock.net for 60s (http 403)",
+  "[Alpha Movies] candidates: 0 total (0 vidrock, 0 videasy, 0 unity)"
+ ]
+}

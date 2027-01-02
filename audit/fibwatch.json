@@ -1,0 +1,81 @@
+{
+ "moduleId": "fibwatch-v1",
+ "dir": "fibwatch",
+ "startedAt": 1798846882592,
+ "tests": [
+  {
+   "query": "Avatar",
+   "steps": {
+    "search": {
+     "count": 3,
+     "top": [
+      {
+       "title": "Avatar (2009)",
+       "year": "",
+       "type": "movie",
+       "href": "tmdb:19995:movie"
+      },
+      {
+       "title": "Avatar (1964)",
+       "year": "",
+       "type": "movie",
+       "href": "tmdb:1544429:movie"
+      },
+      {
+       "title": "Avatar (2011)",
+       "year": "",
+       "type": "movie",
+       "href": "tmdb:282908:movie"
+      }
+     ],
+     "match": {
+      "title": "Avatar (2009)",
+      "year": "",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Avatar",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "tmdb:19995:movie",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Could not find this title on FibWatch.",
+     "top": {
+      "quality": "",
+      "size": 0
+     },
+     "entries": [],
+     "responseMs": 101
+    }
+   },
+   "startedAt": 1798846882626,
+   "ok": false,
+   "reason": "no stream: Could not find this title on FibWatch.",
+   "durationMs": 406
+  }
+ ],
+ "version": "1.0.1",
+ "name": "FibWatch",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 440,
+ "logs": [
+  "[FibWatch] fibwatchPageUrl: FibWatch is checking this connection. Try again on mobile data."
+ ]
+}

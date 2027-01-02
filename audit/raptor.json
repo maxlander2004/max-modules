@@ -1,0 +1,239 @@
+{
+ "moduleId": "raptor-v1",
+ "dir": "raptor",
+ "startedAt": 1798846868505,
+ "tests": [
+  {
+   "query": "Harry Potter",
+   "steps": {
+    "search": {
+     "count": 19,
+     "top": [
+      {
+       "title": "Harry Potter (2026)",
+       "year": "2026",
+       "type": "tv",
+       "href": "https://www.themoviedb.org/tv/224377"
+      },
+      {
+       "title": "Harry Potter and the Philosopher's Stone (2001)",
+       "year": "2001",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/671"
+      },
+      {
+       "title": "Harry Potter and the Chamber of Secrets (2002)",
+       "year": "2002",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/672"
+      },
+      {
+       "title": "Harry Potter and the Prisoner of Azkaban (2004)",
+       "year": "2004",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/673"
+      },
+      {
+       "title": "Harry Potter and the Goblet of Fire (2005)",
+       "year": "2005",
+       "type": "movie",
+       "href": "https://www.themoviedb.org/movie/674"
+      }
+     ],
+     "match": {
+      "title": "Harry Potter (2026)",
+      "year": "2026",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "Harry Potter (2026)",
+     "year": "2026",
+     "type": "tv"
+    },
+    "episodes": {
+     "count": 8,
+     "first": "The Boy Who Lived",
+     "picked": "The Boy Who Lived"
+    },
+    "playRef": "https://www.themoviedb.org/tv/224377/season/1/episode/1",
+    "kind": "tv",
+    "stream": {
+     "count": 5,
+     "hosts": [
+      "lazurs.cfd",
+      "s1.vimeos.net"
+     ],
+     "top": {
+      "quality": "1080p",
+      "size": 0
+     },
+     "entries": [
+      {
+       "url": "https://lazurs.cfd/x/AUvx_c2WLauZ56feB3hF-3seAP5PmuwKFPdIh6ksXBTUCU5PvDRQpyLCFLTBUlTwPOz655FfNgOcTnIh6JOzWdcYxX0l55cM7KZ1bMIPCChTJmlXPHgwPsnotH5daxNcj",
+       "host": "lazurs.cfd",
+       "quality": "1080p",
+       "type": "mp4",
+       "streamType": "mp4",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Origin"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://svstream.cc/",
+        "Origin": "https://svstream.cc"
+       }
+      },
+      {
+       "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_x/index-v1-a1.m3u8?pg=b4f0d655278dba78c8f9ebd02ade0667&s=1798846870&e=10800&v=508510300&sp=0&fr=sz",
+       "host": "s1.vimeos.net",
+       "quality": "872p",
+       "type": "hls",
+       "streamType": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "X-XVS-Playback"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "X-XVS-Playback": "3fd639ad81f2bcd78cd7e1b6281afe4d97e384a251e2e3b8effc0a03966f0d67"
+       }
+      },
+      {
+       "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_h/index-v1-a1.m3u8?pg=b4f0d655278dba78c8f9ebd02ade0667&s=1798846870&e=10800&v=508510300&sp=0&fr=sz",
+       "host": "s1.vimeos.net",
+       "quality": "582p",
+       "type": "hls",
+       "streamType": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "X-XVS-Playback"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "X-XVS-Playback": "3fd639ad81f2bcd78cd7e1b6281afe4d97e384a251e2e3b8effc0a03966f0d67"
+       }
+      },
+      {
+       "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_n/index-v1-a1.m3u8?pg=b4f0d655278dba78c8f9ebd02ade0667&s=1798846870&e=10800&v=508510300&sp=0&fr=sz",
+       "host": "s1.vimeos.net",
+       "quality": "388p",
+       "type": "hls",
+       "streamType": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "X-XVS-Playback"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "X-XVS-Playback": "3fd639ad81f2bcd78cd7e1b6281afe4d97e384a251e2e3b8effc0a03966f0d67"
+       }
+      },
+      {
+       "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_l/index-v1-a1.m3u8?pg=b4f0d655278dba78c8f9ebd02ade0667&s=1798846870&e=10800&v=508510300&sp=0&fr=sz",
+       "host": "s1.vimeos.net",
+       "quality": "290p",
+       "type": "hls",
+       "streamType": "hls",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "X-XVS-Playback"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "X-XVS-Playback": "3fd639ad81f2bcd78cd7e1b6281afe4d97e384a251e2e3b8effc0a03966f0d67"
+       }
+      }
+     ],
+     "responseMs": 9152
+    },
+    "probes": [
+     {
+      "url": "https://lazurs.cfd/x/AUvx_c2WLauZ56feB3hF-3seAP5PmuwKFPdIh6ksXBTUCU5PvDRQpyLCFLTBUlTwPOz655FfNgOcTnIh6JOzWdcYxX0l55cM7KZ1bMIPCChTJmlXPHgwPsnotH5daxNcjsNVb5NV9esToWBCdLMIR1-1CRFW2XK",
+      "host": "lazurs.cfd",
+      "quality": "1080p",
+      "server": "",
+      "hls": true,
+      "status": 200,
+      "contentType": "application/vnd.apple.mpegurl",
+      "variantRes": "",
+      "live": false,
+      "durationSec": 2700,
+      "segmentCount": 39,
+      "segment": {
+       "status": 206,
+       "contentType": "video/mp2t",
+       "bytes": 99828,
+       "fullBytes": 99828,
+       "video": true
+      },
+      "estimatedBytes": 3893292,
+      "playlistPreview": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:8\n#EXT-X-MEDIA-SEQUENCE:0\n#EXT-X-PLAYLIST-TYPE:VOD\n#EXTINF:8.000000,\nhttps://lazurs.cfd/x/AZthVBs7d1hdTNgHGFl315yVVO48Vs59XsNg95pfwDLsNYQSXoBTWBGgYK3CnaKYyRgMDLoE1th2ubNOcv2Pplj3InQfklnVqRPeIPE0_2nf8xfG5jistys\n#EXTINF:8.000000,\nhttps://lazurs.cfd/x/AW2sWi5InCJLk3MEJIGh7ZGHzmsl9hdBhYj5OrzRPnsHo_JEmrmgSFnza0MionUjwR5GM7JH7VH4kqHALZ0N5WeZmVS8KMR50gN_E6gK",
+      "headers": [
+       "User-Agent",
+       "Referer",
+       "Origin"
+      ],
+      "rangeSupported": true,
+      "downloadOk": false,
+      "ok": false,
+      "problems": [
+       "estimated size 3.7MB < 50MB"
+      ],
+      "requestMs": 9734
+     },
+     {
+      "url": "https://s1.vimeos.net/hls2/pg/02/00016/szlsd7pt4o0x_x/index-v1-a1.m3u8?pg=b4f0d655278dba78c8f9ebd02ade0667&s=1798846870&e=10800&v=508510300&sp=0&fr=szlsd7pt4o0x&srv=direct&po=vimeo",
+      "host": "s1.vimeos.net",
+      "quality": "872p",
+      "server": "",
+      "hls": true,
+      "status": 403,
+      "ok": false,
+      "problems": [
+       "playlist HTTP 403"
+      ],
+      "requestMs": 9937
+     }
+    ],
+    "streamOk": false,
+    "downloadOk": false,
+    "hostsReturned": 2,
+    "distinctWorkingHosts": 0,
+    "fallback": "FAILED (only 0 working host; failed: lazurs.cfd=estimated size 3.7MB < 50MB, s1.vimeos.net=playlist HTTP 403)"
+   },
+   "startedAt": 1798846868540,
+   "ok": false,
+   "reason": "no working stream: lazurs.cfd [estimated size 3.7MB < 50MB] | s1.vimeos.net [playlist HTTP 403]",
+   "durationMs": 10146
+  }
+ ],
+ "version": "1.2.4",
+ "name": "Raptor 2160p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [
+  "lazurs.cfd",
+  "s1.vimeos.net"
+ ],
+ "fallbacksTested": 1,
+ "fallbacksWorking": 0,
+ "durationMs": 10181,
+ "logs": []
+}

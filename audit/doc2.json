@@ -1,0 +1,117 @@
+{
+ "moduleId": "documentaryarea-v1",
+ "dir": "documentaryarea",
+ "startedAt": 1798847216333,
+ "tests": [
+  {
+   "query": "The Model Trap: Exposing Jeffrey Epstein Network",
+   "steps": {
+    "search": {
+     "count": 1,
+     "top": [
+      {
+       "title": "The Model Trap: Exposing Jeffrey Epstein Network",
+       "year": 2026,
+       "type": "movie",
+       "href": "https://www.documentaryarea.com/player.php?title=I+am+Ali"
+      }
+     ],
+     "match": {
+      "title": "The Model Trap: Exposing Jeffrey Epstein Network",
+      "year": 2026,
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "I am Ali",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "I am Ali",
+     "picked": "I am Ali"
+    },
+    "playRef": "https://www.documentaryarea.com/player.php?title=I+am+Ali",
+    "kind": "movie",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "www.documentaryarea.com"
+     ],
+     "top": {
+      "quality": "SD",
+      "size": 722034334
+     },
+     "entries": [
+      {
+       "url": "https://www.documentaryarea.com/video.php?playback=086ff45ef5115e720473de5256669008",
+       "host": "www.documentaryarea.com",
+       "quality": "SD",
+       "type": "",
+       "streamType": "",
+       "server": "",
+       "size": 722034334,
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Cookie",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36",
+        "Referer": "https://www.documentaryarea.com/video/I%20am%20Ali/",
+        "Cookie": "PHPSESSID=sqsx0xegh1vmq6y7rmvn1aowwp",
+        "Accept": "video/mp4,video/*,*/*"
+       }
+      }
+     ],
+     "responseMs": 720
+    },
+    "probes": [
+     {
+      "url": "https://www.documentaryarea.com/video.php?playback=086ff45ef5115e720473de5256669008",
+      "host": "www.documentaryarea.com",
+      "quality": "SD",
+      "server": "",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 722034334,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 2348
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798847216365,
+   "ok": true,
+   "durationMs": 5294
+  }
+ ],
+ "version": "1.0.0-beta.9",
+ "name": "DocumentaryArea 720p",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "www.documentaryarea.com"
+ ],
+ "hostsReturned": [
+  "www.documentaryarea.com"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 5326,
+ "logs": []
+}

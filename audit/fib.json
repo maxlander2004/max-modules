@@ -1,0 +1,40 @@
+{
+ "generatedAt": "2027-01-01T23:37:26.196Z",
+ "modules": 1,
+ "ok": 0,
+ "failed": [
+  "fibwatch-v1"
+ ],
+ "results": [
+  {
+   "moduleId": "fibwatch-v1",
+   "dir": "fibwatch",
+   "startedAt": 1798846646072,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday (2026)",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798846646174,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 21
+    }
+   ],
+   "version": "1.0.1",
+   "name": "FibWatch",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 124,
+   "logs": []
+  }
+ ]
+}

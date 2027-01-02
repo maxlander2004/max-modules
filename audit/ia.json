@@ -1,0 +1,140 @@
+{
+ "moduleId": "internetarchive-v1",
+ "dir": "internetarchive",
+ "startedAt": 1798846857629,
+ "tests": [
+  {
+   "query": "Night of the Living Dead",
+   "steps": {
+    "search": {
+     "count": 10,
+     "top": [
+      {
+       "title": "Night of the Living Dead (1968)",
+       "year": "1968",
+       "type": "movie",
+       "href": "https://archive.org/details/Night.Of.The.Living.Dead_1080p"
+      },
+      {
+       "title": "Night of the Living Dead (1968)",
+       "year": "1968",
+       "type": "movie",
+       "href": "https://archive.org/details/night_of_the_living_dead_dvd"
+      },
+      {
+       "title": "Night Of The Living Dead (1968)",
+       "year": "1968",
+       "type": "movie",
+       "href": "https://archive.org/details/Night_Of_The_Living_Dead_raw_HD_WS"
+      },
+      {
+       "title": "Night Of The Living Dead (1968)",
+       "year": "1968",
+       "type": "movie",
+       "href": "https://archive.org/details/NightOfTheLivingDead-MPEG"
+      },
+      {
+       "title": "Night of the Living Dead",
+       "year": "",
+       "type": "movie",
+       "href": "https://archive.org/details/NightOfTheLivingDead_228"
+      }
+     ],
+     "match": {
+      "title": "Night of the Living Dead (1968)",
+      "year": "1968",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "Night of the Living Dead (1968)",
+     "year": "1968",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 9,
+     "first": "NightOfTheLivingDead",
+     "picked": "NightOfTheLivingDead"
+    },
+    "playRef": "https://archive.org/details/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead.mp4",
+    "kind": "tv",
+    "stream": {
+     "count": 1,
+     "hosts": [
+      "archive.org"
+     ],
+     "top": {
+      "quality": "360p · H.264",
+      "size": 0
+     },
+     "entries": [
+      {
+       "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead.mp4",
+       "host": "archive.org",
+       "quality": "360p · H.264",
+       "type": "mp4",
+       "streamType": "mp4",
+       "server": "",
+       "size": "",
+       "headers": [
+        "User-Agent",
+        "Referer",
+        "Accept"
+       ],
+       "sampleHeaders": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Referer": "https://archive.org/",
+        "Accept": "video/mp4,video/*,*/*"
+       }
+      }
+     ],
+     "responseMs": 58
+    },
+    "probes": [
+     {
+      "url": "https://archive.org/download/Night.Of.The.Living.Dead_1080p/NightOfTheLivingDead.mp4",
+      "host": "archive.org",
+      "quality": "360p · H.264",
+      "server": "",
+      "hls": false,
+      "status": 206,
+      "contentType": "video/mp4",
+      "totalBytes": 596808390,
+      "rangeSupported": true,
+      "firstBytes": 262144,
+      "video": true,
+      "downloadOk": true,
+      "ok": true,
+      "problems": [],
+      "requestMs": 798
+     }
+    ],
+    "streamOk": true,
+    "downloadOk": true,
+    "hostsReturned": 1,
+    "distinctWorkingHosts": 1,
+    "fallback": "single host"
+   },
+   "startedAt": 1798846857661,
+   "ok": true,
+   "durationMs": 1854
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Internet Archive",
+ "ok": true,
+ "okCount": 1,
+ "hostsWithWorkingStreams": [
+  "archive.org"
+ ],
+ "hostsReturned": [
+  "archive.org"
+ ],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1886,
+ "logs": []
+}

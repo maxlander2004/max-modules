@@ -1,0 +1,823 @@
+{
+ "generatedAt": "2027-01-01T23:39:52.390Z",
+ "modules": 12,
+ "ok": 1,
+ "failed": [
+  "netflix-mirror-v1",
+  "prime-mirror-v1",
+  "disney-mirror-v1",
+  "alpha-movies",
+  "castletv-v1",
+  "fibwatch-v1",
+  "internetarchive-v1",
+  "justanime-v1",
+  "plexfree-v1",
+  "raptor-v1",
+  "synthetiq-anime-v1"
+ ],
+ "results": [
+  {
+   "moduleId": "netflix-mirror-v1",
+   "dir": "netflixmirror",
+   "startedAt": 1798846762690,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798846768428,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 41
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Netflix Mirror 480p-1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 5779,
+   "logs": []
+  },
+  {
+   "moduleId": "prime-mirror-v1",
+   "dir": "primemirror",
+   "startedAt": 1798846762744,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798846768300,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 31
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Prime Mirror 480p-1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 5587,
+   "logs": []
+  },
+  {
+   "moduleId": "disney-mirror-v1",
+   "dir": "disneymirror",
+   "startedAt": 1798846762749,
+   "tests": [
+    {
+     "query": "One Piece",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798846768518,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 36
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Disney Mirror 480p-1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 5805,
+   "logs": []
+  },
+  {
+   "moduleId": "alpha-movies",
+   "dir": "alphamovies",
+   "startedAt": 1798846762753,
+   "tests": [
+    {
+     "query": "King (2026)",
+     "steps": {
+      "search": {
+       "count": 6,
+       "top": [
+        {
+         "title": "King",
+         "year": "",
+         "type": "tv",
+         "href": "alpha:Q1146542"
+        },
+        {
+         "title": "King (2027)",
+         "year": "2027",
+         "type": "movie",
+         "href": "alpha:Q131178539"
+        },
+        {
+         "title": "King (2003)",
+         "year": "2003",
+         "type": "tv",
+         "href": "alpha:Q3226531"
+        },
+        {
+         "title": "The King (2019)",
+         "year": "2019",
+         "type": "movie",
+         "href": "alpha:Q54801155"
+        },
+        {
+         "title": "The King (2018)",
+         "year": "2018",
+         "type": "movie",
+         "href": "alpha:Q39078694"
+        }
+       ],
+       "match": {
+        "title": "King",
+        "year": "",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "King (2011 TV series)",
+       "year": null,
+       "type": "tv"
+      },
+      "episodes": {
+       "count": 21,
+       "first": "S01E01: Lori Gilbert",
+       "picked": "S01E01: Lori Gilbert"
+      },
+      "playRef": "alpha:tv:38910:1:1",
+      "kind": "tv",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "Provider is busy, try again.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 11897
+      }
+     },
+     "startedAt": 1798846769999,
+     "ok": false,
+     "reason": "no stream: Provider is busy, try again.",
+     "durationMs": 15005
+    }
+   ],
+   "version": "0.2.0-beta.6",
+   "name": "Alpha Movies 2160p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 22251,
+   "logs": [
+    "[Alpha Movies] search \"King (2026)\": entity search had no playable hit, title search recovered 6",
+    "[Alpha Movies] search \"King (2026)\" -> 6 cards (0 entity hits)",
+    "[Alpha Movies] parked streamingunity.vip for 60s (http 403)",
+    "[Alpha Movies] parked vidrock.net for 60s (http 403)",
+    "[Alpha Movies] candidates: 0 total (0 vidrock, 0 videasy, 0 unity)"
+   ]
+  },
+  {
+   "moduleId": "castletv-v1",
+   "dir": "castle",
+   "startedAt": 1798846768331,
+   "tests": [
+    {
+     "query": "King",
+     "steps": {
+      "search": {
+       "count": 20,
+       "top": [
+        {
+         "title": "King",
+         "year": "2026",
+         "type": "movie",
+         "href": "castle://media/9925658857694437"
+        },
+        {
+         "title": "King",
+         "year": "2022",
+         "type": "movie",
+         "href": "castle://media/6689782795765760"
+        },
+        {
+         "title": "King",
+         "year": "2008",
+         "type": "movie",
+         "href": "castle://media/5841007591331840"
+        },
+        {
+         "title": "King & Conqueror",
+         "year": "2025",
+         "type": "tv",
+         "href": "castle://media/9041399861900517"
+        },
+        {
+         "title": "King Tweety",
+         "year": "2022",
+         "type": "movie",
+         "href": "castle://media/5741660012264448"
+        }
+       ],
+       "match": {
+        "title": "King",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "King",
+       "year": "2026",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "castle://media/9925658857694437",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "Castle TV returned no playable stream.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 763
+      }
+     },
+     "startedAt": 1798846768717,
+     "ok": false,
+     "reason": "no stream: Castle TV returned no playable stream.",
+     "durationMs": 1231
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Castle TV 480p-720p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 1617,
+   "logs": []
+  },
+  {
+   "moduleId": "fibwatch-v1",
+   "dir": "fibwatch",
+   "startedAt": 1798846768469,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday (2026)",
+     "steps": {
+      "search": {
+       "count": 0,
+       "top": []
+      }
+     },
+     "startedAt": 1798846768782,
+     "ok": false,
+     "reason": "no search result",
+     "durationMs": 8
+    }
+   ],
+   "version": "1.0.1",
+   "name": "FibWatch",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 321,
+   "logs": []
+  },
+  {
+   "moduleId": "goojara-v1",
+   "dir": "goojara",
+   "startedAt": 1798846768555,
+   "tests": [
+    {
+     "query": "Wildwood",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "Wildwood (2026)",
+         "year": "",
+         "type": "movie",
+         "href": "https://ww1.goojara.to/m5QvqN"
+        }
+       ],
+       "match": {
+        "title": "Wildwood (2026)",
+        "year": "",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Wildwood",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://ww1.goojara.to/m5QvqN",
+      "kind": "movie",
+      "stream": {
+       "count": 1,
+       "hosts": [
+        "web.wootly.ch"
+       ],
+       "top": {
+        "quality": "Wootly DVD",
+        "size": 0
+       },
+       "entries": [
+        {
+         "url": "https://web.wootly.ch/source?id=c0c8feca21aa0651b6f754cdf25723e7ba217332&sig=PHbO24qdoswkNEA8Iwg74g&expire=1798853973&ofs=11&usr=196983",
+         "host": "web.wootly.ch",
+         "quality": "Wootly DVD",
+         "type": "mp4",
+         "streamType": "mp4",
+         "server": "",
+         "size": "",
+         "headers": [],
+         "sampleHeaders": {}
+        }
+       ],
+       "responseMs": 2768
+      },
+      "probes": [
+       {
+        "url": "https://web.wootly.ch/source?id=c0c8feca21aa0651b6f754cdf25723e7ba217332&sig=PHbO24qdoswkNEA8Iwg74g&expire=1798853973&ofs=11&usr=196983",
+        "host": "web.wootly.ch",
+        "quality": "Wootly DVD",
+        "server": "",
+        "hls": false,
+        "status": 206,
+        "contentType": "video/mp4",
+        "totalBytes": 1057879424,
+        "rangeSupported": true,
+        "firstBytes": 262144,
+        "video": true,
+        "downloadOk": true,
+        "ok": true,
+        "problems": [],
+        "requestMs": 11500
+       }
+      ],
+      "streamOk": true,
+      "downloadOk": true,
+      "hostsReturned": 1,
+      "distinctWorkingHosts": 1,
+      "fallback": "single host"
+     },
+     "startedAt": 1798846769506,
+     "ok": true,
+     "durationMs": 13189
+    }
+   ],
+   "version": "1.0.1",
+   "name": "Goojara",
+   "ok": true,
+   "okCount": 1,
+   "hostsWithWorkingStreams": [
+    "web.wootly.ch"
+   ],
+   "hostsReturned": [
+    "web.wootly.ch"
+   ],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 14140,
+   "logs": []
+  },
+  {
+   "moduleId": "internetarchive-v1",
+   "dir": "internetarchive",
+   "startedAt": 1798846768790,
+   "tests": [
+    {
+     "query": "CUKESIM's New Job! ( Charles Chaplin-1915)",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "CUKESIM's New Job! ( Charles Chaplin-1915)",
+         "year": "",
+         "type": "movie",
+         "href": "https://archive.org/details/HisNewJobCharlesChaplin-1915"
+        }
+       ],
+       "match": {
+        "title": "CUKESIM's New Job! ( Charles Chaplin-1915)",
+        "year": "",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "CUKESIM's New Job! ( Charles Chaplin-1915)",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 0,
+       "first": "",
+       "picked": null
+      },
+      "playRef": "https://archive.org/details/HisNewJobCharlesChaplin-1915",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "This item has no MP4 file.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 54
+      }
+     },
+     "startedAt": 1798846773576,
+     "ok": false,
+     "reason": "no stream: This item has no MP4 file.",
+     "durationMs": 1767
+    }
+   ],
+   "version": "1.0.0",
+   "name": "Internet Archive",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 6553,
+   "logs": []
+  },
+  {
+   "moduleId": "justanime-v1",
+   "dir": "justanime",
+   "startedAt": 1798846769948,
+   "tests": [
+    {
+     "query": "ONE PIECE",
+     "steps": {
+      "search": {
+       "count": 24,
+       "top": [
+        {
+         "title": "ONE PIECE",
+         "year": 1999,
+         "type": "",
+         "href": "https://justanime.to/anime/21"
+        },
+        {
+         "title": "One Piece Film: Red",
+         "year": 2022,
+         "type": "",
+         "href": "https://justanime.to/anime/141902"
+        },
+        {
+         "title": "One Piece Film: Z",
+         "year": 2012,
+         "type": "",
+         "href": "https://justanime.to/anime/12859"
+        },
+        {
+         "title": "One Piece: Stampede",
+         "year": 2019,
+         "type": "",
+         "href": "https://justanime.to/anime/105143"
+        },
+        {
+         "title": "ONE PIECE FAN LETTER",
+         "year": 2024,
+         "type": "",
+         "href": "https://justanime.to/anime/182469"
+        }
+       ],
+       "match": {
+        "title": "ONE PIECE",
+        "year": 1999,
+        "type": ""
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": ""
+      },
+      "meta": {
+       "title": "ONE PIECE",
+       "year": 1999
+      },
+      "episodes": {
+       "count": 1180,
+       "first": "S1E1: I'm Luffy! The Man Who Will Become the Pirate King!",
+       "picked": "S1E1: I'm Luffy! The Man Who Will Become the Pirate King!"
+      },
+      "playRef": "https://justanime.to/watch/21/episode/1",
+      "kind": "tv",
+      "stream": {
+       "error": "JustAnime: no playable streams found for animeId=21, ep=1"
+      }
+     },
+     "startedAt": 1798846770768,
+     "ok": false,
+     "reason": "stream error: JustAnime: no playable streams found for animeId=21, ep=1",
+     "durationMs": 6053
+    }
+   ],
+   "version": "1.0.3",
+   "name": "JustAnime 1080p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 6873,
+   "logs": [
+    "[JustAnime] Extracting stream for animeId=21, ep=1, lang=sub",
+    "[JustAnime] MegaPlay exact-language resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/megaplay",
+    "[JustAnime] AniNeko resolver failed: JustAnime: request failed (HTTP 404) for https://core.justanime.to/api/watch/21/episode/1/anineko/sub",
+    "[JustAnime] AnimeGG resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/animegg",
+    "[JustAnime] MegaPlay resolver failed: JustAnime: request failed (HTTP 403) for https://core.justanime.to/api/watch/21/episode/1/megaplay"
+   ]
+  },
+  {
+   "moduleId": "plexfree-v1",
+   "dir": "plexfree",
+   "startedAt": 1798846775343,
+   "tests": [
+    {
+     "query": "The Matador (2005)",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "The Matador (2005)",
+         "year": "2005",
+         "type": "movie",
+         "href": "https://watch.plex.tv/movie/5d776833961905001eb93597"
+        }
+       ],
+       "match": {
+        "title": "The Matador (2005)",
+        "year": "2005",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "The Matador (2005)",
+       "year": "2005",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://watch.plex.tv/movie/5d776833961905001eb93597",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "DRM-protected on Plex (Widevine). It cannot play here.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 5473
+      }
+     },
+     "startedAt": 1798846781116,
+     "ok": false,
+     "reason": "no stream: DRM-protected on Plex (Widevine). It cannot play here.",
+     "durationMs": 7944
+    }
+   ],
+   "version": "1.1.0",
+   "name": "Plex Free",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 13718,
+   "logs": []
+  },
+  {
+   "moduleId": "raptor-v1",
+   "dir": "raptor",
+   "startedAt": 1798846776821,
+   "tests": [
+    {
+     "query": "Avengers: Doomsday (2026)",
+     "steps": {
+      "search": {
+       "count": 5,
+       "top": [
+        {
+         "title": "Avengers: Doomsday (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1003596"
+        },
+        {
+         "title": "Avengers: Doomsday World Premiere (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1870711"
+        },
+        {
+         "title": "Countdown to Avengers: Doomsday Official Podcast (2026)",
+         "year": "2026",
+         "type": "tv",
+         "href": "https://www.themoviedb.org/tv/332379"
+        },
+        {
+         "title": "'Around the Room' with the cast of Avengers: Doomsday (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1882756"
+        },
+        {
+         "title": "Doomsday Avengers (2026)",
+         "year": "2026",
+         "type": "movie",
+         "href": "https://www.themoviedb.org/movie/1884240"
+        }
+       ],
+       "match": {
+        "title": "Avengers: Doomsday (2026)",
+        "year": "2026",
+        "type": "movie"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "movie"
+      },
+      "meta": {
+       "title": "Avengers: Doomsday (2026)",
+       "year": "2026",
+       "type": "movie"
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Movie",
+       "picked": "Movie"
+      },
+      "playRef": "https://www.themoviedb.org/movie/1003596",
+      "kind": "movie",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "Provider is busy, try again.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 11079
+      }
+     },
+     "startedAt": 1798846778967,
+     "ok": false,
+     "reason": "no stream: Provider is busy, try again.",
+     "durationMs": 11170
+    }
+   ],
+   "version": "1.2.4",
+   "name": "Raptor 2160p",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 13316,
+   "logs": []
+  },
+  {
+   "moduleId": "synthetiq-anime-v1",
+   "dir": "anime",
+   "startedAt": 1798846782695,
+   "tests": [
+    {
+     "query": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+     "steps": {
+      "search": {
+       "count": 1,
+       "top": [
+        {
+         "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+         "year": "2027",
+         "type": "tv",
+         "href": "https://anicrowd.xyz/anime/207782"
+        }
+       ],
+       "match": {
+        "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+        "year": "2027",
+        "type": "tv"
+       },
+       "titleOk": true,
+       "yearOk": true,
+       "type": "tv"
+      },
+      "meta": {
+       "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+       "year": 2027
+      },
+      "episodes": {
+       "count": 1,
+       "first": "Episode 1",
+       "picked": "Episode 1"
+      },
+      "playRef": "https://anicrowd.xyz/anime/207782/watch?ep=1",
+      "kind": "tv",
+      "stream": {
+       "count": 0,
+       "hosts": [],
+       "error": "Synthetiq Anime has no playable stream for this episode yet.",
+       "top": {
+        "quality": "",
+        "size": 0
+       },
+       "entries": [],
+       "responseMs": 9004
+      }
+     },
+     "startedAt": 1798846783017,
+     "ok": false,
+     "reason": "no stream: Synthetiq Anime has no playable stream for this episode yet.",
+     "durationMs": 9373
+    }
+   ],
+   "version": "1.0.5-beta.12",
+   "name": "Synthetiq Anime",
+   "ok": false,
+   "okCount": 0,
+   "hostsWithWorkingStreams": [],
+   "hostsReturned": [],
+   "fallbacksTested": 0,
+   "fallbacksWorking": 0,
+   "durationMs": 9695,
+   "logs": [
+    "[Synthetiq Anime] rescue browse unavailable (403)",
+    "[Synthetiq Anime] rescue engage"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "moduleId": "castletv-v1",
+ "dir": "castle",
+ "startedAt": 1798846867396,
+ "tests": [
+  {
+   "query": "King",
+   "steps": {
+    "search": {
+     "count": 20,
+     "top": [
+      {
+       "title": "King",
+       "year": "2026",
+       "type": "movie",
+       "href": "castle://media/9925658857694437"
+      },
+      {
+       "title": "King",
+       "year": "2022",
+       "type": "movie",
+       "href": "castle://media/6689782795765760"
+      },
+      {
+       "title": "King",
+       "year": "2008",
+       "type": "movie",
+       "href": "castle://media/5841007591331840"
+      },
+      {
+       "title": "King & Conqueror",
+       "year": "2025",
+       "type": "tv",
+       "href": "castle://media/9041399861900517"
+      },
+      {
+       "title": "King Tweety",
+       "year": "2022",
+       "type": "movie",
+       "href": "castle://media/5741660012264448"
+      }
+     ],
+     "match": {
+      "title": "King",
+      "year": "2026",
+      "type": "movie"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "movie"
+    },
+    "meta": {
+     "title": "King",
+     "year": "2026",
+     "type": "movie"
+    },
+    "episodes": {
+     "count": 1,
+     "first": "Movie",
+     "picked": "Movie"
+    },
+    "playRef": "castle://media/9925658857694437",
+    "kind": "movie",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Castle TV returned no playable stream.",
+     "top": {
+      "quality": "",
+      "size": 0
+     },
+     "entries": [],
+     "responseMs": 850
+    }
+   },
+   "startedAt": 1798846867437,
+   "ok": false,
+   "reason": "no stream: Castle TV returned no playable stream.",
+   "durationMs": 1012
+  }
+ ],
+ "version": "1.0.0",
+ "name": "Castle TV 480p-720p",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 1053,
+ "logs": []
+}

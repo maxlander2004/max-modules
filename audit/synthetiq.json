@@ -1,0 +1,94 @@
+{
+ "moduleId": "synthetiq-anime-v1",
+ "dir": "anime",
+ "startedAt": 1798846883085,
+ "tests": [
+  {
+   "query": "One Piece",
+   "steps": {
+    "search": {
+     "count": 6,
+     "top": [
+      {
+       "title": "ONE PIECE",
+       "year": "1999",
+       "type": "tv",
+       "href": "https://anicrowd.xyz/anime/21"
+      },
+      {
+       "title": "THE ONE PIECE",
+       "year": "2027",
+       "type": "tv",
+       "href": "https://anicrowd.xyz/anime/171630"
+      },
+      {
+       "title": "One Piece: Stampede",
+       "year": "2019",
+       "type": "tv",
+       "href": "https://anicrowd.xyz/anime/105143"
+      },
+      {
+       "title": "ONE PIECE: The Movie",
+       "year": "2000",
+       "type": "tv",
+       "href": "https://anicrowd.xyz/anime/459"
+      },
+      {
+       "title": "ONE PIECE HEROINES",
+       "year": "2026",
+       "type": "tv",
+       "href": "https://anicrowd.xyz/anime/197178"
+      }
+     ],
+     "match": {
+      "title": "ONE PIECE",
+      "year": "1999",
+      "type": "tv"
+     },
+     "titleOk": true,
+     "yearOk": true,
+     "type": "tv"
+    },
+    "meta": {
+     "title": "ONE PIECE",
+     "year": 1999
+    },
+    "episodes": {
+     "count": 1180,
+     "first": "Episode 1",
+     "picked": "Episode 1"
+    },
+    "playRef": "https://anicrowd.xyz/anime/21/watch?ep=1",
+    "kind": "tv",
+    "stream": {
+     "count": 0,
+     "hosts": [],
+     "error": "Synthetiq Anime has no playable stream for this episode yet.",
+     "top": {
+      "quality": "",
+      "size": 0
+     },
+     "entries": [],
+     "responseMs": 362
+    }
+   },
+   "startedAt": 1798846883121,
+   "ok": false,
+   "reason": "no stream: Synthetiq Anime has no playable stream for this episode yet.",
+   "durationMs": 806
+  }
+ ],
+ "version": "1.0.5-beta.12",
+ "name": "Synthetiq Anime",
+ "ok": false,
+ "okCount": 0,
+ "hostsWithWorkingStreams": [],
+ "hostsReturned": [],
+ "fallbacksTested": 0,
+ "fallbacksWorking": 0,
+ "durationMs": 842,
+ "logs": [
+  "[Synthetiq Anime] rescue engage",
+  "[Synthetiq Anime] rescue browse unavailable (403)"
+ ]
+}

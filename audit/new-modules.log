@@ -1,0 +1,27 @@
+[done] prime-mirror-v1 ok=false tests=1 5587ms
+[done] netflix-mirror-v1 ok=false tests=1 5779ms
+[done] disney-mirror-v1 ok=false tests=1 5805ms
+[done] fibwatch-v1 ok=false tests=1 321ms
+[done] castletv-v1 ok=false tests=1 1617ms
+[done] internetarchive-v1 ok=false tests=1 6553ms
+[done] justanime-v1 ok=false tests=1 6873ms
+[done] goojara-v1 ok=true tests=1 14140ms
+[done] alpha-movies ok=false tests=1 22251ms
+[done] plexfree-v1 ok=false tests=1 13718ms
+[done] raptor-v1 ok=false tests=1 13316ms
+[done] synthetiq-anime-v1 ok=false tests=1 9695ms
+
+=== SUMMARY ===
+netflix-mirror-v1	FAIL	1	0	0	0			no search result
+prime-mirror-v1	FAIL	1	0	0	0			no search result
+disney-mirror-v1	FAIL	1	0	0	0			no search result
+alpha-movies	FAIL	1	0	0	0			no stream: Provider is busy, try again.
+castletv-v1	FAIL	1	0	0	0			no stream: Castle TV returned no playable stream.
+fibwatch-v1	FAIL	1	0	0	0			no search result
+goojara-v1	OK	1	1	0	0	web.wootly.ch	web.wootly.ch	
+internetarchive-v1	FAIL	1	0	0	0			no stream: This item has no MP4 file.
+justanime-v1	FAIL	1	0	0	0			stream error: JustAnime: no playable streams found for animeId=21, ep=1
+plexfree-v1	FAIL	1	0	0	0			no stream: DRM-protected on Plex (Widevine). It cannot play here.
+raptor-v1	FAIL	1	0	0	0			no stream: Provider is busy, try again.
+synthetiq-anime-v1	FAIL	1	0	0	0			no stream: Synthetiq Anime has no playable stream for this episode yet.
+wrote audit/new-modules.json
