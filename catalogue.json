@@ -3,7 +3,7 @@
   "repositoryId": "max-modules",
   "name": "Max Modules",
   "enabled": true,
-  "publishedAtMs": 1798889542953,
+  "publishedAtMs": 1798889589267,
   "bundleVersion": 13,
   "bundleFile": "bundles/Max-Modules-Bundle-13.zip",
   "minAppVersion": "9.0.112",
@@ -30,7 +30,7 @@
         "Rebased on upstream 5.0.6-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Primary stream host rate-limits cloud IPs; slower pace and one retry with backoff added; second fallback host not yet wired; degraded if both hosts 429."
     },
     {
@@ -51,7 +51,7 @@
         "Rebased on upstream 1.1.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -76,7 +76,7 @@
         "Rebased on upstream 1.3.0-beta.9; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -96,7 +96,7 @@
         "Rebased on upstream 4.1.1-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -121,7 +121,7 @@
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -137,7 +137,7 @@
         "Rebased on upstream 0.1.0-beta.4; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -162,7 +162,7 @@
         "Rebased on upstream 1.0.0-beta.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -186,7 +186,7 @@
         "Rebased on upstream 1.0.5-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -206,7 +206,7 @@
         "Rebased on upstream 4.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -227,7 +227,7 @@
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Some TMDB titles have no stream on MeowTV."
     },
     {
@@ -245,7 +245,7 @@
         "New live-domain fix: uses megakino34.com with the yg_token session first, labels the VOE master by its real 720p height, and adds exact host-reported sizes; version 1.1.6-beta.7."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -270,7 +270,7 @@
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own and reports the short real reason; metadata falls back to the TMDB mirror when the site is blocked; version 0.1.0-beta.30."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Size probes raised to 30s with HEAD then range GET; returns unknown size when both fail."
     },
     {
@@ -291,7 +291,7 @@
         "Removed the destructive title filter and poster fallback; search ranks and keeps all rows; Unicode-safe normalization; TMDB identity kept on cards. Query year is stripped before TMDB search and used as a tie-breaker."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Offline in this cloud audit: the Stremio addon returns empty streams."
     },
     {
@@ -313,7 +313,7 @@
         "Home loads each row on its own with longer catalogue timeouts and proper headers; metadata uses the TMDB mirror fallback; version 0.1.0-beta.11."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -334,7 +334,7 @@
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.3."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Stream hosts return 401/403 from some cloud IPs; returns a clear busy message."
     },
     {
@@ -350,7 +350,7 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -366,7 +366,7 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -386,7 +386,7 @@
         "New module ported from the Vega RareAnimes provider: public WordPress site, no login, direct Pixeldrain/CF Storage links from the site zipper and HubCloud chain."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -406,7 +406,7 @@
         "Rebased on upstream 2.1.3-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Offline in this cloud audit: every server fails validation for the tested series."
     },
     {
@@ -426,7 +426,7 @@
         "Rebased on upstream 4.0.0-beta.1; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Catalogue fetch blocked in cloud; search and home share the same request, so no code discrepancy; needs phone check."
     },
     {
@@ -447,7 +447,7 @@
         "Removed the destructive title filter, the year-deleting filter and the poster fallback; search ranks and keeps all rows; Unicode-safe normalization."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Some Tubi titles list no video for the current region."
     },
     {
@@ -463,7 +463,7 @@
         "Rebased on upstream 0.1.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -483,7 +483,7 @@
         "Search ranking fix: a year mismatch now adds a stronger penalty, so \"Continuum (2012)\" puts the 2012 TV series first and keeps junk and the 1987 film below it. Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.3.5-beta.10."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -507,7 +507,7 @@
         "Rebased on upstream 1.0.0; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; name and description say Asian drama only."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Asian-drama-only catalogue; backend search only covers the first catalogue page."
     },
     {
@@ -523,7 +523,7 @@
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group."
     },
     {
@@ -539,7 +539,7 @@
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group."
     },
     {
@@ -555,7 +555,7 @@
         "New module from the NetMirror mobile API; requires in-app Cloudflare clearance."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Requires in-app Cloudflare clearance bridge (window.solveSite); not verified in cloud audit. Audio fixed: stream URL now keeps the master playlist with its audio track group."
     },
     {
@@ -574,7 +574,7 @@
         "Rebased on upstream 0.2.0-beta.5; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking; kept provider retry and busy message."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Works on phone; provider busy from cloud IPs; mark needs phone check."
     },
     {
@@ -590,7 +590,7 @@
         "New module ported from the Vega Castle TV provider: public API, no login, HLS streams in 480p and 720p; quality range kept in the name."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -606,7 +606,7 @@
         "New module."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Search returns no rows in cloud; needs a browser cookie/session; mark needs phone check."
     },
     {
@@ -622,7 +622,7 @@
         "New module."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -638,7 +638,7 @@
         "New module."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -658,7 +658,7 @@
         "Rebased on upstream 1.0.2; removed the destructive title filter and poster fallback; non-destructive Unicode-safe search ranking."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -674,7 +674,7 @@
         "New module."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     },
     {
@@ -690,7 +690,7 @@
         "Home loads each row on its own, reports short real reasons, and falls back to the TMDB mirror; version 1.2.4."
       ],
       "status": "degraded",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "Works on phone; provider busy from cloud IPs; mark needs phone check."
     },
     {
@@ -710,7 +710,7 @@
         "Rebased on upstream 1.0.5-beta.12."
       ],
       "status": "healthy",
-      "lastChecked": 1798889542953,
+      "lastChecked": 1798889589267,
       "notes": "No known issues reported."
     }
   ]
